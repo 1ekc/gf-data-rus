@@ -1,124 +1,124 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker></Speaker>||<BIN>270</BIN><Night><黑屏2><BGM>BGM_Room</BGM>:At daybreak, word finally arrives that the police will be there soon. Ange's visit to Berle Orphanage also comes to an end.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Hopps, could you please gather everyone here? I need to make an announcement.
-NPC-Hopps(0)<Speaker>Hopps</Speaker>||:An announcement? +What is it?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Just do as I say.
-NPC-Hopps(0)<Speaker>Hopps</Speaker>||:...Okay, right away.
-()||:AK-12, RPK-16, AK-15, Krone, Morridow, Adam, and finally André file into the hall one after the other. +Ange glances at the exhausted Lillian, who has fallen asleep on the sofa, and orders AK-12 to carry her back to her bed.
-NPC-Hopps(0)<Speaker>Hopps</Speaker>||:Frau Ange, that's everyone. The police will be here soon. I've already questioned all the suspects; I believe this was a robbery and murder perpetrated by refugees. +The police can take over from here.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:What brings you to that conclusion?
-NPC-Hopps(0)<Speaker>Hopps</Speaker>||:While the orphanage was in lockdown, I looked into all the suspects' alibis. +Members of the delegation are obviously not suspects. André and Adam only arrived at the orphanage after the housemother's death. +Krone was with the children the whole time. +Nobody present has any motive for murdering the housemother. Who could it be if not an intruder?
-()||:Ange shakes her head.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:It's true that nobody present has a motive for murdering the housemother, but that doesn't mean the killer is an outsider.
-NPC-Hopps(0)<Speaker>Hopps</Speaker>||:Then who murdered the housemother?
-()||:Ange sighs.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Nobody murdered her. The housemother committed suicide.
-()||:The revelation triggers an immediate uproar. Krone cannot contain her shock.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Suicide? How could that be—
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:The housemother took her own life to expose the truth, whereas the person who pushed her into making this decision destroyed the scene afterwards to undermine what she was trying to achieve.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Expose the truth?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:This case has been fraught with unexpected developments, but it was these developments that pointed me in the right direction. +I've got to admit that this culprit was extremely clever to have come up with a plan to derail our investigation in such a short time.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:Derail our... What do you mean?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:They led us on a wild goose chase to look for the housemother's murderer when this murderer doesn't even exist. +And while we were all distracted, the message that the housemother wanted to convey remained hidden.
-()||:Ange's gaze sweeps over everyone gathered in the hall, taking in their different expressions. +What she sees seems to have confirmed her suspicion. She clears her throat and continues.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Let's start with their methods. They drew our attention using the crime scene. +The broken chair leg, the messy footprints, the towel soaked with anesthetic... +These were just decoys. The culprit destroyed the object that truly mattered. 
-NPC-Hopps(0)<Speaker>Hopps</Speaker>||:What object?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:The housemother's final confession.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Confession?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Good thing I came across this medal she left behind.
-()||:Ange reveals the cross-shaped medal she found in Lillian's doll. It flashes black and crimson under the lights.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:This is an Iron Cross—a military decoration reintroduced by the former German Federation during the war and an insignia of the GIP. +Many members of the organization are retired veterans, so those terrorists tend to identify themselves and each other using this medal. +I believe it was no coincidence that the housemother was in possession of an Iron Cross. There is a GIP spy in this orphanage.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:The GIP?! +You mean the terrorist organization?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Exactly. There is a terrorist among you who has no business being in a philanthropic orphanage. +Isn't that right, Mr. André?
-NPC-Bodyguard2(0)<Speaker>André</Speaker>||:!!!
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:You may have destroyed the housemother's confession, but it's only a matter of time that we restore it after further investigation.
-NPC-Bodyguard2(0)<Speaker>André</Speaker>||:I don't know what you're talking about! +Are you accusing me of murder?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:No, as I said, the housemother wasn't murdered. +But that doesn't mean you aren't a cold-blooded killer either.
-NPC-Bodyguard2(0)<Speaker>André</Speaker>||:I'm just an ordinary security guard...!
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Are you? +You were no ordinary security guard when you went for my subordinate.
-NPC-Bodyguard2(0)<Speaker>André</Speaker>||:!!
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:You managed to sneak up on her unnoticed—that's pretty impressive. +You kept trying to blame this on refugees, but I gather you've already rounded up and killed all the refugees in the area. +All those remains in the air-raid shelter must've been your handiwork, eh?
-NPC-Bodyguard2(0)<Speaker>André</Speaker>||:I honestly have no idea what this is all about! Can you even prove I had anything to do with what happened to your subordinate?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:She would've kicked the bucket if she were human. +Unfortunately for you, she isn't, in fact, human, and you left your fingerprints all over her face. +Make sure you know the difference between a human and a Doll next time you decide to attack one.
-NPC-Bodyguard2(0)<Speaker>André</Speaker>||:Tsk...!
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Got nothing else to say? Hands in the air—
-NPC-Bodyguard2(0)<Speaker>André</Speaker>||:—!
-()||<SE1>AVG_pistol_finalshot_n</SE1>:André suddenly draws a pistol and fires at Ange. +Much to everyone's surprise, Adam, who is standing closest to Ange, throws himself on her with unbelievable speed.
-()||<SE1>AVG_pistol_finalshot_n</SE1>:The bullet passes through where Ange was standing. Hopps immediately draws his own weapon and shoots André in the head, killing him instantly.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:So it really was you, J. +I didn't know you were into playing dress-up.
-NPC-handyman(0)<Speaker>J</Speaker>||:Am I so handsome that no disguise can hide my charm?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:You prattled too much with Lucia. Thought no one would notice, did you?
-NPC-handyman(0)<Speaker>J</Speaker>||:I dropped the hint on purpose. +But you, big oaf! What the hell is wrong with you? I infiltrated this place and spent over a month undercover just to gain that GIP bastard's trust. +Do you have any idea how much effort it has taken the Stasi to uncover this lead?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:So you were working two jobs at the same time?
-NPC-Hopps(0)<Speaker>Hopps</Speaker>||:Frau Ange's safety is my priority.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Why, thank you.
-()||:Ange pushes J aside and scrambles to her feet. +She rummages through André's bloody clothes and pulls out another Iron Cross.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||<BGM>BGM_Empty</BGM><黑屏1>:He's been holding onto his. +So it really was him. Sadly, he can't tell us anything now.
-()||<BGM>m_avg_casual</BGM><黑屏2><关闭蒙版>:The police has the orphanage completely cordoned off. +Vehicles dispatched by the Stasi soon also arrive at the scene. +The other staff have been brought into the hall while Ange's company keep an eye on Krone and the frightened children on the second floor.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:We've found Antje. She's fine. +But she did pick up a very interesting stench while she was in that hole. It probably won't come off even if she spends a whole night in the shower. +Bluffing him with his fingerprints when Antje was still trapped underground? +Very well played.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Likewise. +Run a full diagnostic on her. We have more to do tomorrow.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Always the slave driver. +But I'm afraid "Captain" Lucia won't let me do the honors.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Just run the diagnostic and stand by. We'll be going soon.
-()||<SE1>AVG_Door_Hit</SE1>:There's a light knock on the door and J enters the room. +He has shed his disguise and returned to his usual appearance.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Where's Hopps?
-NPC-Keven(0)<Speaker>J</Speaker>||:Being questioned by the police. You may be sent by PECMAR, but the proper procedures must still be observed.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Proper procedures...? +These cops with greasy palms had better not cover up the whole thing once we're gone.
-NPC-Keven(0)<Speaker>J</Speaker>||:Nonsense. The Stasi is involved in this case, you know.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Since the Stasi is involved, why didn't you just bust this GIP den?
-NPC-Keven(0)<Speaker>J</Speaker>||:We're the Stasi, not your regular flatfoots. +There's no point in capturing a peon. Surely I don't need to explain that to you. +(Sighs) Why are you always so eager to ruin my cases?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:How long has the Stasi been preparing for this sting operation?
-NPC-Keven(0)<Speaker>J</Speaker>||:About half a year. We were hoping I could make my way into their mid-level cadre. +I've already told Frau Lucia all the inconsequential details of my story. +I've even got my hands on the delivery man and I would've soon got to the bottom of this. +But then you lot came charging in, and here we are, in the middle of this mess.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:... +Why did you enter the housemother's office at the risk of contaminating the scene?
-NPC-Keven(0)<Speaker>J</Speaker>||:I hid my voice recorder in that clock. +This orphanage may look pretty run-down, but the EM protection is top-tier. +All camera and bug signals are jammed. I'm guessing those in the GIP don't want any evidence to go on record. +While you were all busy fooling around, I saw André scurrying out of the trashed office. +After he left, I retrieved the recorder to see what really happened inside the office.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Can I listen to the recording?
-NPC-Keven(0)<Speaker>J</Speaker>||:It's mostly the housemother telling Lillian stories in the first part, and I doubt you'd be interested in her shuffling about shortly before she died. +This is what you're after, isn't it?
-()<Speaker>André's Voice</Speaker>||:Dammit, why now?! +I can't believe you'd betray us, but I won't let you get away with it!
-()||<SE1>AVG_amb_thunderrain</SE1>:It thunders just as the clock on the wall strikes the hour and starts chiming.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:The time checks out. This confirms my hypothesis.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:Now I'm confused... So did André kill the housemother?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Weren't you listening? The housemother committed suicide.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:Then why did André suddenly try to shoot you...?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Because he knew I saw through his ploy.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:What on earth does that even mean...?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Read the housemother's letter.
-()||:Ange brings up a document on her tablet and shows it to Morridow.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:"Dear Frau Angelia, I am Isabelle, Housemother of Berle Orphanage. +"I initially established this orphanage to make ends meet for myself, but as I got to know these children better, I became more and more determined to extend a helping hand to people who are not so fortunate. +"Times are hard and keeping this institution running is extremely challenging. To safeguard the children's happiness, I have done something unforgivable to some of them. +"I knew that Herr Powell is a member of the German Independence Party, but he made me an offer I simply could not refuse. +"He told me that someone in high society would like to take custody of a few exceptional children. In return, they would make very generous donations that would keep the orphanage afloat. +"Just as I thought I had secured all the children's happiness, I saw the corpses of the ones whom I had handpicked for adoption. +"I realized that it was all a lie. If wealthy families wanted to adopt children, why would they be carried out in boxes? +"I tried to report them to the authorities, but everyone, even the police, has been bought off. I am under constant surveillance as I helplessly watch the children disappear one after the other. +"At this rate, the same fate will befall all the children here, and it will be my ignorance and stupidity that sends them to their deaths. +"I am in a whirlpool that I cannot escape. My only option is to pay for my sins with my life. I hope my death will shed light on the wicked crimes that have been committed in this orphanage. +"I beg you to protect the remaining children. It may be impertinent of me to ask this favor of you even though we have never met, please do forgive me."
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Do you understand now?
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:So...the housemother only killed herself because we were coming?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:She said it in the letter. She had no other way of getting out of her predicament, so she pinned all her hopes on us.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:But didn't you say André had destroyed her confession? Then what is this...?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:The housemother was going to take her own life before we arrived, but it then occurred to her that someone might dispose of her letter, so she wrote another copy and sewed it into Lillian's doll. We only notified her shortly before our visit, which didn't give her much time to plan everything out carefully. +But she must have been living in constant fear and anguish to have the resolve to give her life in exchange for the children's safety. +Poor woman...
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:So she left another copy of her letter...
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Yeah, good thing she took this precaution. Otherwise, the unexpected turn of events would have made it possible for the culprit to get away.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:Unexpected...turn of events?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:The fact that we showed up an hour late. +The housemother was under surveillance 24/7; she had to time her suicide very carefully so that her plan wouldn't be discovered too soon by the people watching her. +Lillian left her office at 8; the housemother was still alive then. +She was planning to make her move shortly before our appointment to make sure no one could tamper with the scene. +Unfortunately, we were delayed by an hour because of the storm and the traffic. +According to J's recording, André found out that the housemother had killed herself at 9, but we were almost here already. +To destroy all evidence before we arrived, he laid a few false trails at the scene. +If it hadn't been for my DEFY Dolls, I wouldn't have figured out the truth so soon or identified the mole before the police got here. +If the housemother was right and the police has been bought off by the GIP, then they will surely write this case off as a simple robbery. +And once we're gone, the child trafficking operation will once again become obscured. +The housemother will have died for nothing.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:I will report this to the chairwoman and she will put the police department from another region onto this case. +But what's the deal with the remains in that underground air-raid shelter?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:The GIP hates refugees with a vengeance. I'm guessing André often busied himself with "cleaning up" the homeless refugees in the area. +The small skeletons were probably children who suffocated in the boxes and their bodies just got dumped there. +The housemother must've discovered them, and that's why she was so determined to expose the GIP.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:This is...outrageous...
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:This place is too dangerous. The children cannot stay. +I've got to hand it to the housemother. She must've known that with us at the scene, even these dirty cops can't do anything out of line. +We can get the children out of here right under the GIP's nose. +This was the best she could do as a show of defiance.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:I will get in touch with other orphanages and arrange for them to take in these children. +Turning an orphanage into a child-trafficking den... Absolutely unforgivable.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:The world is rife with unforgivable sins. +That's why people need to come forward and fight back, but that often comes at a heavy price. Sometimes at the cost of one's own life.
-NPC-Hopps(0)<Speaker>Hopps</Speaker>||:Frauen, the police is done with us. We may return.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Good, then let's go, Morridow.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:Oh, okay!
-()||:Ange suddenly stops when she gets to the door.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:What's the matter?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Wait for me in the car. I need to talk to J about something.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:Uh...sure. +Hopps, let's go.
-()||:Ange watches Hopps and Morridow leave the room and closes the door behind them. Then she turns around and faces J. +J looks expectantly at Ange, waiting for her questions.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:J, what can we learn from the information we have? +Where were the missing children sent to?
-NPC-Keven(0)<Speaker>J</Speaker>||:We have been aware of what the housemother tried to expose for some time, but we haven't been able to get much out of Adam or the invoices. +Otherwise, I wouldn't have had to go undercover for so long.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:What if I give you this?
-NPC-Keven(0)<Speaker>J</Speaker>||:Is that...a bank account? +The real Adam's? +Understood. I'll get my people to look into it. We didn't find out about this account while investigating Adam. +Where did you find this?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:This is the actual, valuable lead that the housemother has left us in Lillian's doll.
-NPC-Keven(0)<Speaker>J</Speaker>||:Huh? Didn't you say she stuff her final letter inside the doll?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Lucia recreated the letter by brushing over the writing imprint in the housemother's notebook with a pencil. +There was never a second copy of the letter.
-NPC-Keven(0)<Speaker>J</Speaker>||:Then why did you...
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:The housemother only wrote that letter as a decoy. What she really wanted us to find is this.
-NPC-Keven(0)<Speaker>J</Speaker>||:We should be able to learn a lot by cross-referencing the transaction records of this account with the invoices we found. I'll get on it.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:I'm counting on you. +But I've got to remind you - the housemother went to such great lengths to maintain secrecy because she knew her enemy was close.
-NPC-Keven(0)<Speaker>J</Speaker>||:You mean...
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Like her, our common enemy could be right by our side. Some things are best kept on a need-to-know basis. +I still don't trust you Stasi folks too much, but since you're in the same unit as K, I suppose that makes you more reliable than the rest of them. +Once our target is confirmed, I want you with us.
-NPC-Keven(0)<Speaker>J</Speaker>||:Are you sure? I can request for more people from my superior.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:You know what my concern is. I need you to make sure there aren't any traitors in your ranks.
-NPC-Keven(0)<Speaker>J</Speaker>||<黑屏1>:... +I'll make the arrangements. Wait for my call.
+()<Speaker></Speaker>||<BIN>270</BIN><Night><黑屏2><BGM>BGM_Room</BGM>:На рассвете наконец поступает сообщение, что полиция скоро прибудет. Визит Андже в приют Берле также подходит к концу.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Хоппс, собери всех здесь. Мне нужно сделать объявление.
+NPC-Hopps(0)<Speaker>Хоппс</Speaker>||:Объявление? +О чём идёт речь?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Просто сделай, как я сказала.
+NPC-Hopps(0)<Speaker>Хоппс</Speaker>||:...Хорошо, сейчас.
+()||:AK-12, РПК-16, AK-15, Кроне, Морридоу, Адам и наконец Андре по очереди заходят в зал. +Андже бросает взгляд на измождённую Лилиан, уснувшую на диване, и приказывает AK-12 отнести её в кровать.
+NPC-Hopps(0)<Speaker>Хоппс</Speaker>||:Фрау Андже, все собраны. Полиция скоро будет здесь. Я уже допросил всех подозреваемых; считаю, что это было ограбление и убийство, совершённое беженцами. +Полиция может взять всё под контроль.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:На чём основан твой вывод?
+NPC-Hopps(0)<Speaker>Хоппс</Speaker>||:Пока приют был на замке, я проверил алиби всех подозреваемых. +Члены делегации явно не подозреваемые. Андре и Адам прибыли в приют уже после смерти управляющей. +Кроне всё время была с детьми. +Ни у кого из присутствующих нет мотива убивать. Кто же это, если не нарушитель?
+()||:Андже качает головой.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Верно, что никто из присутствующих не имел мотива убить управляющую, но это не значит, что убийца — посторонний.
+NPC-Hopps(0)<Speaker>Хоппс</Speaker>||:Тогда кто её убил?
+()||:Андже вздыхает.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Никто её не убивал. Экономка покончила с собой.
+()||:Это заявление вызывает мгновенный переполох. Кроне не может сдержать шока.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Самоубийство? Как это возможно—
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Она лишила себя жизни, чтобы раскрыть правду, а тот, кто подтолкнул её к этому решению, уничтожил место преступления, чтобы подорвать её замысел.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Раскрыть правду?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Это дело было полно неожиданных поворотов, но именно они указали мне верное направление. +Должна признать, что преступник был крайне умен, придумав план, чтобы сбить нас с толку за такое короткое время.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Сбить с толку... Что ты имеешь в виду?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Он заставил нас гоняться за убийцей управляющей, которого на самом деле не существует. +А пока мы отвлекались, послание, которое хотела передать экономка, оставалось скрытым.
+()||:Взгляд Андже скользит по всем, собравшимся в зале, отмечая их разные выражения лиц. +То, что она видит, похоже, подтверждает её подозрения. Она откашливается и продолжает.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Начнём с их методов. Они привлекли наше внимание с помощью места преступления. +Сломанная ножка стула, грязные следы, полотенце, пропитанное анестетиком... +Это были лишь отвлекающие манёвры. Преступник уничтожил то, что действительно имело значение.
+NPC-Hopps(0)<Speaker>Хоппс</Speaker>||:Что именно?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Последнее признание экономки.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Признание?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:К счастью, я нашла эту медаль, которую она оставила.
+()||:Андже показывает крестообразную медаль, найденную в кукле Лилиан. Она мерцает чёрным и багровым под светом.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Это Железный Крест — военная награда, возрождённая бывшей Германской Федерацией во время войны, и знак отличия GIP. +Многие члены организации — отставные ветераны, поэтому эти террористы часто используют эту медаль для опознания. +Не думаю, что случайно управляющая имела при себе Железный Крест. В этом приюте есть шпион GIP.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:GIP?! +Ты имеешь в виду террористическую организацию?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Именно. Среди вас есть террорист, которому не место в благотворительном приюте. +Не так ли, господин Андре?
+NPC-Bodyguard2(0)<Speaker>Андре</Speaker>||:!!!
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Ты мог уничтожить признание управляющей, но нам потребуется лишь время, чтобы восстановить его после дальнейшего расследования.
+NPC-Bodyguard2(0)<Speaker>Андре</Speaker>||:Я не знаю, о чём ты! +Ты обвиняешь меня в убийстве?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Нет, как я сказала, управляющую не убивали. +Но это не значит, что ты не хладнокровный убийца.
+NPC-Bodyguard2(0)<Speaker>Андре</Speaker>||:Я просто обычный охранник...!
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Неужели? +Ты был не так уж обычен, когда напал на мою подчинённую.
+NPC-Bodyguard2(0)<Speaker>Андре</Speaker>||:!!
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Ты сумел подкрасться к ней незамеченным — весьма впечатляюще. +Ты всё пытался свалить это на беженцев, но, полагаю, ты уже переловил и убил всех беженцев в округе. +Все эти останки в бомбоубежище — твоих рук дело, да?
+NPC-Bodyguard2(0)<Speaker>Андре</Speaker>||:Я честно не понимаю, о чём речь! Ты можешь доказать, что я имел отношение к тому, что случилось с твоей подчинённой?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Она бы откинулась, будь человеком. +К сожалению для тебя, она не человек, и ты оставил отпечатки пальцев по всему её лицу. +В следующий раз, когда решишь напасть, убедись, что отличаешь человека от Куклы.
+NPC-Bodyguard2(0)<Speaker>Андре</Speaker>||:Цыть...!
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Больше нечего сказать? Руки вверх—
+NPC-Bodyguard2(0)<Speaker>Андре</Speaker>||:—!
+()||<SE1>AVG_pistol_finalshot_n</SE1>:Андре внезапно достаёт пистолет и стреляет в Андже. +К всеобщему удивлению, Адам, стоящий ближе всех к Андже, с невероятной скоростью бросается на неё.
+()||<SE1>AVG_pistol_finalshot_n</SE1>:Пуля пролетает мимо того места, где стояла Андже. Хоппс мгновенно достаёт своё оружие и стреляет Андре в голову, убивая его на месте.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Так это действительно ты, J. +Не знала, что ты увлекаешься переодеваниями.
+NPC-handyman(0)<Speaker>J</Speaker>||:Я настолько красив, что никакой маскировкой не скрыть моё обаяние?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Ты слишком много болтал с Люсией. Думал, никто не заметит?
+NPC-handyman(0)<Speaker>J</Speaker>||:Я нарочно оставил подсказку. +Но ты, болван! Что с тобой не так? Я внедрился сюда и провёл больше месяца под прикрытием, чтобы завоевать доверие этого ублюдка из GIP. +Ты хоть представляешь, сколько усилий потребовалось Штази, чтобы выйти на этот след?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Так ты работал на два фронта?
+NPC-Hopps(0)<Speaker>Хоппс</Speaker>||:Безопасность фрау Андже — мой приоритет.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Ну, спасибо.
+()||:Андже отталкивает J в сторону и поднимается на ноги. +Она обыскивает окровавленную одежду Андре и достаёт ещё один Железный Крест.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||<BGM>BGM_Empty</BGM><黑屏1>:Он держал его при себе. +Так это действительно он. Жаль, теперь он ничего нам не расскажет.
+()||<BGM>m_avg_casual</BGM><黑屏2><关闭蒙版>:Полиция полностью оцепила приют. +Вскоре на место прибывают и машины, отправленные Штази. +Остальной персонал собран в зале, пока отряд Андже присматривает за Кроне и напуганными детьми на втором этаже.
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Мы нашли Антье. С ней всё в порядке. +Но она подхватила весьма интересный запах, пока была в той дыре. Вряд ли он выветрится, даже если она просидит в душе всю ночь. +Блефовать насчёт его отпечатков, когда Антье всё ещё была в ловушке под землёй? +Очень искусно.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Взаимно. +Проведи полную диагностику. Завтра у нас ещё дела.
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Вечно ты нас гоняешь. +Но боюсь, «капитан» Люсия не позволит мне отдать честь.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Просто проведи диагностику и будь наготове. Скоро уходим.
+()||<SE1>AVG_Door_Hit</SE1>:Раздаётся лёгкий стук в дверь, и в комнату входит J. +Он сбросил маскировку и вернулся к своему обычному виду.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Где Хоппс?
+NPC-Keven(0)<Speaker>J</Speaker>||:Его допрашивает полиция. Ты можешь быть от PECMAR, но формальности всё равно надо соблюдать.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Формальности...? +Лучше бы этим полицейским с липкими лапами не замять всё дело, как только мы уйдём.
+NPC-Keven(0)<Speaker>J</Speaker>||:Чушь. В этом деле замешана Штази, знаешь ли.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Раз Штази замешана, почему ты просто не разгромил это логово GIP?
+NPC-Keven(0)<Speaker>J</Speaker>||:Мы — Штази, а не обычные мусора. +Нет смысла хватать пешку. Уверен, мне не нужно тебе это объяснять. +(Вздыхает) Почему ты всегда так рвешься испортить мои дела?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Как долго Штази готовила эту операцию?
+NPC-Keven(0)<Speaker>J</Speaker>||:Около полугода. Мы надеялись, что я смогу пробраться в их среднее звено. +Я уже рассказал фрау Люсии все незначительные детали моей истории. +Я даже добрался до курьера и скоро докопался бы до сути. +Но тут ворвались вы, и вот мы здесь, в центре этого бардака.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:... +Зачем ты вошёл в кабинет экономки, рискуя испортить место преступления?
+NPC-Keven(0)<Speaker>J</Speaker>||:Я спрятал там свой диктофон. +Этот приют может выглядеть обшарпанным, но защита от электромагнитных помех — высшего класса. +Все сигналы камер и жучков заглушены. Полагаю, в GIP не хотят оставлять улик. +Пока вы все дурачились, я видел, как Андре выскользнул из разгромленного кабинета. +После его ухода я забрал диктофон, чтобы узнать, что на самом деле произошло в кабинете.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Могу я послушать запись?
+NPC-Keven(0)<Speaker>J</Speaker>||:В первой части это в основном рассказы управляющей Лилиан, и сомневаюсь, что тебя заинтересует её возня незадолго до смерти. +Вот то, что тебе нужно, верно?
+()<Speaker>Голос Андре</Speaker>||:Чёрт, почему сейчас?! +Не могу поверить, что ты предала нас, но я не позволю тебе уйти от расплаты!
+()||<SE1>AVG_amb_thunderrain</SE1>:Гремит гром, когда часы на стене бьют очередной час.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Время сходится. Это подтверждает мою гипотезу.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Теперь я в замешательстве... Так Андре убил управляющую?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Ты не слушала? Управляющая покончила с собой.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Тогда почему Андре вдруг попытался застрелить тебя...?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Потому что он понял, что я раскусила его уловку.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Что это вообще значит...?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Прочти письмо экономки.
+()||:Андже открывает документ на планшете и показывает его Морридоу.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:"Дорогая фрау Анджелия, я — Изабель, управляющая приюта Берле. +"Изначально я основала этот приют, чтобы сводить концы с концами, но, узнав этих детей лучше, я всё больше хотела помочь менее удачливым. +"Времена тяжёлые, и содержать это учреждение крайне сложно. Чтобы сохранить счастье детей, я совершила нечто непростительное по отношению к некоторым из них. +"Я знала, что герр Пауэлл — член Партии независимости Германии, но он сделал предложение, от которого я просто не могла отказаться. +"Он сказал, что кто-то из высшего общества хотел бы взять под опеку нескольких одарённых детей. Взамен они сделают щедрые пожертвования, которые помогут приюту выжить. +"Как только я подумала, что обеспечила счастье всем детям, я увидела трупы тех, кого сама отобрала для усыновления. +"Я поняла, что это была ложь. Если бы богатые семьи хотели усыновить детей, зачем выносить их в ящиках? +"Я пыталась сообщить властям, но все, даже полиция, подкуплены. Я под постоянным наблюдением, беспомощно смотрела, как дети исчезают один за другим. +"Если так пойдёт дальше, та же участь постигнет всех детей здесь, и это будет моё невежество и глупость , которая отправит их на смерть. +"Я в водовороте, из которого не могу выбраться. Мой единственный выход — заплатить за грехи своей жизнью. Я надеюсь, что моя смерть прольёт свет на злодеяния, творимые в этом приюте. +"Умоляю вас защитить оставшихся детей. Может быть, дерзко с моей стороны просить об этом, хотя мы никогда не встречались, простите меня."
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Теперь понимаешь?
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Так... управляющая покончила с собой только потому, что мы приехали?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Она написала это в письме. У неё не было другого выхода из затруднительного положения, поэтому она возложила все надежды на нас.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Но ты же сказала, что Андре уничтожил её признание? Тогда что это...?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Управляющая собиралась покончить с собой до нашего приезда, но потом подумала, что кто-то может уничтожить её письмо, поэтому написала копию и зашила её в куклу Лилиан. Мы уведомили её незадолго до визита, так что у неё не было времени тщательно всё спланировать. +Но она, должно быть, жила в постоянном страхе и муках, чтобы решиться отдать жизнь ради безопасности детей. +Бедная женщина...
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Значит, она оставила ещё одну копию письма...
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Да, хорошо, что она приняла эту меру. Иначе неожиданный поворот событий позволил бы преступнику уйти.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Неожиданный... поворот событий?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:То, что мы опоздали на час. +Управляющая была под наблюдением 24/7; ей нужно было тщательно рассчитать время самоубийства, чтобы её план не раскрыли слишком рано. +Лилиан вышла из её кабинета в 8; тогда управляющая была ещё жива. +Она планировала действовать незадолго до нашего приезда, чтобы никто не мог подделать место преступления. +К сожалению, мы задержались на час из-за бури и пробок. +Судя по записи J, Андре узнал о самоубийстве экономки в 9, но мы уже почти приехали. +Чтобы уничтожить улики до нашего прибытия, он оставил ложные следы. +Если бы не мои Куклы DEFY, я бы не раскрыла правду так быстро и не вычислила крота до приезда полиции. +Если управляющая права и полиция подкуплена GIP, они спишут это на простое ограбление. +И как только мы уйдём, торговля детьми снова уйдёт в тень. +Тогда она  умрёт зря.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Я доложу председательнице, и она поручит это дело полиции из другого региона. +Но что с останками в том бомбоубежище?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:GIP ненавидит беженцев. Полагаю, Андре часто «зачищал» бездомных беженцев в округе. +Маленькие скелеты, вероятно, принадлежат детям, задохнувшимся в ящиках, а их тела просто сбросили туда. +Экономка, должно быть, обнаружила их, поэтому так хотела разоблачить GIP.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Это... возмутительно...
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Это место слишком опасно. Дети не могут тут оставаться. +Должна отдать должное управляющей. Она знала, что с нами на месте даже эти грязные полицейские не посмеют выйти за рамки. +Мы можем вывести детей прямо у GIP под носом. +Это было лучшее, что она могла сделать в знак протеста.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Я свяжусь с другими приютами и устрою детей. +Превратить приют в логово торговли детьми... Непростительно.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Мир полон непростительных грехов. +Поэтому люди должны выступать и бороться, но это часто дорого обходится. Иногда ценой собственной жизни.
+NPC-Hopps(0)<Speaker>Хоппс</Speaker>||:Фрау, полиция закончила с нами. Можем возвращаться.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Хорошо, тогда пошли, Морридоу.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:А, да!
+()||:Андже внезапно останавливается у двери.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Что-то не так?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Жди меня в машине. Мне нужно кое-что обсудить с J.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Э... конечно. +Хоппс, пошли.
+()||:Андже смотрит, как Хоппс и Морридоу выходят из комнаты, и закрывает за ними дверь. Затем поворачивается к J. +J с ожиданием смотрит на Андже, предвкушая её вопросы.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:J, что мы можем узнать из имеющейся информации? +Куда отправили пропавших детей?
+NPC-Keven(0)<Speaker>J</Speaker>||:Мы уже некоторое время знали о том, что пыталась раскрыть управляющая, но не смогли многое выяснить ни у Адама, ни из накладных. +Иначе мне не пришлось бы так долго работать под прикрытием.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Что, если я дам тебе это?
+NPC-Keven(0)<Speaker>J</Speaker>||:Это... банковский счёт? +Настоящего Адама? +Понял. Я поручу своим людям разобраться. Мы не нашли этот счёт, изучая Адама. +Где ты это нашла?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Это настоящая ценная зацепка, которую оставила нам управляющая в кукле Лилиан.
+NPC-Keven(0)<Speaker>J</Speaker>||:А? Разве ты не сказала, что она зашила своё прощальное письмо в куклу?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Люсия восстановила письмо, проявив отпечатки в блокноте управляющей карандашом. +Второй копии письма никогда не было.
+NPC-Keven(0)<Speaker>J</Speaker>||:Тогда зачем ты...
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Управляющая написала то письмо как отвлекающий манёвр. Что она действительно хотела, чтобы мы нашли, — это.
+NPC-Keven(0)<Speaker>J</Speaker>||:Сопоставив записи этого счёта с найденными накладными, мы сможем многое выяснить. Я займусь этим.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Расчитываю на тебя. +Но напомню — управляющая так тщательно хранила секрет, потому что знала: враг рядом.
+NPC-Keven(0)<Speaker>J</Speaker>||:Ты имеешь в виду...
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Как и для неё, наш общий враг может быть прямо рядом. Некоторые вещи лучше знать только тем, кому это необходимо. +Я всё ещё не слишком доверяю вам, Штази, но раз ты в одном подразделении с К, полагаю, ты надёжнее остальных. +Как только цель подтвердится, я хочу, чтобы ты был с нами.
+NPC-Keven(0)<Speaker>J</Speaker>||:Ты уверена? Я могу запросить подкрепление у начальства.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Ты знаешь, что меня беспокоит. Убедись, что среди твоих нет предателей.
+NPC-Keven(0)<Speaker>J</Speaker>||<黑屏1>:... +Я всё устрою. Жди звонка.
