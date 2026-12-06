@@ -1,129 +1,129 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker></Speaker>||<BIN>276</BIN><Night><黑屏2><BGM>BGM_Brain</BGM><SE1>AVG_amb_thunderrain</SE1>:On a stormy night, someone is rummaging frantically through the room.
-()<Speaker>???</Speaker>||:Dammit, why now?!
-()||:A flash of lightning snakes across the night sky, lighting up the interior of the room and revealing a lifeless face reflected on the window. +In the brief second of illumination, something seems to have caught the man's eyes. He steps over messy stacks of documents to reach it.
-()<Speaker>???</Speaker>||:I can't believe you'd betray us, but I won't let you get away with it!
-()||<SE1>AVG_amb_thunderrain</SE1>:It thunders just as the clock on the wall strikes the hour and starts chiming.
+()<Speaker></Speaker>||<BIN>276</BIN><Night><黑屏2><BGM>BGM_Brain</BGM><SE1>AVG_amb_thunderrain</SE1>:В бурную ночь кто-то лихорадочно обыскивает комнату.
+()<Speaker>???</Speaker>||:Черт, почему именно сейчас?!
+()||:Вспышка молнии прорезает ночное небо, освещая интерьер комнаты и отражая на окне безжизненное лицо. +В этот миг что-то привлекает внимание мужчины. Он переступает через разбросанные документы, чтобы добраться до этого.
+()<Speaker>???</Speaker>||:Не могу поверить, что ты предал нас, но я не позволю тебе уйти от расплаты!
+()||<SE1>AVG_amb_thunderrain</SE1>:Гром грянул ровно в тот момент, когда часы на стене начали бить полночь.
 ()||<BGM>BGM_Empty</BGM><黑屏1>:...
-()||<BIN>239</BIN><Night><黑屏2><BGM>BGM_Room</BGM><SE1>AVG_brake</SE1>:Screeeeech!
-()||:The car screeches to a sudden halt, interrupting Ange's thoughts.
-()<Speaker>Chauffeur</Speaker>||:Dammit! A stray dog darted across the road out of nowhere.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:Pfft, good thing it was just a dog.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Hm?
-()||:Morridow turns to address Ange.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:Don't be alarmed. Some homeless guy dashed onto the road and robbed a car in this area not long ago, that's why Herr Chauffeur is so on edge.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Homeless guy...?
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:A number of refugees refused to enter the allocated refugee settlement and have been hanging around sparsely populated rural areas instead. +There have already been quite a few burglaries and even murders. These people have no respect for the local law whatsoever. +Ever since the incidents with the homeless refugees ganging up to rob passing cars, everyone has to be extra careful when driving out of the city.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:The orphanage is at such a remote location. Isn't that dangerous?
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:We have security measures in place at the orphanage. The security staff is authorized to carry firearms. +But it's true that things haven't been too peaceful around here. Apparently, there's been a few thefts.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:I have a bad feeling about this. How long will it take us to get there?
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:We're still about a 30-minute drive away from Berle Orphanage.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:We'll be an hour late by the time we arrive. +It's rude enough that we're visiting at 8pm.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:Can't be helped... It's raining like crazy... +Who knew there would be a traffic accident and we would be stuck in a jam for so long? +Besides, you only asked me to organize this meeting in the afternoon.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:That's because I only found out about certain matters this afternoon.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:Oh dear... +Well, things being the way they are, if you think it's too late, I can call and postpone the meeting.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:No, we can't afford to waste any more time. +It's been a whole week since we've captured Leone at the Flora Institute, but she hasn't really divulged anything. +K told me that she seems to be associated with a local terrorist group called the GIP.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:Oh... The German Independence Party. +That's a far-right organization with quite a lot of influence. It was outlawed several years ago as they've grown increasingly violent. +The party's nominal manifesto is to push for economic and political reforms, prioritizing the livelihood of residents in the Green and White Zones. However, they're against the current asylum and migration policies and want nothing to do with governing the contamination zone. Basically, they're a bunch of racists. +Ever since the refugee camps were set up in Bremen, murders targeting refugees have skyrocketed. All evidence uncovered by the police points toward this organization.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Why would Leone be associated with the GIP?
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:The GIP has always had some odd capital flow. The Flora Institute might be one of their money laundering channels. +Even though the party has been outlawed, they still seem to have a lot of support from different organizations. Many citizens also aid them in secret.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Well, I certainly wasn't expecting this... +How unsettling. +This GIP isn't directly related to our current investigation. +If we're to go down this route, our only lead is the call logs on her phone.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:So you screened all the individuals who've had dealings with her? +But of all her callers, why the director of the Berle Orphanage?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:I received a tip-off.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:And it tells you the orphanage smells fishy? +That's why you think the housemother may be one of Leone's collaborators? +That sounds a bit far-fetched... A cultist who studies plants and an orphanage director who takes care of kids... +I just don't see a connection.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:That's why it's so suspicious. +I hope the housemother will satisfy our curiosity.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:You're right, we'll find out when we meet her! +Frau Isabelle is a very venerable figure in the neighborhood. I'm sure she can give us a lot of information. +I have a feeling that this will be our breakthrough!
-NPC-Ange(2)<Speaker>Angelia</Speaker>||<黑点1>:I just hope you're not mistaken.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||<黑点2>:Oh, we're here. Ten past nine, not too bad.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:We're ten minutes later than your ETA...
-()||:As the car drives through the main gates, they see a few dozens of children standing in two lines. Led by a graceful woman with silver hair, they start waving at the car.
-NPC-Oldartist(0)<Speaker>???</Speaker>||:Ready, children...
-()<Speaker>Children</Speaker>||:Nos rêves si solitaires qui nous protègent contre toutes les peurs... +Nos rêves si sincères qui nous éveillent nous donnant des ailes... ♪
-()||:Ange gets out of the car and follows Morridow toward the entourage. Among the group of mostly blond children, a few dark-haired ones stand out and draw her eyes.
-()<Speaker>Children</Speaker>||:On n'oublie jamais le sourire des sœurs... ♪ +Des mots gravant à jamais sur la pierre... ♪ +L'espoir d'une vie retrouvée. ♪ +La...la...la...la... ♪
-()||:The silver-haired woman gestures with her hand and the children's singing comes to a stop.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:That was wonderful! Thank you, Frau Krone, for treating us to such sweet music. +We apologize for keeping you waiting for so long. There was an accident on the road, please do forgive us.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:There is nothing to forgive, Frau Morridow! +It is our greatest honor that PECMAR representatives deem our humble orphanage worth a visit. +These children really do desperately need the Convention's aid. We haven't been waiting for long; it was no trouble at all.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:Thank you for being so understanding, Frau Krone. +Hello, children. We are representatives of the Pan-European Convention on Mutual Assistance in Reconstruction, here on behalf of Chairwoman Ulrich. I am Morridow, her personal secretary, and this is Frau Angelia. +The chairwoman has sent us to hear you out. Feel free to tell us whatever you need and how we may help you.
-()||:The children seem to be exhausted. They stare at Morridow blankly. +Krone immediately jumps in.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Hahaha, these children still have much to learn about manners, please don't take this personally. +It must have been a rough journey. The housemother is still waiting for you. Frau Morridow, Frau Angelia, this way please.
-()||:Krone turns abruptly. Her smile vanishes and her face grows stern.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Neele, Karin, lead the rest of the children back to the classroom. +Hands behind your back, start walking! Lillian, stop crying!
-NPC-Lilyan(0)<Speaker>Lillian</Speaker>||:(Sobs) I want Housemother...
-()<Speaker>Children</Speaker>||:Tsk, Lillian is crying again. +She's always whining for Housemother. Such a crybaby...
-()||:The girl called Lillian is very small. Being told off by the teacher only makes her cry harder. The other children start whispering to each other restlessly. 
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Silence! Lillian, don't make a fuss in front of our guests. Come here, I'll take you to Housemother.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Sorry for that. Lillian is still very young. The housemother says that she requires special attention.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:Oh, no worries. We understand that young toddlers do require extra care.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Thank you for your understanding. +Adam? Adam, are you there?
-NPC-handyman(0)<Speaker>Adam</Speaker>||:Frau Krone, what can I do for you?
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Go and patrol the grounds with André.
-NPC-handyman(0)<Speaker>Adam</Speaker>||:But I'm just a temp, not a security guard.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:With the representatives here, we must be on our guard! +What if more vagrants come stealing from us again?
-NPC-Bodyguard2(0)<Speaker>André</Speaker>||:Let's go, Adam. Stop complaining.
-NPC-handyman(0)<Speaker>Adam</Speaker>||:Argh... Why am I always doing things I didn't sign up for?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Is that really necessary? +We have a few bodyguards with us. They can watch the gates.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:I'm really sorry, Frau Angelia. +Refugees have been breaking into our property to steal from our food stores for the last couple of days... +Nothing serious have happened, but it would be terrible if any of the children got hurt. +Not to mention we have such esteemed guests today...
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:You're right, for the sake of the children, we must take this security issue seriously. +Hopps, take your men to secure the front gates and entrance.
-NPC-Hopps(0)<Speaker>Hopps</Speaker>||:Yes, ma'am.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Lucia, Renate, you two come with me. +Antje and Erwin, accompany the staff on their patrol and identify potential risks.
-AN94(11)<Speaker>АН-94</Speaker><Position>0,-70</Position>||:Understood.
-AK15(6)<Speaker>AK-15</Speaker>||:Understood.
-NPC-handyman(0)<Speaker>Adam</Speaker>||:P...Patrol? +Two women? +Don't get me wrong, but these refugee syndicates are nothing to sneeze at. +If they come across female targets, they'll do a lot worse than mugging them.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Don't worry, my subordinates have all undergone rigorous training. +They can easily handle ten of you. +No vagrant will dare enter this orphanage with them here.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Since Frau Angelia is so confident, you don't have to worry too much.
-NPC-handyman(0)<Speaker>Adam</Speaker>||:A...Alright...
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:<color=#A9A9A9>The staff doesn't seem to have realized that they're Dolls?</color>
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:<color=#A9A9A9>I made sure their disguise is on point for this operation. Most people won't be able to tell the difference.</color> +<color=#A9A9A9>Our job is to investigate. They'll have to communicate with a lot of civilians.</color> +<color=#A9A9A9>It's wise not to advertise their true identity.</color>
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:<color=#A9A9A9>You...you have a point.</color>
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Then please follow me.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||<黑屏1>:We're right behind you.
+()||<BIN>239</BIN><Night><黑屏2><BGM>BGM_Room</BGM><SE1>AVG_brake</SE1>:Визг!
+()||:Машина резко тормозит, прерывая мысли Андже.
+()<Speaker>Водитель</Speaker>||:Черт! На дорогу выскочила бродячая собака.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Хорошо, что это всего лишь собака.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Хм?
+()||:Морридоу обращается к Андже.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Не волнуйся. Недавно в этом районе бездомный выскочил на дорогу и ограбил машину, поэтому наш водитель настороже.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Бездомный...?
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Некоторые беженцы отказались от расселения в лагерях и слоняются по малонаселенным районам. +Уже было несколько случаев краж и даже убийств. Эти люди совершенно не уважают местные законы. +С тех пор, как беженцы начали нападать на машины, все стали осторожнее за городом.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Приют находится в таком глухом месте. Разве это не опасно?
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:В приюте есть охрана. Персонал имеет право носить оружие. +Но в последнее время здесь действительно неспокойно. Было несколько краж.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:У меня плохое предчувствие. Сколько еще ехать?
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:До приюта Берле осталось около 30 минут.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Мы опоздаем на час. +И без того неприлично навещать их в 8 вечера.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Ничего не поделаешь... Такой ливень... +Да еще и эта авария, из-за которой мы застряли в пробке. +К тому же, ты сообщила о встрече только после обеда.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Потому что я сама узнала некоторые детали только сегодня.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Ох... +Если считаешь, что уже слишком поздно, я могу перенести встречу.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Нет, у нас нет времени. +Прошла целая неделя с тех пор, как мы задержали Леоне в институте Флоры, но она ничего не рассказала. +K сообщил, что она связана с местной террористической группировкой GIP.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:О... Партия независимости Германии. +Ультраправая организация с большим влиянием. Ее запретили несколько лет назад из-за растущего насилия. +Официально они выступают за экономические и политические реформы в интересах жителей Зеленой и Белой зон. Но против политики беженцев и управления зоной заражения. Короче, расисты. +С момента создания лагерей в Бремене убийства беженцев резко участились. Вся полицейская статистика указывает на них.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Какая связь между Леоне и GIP?
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:У GIP всегда были странные финансовые потоки. Институт Флоры мог быть одним из каналов отмывания. +Хотя партию запретили, у них много сторонников среди организаций и граждан.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Этого я не ожидала... +Тревожно. +GIP не связан напрямую с нашим расследованием. +Единственная зацепка — звонки в ее телефоне.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Так ты проверила всех, с кем она контактировала? +Но почему именно директор приюта Берле?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Мне поступил сигнал.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:И он указал на приют? +Ты думаешь, директор могла быть сообщницей Леоне? +Звучит натянуто... Исследовательница растений и директор детского приюта... +Не вижу связи.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Вот поэтому это и подозрительно. +Надеюсь, директор прояснит ситуацию.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Ты права, мы все выясним! +Фрау Изабель — уважаемый человек в округе. Уверена, она даст нам информацию. +Чувствую, это будет прорыв!
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||<黑点1>:Надеюсь, ты не ошибаешься.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||<黑点2>:Мы на месте. Без десяти десять, неплохо.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Мы опоздали на десять минут...
+()||:Когда машина проезжает ворота, они видят десятки детей, выстроившихся в два ряда. Под руководством элегантной женщины с серебристыми волосами они начинают махать машине.
+NPC-Oldartist(0)<Speaker>???</Speaker>||:Приготовились, дети...
+()<Speaker>Дети</Speaker>||:Наши такие одинокие мечты, которые защищают нас от всех страхов... +Наши такие искренние мечты, которые пробуждают нас и дарят крылья... ♪
+()||:Андже выходит из машины и следует за Морридоу к встречающим. Среди светловолосых детей выделяются несколько темноволосых, привлекая ее внимание.
+()<Speaker>Дети</Speaker>||:Никогда не забудем улыбки сестёр... ♪ +Слова, навсегда высеченные в камне... ♪ +Надежду на обретённую жизнь. ♪ +Ла... ла... ла... ла... ♪
+()||:Серебристоволосая женщина жестом останавливает пение детей.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Восхитительно! Спасибо, фрау Кроне, за такой прекрасный прием. +Простите за опоздание. На дороге произошла авария.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Не стоит извинений, фрау Морридоу! +Для нас большая честь принимать представителей PECMAR. +Этим детям действительно нужна помощь Конвенции. Мы ждали недолго, это пустяки.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Спасибо за понимание, фрау Кроне. +Здравствуйте, дети. Мы представляем Панъевропейскую конвенцию взаимопомощи по поручению председателя Ульрих. Я Морридоу, ее личный секретарь, а это фрау Анджелия. +Мы здесь, чтобы выслушать ваши нужды и помочь.
+()||:Дети выглядят изможденными. Они безучастно смотрят на Морридоу. +Кроне быстро вмешивается.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Ха-ха, этим детям еще нужно учиться манерам, не принимайте близко к сердцу. +Вы, наверное, устали с дороги. Директор ждет вас. Фрау Морридоу, фрау Анджелия, прошу сюда.
+()||:Кроне резко поворачивается. Ее улыбка исчезает, лицо становится строгим.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Ниле, Карин, ведите остальных детей в класс. +Руки за спину, шагом марш! Лилиан, хватит реветь!
+NPC-Lilyan(0)<Speaker>Лилиан</Speaker>||:(Всхлипывает) Я хочу к директору...
+()<Speaker>Дети</Speaker>||:Тьфу, Лилиан опять ноет. +Вечно ноет по директору. Плакса...
+()||:Девочка по имени Лилиан совсем маленькая. Упреки учительницы заставляют ее плакать еще сильнее. Дети начинают перешептываться.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Тишина! Лилиан, не позорься перед гостями. Иди сюда, я отведу тебя к директору.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Простите. Лилиан еще совсем маленькая. Директор говорит, что ей нужно особое внимание.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:О, мы понимаем. Маленькие дети требуют больше заботы.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Спасибо за понимание. +Адам? Адам, ты здесь?
+NPC-handyman(0)<Speaker>Адам</Speaker>||:Фрау Кроне, чем могу помочь?
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Пойди проверь территорию с Андре.
+NPC-handyman(0)<Speaker>Адам</Speaker>||:Но я временный работник, не охранник.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Сейчас у нас важные гости! Мы должны быть начеку! +А если эти бродяги снова повадятся воровать?
+NPC-Bodyguard2(0)<Speaker>Андре</Speaker>||:Пошли, Адам. Хватит ныть.
+NPC-handyman(0)<Speaker>Адам</Speaker>||:Эх... Вечно я делаю не свою работу.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Разве это необходимо? +С нами есть охрана. Они могут присмотреть за воротами.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Простите, фрау Анджелия. +В последние дни беженцы пробирались на территорию, чтобы украсть провизию... +Пока ничего серьезного, но дети могут пострадать. +А сегодня у нас такие важные гости...
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Вы правы, ради детей нужно обеспечить безопасность. +Хоппс, займитесь воротами и входом.
+NPC-Hopps(0)<Speaker>Хоппс</Speaker>||:Есть.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Люсия, Ренате, со мной. +Антье и Эрвин, помогите персоналу с проверкой территории.
+AN94(11)<Speaker>АН-94</Speaker><Position>0,-70</Position>||:Поняла.
+AK15(6)<Speaker>AK-15</Speaker>||:Поняла.
+NPC-handyman(0)<Speaker>Адам</Speaker>||:П...Патруль? +Две женщины? +Не поймите неправильно, но эти банды беженцев — не шутки. +Если увидят женщин, дело не ограничится грабежом.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Не волнуйся, мои подчиненные прошли жесткую подготовку. +Они справятся с десятком таких, как ты. +Ни один бродяга не посмеет сюда сунуться.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Раз фрау Анджелия уверена, тебе не о чем беспокоиться.
+NPC-handyman(0)<Speaker>Адам</Speaker>||:Л...Ладно...
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:<color=#A9A9A9>Персонал, кажется, не догадывается, что они Куклы?</color>
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:<color=#A9A9A9>Я позаботилась о безупречной маскировке для этой операции. Большинство не отличит.</color> +<color=#A9A9A9>Нам нужно расследование. Им придется общаться с гражданскими.</color> +<color=#A9A9A9>Раскрывать их истинную природу неразумно.</color>
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:<color=#A9A9A9>Ты... ты права.</color>
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Тогда прошу за мной.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||<黑屏1>:Мы за вами.
 ()||<BIN>270</BIN><Night><黑屏2>:...
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:It's a bit dark in here. Watch your steps.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:The housemother has been looking forward to your arrival. She was already telling me that the future of Berle Orphanage rests entirely on you.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:Right, Chairwoman Ulrich sent us to see what there is that we can do. +The housemother's tireless effort in keeping the orphanage running so that these poor children have a roof above their heads is truly commendable, especially under current circumstances.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:I'm sure she will be extremely heartened by your generous praise. This way, please.
-()||:Morridow and Krone keep up the small talk until the company reaches the door to the housemother's office. +The door is slightly ajar. Krone knocks on it lightly, but there is no reply. Lillian's tiny hand suddenly clutches tightly at the teacher's skirts.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||<黑屏1>:Housemother, are you there? The representatives are here.
-()||<BGM>BGM_Empty</BGM><BIN>9</BIN><黑屏2>:The teacher pushes the door open, only to reveal a dreadful scene.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||<黑屏1>:Housemother??
-()||<BIN>276</BIN><Night><黑屏2>:A middle-aged woman is sprawled on the floor. Her puffy bluish face indicates that she has been dead for quite some time.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||<BGM>Room</BGM>:Aaaaaah!
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Get out of the room, all of you! +Lucia, examine the body. +Renate, check the office. +Collect visual records for everything.
-()<Speaker>AK-12 & RPK-16</Speaker>||:Roger.
-AK12(12)<Speaker>AK-12</Speaker><Position>0,-70</Position>||:Cause of death appears to be asphyxiation. Time of death is at around 6 this evening.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:There is clear evidence of physical struggle. The drawers and cabinets have been rummaged. +All valuables have gone missing. On the surface, it looks like a robbery and murder.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:On the surface, huh... +Ms. Krone, are there any surveillance cameras or security system in here?
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Uh... N-No... +Due to the lack of funds... We can't afford such equipment...
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:I understand. +Morridow, call the police. Make sure you ask them when they will arrive.
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:Um...
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Do it now!
-NPC-Morridow(0)<Speaker>Morridow</Speaker>||:R-Right!
-()||:Once everyone has their orders, Ange starts inspecting the room herself. Documents are scattered everywhere, covering the floor like a layer of snow. +A breeze blows in through the slightly open window and sends a few sheets fluttering on the desk. +She studies the corpse on the floor and frowns.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||<BGM>BGM_Empty</BGM><黑点1>:A robbery and murder...? +The timing seems too much of a coincidence.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Здесь темно. Смотрите под ноги.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Директор очень ждала вашего приезда. Она говорила, что будущее приюта Берле теперь в ваших руках.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Да, председатель Ульрих направила нас, чтобы помочь. +Директор проделала огромную работу, чтобы у этих несчастных детей был кров, особенно в нынешних условиях.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Уверена, она была бы тронута вашими словами. Сюда, пожалуйста.
+()||:Морридоу и Кроне обмениваются любезностями, пока компания не достигает двери кабинета директора. +Дверь приоткрыта. Кроне стучит, но ответа нет. Маленькая ручка Лилиан вдруг вцепляется в юбку учительницы.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||<黑屏1>:Директор, вы здесь? Гости приехали.
+()||<BGM>BGM_Empty</BGM><BIN>9</BIN><黑屏2>:Учительница открывает дверь, и взорам предстает ужасная картина.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||<黑屏1>:Директор??
+()||<BIN>276</BIN><Night><黑屏2>:На полу распростерта женщина средних лет. Ее посиневшее лицо свидетельствует о том, что смерть наступила несколько часов назад.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||<BGM>Room</BGM>:Аааа!
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Всем выйти из комнаты! +Люсия, осмотри тело. +Ренате, обыщи кабинет. +Зафиксируй все на камеру.
+()<Speaker>AK-12 & RPK-16</Speaker>||:Есть.
+AK12(12)<Speaker>AK-12</Speaker><Position>0,-70</Position>||:Причина смерти — асфиксия. Время смерти — около 6 вечера.
+RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Есть следы борьбы. Ящики и шкафы вскрыты. +Ценности пропали. На первый взгляд, это ограбление с убийством.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:На первый взгляд, да... +Фрау Кроне, здесь есть камеры наблюдения или сигнализация?
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Э... Н-нет... +Из-за нехватки средств... Мы не можем себе этого позволить...
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Понятно. +Морридоу, вызови полицию. Уточни, когда они приедут.
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:Эм...
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Немедленно!
+NPC-Morridow(0)<Speaker>Морридоу</Speaker>||:С-сейчас!
+()||:Получив указания, Андже сама начинает осмотр комнаты. Документы разбросаны повсюду, как снег. +Легкий ветерок шевелит несколько листков на столе. +Она изучает тело и хмурится.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||<BGM>BGM_Empty</BGM><黑点1>:Ограбление и убийство...? +Слишком уж вовремя.
 ()||<BIN>270</BIN><Night><黑点2>:...
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Frau Angelia, the...the housemother...
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:She's not breathing.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Oh god... +How did this happen...?
-()||:Just then, Hopps, having heard Morridow's startled scream, comes charging in from the hallway.
-NPC-Hopps(0)<Speaker>Hopps</Speaker>||:What's going on? Morridow told me the housemother was murdered in her office. Has there been a robbery?
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:We can't tell for certain... But judging by the preliminary assessment of the crime scene, that does seem to be the case. +I need your help. Seal the orphanage and don't let anyone in or out.
-NPC-Hopps(0)<Speaker>Hopps</Speaker>||:I'm on it.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:A robbery...? +Why would anyone do such a thing to the housemother?! +We've been devoting all our effort in doing good! What have we done to deserve this?! +Could it be the thieving refugees? +We didn't pursue the matter any further, but they still killed the housemother in cold blood!
-NPC-Hopps(0)<Speaker>Hopps</Speaker>||:The refugees don't care what kind of charity you've done. To them, all locals are fair game.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Antje, are you still outside?
-AN94(11)<Speaker>АН-94</Speaker><Position>0,-70</Position><scan><通讯框>||:<color=#00CCFF>Yes.</color>
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:Check the surroundings. If someone had broken into the orphanage, they must've left traces.
-AN94(11)<Speaker>АН-94</Speaker><Position>0,-70</Position><scan><通讯框>||:<color=#00CCFF>Understood. Erwin and I will start looking for clues.</color>
-NPC-Lilyan(0)<Speaker>Lillian</Speaker>||:Noooo! No way! Not Housemother! This can't be real!
-()||:Lillian, having slipped into the office, clings to her stuffed toy in a death grip.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Lillian, what are you doing in here?! Get out. Housemother wouldn't want you to see this.
-NPC-Lilyan(0)<Speaker>Lillian</Speaker>||:This can't be real!
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Go back to the others. Don't make a scene. 
-NPC-Lilyan(0)<Speaker>Lillian</Speaker>||:(Wails) I...I'm not!
-()||:Lillian drops her stuffed toy as Krone forcefully drags her out of the room. +Ange walks toward to it and picks it up. +It looks raggedy and almost silly, but as she holds it in her hand, she has a feeling that there's more to this doll.
-NPC-Lilyan(0)<Speaker>Lillian</Speaker>||:Give it back! +Housemother made it for me! +She gave it to me herself!
-()||:Ange walks over to Lillian, kneels down, and hands the stuffed toy back to the girl. +Lillian hugs it vehemently. She is practically burrowing her head into it.
-NPC-Ange(2)<Speaker>Angelia</Speaker>||:I'm sorry. +It must be very important to you.
-()||:Lillian glances at Ange quickly out of the corner of her eye and gives her a small nod.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:I'm really sorry, Frau Angelia. I'll get the girl out of here.
-()||<黑屏1>:Ange pats Lillian gently on the head and notices a slight change in the way the girl looks at her. +Just as she is about to say something, Krone whisks her out of the room and slams the door behind her.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Фрау Анджелия, директор...
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Она не дышит.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Боже... +Как это произошло...?
+()||:В этот момент Хоппс, услышав крик Морридоу, врывается в коридор.
+NPC-Hopps(0)<Speaker>Хоппс</Speaker>||:Что случилось? Морридоу сказала, что директора убили в кабинете. Было ограбление?
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Точно сказать нельзя... Но по предварительным данным, похоже на то. +Мне нужна твоя помощь. Оцепи приют, никого не выпускай и не впускай.
+NPC-Hopps(0)<Speaker>Хоппс</Speaker>||:Будет сделано.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Ограбление...? +За что? Мы же делали добро! +Может, это те бродяги? +Мы не стали их разыскивать, а они взяли и убили директора!
+NPC-Hopps(0)<Speaker>Хоппс</Speaker>||:Беженцам плевать на вашу благотворительность. Для них все местные — цель.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Антье, ты на месте?
+AN94(11)<Speaker>АН-94</Speaker><Position>0,-70</Position><scan><通讯框>||:<color=#00CCFF>Да.</color>
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Осмотри территорию. Если кто-то проник в приют, должны быть следы.
+AN94(11)<Speaker>АН-94</Speaker><Position>0,-70</Position><scan><通讯框>||:<color=#00CCFF>Поняла. Эрвин и я начнем поиск.</color>
+NPC-Lilyan(0)<Speaker>Лилиан</Speaker>||:Нееет! Неправда! Не может быть!
+()||:Лилиан, пробравшаяся в кабинет, вцепляется в свою плюшевую игрушку.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Лилиан, что ты здесь делаешь?! Вон. Директор не хотела бы, чтобы ты это видела.
+NPC-Lilyan(0)<Speaker>Лилиан</Speaker>||:Этого не может быть!
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Вернись к остальным. Не позорься.
+NPC-Lilyan(0)<Speaker>Лилиан</Speaker>||:(Рыдает) Я... я не...!
+()||:Лилиан роняет игрушку, когда Кроне вытаскивает ее из комнаты. +Андже подходит, поднимает ее. +Игрушка выглядит потрепанной и нелепой, но Андже чувствует, что в ней что-то не так.
+NPC-Lilyan(0)<Speaker>Лилиан</Speaker>||:Отдай! +Ее сделала для меня директор! +Она сама мне ее подарила!
+()||:Андже подходит к Лилиан, приседает и возвращает игрушку. +Девочка яростно прижимает ее к себе, почти уткнувшись в нее лицом.
+NPC-Ange(2)<Speaker>Анджелия</Speaker>||:Прости. +Она, наверное, очень важна для тебя.
+()||:Лилиан быстро бросает взгляд на Андже и кивает.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Простите, фрау Анджелия. Я увожу девочку.
+()||<黑屏1>:Андже гладит Лилиан по голове и замечает, как изменился взгляд девочки. +Прежде чем она успевает что-то сказать, Кроне уводит Лилиан и захлопывает дверь.
