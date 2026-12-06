@@ -1,82 +1,82 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker>Hint</Speaker>||<黑屏2><BIN>9</BIN>:<color=#FFFF00>For the sake of continuity, please read this excerpt after you have completed "Sweet Dreams Box - Beginning".</color>
+()<Speaker>Подсказка</Speaker>||<黑屏2><BIN>9</BIN>:<color=#FFFF00>Для сохранения последовательности, прочтите этот отрывок после завершения миссии "Ларчик со сладкими снами - Начало".</color>
 ()||:...
-()<Speaker></Speaker>||<黑屏1><BGM>BGM_Room</BGM>:Even before the police arrive at the scene, Ange has already got Berle Orphanage sealed off as Task Force DEFY starts collecting evidence.
-()||<BIN>270</BIN><Night><黑屏2>:The children have been gathered in the music room. Krone is giving them a lesson to keep them calm.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:..."Look, the rats start following him." +"As if totally entranced, the rats trail after the Pied Piper mindlessly. The music draws them to the river, and the mesmerized rats jump into the water one after the other, until they all get washed away..."
-()||:RPK-16 enters the music room and takes a seat in the back.
-()<Speaker>Neele</Speaker>||:I know! The townspeople later refuse to give the Pied Piper his due reward and only offer a single gold coin for his service, so the Pied Piper plays his pipe and kidnaps all the children from the town. +Frau Krone, the housemother has told this story many times!
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Silence! Mind your manners in front of our guest.
-()||:Upon noticing RPK-16 sitting in the back, the lively and boisterous children immediately grow hushed and uneasy.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Ahaha, don't mind me. +Just think of me as Frau Krone's assistant.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:That...that won't do at all!
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:In spite of the tragedy that has struck the orphanage, the investigation is still in progress. +We would like to keep aiding the orphanage in its operation depending on the situation.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Are...are you sure?
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Of course. That's why if there's anything you want, do go ahead and tell me, okay? I'm a magician who can make wishes come true.
-()||:RPK-16 reaches into her pocket and fishes out sweets that she has prepared beforehand. The children immediately have her surrounded with glowing eyes. +She smiles as all the sweets are seized up in an instant.
-()<Speaker>Blue-eyed Boy</Speaker>||:Hurray! Another nice lady with lots of candy!
-RPK16(8)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Another?
-()<Speaker>Blue-eyed Boy</Speaker>||:The dark-haired lady with you had also given us lots of snacks before! +Pity she isn't here right now.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Dark-haired lady... You mean Miss Morridow?
-()||:A girl with light blond hair shuffles closer. RPK-16 sees her and hands her another piece of candy. +The girl shakes her head and does not accept it.
-()<Speaker>Girl with Light Blond Hair</Speaker>||:Um...
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Call me Renate.
-()<Speaker>Girl with Light Blond Hair</Speaker>||:Renate, what will happen to us with Housemother gone? +Will we be sent somewhere else? Will we have to starve?
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Hm...?
-()<Speaker>Girl with Light Blond Hair</Speaker>||:Both my parents are missing. Housemother took me in. +She said I could stay here for as long as I want. But if Housemother isn't here anymore... Will the orphanage also close down...?
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Well...
-()<Speaker>Blue-eyed Boy</Speaker>||:Dummkopf! What a silly question! With Housemother gone, there'll be no one to tell us off and we can eat as much as we want!
-()<Speaker>Children</Speaker>||:Yay! Hahahahahahaha...
-()||:The young children laugh and seem altogether unaffected by what happened, but the older ones look considerably more worried. +They look expectantly at RPK-16, hoping she could give them some definite answers. +RPK-16 smiles. She could easily make up something to comfort these children, but just as the words reach the tip of her tongue, she stops.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Don't worry. There will be a way.
-()||:The blond girl looks visibly disappointed. She has heard such perfunctory reassurance all too many times.
-()<Speaker>Girl with Light Blond Hair</Speaker>||:Housemother said we had to stay where she could see us or the demons would snatch us away. +The demons have already got to a few of my friends. Now that Housemother is gone, will the demons come again?
-RPK16(8)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Demons?
-()||:The children fall silent. Their fear is palpable. +Tears are trailing down the blond girl's face. +Even the blue-eyed boy looks down with unease.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Ms. Krone... What's the deal with these demons?
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:I'm sorry, we shouldn't talk about such things in front of the children. Let's speak somewhere else.
-()||<黑点1>:Krone gestures to RPK-16. +The Doll gets the message and follows her out of the music room.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||<黑点2>:Apologies. That must have been very confusing.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Hm, it didn't sound like mere fairy tales. +I would like to know more about their "demons".
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:(Sighs) I suppose there's no way we can hide this from you any longer. +Now that the housemother is dead, there's no point in hiding it anyway.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:What have you been hiding?
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:To tell you the truth...there have been four cases of missing children at the orphanage... +Every time it happened, the child was present at dinner but nowhere to be found the next morning during roll call. +After the first child had gone missing, in an attempt to prevent it from happening again, we gathered all the children and kept them in one place at a time. However, children still kept going missing.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Did you not call the police?
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:We did, but police investigation was inconclusive. +They couldn't care less that a few orphans disappeared. +I once suggested to Housemother that we could hire journalists to report the cases in the papers. +But she was worried that the bad press would endanger the operation of the orphanage, so I gave up on that idea. +Still, weird rumors started circulating that our orphanage was involved in child trafficking...
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Child trafficking?
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:They were all baseless rumors, you must believe me! +The housemother handpicked all our teachers and caretakers from the local churches! I swear to God we would never do something so abominable! +We really do love these children. We don't want any harm to come to them.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Has security been tightened since the incidents?
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:We've arranged for the security guards to rotate shifts; I myself have also patrolled the dormitories through the night a few times. +But whenever it happened, I would always find myself passed out for some reason, and by the time I woke up, a child would be gone. +The guards would also say that they hadn't noticed anything unusual...
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Hm...
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:The housemother was devastated; I could sense her dismay. +I've always heard that some refugees would resort to abducting children and selling them for money. Now they even had the audacity to target the housemother.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:You believe this was the refugees' doing?
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:It...it was just a guess. +I can't think of anyone who would be so ruthless.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Did the housemother have any enemies or rivals?
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:She devoted her life to doing good... How could she have any enemies? +And she was a philanthropist - what rival could there be?
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:No suspects then...
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:(Sighs) Without the housemother, I'm afraid these poor children will have to suffer.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Why is that?
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:This could very well be the end of the orphanage.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Can't anyone succeed the housemother in her position? I believe you're a suitable candidate.
-()||:Krone sighs and shakes her head.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:The housemother kept the orphanage running with her own savings. Money has always been tight supporting so many children. With the housemother gone, we will soon run out... +And due to the cases with the missing children, no one would be willing to help out an orphanage that allegedly participates in child trafficking... +Our only hope was receiving funding from PECMAR, but now that you've learned of what happened, I doubt our application would be approved...
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:So why did you tell me about this?
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Once the police gets here, you and the other representatives will find out about our history soon enough. +I thought it would be better if you hear about it from me.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:I see. I appreciate your honesty. I will liaise with the commissioner regarding your PECMAR funding. +Oh... I do have another question; it could be a bit impertinent.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Go ahead, I will not take offense.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Did you enter the housemother's office this evening?
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:I was with the children the whole time, preparing for your arrival. The children can testify for me.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:And you didn't leave them, not even for a little?
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Oh... I did head outside for a short while. +It started storming after dinner, a little after 6pm. +Some of the younger children were spooked by the loud thunder and started crying. +Lillian is particularly afraid of thunderstorms and kept asking for the housemother. I couldn't soothe her, so I phoned the housemother. +She said she would take care of Lillian and asked me to bring the girl to her office. I did as she asked me, then I returned to the hall to read. +After a while, the housemother told me to collect Lillian and take her back to the hall. I don't remember the exact time, but I'm certain it was before 8. +I knew because I definitely heard the rose cuckoo clock chiming the time inside the housemother's office while I was escorting Lillian down the hallway.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Which means the housemother was still alive at 8 o'clock.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:I believe so. +Other than the clock, I didn't hear anything else coming from the office. +Lillian was with me; she can back me up.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Whoever broke into the housemother's office must've made quite a ruckus. +Didn't anyone hear anything at all?
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Her office is located in the deepest section of the building and some distance away from the hall. +Besides, it's been raining very heavily throughout the evening. +Neither the children nor I heard anything unusual...
-RPK16(8)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Then congratulations. If everything you said is true, you are completely in the clear. +One last question - apart from you, who else has free access to this main building?
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:Other staff members can also enter and exit the building, but they have all gone home since it's late. +I only stayed behind to receive your party. +The security personnel also has a set of keys. Herr André, whom you've met earlier, is on duty tonight. +The only other person I can think of is Herr Adam, our handyman. The housemother occasionally had him run some errands, so he also has the keys to the rooms.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Thank you, I now have a general picture of the situation. +That's all for now.
-NPC-Oldartist(0)<Speaker>Krone</Speaker>||:(Sighs) I feel somewhat better, having come clean about what happened. +The world is cruel enough as it is, so why are the kind-hearted never rewarded for their good deeds? +Even the previous housemother passed away because of heart disease. Poor woman, she was still so young. +I wish God had more mercy on the good.
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||<SE1>AVG_tele_connect</SE1>:Ange, I'm sending you everything I've logged.
-NPC-Ange(2)<Speaker>Angelia</Speaker><scan><通讯框>||:<color=#00CCFF>Received. Thanks, this will be very helpful.</color>
-RPK16(7)<Speaker>RPK-16</Speaker><Position>0,-70</Position>||:Have you figured it out?
-NPC-Ange(2)<Speaker>Angelia</Speaker><scan><通讯框>||<黑屏1>:<color=#00CCFF>Patience. We are very close to the truth.</color>
+()<Speaker></Speaker>||<黑屏1><BGM>BGM_Room</BGM>:Ещё до прибытия полиции Анже уже обеспечила изоляцию детского дома Берле, пока группа DEFY собирает улики.
+()||<BIN>270</BIN><Night><黑屏2>:Дети собраны в музыкальном классе. Кроне проводит с ними занятие, чтобы успокоить их.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:..."Смотрите, крысы начинают следовать за ним." +"Будто заворожённые, крысы бездумно идут за Крысоловом. Музыка увлекает их к реке, и очарованные крысы одна за другой прыгают в воду, пока всех не смывает течением..."
+()||:РПК-16 заходит в музыкальный класс и садится сзади.
+()<Speaker>Ниле</Speaker>||:Я знаю! Потом горожане отказываются платить Крысолову и предлагают лишь одну золотую монету, поэтому он снова играет и уводит всех детей из города. +Фрау Кроне, домоправительница уже много раз рассказывала эту историю!
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Тишина! Веди себя прилично перед гостьей.
+()||:Заметив РПК-16, сидящую сзади, шумные дети сразу замолкают и напрягаются.
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Ахаха, не обращай на меня внимания. +Думай обо мне как об ассистентке фрау Кроны.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Этого... этого нельзя допускать!
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Несмотря на трагедию, расследование продолжается. +В зависимости от ситуации, мы готовы помочь с поддержанием работы детского дома.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Вы... вы уверены?
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Конечно. Поэтому, если вам что-то нужно, просто скажите мне, хорошо? Я волшебница, исполняющая желания.
+()||:РПК-16 достаёт из кармана заранее приготовленные конфеты. Дети мгновенно окружают её с горящими глазами. +Она улыбается, пока все сладости исчезают в мгновение ока.
+()<Speaker>Blue-eyed Boy</Speaker>||:Ура! Ещё одна добрая тётя с конфетами!
+RPK16(8)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Ещё одна?
+()<Speaker>Blue-eyed Boy</Speaker>||:Тёмноволосая тётя, что с вами, тоже давала нам много сладостей! +Жаль, её сейчас нет здесь.
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Тёмноволосая... Вы о мисс Морридоу?
+()||:Девочка со светло-русыми волосами робко подходит ближе. РПК-16 протягивает ей ещё одну конфету. +Девочка качает головой и не берёт её.
+()<Speaker>девушка со слегка светлыми волосами</Speaker>||:Эм...
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Зови меня Ренате.
+()<Speaker>девушка со слегка светлыми волосами</Speaker>||:Ренате, что будет с нами теперь, когда домоправительницы нет? +Нас отправят куда-то ещё? Нам придётся голодать?
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Хм...?
+()<Speaker>девушка со слегка светлыми волосами</Speaker>||:Мои родители пропали. Домоправительница взяла меня сюда. +Она сказала, что я могу оставаться здесь, сколько захочу. Но если её больше нет... Закроют ли приют...?
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Ну...
+()<Speaker>Blue-eyed Boy</Speaker>||:Дура! Глупый вопрос! Теперь, когда домоправительницы нет, некому будет нас ругать, и мы сможем есть сколько захотим!
+()<Speaker>Children</Speaker>||:Ура! Хахахахаха...
+()||:Малыши смеются и кажутся совершенно незатронутыми случившимся, но старшие выглядят куда более обеспокоенными. +Они с надеждой смотрят на РПК-16, ожидая чётких ответов. +РПК-16 улыбается. Она могла бы легко придумать что-то утешительное, но, когда слова уже готовы сорваться с языка, она останавливается.
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Не волнуйтесь. Всё будет хорошо.
+()||:Русая девочка выглядит разочарованной. Она слишком часто слышала такие формальные утешения.
+()<Speaker>девушка со слегка светлыми волосами</Speaker>||:Домоправительница говорила, что мы должны оставаться на виду, иначе демоны утащат нас. +Они уже забрали нескольких моих друзей. Теперь, когда её нет, вернутся ли демоны?
+RPK16(8)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Демоны?
+()||:Дети замолкают. Их страх ощутим. +Слёзы катятся по лицу русоволосой девочки. +Даже голубоглазый мальчик беспокойно опускает взгляд.
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Фрау Кроне... Что за демоны?
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Простите, нам не стоит говорить об этом при детях. Давайте обсудим в другом месте.
+()||<黑点1>:Кроне жестом зовёт РПК-16. +Кукла понимает намёк и выходит за ней из музыкального класса.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||<黑点2>:Прошу прощения. Должно быть, это прозвучало очень странно.
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Хм, это не похоже на простую сказку. +Я хотела бы узнать больше об этих "демонах".
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:(Вздыхает) Полагаю, скрывать это от вас больше нет смысла. +Теперь, когда домоправительницы нет, скрывать это бессмысленно.
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Что вы скрывали?
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:По правде говоря... в приюте пропало четверо детей... +Каждый раз ребёнок был на ужине, но утром его не находили во время переклички. +После первого случая, чтобы предотвратить повторение, мы собрали всех детей в одном месте. Но дети всё равно продолжали исчезать.
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Вы не вызывали полицию?
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Вызывали, но полиция ничего не выяснила. +Им было всё равно на пропажу нескольких сирот. +Я предлагала домоправительнице обратиться к журналистам, чтобы осветить случаи в прессе. +Но она боялась, что дурная слава поставит приют под угрозу, поэтому я оставила эту идею. +Тем не менее, поползли странные слухи, будто мы занимаемся торговлей детьми...
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Торговля детьми?
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Это всё беспочвенные слухи, вы должны мне верить! +Домоправительница лично отбирала всех воспитателей из местных церквей! Клянусь Богом, мы никогда не совершили бы ничего столь ужасного! +Мы искренне любим этих детей. Не хотим, чтобы с ними случилось что-то плохое.
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Усилили ли охрану после инцидентов?
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Мы ввели смены для охранников; я сама несколько раз патрулировала спальни ночью. +Но каждый раз, когда это происходило, я почему-то теряла сознание, а когда приходила в себя, ребёнка уже не было. +Охранники тоже говорили, что ничего необычного не заметили...
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Хм...
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Домоправительница была в отчаянии; я чувствовала её горе. +Я слышала, что некоторые беженцы похищают детей и продают их. Теперь у них хватило наглости напасть и на неё.
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Вы считаете, что это дело рук беженцев?
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Это... это лишь предположение. +Я не могу представить, кто ещё мог бы быть настолько жестоким.
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Были ли у домоправительницы враги или конкуренты?
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Она посвятила жизнь добрым делам... Какие у неё могли быть враги? +Она была благотворительницей — о какой конкуренции может идти речь?
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Значит, подозреваемых нет...
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:(Вздыхает) Без домоправительницы этим несчастным детям придётся тяжело.
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Почему?
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Это может стать концом приюта.
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Разве никто не может заменить домоправительницу? Вы, мне кажется, подходящая кандидатура.
+()||:Кроне вздыхает и качает головой.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Домоправительница содержала приют на свои сбережения. Денег всегда не хватало на столько детей. Теперь, когда её нет, средства скоро закончатся... +А из-за пропажи детей никто не захочет помогать приюту, замешанному, по слухам, в торговле детьми... +Наша единственная надежда была на финансирование от PECMAR, но теперь, когда вы узнали правду, вряд ли нашу заявку одобрят...
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Тогда зачем вы рассказали мне об этом?
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Когда приедет полиция, вы и другие представители всё равно узнаете нашу историю. +Я подумала, что лучше, если вы услышите это от меня.
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Понятно. Благодарю за честность. Я согласую с комиссаром вопрос о финансировании PECMAR. +О... У меня есть ещё один вопрос; возможно, он покажется бестактным.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Спрашивайте, я не обижусь.
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Вы заходили сегодня вечером в кабинет домоправительницы?
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Я всё время была с детьми, готовилась к вашему приезду. Дети могут это подтвердить.
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:И вы не отлучались, даже ненадолго?
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:О... Я ненадолго выходила. +После ужина, около шести, началась гроза. +Малыши испугались грома и расплакались. +Лилиан особенно боится грозы и всё время просила домоправительницу. Я не могла её успокоить, поэтому позвонила ей. +Она сказала, что сама позаботится о Лилиан, и попросила привести девочку в кабинет. Я так и сделала, затем вернулась в зал читать. +Через некоторое время домоправительница велела забрать Лилиан обратно. Точное время не помню, но уверена, что было до восьми. +Я знаю, потому что точно слышала, как в кабинете пробили куранты с розой, пока провожала Лилиан по коридору.
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Значит, в восемь домоправительница была ещё жива.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Полагаю, да. +Кроме боя часов, я ничего не слышала из кабинета. +Лилиан была со мной; она может это подтвердить.
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Тот, кто ворвался в кабинет, наверняка поднял шум. +Неужели никто ничего не слышал?
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Её кабинет находится в глубине здания, в отдалении от зала. +К тому же, весь вечер лил сильный дождь. +Ни дети, ни я не слышали ничего необычного...
+RPK16(8)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Тогда поздравляю. Если всё, что вы сказали, правда, вы чисты. +Последний вопрос — кроме вас, у кого ещё есть доступ в главное здание?
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:Другие сотрудники тоже могут входить, но они уже разошлись по домам, так как поздно. +Я осталась только для встречи вашей группы. +Охранники тоже имеют ключи. Герр Андре, которого вы видели, сегодня дежурит. +Ещё могу вспомнить герра Адама, нашего разнорабочего. Домоправительница иногда поручала ему дела, поэтому у него тоже есть ключи от комнат.
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Благодарю, теперь у меня есть общая картина. +На этом пока всё.
+NPC-Oldartist(0)<Speaker>Кроне</Speaker>||:(Вздыхает) Мне стало немного легче, выговорившись. +Мир и так достаточно жесток, почему же добрые сердца никогда не получают награды? +Даже предыдущая домоправительница умерла от болезни сердца. Бедняжка, она была ещё так молода. +Хотела бы я, чтобы Бог был милосерднее к добрым.
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||<SE1>AVG_tele_connect</SE1>:Андже, отправляю тебе все записи.
+NPC-Ange(2)<Speaker>Анджелия</Speaker><scan><通讯框>||:<color=#00CCFF>Приняла. Спасибо, это очень поможет.</color>
+RPK16(7)<Speaker>РПК-16</Speaker><Position>0,-70</Position>||:Ты что-то поняла?
+NPC-Ange(2)<Speaker>Анджелия</Speaker><scan><通讯框>||<黑屏1>:<color=#00CCFF>Терпение. Мы очень близки к разгадке.</color>
