@@ -1,129 +1,130 @@
+
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker></Speaker>||<黑屏2><BGM>BGM_Truth</BGM><BIN>9</BIN>:"Here, you must rid yourself of any hesitation. Fear gets you nowhere."
-()<Speaker>Ange</Speaker>||<SE1>Heartbeat</SE1><SE1>AVG_21Winter_Open_Light</SE1><common_effect>%%code=AVG_ink1%%</common_effect>:...12? +...Where am I?
+()<Speaker></Speaker>||<黑屏2><BGM>BGM_Truth</BGM><BIN>9</BIN>:"Здесь ты должна отбросить все сомнения. Страх тебе не поможет."
+()<Speaker>Андже</Speaker>||<SE1>Heartbeat</SE1><SE1>AVG_21Winter_Open_Light</SE1><common_effect>%%code=AVG_ink1%%</common_effect>:...12? +...Где я?
 ()||<黑屏1>:
-()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:Her head is so sluggish it feels like it had cement poured in. +Even reaching for a thought sends jabs of sharp pain through her head, as if her very brain is being shredded.
-()<Speaker></Speaker>||:Angelia calls out to her second-in-command out of reflex in the dark, but naturally, she receives no response.
-()<Speaker>Ange</Speaker>||<SE1>AVG_whitenoise</SE1>:Ugh...!
-()<Speaker></Speaker>||:A sudden noise pierces her ear drums like a sharp needle. +The ceaseless ringing in her ears transports her back to that fateful day buried deep in her memory.
-()<Speaker></Speaker>||:She no longer remembers. +How many times she has recalled the events of that day.
-()<Speaker>Voice of a Child</Speaker>||<SE1>AVG_21Winter_Terrorist_Attack</SE1><BIN>183</BIN>:Mama!!
-()<Speaker>Voice of a Child</Speaker>||:(Sobs) I want Papa...
-()<Speaker></Speaker>||<SE1>AVG_rifle_finalshot_h</SE1>:Bang!
-()<Speaker>Ange</Speaker>||<SE1>Heartbeat</SE1>:...
-()<Speaker></Speaker>||<SE1>Stop_AVG_loop</SE1>:... +...She remembers now. +This isn't the Neo-Soviet Union.
-()<Speaker></Speaker>||<BIN>9</BIN><SE1>AVG_Punch_Hit</SE1>:Smack!
-()<Speaker></Speaker>||<SE1>AVG_splash_water</SE1><BGM>BGM_Empty</BGM>:Splash!
+()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:Голова такая тяжелая, будто в нее залили цемент. +Даже попытка подумать отдает острой болью в черепе, словно мозг рвут на куски.
+()<Speaker></Speaker>||:Андже по привычке окликает своего заместителя в темноте, но, разумеется, не получает ответа.
+()<Speaker>Андже</Speaker>||<SE1>AVG_whitenoise</SE1>:Угх...!
+()<Speaker></Speaker>||:Внезапный шум пронзает барабанные перепонки, как острая игла. +Непрерывный звон в ушах уносит ее обратно в тот роковой день, погребенный глубоко в памяти.
+()<Speaker></Speaker>||:Она уже не помнит. +Сколько раз она прокручивала события того дня.
+()<Speaker>Голос ребёнка</Speaker>||<SE1>AVG_21Winter_Terrorist_Attack</SE1><BIN>183</BIN>:Мама!!
+()<Speaker>Голос ребёнка</Speaker>||:(Всхлипывает) Я хочу к папе...
+()<Speaker></Speaker>||<SE1>AVG_rifle_finalshot_h</SE1>:Бах!
+()<Speaker>Андже</Speaker>||<SE1>Heartbeat</SE1>:...
+()<Speaker></Speaker>||<SE1>Stop_AVG_loop</SE1>:... +...Теперь она вспомнила. +Это не Новая Советская Республика.
+()<Speaker></Speaker>||<BIN>9</BIN><SE1>AVG_Punch_Hit</SE1>:Хрясь!
+()<Speaker></Speaker>||<SE1>AVG_splash_water</SE1><BGM>BGM_Empty</BGM>:Плеск!
 ()||<黑屏1>:
-NPC-Ange(4)<Speaker>Ange</Speaker>||<黑屏2><BIN>158</BIN><BGM>BGM_Brain</BGM>:(Pants)
-()<Speaker></Speaker>||<SE1>AVG_fall_into_water</SE1>:Splash! +(Gurgling) +Ange's violent writhing sends water splashing out of the bucket, flooding the floor of the interrogation room. +Her two arms are tied to separate posts—her bionic arm restrained by a steel chain, her other arm by a rough piece of rope, which scrapes against the skin on her wrist every time she struggles. +The flax-colored rope is soaked in crimson, and when the blood dries, it turns black.
-NPC-Ange(4)<Speaker>Ange</Speaker>||<SE1>AVG_splash_water</SE1>:Pah! +(Pants)
-()<Speaker></Speaker>||:...Did she just lose consciousness briefly? +Not only did she pass out, she even recalled past events. +How humiliating.
-NPC-Bodyguard2(0)<Speaker>Interrogator A</Speaker>||:I'm asking you again, Angelia!
-()<Speaker></Speaker>||<SE1>Rope</SE1>:The coarse man pulls Ange's head out of the bucket of water by the hair for the fourth time and bellows into her ear.
-NPC-Bodyguard2(0)<Speaker>Interrogator A</Speaker>||:Why have you come to Germany?!
-NPC-Ange(4)<Speaker>Ange</Speaker>||:Fuck you...
-()<Speaker></Speaker>||:Ange spits viciously.
-NPC-Bodyguard2(0)<Speaker>Interrogator A</Speaker>||:You bitch!
-()<Speaker></Speaker>||<SE1>AVG_fall_into_water</SE1>:(Gurgles) +Ange's face is shoved once again into the water.
-NPC-Bodyguard2(0)<Speaker>Interrogator B</Speaker>||:Enough.
-NPC-Ange(4)<Speaker>Ange</Speaker>||<SE1>AVG_splash_water</SE1>:(Gasps)
-()<Speaker></Speaker>||:The other interrogator interjects, giving Ange a brief moment of respite. +But even so, it still feels to Ange that her bones are on the verge of falling apart.
-()<Speaker></Speaker>||:A lean man walks up to her and squats down. In his hands are a small knife and a sharpening steel, which he rubs against each other rhythmically as he approaches. The sound of scraping metal sends chills down Ange's spine. +Her fringe is soaking wet and sticking to her forehead, but it does not obscure her vision.
-NPC-Bodyguard2(0)<Speaker>Interrogator B</Speaker>||:Are you still with us? What's your name?
-NPC-Ange(4)<Speaker>Ange</Speaker>||:Elizaveta Schwarzkopf.
-NPC-Bodyguard2(0)<Speaker>Interrogator B</Speaker>||:...Why have you come to Germany?
-NPC-Ange(7)<Speaker>Ange</Speaker>||:To travel. And to climb the Reichstag Building—that's one of the top three things all Soviets want to do, don't you know?
-NPC-Bodyguard2(0)<Speaker>Interrogator A</Speaker>||:Angelia!
-()<Speaker></Speaker>||<震屏3><SE1>AVG_Punch_Hit</SE1>:Clang! +A hard rod knocks Ange in the back of her neck. Her vision darkens for a second. She almost passed out again.
-NPC-Bodyguard2(0)<Speaker>Interrogator B</Speaker>||:Caffrey! I'm asking her questions!
-NPC-Bodyguard2(0)<Speaker>Interrogator A</Speaker>||:But...
-()<Speaker></Speaker>||:The burly man looks a bit disgruntled, but he still puts away his rod reluctantly.
-NPC-Ange(4)<Speaker>Ange</Speaker>||:(Pants)
-NPC-Bodyguard2(0)<Speaker>Interrogator B</Speaker>||:Look, Frau Ange. +I know you are very well-trained, but your lack of cooperation does neither of us any good.
-()<Speaker></Speaker>||:The man leans in close until his savage face is mere inches away from Ange. +His voice is more coarse and gravelly than before.
-()<Speaker></Speaker>||:Ange glances at the scars on his face and the knife in his hand.
-NPC-Ange(7)<Speaker>Ange</Speaker>||:Is this how the Stasi treat their guests?
-NPC-Bodyguard2(0)<Speaker>Interrogator B</Speaker>||:We always show great hospitality to our guests, but we also show no mercy to our enemies.
-()<Speaker></Speaker>||:He rests the blade against Ange's cheek and leans in even closer.
-NPC-Bodyguard2(0)<Speaker>Interrogator B</Speaker>||:You started a large-scale riot on German territory. +And you ruthlessly murdered a public servant working for the German government.
-NPC-Ange(7)<Speaker>Ange</Speaker>||:For the last time... Morridow is a Paradeus spy.
-NPC-Bodyguard2(0)<Speaker>Interrogator B</Speaker>||:Nobody can verify that, Angelia. +From our point of view, after a government worker boarded a plane with you... +She was thrown out of the aircraft with no protective measures. Her fate is still unknown. +This is murder, Angelia. +You murdered Morridow.
-NPC-Ange(7)<Speaker>Ange</Speaker>||:...Bullshit. +You're making up this load of crap just so you can hold me captive? +You really need to sort out your priorities, you know?
-()<Speaker></Speaker>||:Seemingly unaware of the blade pressed against her pale, emaciated face, Ange's eyes are still sharp like a hawk's.
-NPC-Ange(7)<Speaker>Ange</Speaker>||:You don't actually give a damn about one stupid secretary. You're just looking for an excuse to detain me, and now you finally have it.
-NPC-Bodyguard2(0)<Speaker>Interrogator B</Speaker>||:...
-()<Speaker></Speaker>||:The man taps the knife against Ange's face and gestures to the burly man behind her.
-NPC-Bodyguard2(0)<Speaker>Interrogator A</Speaker>||:No one asked your opinion!
-()<Speaker></Speaker>||<震屏3><SE1>AVG_Punch_Hit</SE1>:Smack! +Another excruciating blow lands on Ange's back.
-NPC-Ange(4)<Speaker>Ange</Speaker>||:(Wheezes)
-()<Speaker></Speaker>||:The blow catches Ange by surprise and she starts coughing violently. Thick globs of blood drip from her lips into the bucket, infusing the dirty water. +...Was the water this dirty to begin with or did the filth actually come from her? +She can't remember. She has even lost track of how long she's been here.
-NPC-Bodyguard2(0)<Speaker>Interrogator B</Speaker>||:You're one to speak your mind, and so am I.
-()<Speaker></Speaker>||:The man narrows his eyes.
-NPC-Bodyguard2(0)<Speaker>Interrogator B</Speaker>||:Tell me, Angelia. +What did you see on the lower levels of the submarine base? +Tell me...and I'll guarantee your safety.
-NPC-Ange(7)<Speaker>Ange</Speaker>||:Ha...haha...hahahaha.
-()<Speaker></Speaker>||:Now that the man has finally asked the million-dollar question, Ange lowers her head and starts snickering.
-NPC-Bodyguard2(0)<Speaker>Interrogator A</Speaker>||:What's so funny, bitch?!
-NPC-Ange(4)<Speaker>Ange</Speaker>||:(Coughs) Hahaha. +This. I had to watch Morridow slip out of my fingers for this. +For your filthy and pointless power struggle! +Go to hell, fuckers!
-()<Speaker></Speaker>||:Ptooey! +Ange spits a mouthful of blood on the man's face.
-NPC-Bodyguard2(0)<Speaker>Interrogator B</Speaker>||:...
-()<Speaker></Speaker>||:The man's face instantly contorts with rage. He tosses the sharpening steel into the bucket.
-NPC-Bodyguard2(0)<Speaker>Interrogator B</Speaker>||:You'd better pray this won't leave any scars.
-NPC-Ange(4)<Speaker>Ange</Speaker>||:I. Have. A. Whole. Collection.
-()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1>:Slam!
-()<Speaker>Voice of a Woman</Speaker>||:Stop right there. That's quite enough.
-()<Speaker></Speaker>||:The heavy metal door opens a crack, letting in slivers of light into this dark room. +The man stops immediately. The tip of the blade pierces the skin on Ange's left cheek, a drop of blood seeps through and rolls down.
-NPC-Bodyguard2(0)<Speaker>Interrogator B</Speaker>||:...
-()<Speaker></Speaker>||:The woman who came in abruptly waves wordlessly at the interrogators. +The two men, who were boiling with rage just seconds ago, collect themselves right away, give her a curt nod, and stand aside. +Two men in suits walk up from behind the woman and untie Ange's restraints. They hoist her up like ragdoll and drag her roughly towards the door.
-NPC-Ange(4)<Speaker>Ange</Speaker>||:...What do you want with me?
-()<Speaker></Speaker>||:Nobody answers her. She has no choice but to let the two men take her out of the room. +Before she can get a good look at her surroundings, a sack goes over her head.
+NPC-Ange(4)<Speaker>Андже</Speaker>||<黑屏2><BIN>158</BIN><BGM>BGM_Brain</BGM>:(Тяжело дышит)
+()<Speaker></Speaker>||<SE1>AVG_fall_into_water</SE1>:Плеск! +(Бульканье) +Яростные рывки Андже выплескивают воду из ведра, заливая пол допросной. +Ее руки привязаны к разным столбам — бионическая рука скована стальной цепью, другая — грубой веревкой, которая скребет кожу на запястье при каждом рывке. +Льняная веревка пропитана багровым, и когда кровь высыхает, она чернеет.
+NPC-Ange(4)<Speaker>Андже</Speaker>||<SE1>AVG_splash_water</SE1>:Тьфу! +(Тяжело дышит)
+()<Speaker></Speaker>||:...Она что, только что потеряла сознание? +Мало того, что отключилась, так еще и прошлое припомнила. +Какое унижение.
+NPC-Bodyguard2(0)<Speaker>Дознаватель A</Speaker>||:Я повторяю вопрос, Анджелия!
+()<Speaker></Speaker>||<SE1>Rope</SE1>:Грубый мужик в четвертый раз вытаскивает голову Андже из ведра за волосы и орет ей в ухо.
+NPC-Bodyguard2(0)<Speaker>Дознаватель A</Speaker>||:Зачем ты приехала в Германию?!
+NPC-Ange(4)<Speaker>Андже</Speaker>||:Пошел ты...
+()<Speaker></Speaker>||:Андже злобно сплевывает.
+NPC-Bodyguard2(0)<Speaker>Дознаватель A</Speaker>||:Тварь!
+()<Speaker></Speaker>||<SE1>AVG_fall_into_water</SE1>:(Бульканье) +Лицо Андже снова окунают в воду.
+NPC-Bodyguard2(0)<Speaker>Дознаватель B</Speaker>||:Хватит.
+NPC-Ange(4)<Speaker>Андже</Speaker>||<SE1>AVG_splash_water</SE1>:(Судорожно вдыхает)
+()<Speaker></Speaker>||:Второй следователь вмешивается, давая Андже краткую передышку. +Но даже так ей кажется, что кости вот-вот развалятся.
+()<Speaker></Speaker>||:Худощавый мужчина подходит к ней и присаживается на корточки. В руках у него небольшой нож и мусат, которые он ритмично трет друг о друга, приближаясь. Скрип металла отдает холодом по спине Андже. +Мокрая челка липнет ко лбу, но обзор не заслоняет.
+NPC-Bodyguard2(0)<Speaker>Дознаватель B</Speaker>||:Ты еще с нами? Как тебя зовут?
+NPC-Ange(4)<Speaker>Андже</Speaker>||:Елизавета Шварцкопф.
+NPC-Bodyguard2(0)<Speaker>Дознаватель B</Speaker>||:...Зачем ты приехала в Германию?
+NPC-Ange(7)<Speaker>Андже</Speaker>||:Туризм. И подняться на Рейхстаг — это же одна из трех главных целей любого советского, разве не знаешь?
+NPC-Bodyguard2(0)<Speaker>Дознаватель A</Speaker>||:Анджелия!
+()<Speaker></Speaker>||<震屏3><SE1>AVG_Punch_Hit</SE1>:Хрясь! +Тяжелая дубинка бьет Андже по затылку. В глазах на миг темнеет. Она чуть снова не отключается.
+NPC-Bodyguard2(0)<Speaker>Дознаватель B</Speaker>||:Каффри! Это я ее допрашиваю!
+NPC-Bodyguard2(0)<Speaker>Дознаватель A</Speaker>||:Но...
+()<Speaker></Speaker>||:Здоровяк выглядит недовольным, но все же неохотно убирает дубинку.
+NPC-Ange(4)<Speaker>Андже</Speaker>||:(Тяжело дышит)
+NPC-Bodyguard2(0)<Speaker>Дознаватель B</Speaker>||:Слушай, фрау Андже. +Я знаю, ты отлично обучена, но твое нежелание сотрудничать не идет на пользу ни тебе, ни нам.
+()<Speaker></Speaker>||:Мужчина наклоняется так близко, что его зверское лицо оказывается в нескольких сантиметрах от Андже. +Голос его становится еще грубее и хриплее.
+()<Speaker></Speaker>||:Андже бросает взгляд на шрамы на его лице и нож в руке.
+NPC-Ange(7)<Speaker>Андже</Speaker>||:Так Штази обращается с гостями?
+NPC-Bodyguard2(0)<Speaker>Дознаватель B</Speaker>||:Мы всегда оказываем гостям радушный прием, но и врагов не щадим.
+()<Speaker></Speaker>||:Он приставляет лезвие к щеке Андже и наклоняется еще ближе.
+NPC-Bodyguard2(0)<Speaker>Дознаватель B</Speaker>||:Ты устроила массовые беспорядки на территории Германии. +И хладнокровно убила госслужащую, работавшую на немецкое правительство.
+NPC-Ange(7)<Speaker>Андже</Speaker>||:В последний раз... Морридоу — шпион Парадайз.
+NPC-Bodyguard2(0)<Speaker>Дознаватель B</Speaker>||:Никто этого не подтвердит, Анджелия. +С нашей точки зрения, госслужащая села с тобой в транспортник... +И была выброшена из машины без средств защиты. Ее судьба до сих пор неизвестна. +Это убийство, Анджелия. +Ты убила Морридоу.
+NPC-Ange(7)<Speaker>Андже</Speaker>||:...Чушь. +Ты сочиняешь весь этот бред, чтобы удержать меня? +Тебе бы приоритеты расставить, знаешь ли?
+()<Speaker></Speaker>||:Кажется, не замечая лезвия у своего бледного, изможденного лица, глаза Андже по-прежнему остры, как у ястреба.
+NPC-Ange(7)<Speaker>Андже</Speaker>||:Тебе плевать на какую-то там секретаршу. Ты просто искал повод меня задержать, и вот он наконец появился.
+NPC-Bodyguard2(0)<Speaker>Дознаватель B</Speaker>||:...
+()<Speaker></Speaker>||:Мужчина постукивает ножом по лицу Андже и кивает здоровяку за ее спиной.
+NPC-Bodyguard2(0)<Speaker>Дознаватель A</Speaker>||:Твое мнение никто не спрашивал!
+()<Speaker></Speaker>||<震屏3><SE1>AVG_Punch_Hit</SE1>:Хрясь! +Очередной сокрушительный удар обрушивается на спину Андже.
+NPC-Ange(4)<Speaker>Андже</Speaker>||:(Хрипит)
+()<Speaker></Speaker>||:Удар застает Андже врасплох, и она начинает жестоко кашлять. Густые сгустки крови стекают с губ в ведро, окрашивая грязную воду. +...Вода изначально была такой грязной, или эта грязь от нее самой? +Она не помнит. Она даже потеряла счет времени, сколько здесь находится.
+NPC-Bodyguard2(0)<Speaker>Дознаватель B</Speaker>||:Ты у нас любишь высказываться, и я тоже.
+()<Speaker></Speaker>||:Мужчина прищуривается.
+NPC-Bodyguard2(0)<Speaker>Дознаватель B</Speaker>||:Скажи мне, Анджелия. +Что ты видела на нижних уровнях базы подлодок? +Скажи... и я гарантирую твою безопасность.
+NPC-Ange(7)<Speaker>Андже</Speaker>||:Ха...хаха...хахахаха.
+()<Speaker></Speaker>||:Наконец-то мужчина задал вопрос на миллион, и Андже опускает голову и начинает хихикать.
+NPC-Bodyguard2(0)<Speaker>Дознаватель A</Speaker>||:Чего ржешь, тварь?!
+NPC-Ange(4)<Speaker>Андже</Speaker>||:(Кашляет) Хахаха. +Вот так. Мне пришлось смотреть, как Морридоу ускользает у меня из рук ради этого. +Ради вашей грязной и бессмысленной грызни за власть! +Горите в аду, ублюдки!
+()<Speaker></Speaker>||:Тьфу! +Андже сплевывает полный рот крови в лицо мужчине.
+NPC-Bodyguard2(0)<Speaker>Дознаватель B</Speaker>||:...
+()<Speaker></Speaker>||:Лицо мужчины мгновенно искажается яростью. Он швыряет мусат в ведро.
+NPC-Bodyguard2(0)<Speaker>Дознаватель B</Speaker>||:Молись, чтобы шрамов не осталось.
+NPC-Ange(4)<Speaker>Андже</Speaker>||:У. Меня. Их. Целая. Коллекция.
+()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1>:Хлоп!
+()<Speaker>Голос женщины</Speaker>||:Стоять. Хватит.
+()<Speaker></Speaker>||:Тяжелая металлическая дверь приоткрывается, впуская в темную комнату полоски света. +Мужчина тут же замирает. Кончик лезвия пронзает кожу на левой щеке Андже, капля крови проступает и скатывается вниз.
+NPC-Bodyguard2(0)<Speaker>Дознаватель B</Speaker>||:...
+()<Speaker></Speaker>||:Вошедшая женщина молча машет следователям. +Двое мужчин, еще секунду назад кипевшие яростью, мгновенно берут себя в руки, коротко кивают ей и отходят в сторону. +Двое мужчин в костюмах подходят из-за спины женщины и развязывают Андже. Они поднимают ее, как тряпичную куклу, и грубо тащат к двери.
+NPC-Ange(4)<Speaker>Андже</Speaker>||:...Что вам от меня нужно?
+()<Speaker></Speaker>||:Никто не отвечает. Ей остается только позволить двоим мужчинам вывести ее из комнаты. +Прежде чем она успевает осмотреться, на голову накидывают мешок.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:...
-()<Speaker></Speaker>||:Thud! +Ange is shoved brusquely from behind and she crashes onto the floor like a sandbag. A door closes behind her. +They moved her somewhere else? +She can't see a thing. Her recently untied hands are now cuffed again. She struggles to roll onto her back and finally manages to sit up. She tries to remove the sack over her head.
-()<Speaker>???</Speaker>||:Ange?
+()<Speaker></Speaker>||:Бум! +Андже грубо толкают в спину, и она падает на пол, как мешок с песком. Дверь за ней закрывается. +Ее переместили в другое место? +Она ничего не видит. Недавно развязанные руки снова в наручниках. Она с трудом перекатывается на спину и наконец садится. Пытается снять мешок с головы.
+()<Speaker>???</Speaker>||:Андже?
 ()||<黑屏1>:
-()<Speaker></Speaker>||<黑屏2><BIN>129</BIN>:While Ange is still writhing around, a hand stretches out and pulls the sack off her head. +An anxious AN-94 comes into view.
-NPC-Ange(6)<Speaker>Ange</Speaker>||:...94?
-AN94(11)<Speaker>АН-94</Speaker>||:Ange, you are very badly injured.
-()<Speaker></Speaker>||:AN-94 picks up Ange with practiced ease and puts her down gently on the sofa. +Only then does Ange notice she has been moved into an ordinary room. It is clean and even furnished—at least it certainly doesn't look like an interrogation chamber.
-NPC-Ange(6)<Speaker>Ange</Speaker>||:I'm fine... Where are the others?
-AN94(12)<Speaker>АН-94</Speaker>||:I don't know. We've been locked up separately the whole time. I only got brought here minutes ago.
-NPC-Ange(5)<Speaker>Ange</Speaker>||:(Hisses)
-()<Speaker></Speaker>||<SE1>AVG_Door_Open_Close</SE1>:Before they can say more, the door opens again.
-AK12(12)<Speaker>AK-12</Speaker>||:Have you considered getting a pair of bionic limbs yourself?
-AN94(11)<Speaker>АН-94</Speaker>||:12!
-AK12(13)<Speaker>AK-12</Speaker>||:94? ...Ange!
-()<Speaker></Speaker>||:AK-12 smirk vanishes the moment she sees Ange.
-AK12(13)<Speaker>AK-12</Speaker>||:What the hell have you done to her...you bastards?!
-()<Speaker></Speaker>||:She spins around, ready to unleash her wrath on whoever brought her here, only to find that the door is shut once again.
-NPC-Ange(4)<Speaker>Ange</Speaker>||:12! +...Calm down.
-()<Speaker></Speaker>||:Ange raises her voice to stop AK-12 but the effort ends up tearing a wound open. She collapses into another coughing bout.
-AK12(13)<Speaker>AK-12</Speaker>||:Take it easy, Ange. You look like hell.
-AN94(12)<Speaker>АН-94</Speaker>||:We have to get out of here. Ange needs medical treatment.
-AK12(13)<Speaker>AK-12</Speaker>||:You're right, but I have a feeling this isn't over yet. There must be a reason why they're suddenly putting us back together.
-()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1>:The door opens a third time, revealing a hulking figure.
-()<Speaker>Security Guard</Speaker>||:...G-Get in!
+()<Speaker></Speaker>||<黑屏2><BIN>129</BIN>:Пока Андже еще ворочается, чья-то рука тянется и сдергивает мешок с ее головы. +Перед ней появляется встревоженная АН-94.
+NPC-Ange(6)<Speaker>Андже</Speaker>||:...94-я?
+AN94(11)<Speaker>АН-94</Speaker>||:Андже, ты очень сильно ранена.
+()<Speaker></Speaker>||:АН-94 привычно подхватывает Андже и осторожно укладывает ее на диван. +Только теперь Андже замечает, что ее переместили в обычную комнату. Чистую и даже обставленную — по крайней мере, на допросную она точно не похожа.
+NPC-Ange(6)<Speaker>Андже</Speaker>||:Я в порядке... Где остальные?
+AN94(12)<Speaker>АН-94</Speaker>||:Не знаю. Нас все время держали порознь. Меня привели сюда всего несколько минут назад.
+NPC-Ange(5)<Speaker>Андже</Speaker>||:(Шипит от боли)
+()<Speaker></Speaker>||<SE1>AVG_Door_Open_Close</SE1>:Прежде чем они успевают сказать больше, дверь снова открывается.
+AK12(12)<Speaker>AK-12</Speaker>||:Не думала обзавестись парой бионических конечностей?
+AN94(11)<Speaker>АН-94</Speaker>||:12-я
+AK12(13)<Speaker>AK-12</Speaker>||:94-я? ...Андже!
+()<Speaker></Speaker>||:Ухмылка AK-12 исчезает в тот же миг, как она видит Андже.
+AK12(13)<Speaker>AK-12</Speaker>||:Что вы с ней сделали... ублюдки?!
+()<Speaker></Speaker>||:Она разворачивается, готовая обрушить свой гнев на того, кто ее привел, но обнаруживает, что дверь снова закрыта.
+NPC-Ange(4)<Speaker>Андже</Speaker>||:12-я! +...Успокойся.
+()<Speaker></Speaker>||:Андже повышает голос, чтобы остановить AK-12, но от напряжения открывается рана. Она снова сгибается в приступе кашля.
+AK12(13)<Speaker>AK-12</Speaker>||:Полегче, Андже. Ты выглядишь хреново.
+AN94(12)<Speaker>АН-94</Speaker>||:Нам нужно выбираться отсюда. Андже нужна медицинская помощь.
+AK12(13)<Speaker>AK-12</Speaker>||:Ты права, но у меня чувство, что это еще не конец. Должна быть причина, почему нас вдруг снова собрали вместе.
+()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1>:Дверь открывается в третий раз, являя огромную фигуру.
+()<Speaker>Охранник</Speaker>||:...З-Заходи!
 AK15(6)<Speaker>AK-15</Speaker>||:...
-()<Speaker></Speaker>||:AK-15 enters the room in silence, followed by the wily RPK-16.
-RPK16(9)<Speaker>RPK-16</Speaker>||:Oh wow, the whole gang is here. Are we taking one last family photo before facing the firing squad?
-AN94(11)<Speaker>АН-94</Speaker>||:Firing squad?
-NPC-Ange(6)<Speaker>Ange</Speaker>||:...You think we're about to be executed in secret?
-RPK16(8)<Speaker>RPK-16</Speaker>||:Why else would they suddenly bring us all together?
-AK12(13)<Speaker>AK-12</Speaker>||:Well, they can suck it. 15, did you pass by any armories on your way here?
-AK15(6)<Speaker>AK-15</Speaker>||:...No, but I saw a few armed guards on patrol.
-AK12(12)<Speaker>AK-12</Speaker>||:Good enough. We'll each get ourselves a gun and shoot our way out of here. +You're in charge of carrying Ange. It's not like you can be of much use anyway.
-RPK16(8)<Speaker>RPK-16</Speaker>||:Ouch, how mean.
-NPC-Ange(7)<Speaker>Ange</Speaker>||:Enough.
-()<Speaker></Speaker>||:Ange sits up on the sofa.
-NPC-Ange(7)<Speaker>Ange</Speaker>||:...I haven't told them anything. Even if they're going to execute us, it won't be any time soon. +Not to mention how their attitude changed so abruptly. +I'm guessing there's been some unexpected development.
-AK12(12)<Speaker>AK-12</Speaker>||:Unexpected development?
-()<Speaker></Speaker>||<SE1>AVG_Door_Open_Close</SE1>:Before Ange can answer, the door opens again.
-()<Speaker>Female Official</Speaker>||:...
-()<Speaker></Speaker>||:The woman that brought Ange out of the interrogation chamber appears before her once again.
-NPC-Ange(7)<Speaker>Ange</Speaker>||:What now?
-()<Speaker>Female Official</Speaker>||:You may leave. We have arranged temporary accommodation for you. +From now on, Angelia, you may not leave Berlin. +You must stay at your designated accommodation and observe curfew rules. +Effective until our investigation concludes.
-NPC-Ange(7)<Speaker>Ange</Speaker>||:So I'm being placed under house arrest. +Is that really necessary? 
-()<Speaker>Female Official</Speaker>||:You may go. +Now. This instant.
-()<Speaker></Speaker>||:Not bothering to answer even a single question, the female official seems extremely impatient. It's almost as if she can't wait to be rid of them. +Ange exchanges puzzled looks with her Dolls, but before she can say anything, they are all escorted out of the room by a few gruff security guards.
+()<Speaker></Speaker>||:AK-15 молча входит в комнату, следом — хитрая РПК-16.
+RPK16(9)<Speaker>РПК-16</Speaker>||:Ого, вся банда в сборе. Последнее семейное фото перед расстрелом?
+AN94(11)<Speaker>АН-94</Speaker>||:Расстрелом?
+NPC-Ange(6)<Speaker>Андже</Speaker>||:...Думаешь, нас собираются тайно казнить?
+RPK16(8)<Speaker>РПК-16</Speaker>||:А зачем еще нас вдруг всех вместе собрали?
+AK12(13)<Speaker>AK-12</Speaker>||:Ну, пусть попробуют. 15-я, ты по пути сюда оружейки не видела?
+AK15(6)<Speaker>AK-15</Speaker>||:...Нет, но я видела несколько вооруженных охранников на патруле.
+AK12(12)<Speaker>AK-12</Speaker>||:Сойдет. Каждая раздобудет себе ствол и прорубит нам выход. +Ты отвечаешь за Андже. Все равно от тебя толку мало.
+RPK16(8)<Speaker>РПК-16</Speaker>||:Ой, как грубо.
+NPC-Ange(7)<Speaker>Андже</Speaker>||:Хватит.
+()<Speaker></Speaker>||:Андже садится на диване.
+NPC-Ange(7)<Speaker>Андже</Speaker>||:...Я им ничего не сказала. Даже если нас собираются казнить, это будет не скоро. +Не говоря уже о том, как резко изменилось их отношение. +Подозреваю, произошло что-то неожиданное.
+AK12(12)<Speaker>AK-12</Speaker>||:Неожиданное?
+()<Speaker></Speaker>||<SE1>AVG_Door_Open_Close</SE1>:Прежде чем Андже успевает ответить, дверь снова открывается.
+()<Speaker>Женщина-чиновница</Speaker>||:...
+()<Speaker></Speaker>||:Женщина, выведшая Андже из допросной, снова появляется перед ней.
+NPC-Ange(7)<Speaker>Андже</Speaker>||:Что теперь?
+()<Speaker>Женщина-чиновница</Speaker>||:Вы можете идти. Мы организовали для вас временное жилье. +С этого момента, Анджелия, вам запрещено покидать Берлин. +Вы обязаны находиться по указанному адресу и соблюдать комендантский час. +Действует до окончания нашего расследования.
+NPC-Ange(7)<Speaker>Андже</Speaker>||:Значит, домашний арест. +Это действительно необходимо?
+()<Speaker>Женщина-чиновница</Speaker>||:Вы можете идти. +Сейчас. Немедленно.
+()<Speaker></Speaker>||:Не утруждая себя ответом хотя бы на один вопрос, женщина-чиновница выглядит крайне нетерпеливой. Словно не может дождаться, когда от них избавится. +Андже обменивается недоуменными взглядами со своими Куклами, но прежде чем она успевает что-то сказать, всех выводят из комнаты несколько грубых охранников.
 ()<Speaker></Speaker>||:...
 ()||<黑屏1>:
