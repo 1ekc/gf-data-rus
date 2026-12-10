@@ -1,65 +1,65 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()||<BIN>8</BIN><黑屏2><BGM>GF_EV9_Story</BGM>:...Late at night, in the Commander's office at the Griffin base. +There is a long line of Dolls standing outside the door as the heads of each department wait for their duty assignments. +Thanks to the supplies provided by Havier, roughly 50% of the Dolls in the Griffin base have been rebuilt, enough to sustain basic operations for the base. +However, my inbox is still full of pending work requests...
-M1903(10)<Speaker>Springfield</Speaker>||:Commander, this is a list of the discrepancies between the manifest and our actual inventory. I've sent a copy to your inbox and filed a copy in the system.
-()<Speaker>Commander</Speaker>||:Alright, I'll look at it right away.
-M1903(12)<Speaker>Springfield</Speaker>||:Are you sure you don't need a break? You don't look well...
-()<Speaker>Commander</Speaker>||:It's okay, I'm fine.
-()||:Springfield looks like she wants to say something else, but in the end she decides against it and simply leaves the office.
-G36Mod(0)<Speaker>Gr G36</Speaker>||:The canteen has submitted its ingredients purchase list and budget for approval, Commander. Please take a look at it.
-()<Speaker>Commander</Speaker>||:Alright, I will.
-()||:A pile of documents suddenly collapses and Gr G36 stacks them back up again before leaving the office without a word.
-NPC-Helian(0)<Speaker>Helian</Speaker><scan><通讯框>||:<color=#00CCFF>Commander, I.O.P. is asking for confirmation of receipt for the most recent batch of supplies.</color>
-()<Speaker>Commander</Speaker>||:Hang on, where did Springfield's list go...
-()||:I dive into the pile of documents and rummage through them...
-()<Speaker>Commander</Speaker>||:Kalina, help me ask Springfield about her comparison list.
-()||:The only sound in the silent office is my rummaging through files and folders.
-()<Speaker>Commander</Speaker>||:Is there a flash sale on? +Don't get distracted, Kalina!
-()||:The person who ought to have appeared by my side with a smile on her face still hasn't shown up yet.
-()<Speaker>Commander</Speaker>||:...Kalina?
-()||:I look back and realize that there is nobody behind me. +The only things in this massive office are work documents and my dejected self.
-()<Speaker>Commander</Speaker>||:...How could I have forgotten, Kalina's on leave.
-()||:I reach past the documents on my desk for my coffee mug, planning to gulp it all down. However, the mug is empty save for two or three-day-old coffee stains.
-()<Speaker>Commander</Speaker>||<BGM>BGM_Empty</BGM><黑屏1>:...
-()||<黑屏2><回忆><BGM>GF_Memorial</BGM>:...Several days ago, during a regular checkup for the human personnel at the Griffin base.
-NPC-Kalin(3)<Speaker>Kalina</Speaker>||:Commander, we're the only ones who haven't gone for our checkup yet!
-()<Speaker>Commander</Speaker>||:Right, another routine physical... +Let me take care of the work I have on hand first.
-NPC-Kalin(3)<Speaker>Kalina</Speaker>||:Commander, don't keep burying yourself in work! Your health is important too, you know! +(Coughs)
-()<Speaker>Commander</Speaker>||:I'm fine, but you haven't been feeling too well yourself, have you? +It seems like you've been coughing for a long time now. Are you showing symptoms from your time in the sub base?
-NPC-Kalin(6)<Speaker>Kalina</Speaker>||:I'm fine, it's just a small cold.
-NPC-Kalin(3)<Speaker>Kalina</Speaker>||:Anyway, don't change the subject! Go for your checkup already!
-()<Speaker>Commander</Speaker>||:But there's still so much work to do...
-NPC-Kalin(8)<Speaker>Kalina</Speaker>||:I'm here, aren't I? I'll help share your burden! +Now go, it won't take long!
-()||<黑点1>:At Kalina's urging, I reluctantly go for my checkup.
-()||<黑点2><BIN>160</BIN>:Two hours later, the checkup is complete.
-()<Speaker>Commander</Speaker>||:It turned out well. I told you, I didn't need it. I could have approved so many documents during that...
-()<Speaker>Kalina</Speaker>||:...
-()||:Kalina's checkup ended long ago, and now she's curled up on a tiny chair in the waiting area. She seems to be asleep.
-()<Speaker>Commander</Speaker>||:Kalina?
-()<Speaker>Kalina</Speaker>||:...
-()<Speaker>Commander</Speaker>||:Are you asleep?
-()||:As I see her tremble slightly in her slumber, I take off my coat and drape it over her body.
-()<Speaker>Commander</Speaker>||:I can't believe you could actually fall asleep in a tiny place like this... +You must be exhausted from all the work in last few days.
-()||:Kalina remains soundly asleep and does not respond. +I sigh and gently run my fingers through her hair, but I feel a burning heat rise up through my fingertips.
-()<Speaker>Commander</Speaker>||:...A fever? You need to see a doctor.
-NPC-Kalin(7)<Speaker>Kalina</Speaker>||:No...no shots... +Must...work...
-()<Speaker>Commander</Speaker>||:This is no time to be stubborn.
-()||<黑屏1><BGM>BGM_Empty</BGM>:I ignore Kalina's drowsy mumbling and gently scoop her up in my arms before hurrying over to the doctor's office...
-()||<黑屏2><关闭蒙版><BGM>GF_EV9_Story</BGM><BIN>8</BIN>:I open Kalina's medical report again. I don't know how many times I've done this already. +The harm to her body inflicted by her sustained high fever has been converted to numerical data, which are seared in my mind. +Self-reproach. Guilt. Regret. +A complex mass of emotions writhes within my heart, gnawing at my soul like a swarm of ants.
-()<Speaker>Commander</Speaker>||:She's going to get better... +The doctor said that Kalina can be discharged soon, provided her condition doesn't worsen. +A petty little sickness like this won't beat someone as tough as her.
-()||<SE1>AVG_doorknock_wood</SE1>:Knock knock knock—+Someone is politely knocking on my desk from behind me.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:...I thought you had passed out, Commander. Why didn't you take my call?
-()<Speaker>Commander</Speaker>||:I didn't notice...
-()||:I hurriedly shove the medical report into the depths of my drawer.
-()<Speaker>Commander</Speaker>||:What is it, did some urgent work come up?
-NPC-Helian(0)<Speaker>Helian</Speaker>||:Firstly, I'm here to remind you to send the supply receipt confirmation I mentioned earlier. +Second... +The schedule for the Sangvis training ground has been cleared out.
-()<Speaker>Commander</Speaker>||:Huh? The Sangvis training ground? Why?
-NPC-Helian(0)<Speaker>Helian</Speaker>||:Judging from Kalina's work diary, the Sangvis training ground is being temporarily used as a Paradeus special drill area due to a lack of suitable venues.
-()<Speaker>Commander</Speaker>||:The Paradeus special drill... +Right, I understand.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:Mm. I'll be going, then.
-()<Speaker>Commander</Speaker>||:Thank you.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:Please take care of yourself, Commander.
-()||:Helian looks at my face with a worried expression of her own. She sighs and leaves.
-()<Speaker>Commander</Speaker>||:...
-()||:I look through Kalina's desk and find the Paradeus special drill program that she has compiled earlier. +The early phases of the program are almost complete. After that, all that remains is to carry out several rounds of statistical analysis.
-()<Speaker>Commander</Speaker>||>:Kalin, once you get back, I'm going to show you that everything is still running smoothly, the way you left it.
-()||<黑屏1>:I tighten my grip on the program sheet in my hand. Kalina smiles at me from the picture on the desk.
+()||<BIN>8</BIN><黑屏2><BGM>GF_EV9_Story</BGM>:...Поздняя ночь, кабинет Командира на базе Грифон. +У двери выстроилась длинная очередь Кукол — главы каждого отдела ждут распределения задач. +Благодаря поставкам от Хавьера примерно 50% Кукол на базе Грифон восстановлены — достаточно, чтобы поддерживать базовые операции. +Но мой ящик по-прежнему забит необработанными запросами...
+M1903(10)<Speaker>Springfield</Speaker>||:Командир, это список расхождений между накладной и фактическими запасами. Копию я отправила тебе на почту и занесла в систему.
+()<Speaker>Командир</Speaker>||:Хорошо, сейчас гляну.
+M1903(12)<Speaker>Springfield</Speaker>||:Ты уверен, что тебе не нужен перерыв? Ты неважно выглядишь...
+()<Speaker>Командир</Speaker>||:Всё нормально, я в порядке.
+()||:Springfield будто хочет сказать что-то ещё, но в итоге передумывает и молча выходит из кабинета.
+G36Mod(0)<Speaker>Gr G36</Speaker>||:Столовая подала список закупок провизии и бюджет на утверждение, Командир. Взгляни, пожалуйста.
+()<Speaker>Командир</Speaker>||:Хорошо, посмотрю.
+()||:Кипа документов внезапно обваливается, Gr G36 складывает их обратно и молча покидает кабинет.
+NPC-Helian(0)<Speaker>Хелиан</Speaker><scan><通讯框>||:<color=#00CCFF>Командир, IOP запрашивает подтверждение получения последней партии поставок.</color>
+()<Speaker>Командир</Speaker>||:Погоди, куда делся список Springfield...
+()||:Я ныряю в кипу документов и роюсь в них...
+()<Speaker>Командир</Speaker>||:Калина, помоги мне спросить у Springfield про её сверочный список.
+()||:Единственный звук в тихом кабинете — это мой шорох бумаг и папок.
+()<Speaker>Командир</Speaker>||:Что, распродажа началась? +Не отвлекайся, Калина!
+()||:Тот, кто должен был появиться рядом со мной с улыбкой на лице, так и не показался.
+()<Speaker>Командир</Speaker>||:...Калина?
+()||:Я оборачиваюсь и понимаю, что за спиной никого нет. +В этом огромном кабинете только рабочие документы и я — подавленный.
+()<Speaker>Командир</Speaker>||:...Как я мог забыть, Калина в отпуске.
+()||:Я тянусь через документы на столе за кружкой кофе, собираясь залпом её осушить. Но кружка пуста — только пятна от кофе двух-трёхдневной давности.
+()<Speaker>Командир</Speaker>||<BGM>BGM_Empty</BGM><黑屏1>:...
+()||<黑屏2><回忆><BGM>GF_Memorial</BGM>:...Несколько дней назад, во время планового медосмотра персонала базы Грифон.
+NPC-Kalin(3)<Speaker>Калина</Speaker>||:Командир, мы единственные, кто ещё не прошёл осмотр!
+()<Speaker>Командир</Speaker>||:Точно, очередной плановый осмотр... +Дай сначала разберусь с текущими делами.
+NPC-Kalin(3)<Speaker>Калина</Speaker>||:Командир, не закапывайся ты вечно в работу! Твоё здоровье тоже важно, знаешь ли! +(Кашляет)
+()<Speaker>Командир</Speaker>||:Со мной всё нормально, а вот ты себя неважно чувствуешь, да? +Ты вроде давно кашляешь. Это не симптомы после того времени на подлодке?
+NPC-Kalin(6)<Speaker>Калина</Speaker>||:Да всё в порядке, просто лёгкая простуда.
+NPC-Kalin(3)<Speaker>Калина</Speaker>||:Так или иначе, не меняй тему! Иди на осмотр!
+()<Speaker>Командир</Speaker>||:Но работы ещё столько...
+NPC-Kalin(8)<Speaker>Калина</Speaker>||:Я же здесь, разве нет? Помогу разделить твою ношу! +Иди уже, это недолго!
+()||<黑点1>:Под напором Калины я неохотно иду на осмотр.
+()||<黑点2><BIN>160</BIN>:Два часа спустя осмотр завершён.
+()<Speaker>Командир</Speaker>||:Всё прошло хорошо. Говорил же, не нужно было. За это время я мог бы утвердить кучу документов...
+()<Speaker>Калина</Speaker>||:...
+()||:Осмотр Калины давно закончился, и сейчас она свернулась калачиком на крошечном стуле в зоне ожидания. Кажется, она спит.
+()<Speaker>Командир</Speaker>||:Калина?
+()<Speaker>Калина</Speaker>||:...
+()<Speaker>Командир</Speaker>||:Ты спишь?
+()||:Заметив, как она слегка вздрагивает во сне, я снимаю пальто и укрываю её.
+()<Speaker>Командир</Speaker>||:Не верится, что ты умудрилась уснуть в таком тесном месте... +Видимо, вымоталась за эти дни.
+()||:Калина крепко спит и не отвечает. +Я вздыхаю и осторожно провожу пальцами по её волосам, но чувствую, как кончики пальцев обжигает жар.
+()<Speaker>Командир</Speaker>||:...Температура? Тебе нужно к врачу.
+NPC-Kalin(7)<Speaker>Калина</Speaker>||:Нет... никаких уколов... +Надо... работать...
+()<Speaker>Командир</Speaker>||:Сейчас не время упрямиться.
+()||<黑屏1><BGM>BGM_Empty</BGM>:Я игнорирую сонное бормотание Калины, осторожно подхватываю её на руки и спешу в кабинет врача...
+()||<黑屏2><关闭蒙版><BGM>GF_EV9_Story</BGM><BIN>8</BIN>:Я снова открываю медицинский отчёт Калины. Не знаю, в который раз. +Ущерб её организму от затяжной высокой температуры переведён в цифры, и эти цифры выжжены у меня в памяти. +Самобичевание. Вина. Сожаление. +Сложный клубок эмоций копошится в сердце, грызя душу, словно муравьи.
+()<Speaker>Командир</Speaker>||:Она поправится... +Врач сказал, Калина скоро выпишется, если состояние не ухудшится. +Такая мелкая болячка не одолеет такую крепкую, как она.
+()||<SE1>AVG_doorknock_wood</SE1>:Тук-тук-тук—+Кто-то вежливо стучит по моему столу сзади.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:...Я думала, ты уже отключился, Командир. Почему не взял мой вызов?
+()<Speaker>Командир</Speaker>||:Я и не заметил...
+()||:Я второпях заталкиваю медицинский отчёт в глубину ящика стола.
+()<Speaker>Командир</Speaker>||:Что такое, какая-то срочная работа появилась?
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Во-первых, я здесь, чтобы напомнить тебе отправить подтверждение получения поставки, о котором я говорила ранее. +Во-вторых... +Расписание тренировочного полигона Сангвис очищено.
+()<Speaker>Командир</Speaker>||:А? Тренировочный полигон Сангвис? Почему?
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Судя по рабочему дневнику Калины, тренировочный полигон Сангвис временно используется как зона специальных учений Парадеуса из-за нехватки подходящих площадок.
+()<Speaker>Командир</Speaker>||:Специальные учения Парадеуса... +Точно, понял.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Угу. Тогда я пойду.
+()<Speaker>Командир</Speaker>||:Спасибо.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Береги себя, Командир.
+()||:Хелиан смотрит на моё лицо с тревогой. Она вздыхает и уходит.
+()<Speaker>Командир</Speaker>||:...
+()||:Я роюсь в столе Калины и нахожу программу специальных учений Парадеуса, которую она составила ранее. +Ранние этапы программы почти завершены. После этого остаётся лишь провести несколько раундов статистического анализа.
+()<Speaker>Командир</Speaker>||:Калин, когда вернёшься, я покажу тебе, что всё работает гладко, так же, как ты оставила.
+()||<黑屏1>:Я крепче сжимаю лист с программой в руке. Калина улыбается мне с фотографии на столе.
