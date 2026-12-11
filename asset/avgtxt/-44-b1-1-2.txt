@@ -1,122 +1,122 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()||<SE1>AVG_Door_Hit</SE1><黑屏2><BIN>161</BIN><BGM>10082</BGM>:M200 kicks open the door to the safe house.
-M200(0)<Speaker>M200</Speaker>||:I've successfully linked up with the hostage!
-M200(0);SL8(0)<Speaker>Gr SL8</Speaker>||:You're here at last! +This is Gr SL8, I'm in good condition, ready to join the battle at any time.
-M200(0)<Speaker>M200</Speaker>;SL8(0)||:Let's talk on the move! +We managed to shake off the Uhlans, but the Gladiators and an Isomer are still on our backs. Things aren't looking good!
-M200(0);SL8(0)<Speaker>Gr SL8</Speaker>||:Right, so where are the others?
-M200(0)<Speaker>M200</Speaker>;SL8(0)||:They're fighting hit-and-run battles with the Gladiators.
-M200(0);SL8(0)<Speaker>Gr SL8</Speaker>||:Let's go back and help them.
-M200(0)<Speaker>M200</Speaker>;SL8(0)||:VHS said we should first...
-M200(0);SL8(0)<Speaker>Gr SL8</Speaker>||:There are enemies up ahead.
-SL8(0)<Speaker>Gr SL8</Speaker>||:We can't escape them with just the two of us.
-()||:While they debate, the Dolls suddenly feel their thought processes slowing down.
-()||<SE1>AVG_footsteps_cave</SE1>:Click, click, click... The sound of high heels draws close. +Glassy-eyed Nytos move past them into the distance, while a run-down White Faction mech lunges at them with no sound or warning of its presence, ripping apart everything it touches.
-()<Speaker>System</Speaker>||<SE1>Stop_AVG_loop</SE1><黑点1>:<color=#FFFF00>Signals lost from all five Dolls.</color> +<color=#FFFF00>Combat Simulation No. 8. Time elapsed - 18 minutes. System grading - B.</color>
-()<Speaker>Commander</Speaker>||<黑点2><BIN>73</BIN><BGM>BGM_Empty</BGM>:The fact that they could reach the hostage so quickly shows that Squad Puzzle has the ability to complete the training program. +Pause it for now. Let them do another post-op review.
-()||<BGM>BGM_stage10</BGM>:Just as I'm about to say something to the gathered Dolls, I feel a hand gently touch my shoulder.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:I'm very sorry to disturb you, Commander, but something urgent has come up.
-()<Speaker>Commander</Speaker>||:No problem, go ahead.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:I think I'll let Mr. Kryuger explain the specifics to you.
-()<Speaker>Commander</Speaker>||:...Got it.
-()||<黑屏1>:I sigh helplessly, then look one last time at the assembled squad before leaving with Helian.
-()||<黑屏2><BIN>8</BIN>:...In Kryuger's office. +Coming here again after so long gives me a pang of nostalgia. It took me right back to when I first arrived at the Griffin base. +Right now, that imposing figure whose rock-solid presence is always infinitely reassuring is raising a wineglass to me.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:Care for a drink, Commander?
-()<Speaker>Commander</Speaker>||:...I thought you weren't the sort to drink on the job.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:Indeed, but today is a bit of a special case. +Not going to help yourself?
-()||:Kryuger raises a bottle, and pours some clear liqour into the transparent glass.
-()<Speaker>Commander</Speaker>||:In that case, don't mind if I do.
-()||<SE1>AVG_20Winter_Cheers</SE1>:I take a seat in front of him and pick up the wineglass.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:It's been a while since I had the chance to chat with you like this. +Looks like things have been quite peaceful for us recently.
-()<Speaker>Commander</Speaker>||:I've long missed days like these.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:Heh, only older people talk that way.
-()<Speaker>Commander</Speaker>||:Well, getting sent on so many harrowing missions does tend to age you.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:It seems that both your combat performance and your ability to gripe to your superiors are second to none.
-()<Speaker>Commander</Speaker>||:Pardon me, I'll be more subtle next time.
-()||:I chuckle quietly, and Kryuger snorts in laughter too.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:I honestly didn't expect you to come back alive from Paldiski. +Neither did a lot of people.
-()<Speaker>Commander</Speaker>||:...
-()||:The raging flames, skin charred black by high temperatures, the bodies of fallen Dolls strewn across the ground, Kalina's eyes filled with despair... +I downed my glass of liquor in one gulp. +The burning sensation as it goes down reminds me of that day.
-()<Speaker>Commander</Speaker>||:If there's anything you want to say, you can go ahead and tell me.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:Your original mission was only to contain Sangvis Ferri. +However, the Sangvis Ferri forces which have plagued us for so long are little more than ants in the face of the Military and Paradeus. +Those enemies were not originally meant for you to handle, and yet you took care of them anyway. +You have done very well, so well that you have far exceeded our expectations.
-()<Speaker>Commander</Speaker>||:Thank you for your praise. +Though I sense a "but" coming.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:Indeed... But the Mastermind of Sangvis Ferri vanished in that base, along with M4 and M16. +And while the threat of the Military has been neutralized for now, the people who backed them are still hidden in the shadows. +I know you have worked very hard, but from a broader perspective, all we have done is little more than scratching an itch.
-()<Speaker>Commander</Speaker>||:So, are we going to root out the one who's behind everything?
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:We need to choose an appropriate candidate for the task, because the situation we are about to face will be more complicated than ever.
-()<Speaker>Commander</Speaker>||:I'm listening.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:I was once a soldier myself, so I only trust people who have come back alive from the battlefield. +And there are only three kinds of people who come back from the battlefield. +The first kind are timid to the end of their days, who view even the daylight streaming into their rooms as an enemy bombardment. +The second are drunk on slaughter and bloodshed, who build their joy on the suffering of others. +You, Commander, belong to the third kind.
-()<Speaker>Commander</Speaker>||:...The third kind?
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:They are people who know why they fight. +Their convictions make them keener, braver, fiercer, and more eager for battle.
-()<Speaker>Commander</Speaker>||:...I just want to protect what I can protect. That's all.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:You seek peace, and you fight for a better peace.
-()<Speaker>Commander</Speaker>||:I understand that reasoning, and I also understand that what I can do is very limited.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:And yet, you will not back down. You will not abandon any chance you have to fulfil your objective.
-()<Speaker>Commander</Speaker>||:Sounds like you're hinting at a new mission. +So...you have a new lead?
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:Angelia works quickly and precisely. +There is a reason why Zelinsky favors her.
-()<Speaker>Commander</Speaker>||:If you're talking about her investigation in Bremen... I know a little about it. +But I haven't been able to contact her ever since she left the refugee settlement.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:You don't need to worry about her for now, Commander. +Also, I don't think you're content to always be trailing in her wake. +Sometimes, you need to learn how to overtake people.
-()<Speaker>Commander</Speaker>||:Are you going to send me to Germany?
-()||:My hand freezes as I'm putting down my glass. I stare blankly at Kryuger until he nods in affirmation.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:Like I just said, your valiant deeds at Paldiski have reached the ears of many.
-()||:Kryuger hands me an envelope.
-()<Speaker>Commander</Speaker>||:A wax seal?
-()||:The document is so exquisite I can't help but gawk. To my knowledge, Kryuger has never been one for this sort of thing. +In the middle of the bright red wax seal is a vigorous griffin baring its claws, like a fearless challenger.
-()<Speaker>Commander</Speaker>||:...A Griffin? Isn't this our logo?
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:Do you remember the full name of our company?
-()||:The company name?
-()<Speaker>Commander</Speaker>||:..."Griffin and Kryuger".
-()||:Kryuger raises his glass and downs its contents in one mouthful.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:We all call him the "Earl". +So should you.
-()||:I gulp and reach out to open the letter. +Kryuger raises a hand to stop me.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:Read it on the plane.
-()<Speaker>Commander</Speaker>||:...Got it. +When am I leaving?
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:Right now.
-()<Speaker>Commander</Speaker>||:Right now? But...Kalina's still in hospital. +And the Dolls at the base aren't fully—
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:I know that this is not a good time.
-()<Speaker>Commander</Speaker>||:...But it can't be helped, can it?
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:Bring the Dolls from Paldiski. They're more capable than we give them credit for. +Also, that Isomer that's connected to OGAS—I won't ask too many questions about her, but I <color=#CE0000>suggest</color> you bring her with you.
-()<Speaker>Commander</Speaker>||:Is that really just a suggestion?
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:The frontline won't wait for you, Commander. +Head out as soon as possible.
-()<Speaker>Commander</Speaker>||:...
-()||:Behind my back, my hand unconsciously feels for the holster at my waist. The familiar sensation reminds me that the pistol which Kryuger gave me is still there.
-()<Speaker>Commander</Speaker>||:Understood, Mr. Kryuger.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:...
-()||:Kryuger falls silent again. He refills his glass, but does not drink just yet. +Instead he swirls his glass, watching as the waves rise and fall in the colorless liquid within.
-()<Speaker>Commander</Speaker>||:...Mr. Kryuger?
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:...This is probably unfair to you. +But all great endeavors demand sacrifice.
-()<Speaker>Commander</Speaker>||:You gave me a choice. +And I chose.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:...
-()||:Kryuger's mouth curls up in a smile, and he touches his glass to the table. +A tremor runs through my heart. +He is offering me a toast.
-()<Speaker>Commander</Speaker>||:...
-()||:I briefly hesitate, then return his gaze steadily. +I raise my glass, and down it all in one go as he watches.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:You will live until the end. I can sense it. +But I must give you a word of advice. +...Trust no one.
-()<Speaker>Commander</Speaker>||:Does that include...yourself and "the Earl"?
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||<BGM>BGM_Empty</BGM><黑屏1>:Oh yes. ESPECIALLY him.
-()||<黑屏2><BIN>2</BIN><BGM>m_avg_casual</BGM>:...At the Griffin base, in the heliport holding area. +The AR Team has already assembled by the time I get there.
-M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:Commander! What's this mission about?
-()<Speaker>Commander</Speaker>||:It's a kind we've never taken on before.
-M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:Huh? Could it be...
-()||<黑屏1>:I lay the pictures of the objective on the holding area table.
-()<Speaker>M4 SOPMOD II</Speaker>||<黑屏2><BIN>335</BIN>:Why is it a girl?
-()<Speaker>RO635</Speaker>||:...What is this?
-()<Speaker>ST AR-15</Speaker>||:Are we supposed to investigate her or protect her?
-()<Speaker>Commander</Speaker>||:Neither. +Our mission is to proceed to Bohnsdorf, near Berlin, find our target, and bring her to a designated location.
-()<Speaker>Dandelion</Speaker>||:We're going to kidnap a girl, then? We certainly haven't done anything like that before.
-()<Speaker>Commander</Speaker>||:Someone will come to pick us up once we acquire the mission objective.
-()<Speaker>Dandelion</Speaker>||:Tsk, isn't that what they say for every mission? We always end up having to make do on our own anyway.
-()<Speaker>Commander</Speaker>||<黑屏1>:...
-AR15Mod(4)<Speaker>ST AR-15</Speaker>||<黑屏2><BIN>2</BIN>:This is our mission, so what is SHE doing here?
-NytoIsomer(3)<Speaker>Dandelion</Speaker>||:You have your mission, and I have answers of my own that I wish to find.
-()<Speaker>Commander</Speaker>||:This mission is closely linked to Paradeus. Dandelion may end up being very helpful.
-()||:Dandelion stands behind the AR Team, ignoring ST AR-15's icy glare. +I smile weakly, and the communicator just happens to ring at that moment.
-()<Speaker>Commander</Speaker>||<BGM>BGM_Empty</BGM>:One second.
-RO635Mod(0)<Speaker>RO635</Speaker>||<黑点1><BGM>BGM_Truth</BGM>:Understood.
-()||<黑点2>:I head to one side and look at my communicator. It's the latest report on Kalina's status from the hospital where she's admitted. +I quickly skim through it, until one sentence at the end captures my attention. +"Suspected mild symptoms of Eurosky Low-Emission Infectious Disease. Further verification in progress."
-()<Speaker>Commander</Speaker>||:...
-()||:My finger trembles as I tap out a phone number.
-()<Speaker>Communicator</Speaker>||:(Dial tone)
-()<Speaker>Kalina's Voice</Speaker>||:<color=#00CCFF>Hi! This is Kalina!</color>
-()<Speaker>Commander</Speaker>||:Ka...
-()<Speaker>Kalina's Voice</Speaker>||:<color=#00CCFF>Sorry, but I can't come to the phone right now.</color> +<color=#00CCFF>If it's urgent, please contact Miss Helian; if it's about something else, please leave your message after the beep.</color>
-()||:Beep—
-()<Speaker>Commander</Speaker>||:... +Wait for me.
-()||<黑屏1>:The plane has finished its pre-flight checks, and we can board anytime. +I end the call and head toward the AR Team. +The sky today is a bright, clear blue.
+()||<SE1>AVG_Door_Hit</SE1><黑屏2><BIN>161</BIN><BGM>10082</BGM>:M200 вышибает дверь в убежище.
+M200(0)<Speaker>M200</Speaker>||:Я успешно вышла на связь с заложником!
+M200(0);SL8(0)<Speaker>Gr SL8</Speaker>||:Наконец-то ты здесь! +Это Gr SL8, я в порядке, готова вступить в бой в любой момент.
+M200(0)<Speaker>M200</Speaker>;SL8(0)||:Поговорим на ходу! +Нам удалось стряхнуть с хвоста Уланов, но Гладиаторы и Изомеры всё ещё висят на хвосте. Дела плохи!
+M200(0);SL8(0)<Speaker>Gr SL8</Speaker>||:Так, а где остальные?
+M200(0)<Speaker>M200</Speaker>;SL8(0)||:Они ведут с Гладиаторами бой на истощение.
+M200(0);SL8(0)<Speaker>Gr SL8</Speaker>||:Пойдём назад, поможем им.
+M200(0)<Speaker>M200</Speaker>;SL8(0)||:VHS сказала, что сначала нужно...
+M200(0);SL8(0)<Speaker>Gr SL8</Speaker>||:Впереди противник.
+SL8(0)<Speaker>Gr SL8</Speaker>||:Вдвоём нам от них не уйти.
+()||:Пока они спорят, Куклы внезапно чувствуют, как их мыслительные процессы замедляются.
+()||<SE1>AVG_footsteps_cave</SE1>:Клик, клик, клик... Стук каблуков приближается. +Нито проходят мимо них вдаль, а разбитый мех Белой фракции бросается на них без звука и предупреждения, разрывая всё, к чему прикасается.
+()<Speaker>Система</Speaker>||<SE1>Stop_AVG_loop</SE1><黑点1>:<color=#FFFF00>Сигналы от всех пяти Кукол потеряны.</color> +<color=#FFFF00>Боевая симуляция №8. Затраченное время — 18 минут. Оценка системы — B.</color>
+()<Speaker>Командир</Speaker>||<黑点2><BIN>73</BIN><BGM>BGM_Empty</BGM>:То, что они смогли так быстро добраться до заложника, показывает, что отряд Puzzle способен пройти программу подготовки. +Пока приостанови симуляцию. Пусть проведут ещё один разбор после операции.
+()||<BGM>BGM_stage10</BGM>:Только я собираюсь что-то сказать собравшимся Куклам, как чувствую, что чья-то рука мягко касается моего плеча.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Прошу прощения, что беспокою вас, Командир, но возникло срочное дело.
+()<Speaker>Командир</Speaker>||:Без проблем, говори.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Думаю, подробности вам объяснит мистер Крюгер.
+()<Speaker>Командир</Speaker>||:...Понял.
+()||<黑屏1>:Я беспомощно вздыхаю, бросаю последний взгляд на собранный отряд и ухожу вместе с Хелиан.
+()||<黑屏2><BIN>8</BIN>:...В кабинете Крюгера. +Возвращение сюда спустя столько времени вызывает укол ностальгии. Меня словно перенесло в тот момент, когда я впервые прибыл на базу Грифон. +Прямо сейчас эта внушительная фигура, чьё несокрушимое присутствие всегда бесконечно успокаивает, поднимает мне бокал.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Не желаешь выпить, Командир?
+()<Speaker>Командир</Speaker>||:...Я думал, вы не из тех, кто пьёт на службе.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Верно, но сегодня особый случай. +Не нальёшь себе сам?
+()||:Крюгер поднимает бутылку и наливает прозрачную жидкость в прозрачный стакан.
+()<Speaker>Командир</Speaker>||:В таком случае, не откажусь.
+()||<SE1>AVG_20Winter_Cheers</SE1>:Я сажусь напротив него и беру бокал.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Давненько не было случая поболтать с тобой вот так. +Похоже, в последнее время у нас всё было довольно спокойно.
+()<Speaker>Командир</Speaker>||:Я давно скучал по таким дням.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Хех, так говорят только старики.
+()<Speaker>Командир</Speaker>||:Ну, от стольких изматывающих заданий поневоле постареешь.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Похоже, и в бою, и в умении поворчать на начальство тебе нет равных.
+()<Speaker>Командир</Speaker>||:Прошу прощения, в следующий раз буду сдержаннее.
+()||:Я тихо усмехаюсь, и Крюгер тоже фыркает от смеха.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Честно говоря, я не ожидал, что ты вернёшься из Палдиски живым. +Как и многие другие.
+()<Speaker>Командир</Speaker>||:...
+()||:Бушующее пламя, кожа, обугленная высокими температурами, тела павших Кукол, разбросанные по земле, полные отчаяния глаза Калины... +Я залпом осушаю бокал. +Жжение при глотке напоминает мне о том дне.
+()<Speaker>Командир</Speaker>||:Если хочешь что-то сказать, говори прямо.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Твоя изначальная задача была лишь сдерживать Сангвис Ферри. +Однако силы С.Ф., что так долго нас донимали, — не более чем муравьи по сравнению с Военными и Парадеусом. +Эти враги изначально были не для тебя, и всё же ты с ними разобрался. +Ты справился очень хорошо, настолько хорошо, что далеко превзошёл наши ожидания.
+()<Speaker>Командир</Speaker>||:Благодарю за похвалу. +Хотя я чувствую, что сейчас будет «но».
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Именно... Но Владыка Сангвис Ферри исчез на той базе вместе с M4 и M16. +И хотя угроза Военных на данный момент нейтрализована, те, кто их поддерживал, всё ещё скрываются в тени. +Я знаю, ты очень старался, но если смотреть шире, всё, что мы сделали, — лишь почесали зуд.
+()<Speaker>Командир</Speaker>||:Так мы собираемся выкорчевать того, кто за всем стоит?
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Нам нужно выбрать подходящего кандидата для этой задачи, потому что ситуация, с которой мы столкнёмся, будет сложнее, чем когда-либо.
+()<Speaker>Командир</Speaker>||:Слушаю.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Я сам когда-то был солдатом, поэтому доверяю только тем, кто вернулся с поля боя живым. +А с поля боя возвращаются лишь три типа людей. +Первый — трусы до конца своих дней, для которых даже дневной свет, льющийся в комнату, — вражеский обстрел. +Второй — опьянённые резнёй и кровопролитием, строящие своё счастье на страданиях других. +Ты, Командир, относишься к третьему типу.
+()<Speaker>Командир</Speaker>||:...Третий тип?
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Это люди, которые знают, за что сражаются. +Их убеждения делают их острее, смелее, свирепее и более жаждущими боя.
+()<Speaker>Командир</Speaker>||:...Я просто хочу защитить то, что могу защитить. Вот и всё.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Ты ищешь мира и сражаешься за лучший мир.
+()<Speaker>Командир</Speaker>||:Я понимаю твои доводы, и также понимаю, что мои возможности очень ограничены.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:И всё же ты не отступишь. Ты не упустишь ни единого шанса выполнить задачу.
+()<Speaker>Командир</Speaker>||:Похоже, ты намекаешь на новую миссию. +Так что... у тебя есть новая зацепка?
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Анджелия работает быстро и точно. +Не зря Зелинский ей благоволит.
+()<Speaker>Командир</Speaker>||:Если ты о её расследовании в Бремене... Я кое-что знаю. +Но связаться с ней не удаётся с тех пор, как она покинула лагерь беженцев.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Пока о ней можешь не беспокоиться, Командир. +И ещё — не думаю, что тебе по нраву вечно плестись у неё в хвосте. +Иногда нужно учиться обгонять.
+()<Speaker>Командир</Speaker>||:Ты отправляешь меня в Германию?
+()||:Рука замирает, когда я ставлю стакан. Я тупо смотрю на Крюгера, пока он не кивает в подтверждение.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Как я и сказал, твои славные дела в Палдиски дошли до многих ушей.
+()||:Крюгер протягивает мне конверт.
+()<Speaker>Командир</Speaker>||:Восковая печать?
+()||:Документ настолько изыскан, что я невольно таращусь. Насколько я знаю, Крюгер никогда не был любителем такого. +В центре ярко-красной восковой печати — грозный грифон с выпущенными когтями, словно бесстрашный претендент.
+()<Speaker>Командир</Speaker>||:...Грифон? Разве это не наш логотип?
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Помнишь полное название нашей компании?
+()||:Название компании?
+()<Speaker>Командир</Speaker>||:..."Грифон и Крюгер".
+()||:Крюгер поднимает стакан и осушает его одним глотком.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Мы все зовём его "Граф". +Ты тоже должен.
+()||:Я сглатываю и тянусь открыть письмо. +Крюгер поднимает руку, останавливая меня.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Прочтёшь в транспортнике.
+()<Speaker>Командир</Speaker>||:...Понял. +Когда я вылетаю?
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Прямо сейчас.
+()<Speaker>Командир</Speaker>||:Прямо сейчас? Но... Калина ещё в госпитале. +И Куклы на базе не полностью—
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Я знаю, что момент неподходящий.
+()<Speaker>Командир</Speaker>||:...Но ничего не поделаешь, верно?
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Возьми Кукол из Палдиски. Они способнее, чем мы думаем. +И ещё — та Изомер, что связана с ОГАС... Я не буду задавать лишних вопросов, но <color=#CE0000>советую</color> взять её с собой.
+()<Speaker>Командир</Speaker>||:Это действительно всего лишь совет?
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Фронт ждать не будет, Командир. +Выдвигайся как можно скорее.
+()<Speaker>Командир</Speaker>||:...
+()||:За спиной рука невольно тянется к кобуре на поясе. Знакомое ощущение напоминает, что пистолет, который дал мне Крюгер, всё ещё там.
+()<Speaker>Командир</Speaker>||:Понял, господин Крюгер.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:...
+()||:Крюгер снова замолкает. Он наполняет стакан, но пока не пьёт. +Вместо этого он крутит его, наблюдая, как поднимаются и опадают волны в бесцветной жидкости.
+()<Speaker>Командир</Speaker>||:...Господин Крюгер?
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:...Возможно, это несправедливо по отношению к тебе. +Но любое великое дело требует жертв.
+()<Speaker>Командир</Speaker>||:Ты дал мне выбор. +И я выбрал.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:...
+()||:Губы Крюгера кривятся в улыбке, и он стукает стаканом о стол. +Дрожь пробегает по моему сердцу. +Он предлагает мне тост.
+()<Speaker>Командир</Speaker>||:...
+()||:Я на миг колеблюсь, затем отвечаю ему твёрдым взглядом. +Поднимаю стакан и осушаю его одним глотком, пока он смотрит.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Ты доживёшь до конца. Я это чувствую. +Но должен дать тебе один совет. +...Никому не доверяй.
+()<Speaker>Командир</Speaker>||:Это касается... тебя и "Графа"?
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||<BGM>BGM_Empty</BGM><黑屏1>:О да. ОСОБЕННО его.
+()||<黑屏2><BIN>2</BIN><BGM>m_avg_casual</BGM>:...На базе Грифона, на вертолётной площадке. +Команда AR уже в сборе, когда я добираюсь туда.
+M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:Командир! Что за миссия?
+()<Speaker>Командир</Speaker>||:Такая, каких мы ещё не брали.
+M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:А? Неужели...
+()||<黑屏1>:Я раскладываю фотографии цели на столе в зоне ожидания.
+()<Speaker>M4 SOPMOD II</Speaker>||<黑屏2><BIN>335</BIN>:Почему это девушка?
+()<Speaker>RO635</Speaker>||:...Что это?
+()<Speaker>ST AR-15</Speaker>||:Мы должны её допросить или защитить?
+()<Speaker>Командир</Speaker>||:Ни то, ни другое. +Наша задача — выдвинуться в Бонсдорф под Берлином, найти цель и доставить её в указанное место.
+()<Speaker>Данделион</Speaker>||:Значит, похищаем девчонку? Такого у нас ещё точно не было.
+()<Speaker>Командир</Speaker>||:За нами приедут, как только мы возьмём цель.
+()<Speaker>Данделион</Speaker>||:Тц, они это на каждую миссию говорят? В итоге всё равно сами выкручиваемся.
+()<Speaker>Командир</Speaker>||<黑屏1>:...
+AR15Mod(4)<Speaker>ST AR-15</Speaker>||<黑屏2><BIN>2</BIN>:Это наша миссия. Так какого чёрта ОНА здесь делает?
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:У тебя своя миссия, а у меня — свои вопросы, на которые я хочу найти ответы.
+()<Speaker>Командир</Speaker>||:Эта миссия тесно связана с Парадеусом. Данделион может оказаться очень полезной.
+()||:Данделион стоит за спиной Команды AR, игнорируя ледяной взгляд ST AR-15. +Я слабо улыбаюсь, и в этот момент как раз звонит коммуникатор.
+()<Speaker>Командир</Speaker>||<BGM>BGM_Empty</BGM>:Секунду.
+RO635Mod(0)<Speaker>RO635</Speaker>||<黑点1><BGM>BGM_Truth</BGM>:Поняла.
+()||<黑点2>:Я отхожу в сторону и смотрю на коммуникатор. Это последний отчёт о состоянии Калины из больницы, куда её положили. +Я быстро пробегаю его глазами, пока одна фраза в конце не приковывает моё внимание. +"Подозрение на лёгкие симптомы Инфекционной болезни Евроскай с низким уровнем эмиссии. Идёт дальнейшая проверка."
+()<Speaker>Командир</Speaker>||:...
+()||:Мой палец дрожит, пока я набираю номер.
+()<Speaker>Коммуникатор</Speaker>||:(Гудки)
+()<Speaker>Голос Калины</Speaker>||:<color=#00CCFF>Привет! Это Калина!</color>
+()<Speaker>Командир</Speaker>||:Ка...
+()<Speaker>Голос Калины</Speaker>||:<color=#00CCFF>Извини, но я сейчас не могу подойти к телефону.</color> +<color=#00CCFF>Если срочно — свяжись с мисс Хелиан; если по другому вопросу — оставь сообщение после сигнала.</color>
+()||:Пип—
+()<Speaker>Командир</Speaker>||:... +Жди меня.
+()||<黑屏1>:Транспортник закончил предполётную проверку, можем грузиться в любой момент. +Я сбрасываю вызов и направляюсь к Команде AR. +Небо сегодня яркое и чистое.
