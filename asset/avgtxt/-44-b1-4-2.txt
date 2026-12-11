@@ -1,94 +1,94 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()||<BIN>357</BIN><黑屏2><BGM>GF_EV9_Story</BGM>:Berlin. +As the lock disengages with a "ka-click", the door to the building slowly opens. +Several lights come on within the dark room. +Zzzzt—+The holographic image of a man appears in the doorway.
-NPC-Griffin(0)<Speaker>???</Speaker><scan><通讯框>||:<color=#00CCFF>Good afternoon, Commander.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:Good day, Sir.
-NPC-Griffin(0)<Speaker>???</Speaker><scan><通讯框>||:<color=#00CCFF>You seem a little stiff, Commander.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:...Well, not every Griffin Commander has the chance to meet you in person. +I've heard my fair share of rumors about you.
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>Rumors are just that—rumors.</color> +<color=#00CCFF>Right now, I am just an old man, performing some insignificant administrative work. </color> +<color=#00CCFF>You can think of me as an ordinary senior citizen, Commander. We are much closer than you imagine.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:But how could I do that, Sir? After all, you're...
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>Just call me "Griffin", Commander.</color> +<color=#00CCFF>I hope we can be less formal around each other while we're in private.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:Um... Alright, Mr...Griffin.
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>(Chuckles)</color> +<color=#00CCFF>While this is a memorable first meeting, I regret that I can only speak to you in this manner.</color> +<color=#00CCFF>I hope you are not too offended.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:No, of course not.
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>Thank you for being so understanding, Commander.</color> +<color=#00CCFF>I, too, have heard a lot about you.</color> +<color=#00CCFF>At first, I thought someone like yourself, who has been on the battlefield many times, would have the indelible scent of bloodthirst and murder about them.</color> +<color=#00CCFF>But it seems to me that you are simply a kind and polite young person.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:I have not been through a fraction of what you have experienced. +And I do not wish to become like my enemies.
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>Haha, do pardon the ramblings of an old man.</color> +<color=#00CCFF>I am simply delighted to see you.</color> +<color=#00CCFF>Kryuger has always had a good eye for talent, and I have always favored useful and capable individuals.</color> +<color=#00CCFF>Please excuse this bad habit of mine.</color>
-NPC-Griffin(0)<scan><通讯框>;VP1915(0)<Speaker>Perosa</Speaker>||:Sir.
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>Ah yes, please, sit down. No need to be so stiff.</color> +<color=#00CCFF>Let us move on to the main subject, Commander.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:Of course.
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||<黑屏1>:<color=#00CCFF>Now then, before we begin...</color> +<color=#00CCFF>Commander, I believe you have already encountered this person.</color>
-()<Speaker>Commander</Speaker><scan><通讯框>||<黑屏2><BIN>335</BIN>:Indeed, I have found Machlian... However, there are many things about her which do not match the data provided. +Before conclusive evidence is available, I would not recommend considering her and the person in the picture to be one and the same.
-()||:Griffin smiles.
-()<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>You ARE a sharp one, Commander. Kryuger's opinion of you was not inflated.</color> +<color=#00CCFF>Indeed, the person in the picture is not the Machlian whom you've met.</color> +<color=#00CCFF>Rather, she is the Paradeus agent who was planted by Ange's side in Bremen. She stole the name of Morridow and infiltrated our government.</color> +<color=#00CCFF>For the sake of convenience, let us continue calling her "Morridow".</color>
-()<Speaker>Commander</Speaker><scan><通讯框>||<黑屏1>:So is Machlian Morridow? +Or...are they two identical-looking women?
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||<BIN>357</BIN><黑屏2>:<color=#00CCFF>That is what I hope you will find out.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:...
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>I have also arranged a consultant for you regarding this problem.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:A consultant?
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>I believe you will be very happy to fight side-by-side with Captain Angelia Tsoi. </color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:Ange? She's in Berlin too?
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>Perhaps it is time the two of you finally met.</color> +<color=#00CCFF>I am sure you have a lot to ask her about Bremen and Morridow.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:Alright, I see. +Thank you... Truth to be told, Ange is my most reliable friend.
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>Indeed, your most reliable friends are often found by your side, Commander.</color> +<color=#00CCFF>I hope that after the two of you compare notes, you can become a capable agent for us in Berlin.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:You want me to investigate Paradeus' plans for Germany?
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>You should begin by looking into Machlian. I believe your efforts will be fruitful.</color> +<color=#00CCFF>I imagine you have already noticed the anomalies in Bohnsdorf.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:...The villagers seemed to be worshipping Machlian in a strange fashion. +Their religious and cult-like behavior certainly matches up with Paradeus' modus operandi. +Their sermons also validated my suspicion... Paradeus' influence is spreading, and I am sure it is already deeply rooted.
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>Hm, what else have you learned?</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:Also, there's Machlian... Or should I say Morridow, or whatever her real identity is. +It seems Paradeus values her greatly. +When we were fleeing with her, not only did the villagers come out in force to stop us, Paradeus also dispatched large numbers of troops to cut off our escape. +That was definitely not an act. Their fixation on Machlian is genuine.
-NPC-Griffin(0)<scan><通讯框>;VP1915(0)<Speaker>Perosa</Speaker>||:Apart from information about Machlian, our previous recon attempts even uncovered the presence of a high-ranking Nyto. +However, she did not engage us directly during the latest confrontation.
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:Whatever the reason, they were very unwilling to let Machlian fall into our hands. +Fortunately, we chose to infiltrate them and managed to safely extract her by taking advantage of the enemy's slack security measures.
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>You have done very well, Commander.</color> +<color=#00CCFF>Kryuger was right about you. You've served up quite a surprise for your first mission.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:Er... Thank you for the praise.
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>Since Machlian is so important to Paradeus, we can make full use of the importance which they attach to her in order to gain more leads.</color> +<color=#00CCFF>I give you full discretion over how to handle this matter, Commander. I can think of nobody else who is as reliable and understands Paradeus as well as you do.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:...I understand.
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>Paradeus' activities are growing more frequent throughout Germany.</color> +<color=#00CCFF>The incident in Bremen was only one of many such cases.</color> +<color=#00CCFF>Especially now that bloody William has finally managed to extend his claws into Berlin.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:What is this William person like?
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>I came here to look into this very matter.</color> +<color=#00CCFF>All we know from his actions is that he is very highly placed. Otherwise there is no way to explain how he can mobilize so many resources.</color> +<color=#00CCFF>I still do not know what he is planning, but I am certain that he will stop at no means to disrupt our...endeavors. </color> +<color=#00CCFF>He has even orchestrated several terrorist attacks towards that end.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:I will spare no effort in my investigation. but if we end up having to face Paradeus head-on like we did before... +I fear our current forces are somewhat insufficient.
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>I would very much like to personally provide you with support.</color> +<color=#00CCFF>However, my current duties will not permit me to do so... Which is why I seek your understanding and forgiveness, Commander.</color> +<color=#00CCFF>I will not let the opportunities created by your previous efforts go to waste.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:You flatter me.
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>Still, I will assist you to the best of my ability.</color> +<color=#00CCFF>I hope you enjoy the temporary command post I have prepared for you. The facilities here are quite comprehensive and you may make free use of everything here.</color> +<color=#00CCFF>In addition...</color> +<color=#00CCFF>Perosa, you and Squad Griffin will be under the Commander's authority from now on. I want you to give the Commander your full support in all future operations.</color>
-NPC-Griffin(0)<Speaker><scan><通讯框>;VP1915(0)<Speaker>Perosa</Speaker>||:Yes, Sir!
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:...Thank you for your help. However... +I do not know if I can stop Paradeus' schemes by myself.
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>Nevertheless, I believe you will try with all your might.</color> +<color=#00CCFF>That's the way you've always done it, no?</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:...
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>Do not underestimate yourself, Commander.</color> +<color=#00CCFF>The things you have accomplished would be miracles in the eyes of others.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:...I understand.
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>Something still seems to be weighing on your mind.</color> +<color=#00CCFF>I might be mistaken, but could it be that I have not yet won your trust?</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:No...how could that be? +It's just... Perhaps going through so much has left me a little high-strung.
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>It is good to be suspicious, and I am willing to use my actions to help quell your suspicions.</color> +<color=#00CCFF>Kryuger has mentioned your opinions many times before.</color> +<color=#00CCFF>Perhaps we might not be completely in alignment, but our ideals are one and the same.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:...To be the "shining beacon in a brave new world"?
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>Everything we do is for the future of ourselves and this world.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:Still, I spent a lot of time thinking when I learned that our company had the same motto as the Rossartrist movement.
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>What did you think about?</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:I thought about what I ought to be doing. +How I could help our country, our society, and our world free itself from the crappy circumstances we're in.
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>A revolutionary needs an appropriate philosophy. I believe we will get along very well.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:I'm not too sure about that, Mr. Griffin. +Rossartrism paints a beautiful picture of the world. +But can people really unite and understand each other?
-NPC-Griffin(1)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>...Perhaps I shouldn't keep you in the dark.</color> +<color=#00CCFF>Do you want to know how I truly feel about this?</color>
-NPC-Griffin(1)<Speaker>Commander</Speaker><scan><通讯框>||:Please, by all means.
-NPC-Griffin(1)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>My answer is...they cannot.</color> +<color=#00CCFF>Men will never be able to stand united or understand each other forever.</color>
-NPC-Griffin(1)<Speaker>Commander</Speaker><scan><通讯框>||:What...
-NPC-Griffin(1)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>That is why this world needs order. It needs rules that will FORCE them to unite, to guide them towards understanding each other. </color> +<color=#00CCFF>Those who cause division must be punished. Those who help each other must be rewarded. Only the existence of such behavior-shaping rules will allow mankind to right its wrongs and return the world to its intended order.</color> +<color=#00CCFF>Mr. Rossartre was a great pioneer, but he was an idealist.</color> +<color=#00CCFF>Idealism cannot help us build an ideal world. We must take responsibility for the consequences of our actions.</color> +<color=#00CCFF>We must build a world order that benefits all of humanity, and to that end we will pay any price.</color>
-NPC-Griffin(1)<Speaker>Commander</Speaker><scan><通讯框>||:And it will be up to "you" to build and dictate the order of the world?
-NPC-Griffin(1)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>It is the heart of man that decides the order of the world. We are merely servants of mankind's interests.</color>
-NPC-Griffin(1)<Speaker>Commander</Speaker><scan><通讯框>||:...Your answer is a little different from what I expected.
-NPC-Griffin(1)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>Speaking the truth is the best way of dealing with intelligent people.</color> +<color=#00CCFF>If slogans alone could bring about revolutions, then why would we need to speak to each other here?</color>
-NPC-Griffin(1)<Speaker>Commander</Speaker><scan><通讯框>||:... +I have one last question.
-NPC-Griffin(1)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>Go ahead.</color>
-NPC-Griffin(1)<Speaker>Commander</Speaker><scan><通讯框>||<BGM>BGM_Empty</BGM>:When we reach the end of this road and look back on the things we've sacrificed to get there... +Will justice and decency be among them?
-NPC-Griffin(1)<Speaker>Griffin</Speaker><scan><通讯框>||<BGM>GF_21winter_avg_pathfinder</BGM>:<color=#00CCFF>Commander, do you know what fables are?</color>
-NPC-Griffin(1)<Speaker>Commander</Speaker><scan><通讯框>||:...Fables?
-NPC-Griffin(1)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>"The hedgehog, who serves absolute truth, reduces the world to one organizing principle, raises his spines all over, and staunchly resists all other views."</color> +<color=#00CCFF>"The cunning and mercurial fox rides the waves of tumultuous times, narrowing his eyes and discerning the discordant voices that can reshape the world."</color>
-NPC-Griffin(1)<Speaker>Commander</Speaker><scan><通讯框>||:The hedgehog and the fox... It sounds more like philosophy.
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>I will not clarify your doubts right now, just as I do not expect you to clarify mind either.</color> +<color=#00CCFF>But someday... You will make a choice of your own.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:...Perhaps.
-NPC-Griffin(0)<Speaker>Griffin</Speaker><scan><通讯框>||:<color=#00CCFF>In that case, I hope you will bring us good news, Commander.</color> +<color=#00CCFF>I have an important meeting that I need to attend, so I will bid you farewell for now.</color>
-NPC-Griffin(0)<Speaker>Commander</Speaker><scan><通讯框>||:Yes, Sir.
-()||:Griffin executes a gentlemanly bow and switches off the holographic projection. +The Commander's eye falls on the chessboard laid out on the table. What kind of game awaits him this time?
-()<Speaker>Commander</Speaker>||:...So Ange is in Berlin too?
-RO635Mod(0)<Speaker>RO635</Speaker>||:Commander, I just received an encrypted message.
-()<Speaker>Commander</Speaker><scan><通讯框>||:Got it.
-()||:I take the communicator from her and play back the message.
-NPC-Ange(2)<Speaker>Ange</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Hi, Commander. Long time no see.</color>
-()||:A familiar face appears on the communicator, though Ange looks a lot more haggard than before. +Still, for some reason, it feels incredibly comforting to see someone I know I can count on.
-NPC-Ange(2)<Speaker>Ange</Speaker><scan><通讯框>||<黑屏1>:<color=#00CCFF>By the time you see this message, you'll probably have met "that guy". </color> +<color=#00CCFF>I'm sure you're bursting with questions—so am I.</color> +<color=#00CCFF>So come and meet me, Commander.</color> +<color=#00CCFF>I'll be waiting for you at Athena's Owl at 3pm today.</color> +<color=#00CCFF>And just to make it clear, I hate people who don't show up on time.</color>
+()||<BIN>357</BIN><黑屏2><BGM>GF_EV9_Story</BGM>:Берлин. +Замок с щелчком отходит, и дверь в здание медленно открывается. +В темной комнате загорается несколько ламп. +Ззззт—+В дверном проеме появляется голографическое изображение мужчины.
+NPC-Griffin(0)<Speaker>???</Speaker><scan><通讯框>||:<color=#00CCFF>Добрый день, Командир.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:Добрый день, сэр.
+NPC-Griffin(0)<Speaker>???</Speaker><scan><通讯框>||:<color=#00CCFF>Ты выглядишь немного скованно, Командир.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:...Что ж, не каждому командиру Грифона выпадает шанс встретиться с вами лично. +Я наслышан о вас.
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Слухи — это всего лишь слухи.</color> +<color=#00CCFF>Сейчас я просто старик, выполняющий незначительную административную работу.</color> +<color=#00CCFF>Можешь считать меня обычным пожилым гражданином, Командир. Мы гораздо ближе, чем ты думаешь.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:Но как я могу так поступить, сэр? В конце концов, ты...
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Просто зови меня "Грифон", Командир.</color> +<color=#00CCFF>Надеюсь, наедине мы сможем обойтись без формальностей.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:Эм... Хорошо, мистер... Грифон.
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>(Смеется)</color> +<color=#00CCFF>Хотя это и памятная первая встреча, сожалею, что могу говорить с тобой только так.</color> +<color=#00CCFF>Надеюсь, ты не слишком обижен.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:Нет, конечно нет.
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Спасибо за понимание, Командир.</color> +<color=#00CCFF>Я тоже много о тебе слышал.</color> +<color=#00CCFF>Поначалу я думал, что такой человек, как ты, не раз бывавший на поле боя, будет нести на себе неизгладимый запах кровожадности и убийства.</color> +<color=#00CCFF>Но, похоже, ты просто добрый и вежливый молодой человек.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:Я прошел лишь малую часть того, через что прошли вы. +И я не хочу становиться как мои враги.
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Ха-ха, прости старику его болтовню.</color> +<color=#00CCFF>Я просто рад тебя видеть.</color> +<color=#00CCFF>Крюгер всегда умел разглядеть талант, а я всегда благоволил полезным и способным людям.</color> +<color=#00CCFF>Прости мне эту дурную привычку.</color>
+NPC-Griffin(0)<scan><通讯框>;VP1915(0)<Speaker>Пероза</Speaker>||:Сэр.
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Ах да, прошу, садись. Не нужно так напрягаться.</color> +<color=#00CCFF>Перейдем к главному, Командир.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:Конечно.
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||<黑屏1>:<color=#00CCFF>Итак, прежде чем мы начнем...</color> +<color=#00CCFF>Командир, полагаю, ты уже сталкивался с этим человеком.</color>
+()<Speaker>Командир</Speaker><scan><通讯框>||<黑屏2><BIN>335</BIN>:Действительно, я нашел Махлиан... Однако многое в ней не совпадает с предоставленными данными. +Пока нет неопровержимых доказательств, я бы не рекомендовал считать ее и человека на фото одним и тем же лицом.
+()||:Грифон улыбается.
+()<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Ты и правда проницателен, Командир. Мнение Крюгера о тебе не было преувеличено.</color> +<color=#00CCFF>Действительно, человек на фото — не та Махлиан, которую ты встретил.</color> +<color=#00CCFF>Скорее, это агент Парадеуса, внедренный к Андже в Бремене. Она украла имя Морридоу и проникла в наше правительство.</color> +<color=#00CCFF>Для удобства продолжим называть ее "Морридоу".</color>
+()<Speaker>Командир</Speaker><scan><通讯框>||<黑屏1>:Так Махлиан — это Морридоу? +Или... это две одинаковые на вид женщины?
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||<BIN>357</BIN><黑屏2>:<color=#00CCFF>Вот это я и надеюсь, что ты выяснишь.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:...
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Я также назначил тебе консультанта по этому вопросу.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:Консультанта?
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Полагаю, ты будешь очень рад сражаться плечом к плечу с капитаном Анджелой Цой.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:Андже? Она тоже в Берлине?
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Возможно, вам двоим пора наконец встретиться.</color> +<color=#00CCFF>Уверен, тебе есть что у нее спросить о Бремене и Морридоу.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:Хорошо, понял. +Спасибо... Честно говоря, Андже — мой самый надежный друг.
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Верно, самые надежные друзья часто оказываются рядом, Командир.</color> +<color=#00CCFF>Надеюсь, после того как вы обменяетесь информацией, ты станешь для нас толковым агентом в Берлине.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:Вы хотите, чтобы я расследовал планы Парадеуса в Германии?
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Начни с Махлиан. Полагаю, твои усилия принесут плоды.</color> +<color=#00CCFF>Думаю, ты уже заметил аномалии в Бонсдорфе.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:...Деревенские как-то странно поклонялись Махлиан. +Их религиозное и культовое поведение вполне соответствует методам Парадеуса. +Их проповеди также подтвердили мои подозрения... Влияние Парадеуса растет, и я уверен, что оно уже пустило глубокие корни.
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Хм, что еще ты выяснил?</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:Еще Махлиан... Или мне называть ее Морридоу, или как там ее настоящее имя. +Похоже, Парадеус очень ею дорожит. +Когда мы уходили с ней, не только деревенские вышли в полном составе, чтобы остановить нас, но и Парадеус отправил крупные силы, чтобы отрезать нам путь к отступлению. +Это точно была не инсценировка. Их одержимость Махлиан неподдельна.
+NPC-Griffin(0)<scan><通讯框>;VP1915(0)<Speaker>Пероза</Speaker>||:Помимо информации о Махлиан, наши предыдущие разведпопытки выявили присутствие высокопоставленной Нито. +Однако в последнем столкновении она не вступила с нами в прямой бой.
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:Какова бы ни была причина, они очень не хотели, чтобы Махлиан попала к нам в руки. +К счастью, мы выбрали вариант внедрения и смогли безопасно вытащить ее, воспользовавшись слабостью охраны противника.
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Ты отлично справился, Командир.</color> +<color=#00CCFF>Крюгер был прав насчет тебя. Ты преподнес изрядный сюрприз на первом же задании.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:Э... Спасибо за похвалу.
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Раз Махлиан так важна для Парадеуса, мы можем в полной мере использовать их привязанность к ней, чтобы выйти на новые следы.</color> +<color=#00CCFF>Я даю тебе полную свободу действий в этом вопросе, Командир. Я не могу представить никого другого, кто был бы так же надежен и понимал Парадеус так же хорошо, как ты.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:...Понял.
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Активность Парадеуса по всей Германии растет.</color> +<color=#00CCFF>Инцидент в Бремене — лишь один из многих подобных случаев.</color> +<color=#00CCFF>Особенно теперь, когда этот кровавый Уильям наконец сумел запустить свои когти в Берлин.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:Что это за человек, этот Уильям?
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Я прибыл сюда как раз для того, чтобы разобраться в этом вопросе.</color> +<color=#00CCFF>По его действиям мы знаем лишь, что он занимает очень высокое положение. Иначе никак не объяснить, как он мобилизует столько ресурсов.</color> +<color=#00CCFF>Я до сих пор не знаю, что он замышляет, но уверен, что он не остановится ни перед чем, чтобы помешать нашим... начинаниям.</color> +<color=#00CCFF>Ради этого он даже организовал несколько терактов.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:Я не пожалею сил на расследование. Но если нам придется столкнуться с Парадеусом лицом к лицу, как раньше... +Боюсь, наших текущих сил недостаточно.
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Я бы очень хотел лично обеспечить тебе поддержку.</color> +<color=#00CCFF>Однако мои текущие обязанности не позволяют этого... Поэтому прошу твоего понимания и прощения, Командир.</color> +<color=#00CCFF>Я не позволю пропасть возможностям, созданным твоими предыдущими усилиями.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:Вы мне льстите.
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>И все же я помогу тебе всем, чем смогу.</color> +<color=#00CCFF>Надеюсь, тебе понравится временный командный пункт, который я для тебя подготовил. Оснащение здесь довольно полное, можешь свободно пользоваться всем.</color> +<color=#00CCFF>Кроме того...</color> +<color=#00CCFF>Пероза, ты и отряд Грифон отныне в подчинении Командира. Хочу, чтобы в будущих операциях ты оказывала Командиру полную поддержку.</color>
+NPC-Griffin(0)<Speaker><scan><通讯框>;VP1915(0)<Speaker>Пероза</Speaker>||:Есть, сэр!
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:...Спасибо за помощь. Но... +Не знаю, смогу ли я в одиночку остановить планы Парадеуса.
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>И всё же я верю, что ты сделаешь всё возможное.</color> +<color=#00CCFF>Ты всегда так поступаешь, разве нет?</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:...
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Не недооценивай себя, Командир.</color> +<color=#00CCFF>То, чего ты добился, в глазах других — настоящие чудеса.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:...Понимаю.
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Похоже, тебя всё ещё что-то гложет.</color> +<color=#00CCFF>Может, я ошибаюсь, но не в том ли дело, что я так и не заслужил твоего доверия?</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:Нет... с чего бы? +Просто... наверное, после всего пережитого я стал немного дёрганым.
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Подозрительность — это хорошо, и я готов делами развеять твои сомнения.</color> +<color=#00CCFF>Крюгер не раз упоминал твои взгляды.</color> +<color=#00CCFF>Возможно, мы не во всём совпадаем, но наши идеалы едины.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:...Стать "сияющим маяком в дивном новом мире"?
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Всё, что мы делаем, — ради будущего нас самих и этого мира.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:И всё же я долго думал, когда узнал, что у нашей компании тот же девиз, что и у движения россартристов.
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>И о чём же ты думал?</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:О том, что мне следует делать. +Как помочь нашей стране, нашему обществу и всему миру выбраться из той задницы, в которой мы сидим.
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Революционеру нужна подходящая философия. Думаю, мы отлично поладим.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:Не уверен, мистер Гриффин. +Россартризм рисует красивую картину мира. +Но разве люди действительно могут объединиться и понять друг друга?
+NPC-Griffin(1)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>...Пожалуй, не стоит держать тебя в неведении.</color> +<color=#00CCFF>Хочешь знать, что я на самом деле об этом думаю?</color>
+NPC-Griffin(1)<Speaker>Командир</Speaker><scan><通讯框>||:Прошу, говорите.
+NPC-Griffin(1)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Мой ответ... они не могут.</color> +<color=#00CCFF>Люди никогда не смогут вечно стоять единым строем и понимать друг друга.</color>
+NPC-Griffin(1)<Speaker>Командир</Speaker><scan><通讯框>||:Что...
+NPC-Griffin(1)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Вот почему этому миру нужен порядок. Нужны правила, которые ЗАСТАВЯТ их объединиться, направят их к пониманию друг друга.</color> +<color=#00CCFF>Тех, кто сеет раскол, нужно наказывать. Тех, кто помогает друг другу, — поощрять. Только существование таких правил, формирующих поведение, позволит человечеству исправить свои ошибки и вернуть мир к должному порядку.</color> +<color=#00CCFF>Мистер Россартр был великим первопроходцем, но он был идеалистом.</color> +<color=#00CCFF>Идеализм не поможет нам построить идеальный мир. Мы должны нести ответственность за последствия своих действий.</color> +<color=#00CCFF>Мы должны построить мировой порядок, который пойдёт на пользу всему человечеству, и ради этого заплатим любую цену.</color>
+NPC-Griffin(1)<Speaker>Командир</Speaker><scan><通讯框>||:И строить и диктовать порядок мира будете "вы"?
+NPC-Griffin(1)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Порядок мира определяет сердце человека. Мы лишь слуги интересов человечества.</color>
+NPC-Griffin(1)<Speaker>Командир</Speaker><scan><通讯框>||:...Ваш ответ немного не такой, как я ожидал.
+NPC-Griffin(1)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Говорить правду — лучший способ иметь дело с умными людьми.</color> +<color=#00CCFF>Если бы одними лозунгами можно было совершить революцию, зачем бы нам понадобилось говорить здесь друг с другом?</color>
+NPC-Griffin(1)<Speaker>Командир</Speaker><scan><通讯框>||:... +У меня последний вопрос.
+NPC-Griffin(1)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Слушаю.</color>
+NPC-Griffin(1)<Speaker>Командир</Speaker><scan><通讯框>||<BGM>BGM_Empty</BGM>:Когда мы дойдём до конца этого пути и оглянемся на то, чем пожертвовали ради этого... +Будут ли среди этого справедливость и порядочность?
+NPC-Griffin(1)<Speaker>Гриффин</Speaker><scan><通讯框>||<BGM>GF_21winter_avg_pathfinder</BGM>:<color=#00CCFF>Командир, ты знаешь, что такое притчи?</color>
+NPC-Griffin(1)<Speaker>Командир</Speaker><scan><通讯框>||:...Притчи?
+NPC-Griffin(1)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>"Ёж, служащий абсолютной истине, сводит мир к одному организующему принципу, топорщит иглы и стойко сопротивляется всем прочим взглядам."</color> +<color=#00CCFF>"Хитрая и переменчивая лиса оседлает волны смутных времён, прищурится и различит разноголосые голоса, способные перекроить мир."</color>
+NPC-Griffin(1)<Speaker>Командир</Speaker><scan><通讯框>||:Ёж и лиса... Больше похоже на философию.
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>Я не стану сейчас развеивать твои сомнения, как и не жду, что ты развеешь мои.</color> +<color=#00CCFF>Но однажды... Ты сделаешь свой выбор.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:...Возможно.
+NPC-Griffin(0)<Speaker>Гриффин</Speaker><scan><通讯框>||:<color=#00CCFF>В таком случае, надеюсь, ты принесёшь нам добрые вести, Командир.</color> +<color=#00CCFF>У меня важная встреча, так что позволь откланяться.</color>
+NPC-Griffin(0)<Speaker>Командир</Speaker><scan><通讯框>||:Есть, сэр.
+()||:Гриффин отвешивает джентльменский поклон и отключает голографическую проекцию. +Взгляд Командира падает на шахматную доску, расставленную на столе. Какая партия ждёт его на этот раз?
+()<Speaker>Командир</Speaker>||:...Значит, Андже тоже в Берлине?
+RO635Mod(0)<Speaker>RO635</Speaker>||:Командир, только что пришло зашифрованное сообщение.
+()<Speaker>Командир</Speaker><scan><通讯框>||:Принял.
+()||:Я забираю у неё коммуникатор и воспроизвожу сообщение.
+NPC-Ange(2)<Speaker>Андже</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Привет, Командир. Давно не виделись.</color>
+()||:На экране коммуникатора появляется знакомое лицо, хотя Андже выглядит куда более измождённой, чем раньше. +И всё же, почему-то видеть того, на кого точно можно положиться, невероятно успокаивает.
+NPC-Ange(2)<Speaker>Андже</Speaker><scan><通讯框>||<黑屏1>:<color=#00CCFF>К тому моменту, как ты увидишь это сообщение, ты, скорее всего, уже встретился с "тем типом".</color> +<color=#00CCFF>Уверена, у тебя накопилась уйма вопросов — у меня тоже.</color> +<color=#00CCFF>Так что приходи встретиться со мной, Командир.</color> +<color=#00CCFF>Буду ждать тебя в "Сове Афины" сегодня в три часа дня.</color> +<color=#00CCFF>И сразу к сведению: терпеть не могу тех, кто опаздывает.</color>
