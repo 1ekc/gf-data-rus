@@ -1,61 +1,61 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()||<黑屏2><BIN>270</BIN><BGM>BGM_Sneak</BGM>:...Bohnsdorf, on the outskirts of Berlin. +This mission is far more complicated than I expected. This is our third day lurking in Bohnsdorf, but I still haven't found any information related to our objective. +I lean against the window, watching the refugees outside walk down the busy streets. Today is a festival day for Bohnsdorf, and everyone is wearing rarely-seen smiles.
-RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>Commander... Why don't you withdraw first and let us take your place?</color>
-RO635Mod(0)<Speaker>Commander</Speaker><scan><通讯框>||:No can do. You know there are Paradeus informants hidden in that village. +If Dolls went in, they'd be spotted instantly. We can't afford to give the game away.
-RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>I understand, but...</color> +<color=#00CCFF>The longer you spend in the village, the greater the risk that the enemy will find you, Commander.</color> +<color=#00CCFF>And if Paradeus launches an attack, we need to be there ASAP, otherwise...</color>
-RO635Mod(0)<Speaker>Commander</Speaker><scan><通讯框>||:Relax. I'm very well hidden. +Right now, I'm a homeless refugee that Bohnsdorf took in. My name is Robin—
-M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker><scan><通讯框>||:<color=#00CCFF>Yes, yes, we know, Commander. You've memorized your fake identity really well!</color>
-RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>Commander, that little girl is here.</color>
-()||<SE1>AVG_tele_disconnect</SE1><BGM>BGM_Empty</BGM>:The transmission ends abruptly.
-()<Speaker>???</Speaker>||:Robin, where are you? +Robin!
-()||<BGM>10030</BGM><SE1>RunStep</SE1>:My train of thought is interrupted by a series of rapid, light footsteps. +I look back and see Elsa, the girl who's been helping me these past few days.
-()<Speaker>Commander</Speaker>||:What's the matter, Elsa?
-NPC-Lilyan(0)<Speaker>Elsa</Speaker>||:The festival's about to begin! We won't be able to get good seats if we don't go now!
-()<Speaker>Commander</Speaker>||:Yes, yes, I'm coming.
-()||<黑屏1>:Elsa grabs my hand and drags me towards the festival venue...
-()||<BIN>318</BIN><黑屏2>:The village is plastered with signs celebrating Bohnsdorf Day. The streets have been carefully swept, revealing sparkling-clean ground. +Elsa and I go down the street to the village, and we are herded toward the meeting point by the dense crowd. +A bell rings three times, a grand order to gather, and then Frau Elia steps up to the speaking podium.
-NPC-Elijah(0)<Speaker>Elia</Speaker>||:Ladies and gentlemen, welcome to Bohnsdorf. I am the village chief, Elia. +Today is Bohnsdorf Day, and we are gathered here to celebrate the founding of Bohnsdorf! +As everyone knows, Bohnsdorf could not have been founded without the help of Galatea Corporation. +Galatea has provided us with all kinds of assistance, such as facilities, manpower, resources, skills, and so on. +Therefore, on this day, we are especially grateful to Galatea for their help.
-()||:The sound of vigorous applause rises and falls like a wave. +I clap along with them, while secretly contemplating the next phase of the mission.
-()<Speaker>Commander</Speaker>||:<color=#A9A9A9>The objective hasn't shown up yet. If she doesn't turn up by today, I should probably pull out and investigate some other place.</color>
-NPC-Refugee(0)<Speaker>Refugee</Speaker>||:(Coughs)
-()||<SE1>Stop_AVG_loop</SE1>:Again I see the refugee from yesterday, the one who was kneeling by the dining area and missing a leg. He's leaning against his crutch as he coughs. +Although he's swathed in plenty of fabric, I can still make out the faint signs of ELID scarring on his body...
-NPC-Lilyan(0)<Speaker>Elsa</Speaker>||:Robin, stop looking around while Frau Elia is speaking!
-()<Speaker>Commander</Speaker>||:Oh, sorry.
-NPC-Elijah(0)<Speaker>Elia</Speaker>||:...Whenever anyone enters Bohnsdorf, I tell them that our village was founded on the ideal of going back to basics—abandoning worldly desires and celebrating simplicity. +We have done so all this time, by giving up technology and embracing a primitive lifestyle. +I know many of our friends here have felt the pain of losing their homes, their kin, and their friends, which is why I believe you will cherish this place. +If you are willing to abandon science and befriend nature, you will be protected by God; you will live in happiness, never again want for anything. +This is not a boast on my part, but a blessing that God has given us.
-()||:I've heard Elia make this speech many times already. In this time of tumult, countless demoralized people eager to escape reality believe that returning to the past will make their lives better again. +But running away solves nothing, because humanity will never be rid of its greed.
-NPC-Refugee(0)<Speaker>Refugee</Speaker><Shake>||:(Coughs heavily)
-()||:Though the refugee tries his best to muffle himself, the sound gradually draws attention.
-NPC-Lilyan(0)<Speaker>Elsa</Speaker>||:How can he cough while Frau Elia is giving a speech? How rude...
-()<Speaker>Commander</Speaker>||:...
-NPC-Elijah(0)<Speaker>Elia</Speaker>||:I know you will say that technology has changed the world and improved our lives. +But that is just an illusion deliberately created by corrupt corporations to fool you, to trick you into forking over your money to buy their products! +In truth, this so-called technology only serves to poison our bodies, making us weaker in the face of Mother Nature's wrath! +Peel open your clothes and see for yourself! Are the scars of radiation not the best proof of this? +When you came to Bohnsdorf and abandoned science, did your wounds not slowly begin to heal?
-()||:Quite a number of refugees pull back their sleeves and pant legs and gasp in awe at their recovered wounds. +However, that coughing refugee with the crutch starts to wobble...
-NPC-Refugee(0)<Speaker>Refugee</Speaker>||<BGM>BGM_Empty</BGM>:(Groans)
-()<Speaker>Commander</Speaker>||:Wait!
-()||<BGM>GF_21winter_avg_mahaline</BGM>:After a long bout of coughing, that refugee collapses lightly to the ground. +The people around him start to panic, and clamor spreads through the crowd. +Elia's impassioned speech continues, but the people's attention has already shifted.
-()<Speaker>Commander</Speaker>||:Why isn't anyone helping him? +Even if he IS a sinner, surely he deserves some basic medical treatment, right?
-NPC-Lilyan(0)<Speaker>Elsa</Speaker>||:There's no rush.
-()||:As I deliberate on whether or not to go over and help, a calm, clear voice quells the unrest.
-()<Speaker>???</Speaker>||:Excuse me, make way please.
-()||<黑屏1>:The pacified refugees obediently clear a path, and a girl in a white shawl steps out from the crowd.
-()<Speaker>Elsa</Speaker>||<黑屏2><BIN>334</BIN>:It's the Saint!!!
-()<Speaker>Commander</Speaker>||:That's the Saint?
-()||:Elsa's exclamation makes Elia stop her speech, and the clamor among the people turn into cheers. +The joyous refugees crowd eagerly around the Saint and the unconscious refugee, forming an impenetrable barrier.
-()<Speaker>Elsa</Speaker>||:My Lady! My Lady! +Ahhhhh, I can't see anything! Quit pushing!
-()<Speaker>Commander</Speaker>||:... +...Let me help you.
-()||:I can only see the so-called saint's back through the milling crowds. +I struggle to lift Elsa higher, and her excited cries blend into the cheering of all the refugees, turning the world into an ocean of joy.
+()||<黑屏2><BIN>270</BIN><BGM>BGM_Sneak</BGM>:...Бонсдорф, на окраине Берлина. +Эта задача куда сложнее, чем я ожидал. Мы торчим в Бонсдорфе уже третий день, но я до сих пор не нашел ни единой зацепки по нашей цели. +Я прислоняюсь к окну и смотрю на беженцев, снующих по оживленным улицам. Сегодня в Бонсдорфе праздник, и на лицах людей — редкие улыбки.
+RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>Командир... Может, ты сначала отдохнешь, а мы тебя подменим?</color>
+RO635Mod(0)<Speaker>Командир</Speaker><scan><通讯框>||:Не выйдет. Ты же знаешь, в этой деревне прячутся информаторы Парадеуса. +Если туда сунутся Куклы, их сразу вычислят. Мы не можем рисковать и раскрыть себя.
+RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>Понимаю, но...</color> +<color=#00CCFF>Чем дольше ты торчишь в деревне, тем выше риск, что враг тебя найдет, Командир.</color> +<color=#00CCFF>А если Парадеус начнет атаку, нам нужно быть там как можно быстрее, иначе...</color>
+RO635Mod(0)<Speaker>Командир</Speaker><scan><通讯框>||:Расслабься. Я хорошо спрятан. +Сейчас я — бездомный беженец, которого приютил Бонсдорф. Меня зовут Робин—
+M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker><scan><通讯框>||:<color=#00CCFF>Да-да, знаем, Командир. Ты отлично заучил свою легенду!</color>
+RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>Командир, та девчонка здесь.</color>
+()||<SE1>AVG_tele_disconnect</SE1><BGM>BGM_Empty</BGM>:Связь резко обрывается.
+()<Speaker>???</Speaker>||:Робин, ты где? +Робин!
+()||<BGM>10030</BGM><SE1>RunStep</SE1>:Мой ход мыслей прерывает быстрый топот легких ног. +Я оборачиваюсь и вижу Эльзу — девочку, которая помогает мне последние несколько дней.
+()<Speaker>Командир</Speaker>||:Что случилось, Эльза?
+NPC-Lilyan(0)<Speaker>Эльза</Speaker>||:Праздник вот-вот начнется! Если мы не пойдем сейчас, хорошие места нам не достанутся!
+()<Speaker>Командир</Speaker>||:Да-да, иду.
+()||<黑屏1>:Эльза хватает меня за руку и тащит к месту проведения праздника...
+()||<BIN>318</BIN><黑屏2>:Деревня увешана плакатами в честь Дня Бонсдорфа. Улицы тщательно подметены — земля блестит от чистоты. +Мы с Эльзой идем по улице к деревне, и плотная толпа несет нас к месту сбора. +Колокол звонит трижды — торжественный приказ собраться, — и фрау Элия поднимается на трибуну.
+NPC-Elijah(0)<Speaker>Элия</Speaker>||:Дамы и господа, добро пожаловать в Бонсдорф. Я староста деревни, Элия. +Сегодня День Бонсдорфа, и мы собрались здесь, чтобы отпраздновать основание Бонсдорфа! +Как всем известно, Бонсдорф не был бы основан без помощи корпорации Галатея. +Галатея предоставила нам всевозможную поддержку: объекты, людей, ресурсы, технологии и так далее. +Поэтому в этот день мы особенно благодарны Галатее за их помощь.
+()||:Звуки бурных аплодисментов накатывают волнами. +Я хлопаю вместе со всеми, а сам втихую обдумываю следующий этап операции.
+()<Speaker>Командир</Speaker>||:<color=#A9A9A9>Цель так и не появилась. Если она не объявится до сегодняшнего дня, пожалуй, стоит уйти и проверить другое место.</color>
+NPC-Refugee(0)<Speaker>Беженец</Speaker>||:(Кашляет)
+()||<SE1>Stop_AVG_loop</SE1>:Я снова вижу вчерашнего беженца — того, что стоял на коленях у столовой, без ноги. Он опирается на костыль и кашляет. +Хотя он закутан в кучу тряпья, я все равно различаю на его теле слабые следы шрамов от ЭЛИД...
+NPC-Lilyan(0)<Speaker>Эльза</Speaker>||:Робин, не крути головой, пока фрау Элия говорит!
+()<Speaker>Командир</Speaker>||:Ой, прости.
+NPC-Elijah(0)<Speaker>Элия</Speaker>||:...Всякий раз, когда кто-то приходит в Бонсдорф, я говорю им, что наша деревня основана на идее возвращения к истокам — отказа от мирских желаний и прославления простоты. +Мы всегда так жили: отказывались от технологий и принимали примитивный образ жизни. +Я знаю, многие из наших друзей здесь познали боль утраты дома, родных и близких, и потому верю, что вы будете дорожить этим местом. +Если вы готовы отказаться от науки и подружиться с природой, вас защитит Бог; вы будете жить в счастье и больше ни в чем не будете нуждаться. +Это не моя похвальба, а благословение, которое Бог даровал нам.
+()||:Я уже слышал эту речь Элии много раз. В это смутное время бесчисленные павшие духом люди, жаждущие сбежать от реальности, верят, что возвращение в прошлое снова сделает их жизнь лучше. +Но бегство ничего не решает, потому что человечество никогда не избавится от своей жадности.
+NPC-Refugee(0)<Speaker>Беженец</Speaker><Shake>||:(Сильно кашляет)
+()||:Хотя беженец изо всех сил пытается заглушить кашель, звук постепенно привлекает внимание.
+NPC-Lilyan(0)<Speaker>Эльза</Speaker>||:Как он смеет кашлять, пока фрау Элия говорит? Какая грубость...
+()<Speaker>Командир</Speaker>||:...
+NPC-Elijah(0)<Speaker>Элия</Speaker>||:Я знаю, вы скажете, что технологии изменили мир и улучшили нашу жизнь. +Но это лишь иллюзия, которую продажные корпорации намеренно создали, чтобы обмануть вас, заставить раскошелиться и купить их товары! +На самом деле так называемые технологии лишь отравляют наши тела, делая нас слабее перед лицом гнева Матери-Природы! +Закатайте рукава и посмотрите сами! Разве шрамы от радиации не лучшее тому доказательство? +Когда вы пришли в Бонсдорф и отказались от науки, разве ваши раны не начали медленно заживать?
+()||:Изрядное число беженцев задирают рукава и штанины, с благоговением ахая при виде заживших ран. +Однако тот кашляющий беженец с костылем начинает шататься...
+NPC-Refugee(0)<Speaker>Беженец</Speaker>||<BGM>BGM_Empty</BGM>:(Стонет)
+()<Speaker>Командир</Speaker>||:Погоди!
+()||<BGM>GF_21winter_avg_mahaline</BGM>:После долгого приступа кашля беженец мягко оседает на землю. +Люди вокруг начинают паниковать, по толпе разносится гомон. +Элия продолжает свою пламенную речь, но внимание людей уже переключилось.
+()<Speaker>Командир</Speaker>||:Почему никто не помогает ему? +Даже если он грешник, он ведь заслуживает хотя бы элементарной медицинской помощи, разве нет?
+NPC-Lilyan(0)<Speaker>Эльза</Speaker>||:Не спеши.
+()||:Пока я раздумываю, подойти помочь или нет, спокойный, ясный голос унимает волнение.
+()<Speaker>???</Speaker>||:Прошу прощения, дайте пройти.
+()||<黑屏1>:Успокоенные беженцы послушно расступаются, и из толпы выходит девушка в белом платке.
+()<Speaker>Эльза</Speaker>||<黑屏2><BIN>334</BIN>:Это же Святая!!!
+()<Speaker>Командир</Speaker>||:Это и есть Святая?
+()||:Возглас Эльзы заставляет Элию прервать речь, и гомон толпы превращается в ликование. +Радостные беженцы жадно обступают Святую и потерявшего сознание беженца, образуя непроницаемый барьер.
+()<Speaker>Эльза</Speaker>||:Госпожа! Госпожа! +А-а-а, я ничего не вижу! Хватит толкаться!
+()<Speaker>Командир</Speaker>||:... +...Давай я тебе помогу.
+()||:Сквозь бурлящую толпу я вижу лишь спину так называемой Святой. +Я изо всех сил поднимаю Эльзу повыше, и ее восторженные крики сливаются с ликованием всех беженцев, превращая мир в океан радости.
 ()<Speaker>???</Speaker>||:...
-()||:Meanwhile, the Saint, who might as well be at the very center of the world, says nothing as she quietly treats the refugee. +After confirming his illness, I see her trace a mysterious sigil over the refugee's wounds, and after a series of these rites, the Saint slowly rises again.
-()<Speaker>Refugee</Speaker>||:(Groans) What am I doing here?
-()<Speaker>???</Speaker>||:You're fine. You just need to rest for a while.
-()||<黑屏1>:The dazed refugee sits up groggily, and the Saint in white prepares to leave.
-NPC-Lilyan(0)<Speaker>Elsa</Speaker>||<黑屏2><BIN>318</BIN>:My Lady! My Lady!
-()<Speaker>Refugees</Speaker>||:It's the Saint! It's the Saint! Praise be to God!
-NPC-Elijah(0)<Speaker>Elia</Speaker>||:Blessed be the mercy of God, for the Holy Lady walks among us!
-()||:Elia leaves the stage with a beaming smile on her face.
-NPC-Elijah(0)<Speaker>Elia</Speaker>||:Today is Bohnsdorf Day, My Lady. Your arrival is truly a blessing from the Lord.
-NPC-Machlian(0)<Speaker>???</Speaker>;NPC-Elijah(0)||:You flatter me. I simply did what I should.
-NPC-Machlian(0);NPC-Elijah(0)<Speaker>Elia</Speaker>||:There are several more patients in my room back in the village, I'll take you to them.
-NPC-Machlian(0)<Speaker>???</Speaker>;NPC-Elijah(0)||:Sure.
-NPC-Machlian(0);NPC-Elijah(0)<Speaker>Elia</Speaker>||:Please proceed to the dining hall after this.
-NPC-Elijah(0)<Speaker>Elia</Speaker>||:Today, we will not be having the standard relief rations, but a sumptuous feast. Please, help yourselves, everyone.
-NPC-Lilyan(0)<Speaker>Elsa</Speaker>||<黑点1>:My Lady! My Lady! Wait for meeee!
+()||:Тем временем Святая, которая, можно сказать, находится в самом центре мира, молчит, тихо обрабатывая беженца. +Убедившись в его болезни, я вижу, как она чертит таинственный знак над ранами беженца, и после череды этих обрядов Святая медленно поднимается.
+()<Speaker>Беженец</Speaker>||:(Стонет) Что я здесь делаю?
+()<Speaker>???</Speaker>||:С тобой все в порядке. Тебе просто нужно немного отдохнуть.
+()||<黑屏1>:Ошеломленный беженец вяло садится, а Святая в белом готовится уйти.
+NPC-Lilyan(0)<Speaker>Эльза</Speaker>||<黑屏2><BIN>318</BIN>:Госпожа! Госпожа!
+()<Speaker>Беженцы</Speaker>||:Это Святая! Это Святая! Слава Богу!
+NPC-Elijah(0)<Speaker>Элия</Speaker>||:Благословенна милость Божья, ибо Святая ходит среди нас!
+()||:Элия покидает сцену с сияющей улыбкой на лице.
+NPC-Elijah(0)<Speaker>Элия</Speaker>||:Сегодня День Бонсдорфа, госпожа. Твой приход — истинное благословение Господне.
+NPC-Machlian(0)<Speaker>???</Speaker>;NPC-Elijah(0)||:Ты льстишь мне. Я лишь сделала то, что должна.
+NPC-Machlian(0);NPC-Elijah(0)<Speaker>Элия</Speaker>||:В моей комнате в деревне ещё несколько пациентов, я тебя к ним отведу.
+NPC-Machlian(0)<Speaker>???</Speaker>;NPC-Elijah(0)||:Конечно.
+NPC-Machlian(0);NPC-Elijah(0)<Speaker>Элия</Speaker>||:После этого прошу проследовать в трапезную.
+NPC-Elijah(0)<Speaker>Элия</Speaker>||:Сегодня у нас не стандартный паёк, а роскошный пир. Прошу, угощайтесь все.
+NPC-Lilyan(0)<Speaker>Эльза</Speaker>||<黑点1>:Госпожа! Госпожа! Подождиии!
