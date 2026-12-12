@@ -42,7 +42,7 @@ RO635Mod(0)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:
 RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>Roger.</color> +<color=#00CCFF>Both members of Squad Umbrella are present. We're watching the target.</color>
 UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||:<color=#00CCFF>Both members of Squad Unicorn are in position, ready to assist Squad Umbrella during ops.</color>
 SP9(0)<Speaker>Мона</Speaker><scan><通讯框>||:<color=#00CCFF>All three members of Squad Nitrogen are in position. En route to the objective.</color>
-BOSS-7(0)<Speaker>Гейгер</Speaker><scan><通讯框>||:<color=#00CCFF>Both members of Squad Ferrum are in position. Standing by for further instructions.</color>
+BOSS-7(0)<Speaker>Гагер</Speaker><scan><通讯框>||:<color=#00CCFF>Both members of Squad Ferrum are in position. Standing by for further instructions.</color>
 RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>I've already shared the regional offline map, Paradeus-related information and security contact frequencies with everyone.</color> +<color=#00CCFF>Everyone should have topped up their ammo and tactical supplies before setting out.</color> +<color=#00CCFF>Total number of Operation Aeneas personnel that have been gathered is 9/12.</color>
 ()<Speaker>Командир</Speaker>||:We can't wait for the rest of the team to assemble since the target has already started moving. I'll inform RO about how to incorporate the forthcoming team members. +Please remember the mission requirements—speed and stealth.
 ()<Speaker>Командир</Speaker>||:Right now, we are an unexpected dagger to the enemy's heart.
@@ -136,7 +136,7 @@ RO635Mod(2)<Speaker>RO635</Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:45, I've go
 UMP45Mod(0)<Speaker>UMP45</Speaker>||:Hm, if you keep simulating, you'll be able to extrapolate the unrecorded data. +So what should we do now? Should we wait to meet up with Squad Ferrum or continue pursuit?
 RO635Mod(0)<Speaker>RO635</Speaker>||:Hang on...
 RO635Mod(0)<Speaker>RO635</Speaker>||<SE1>AVG_tele_connect</SE1>:Squad Ferrum, how much longer until you reach the rendezvous point?
-()<Speaker>Гейгер</Speaker>||<SE1>AVG_whitenoise</SE1>:<color=#00CCFF>We'll be there within 10 minutes.</color>
+()<Speaker>Гагер</Speaker>||<SE1>AVG_whitenoise</SE1>:<color=#00CCFF>We'll be there within 10 minutes.</color>
 ()<Speaker>Архитектор</Speaker>||:<color=#00CCFF>10 minutes?! We're practically there!</color> +<color=#00CCFF>Look, I can see RO up ahead. Come on, Miss Knight, run your ass!</color>
 RO635Mod(3)<Speaker>RO635</Speaker>||:Huh? But I'm not picking up your signals...
 ()<Speaker>Архитектор</Speaker>||:<color=#00CCFF>Aw, I'm heading over right now!</color>
@@ -152,19 +152,19 @@ M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:Hey look, over there!
 ()||<黑屏1><BGM>BGM_Sneak</BGM>:
 ()<Speaker></Speaker>||<BIN>472</BIN><SE1>AVG_Team_Running</SE1><黑点2>:...On the outskirts of Berlin, in the Red Zone. +Architect drags Gager along on a mad dash toward the black-haired girl in front of them.
 BOSS-9(0)<Speaker>Архитектор</Speaker>||:<size=50>RO! Squad Ferrum is here!</size> +Man, the signal reception here really sucks, the GPS took us off course several times!
-BOSS-7(0)<Speaker>Гейгер</Speaker><Position>0,120</Position>||:Hang on, Architect.
+BOSS-7(0)<Speaker>Гагер</Speaker><Position>0,120</Position>||:Hang on, Architect.
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:Gager grinds to a halt and pulls Architect back.
 BOSS-9(0)<Speaker>Архитектор</Speaker><Shake>0.1</Shake>||:What's wrong?
-BOSS-7(0)<Speaker>Гейгер</Speaker><Position>0,120</Position>||:...
+BOSS-7(0)<Speaker>Гагер</Speaker><Position>0,120</Position>||:...
 ()<Speaker></Speaker>||:Gager's face turns pale. She looks into the mist ahead of her, but says nothing.
-BOSS-7(0)<Speaker>Гейгер</Speaker><Position>0,120</Position>||:Look carefully at who's there.
+BOSS-7(0)<Speaker>Гагер</Speaker><Position>0,120</Position>||:Look carefully at who's there.
 BOSS-9(0)<Speaker>Архитектор</Speaker>||:Hm?
 ()<Speaker></Speaker>||:Architect stares blankly at the figure hidden in the mist. +The mist in the Red Zone is like a pack of tormented souls, coiling around one's body and constantly changing shape. +The only thing Architect can make out through that layer of mist is the other person's short black hair.
 ()<Speaker></Speaker>||:...Short black hair?
 BOSS-9(0)<Speaker>Архитектор</Speaker><Shake>0.1</Shake>||:<size=25>Ehhhhh?!</size>
-BOSS-7(0)<Speaker>Гейгер</Speaker><Position>0,120</Position>||:<size=25>We'd better withdraw while she hasn't spotted us yet.</size>
+BOSS-7(0)<Speaker>Гагер</Speaker><Position>0,120</Position>||:<size=25>We'd better withdraw while she hasn't spotted us yet.</size>
 BOSS-9(0)<Speaker>Архитектор</Speaker>||:<size=25>Okie...</size>
-BOSS-7(0)<Speaker>Гейгер</Speaker><Position>0,120</Position>||:<size=25>RO, we've encountered an enemy squad—</size>
+BOSS-7(0)<Speaker>Гагер</Speaker><Position>0,120</Position>||:<size=25>RO, we've encountered an enemy squad—</size>
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><SE1>Rope</SE1>:As the two of them look for an axis of retreat and communicate the proceedings, the black-haired girl who has been standing out in the middle of the mist slowly looks back. +Her lips curl into a creepy smile.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>480</BIN><SE1>AVG_Walk</SE1><BGM>10051</BGM>:...On the outskirts of Berlin, in the Red Zone. +As they draw closer, the face of the white-haired woman resolves into clarity.

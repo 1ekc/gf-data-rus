@@ -1,24 +1,24 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<黑屏2><BIN>276</BIN><BGM>BGM_Room</BGM>:... +Ange's temporary hideout.
 NPC-Ange(6)<Speaker>Анже</Speaker>||:...Well?
-NPC-Ange(6);NPC-Light(1)<Speaker>Свет</Speaker>||:It's no good. +J ran the DNA samples we collected through our database but there wasn't a single match. +All their criminal records are clean, and they have no medical history on file. +I'm afraid...they're unregistered population from the Yellow Zone.
+NPC-Ange(6);NPC-Light(1)<Speaker>Лайт</Speaker>||:It's no good. +J ran the DNA samples we collected through our database but there wasn't a single match. +All their criminal records are clean, and they have no medical history on file. +I'm afraid...they're unregistered population from the Yellow Zone.
 NPC-Ange(6)<Speaker>Анже</Speaker>;NPC-Light(1)||:What about the two Nyto bodies?
-NPC-Ange(6);NPC-Light(1)<Speaker>Свет</Speaker>||:They have been inspected and an autopsy is underway. +But...we haven't discovered anything worth mentioning.
+NPC-Ange(6);NPC-Light(1)<Speaker>Лайт</Speaker>||:They have been inspected and an autopsy is underway. +But...we haven't discovered anything worth mentioning.
 NPC-Ange(6)<Speaker>Анже</Speaker>;NPC-Light(1)||:...Has Gray been found yet?
-NPC-Ange(6);NPC-Light(1)<Speaker>Свет</Speaker>||:We are not authorized to place her under investigation. The evidence we've gathered so far isn't enough to threaten her. +I've tried to track down some of the security guards who were present at the storage facility the day before yesterday, but they have all gone missing. +They are most probably...
+NPC-Ange(6);NPC-Light(1)<Speaker>Лайт</Speaker>||:We are not authorized to place her under investigation. The evidence we've gathered so far isn't enough to threaten her. +I've tried to track down some of the security guards who were present at the storage facility the day before yesterday, but they have all gone missing. +They are most probably...
 NPC-Ange(4)<Speaker>Анже</Speaker>;NPC-Light(1)||:Silenced... +This woman is utterly ruthless.
 ()<Speaker></Speaker>||:Ange grits her teeth. She has been going at it wrong since the very beginning. +Gray will go to any lengths to achieve her aim. It won't be so easy to get her hands on this woman.
 NPC-Ange(6)<Speaker>Анже</Speaker>||:So basically, we don't know where she is right now, yeah?
-NPC-Light(0)<Speaker>Свет</Speaker>||:...That's right. +The media have found out about the attack on the sanatorium and investigated the scene. +Gray herself has not appeared to address the incident so far. +Some people are speculating that she's been abducted... But even if she shows herself, we can't really do anything to her.
+NPC-Light(0)<Speaker>Лайт</Speaker>||:...That's right. +The media have found out about the attack on the sanatorium and investigated the scene. +Gray herself has not appeared to address the incident so far. +Some people are speculating that she's been abducted... But even if she shows herself, we can't really do anything to her.
 ()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1>:Slam! +Ange kicks the leg of her table furiously, scattering everything onto the floor.
-NPC-Light(1)<Speaker>Свет</Speaker>||:...Since the surveillance system was sabotaged at the crime scene, we don't know how the white Nyto managed to kill Leone. +By the time AK-15 found her, she had already committed suicide, so that doesn't lead us anywhere.
+NPC-Light(1)<Speaker>Лайт</Speaker>||:...Since the surveillance system was sabotaged at the crime scene, we don't know how the white Nyto managed to kill Leone. +By the time AK-15 found her, she had already committed suicide, so that doesn't lead us anywhere.
 NPC-Ange(4)<Speaker>Анже</Speaker>||:In other words, I have no more cards to play, huh?
 ()<Speaker></Speaker>||:Ange's fist is clenched nearly tight enough to crush her own phalanges. She stares at the mess lying on the floor with her jaws locked and her mind racing.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:Leone is dead; Gray is missing; the killer is conveniently out of the picture... All her leads turn into dead ends. +She was hoping she could find out more from Gray, but that woman is more tight-lipped than she thought. +Other than her connection with Morridow, Gray didn't reveal much about herself...
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Knife_Whoosh</SE1><common_effect>%%code=CJ_zidan%%</common_effect>:...Morridow?
 NPC-Ange()<Speaker></Speaker>||<SE1>ClothingUp</SE1><BIN>276</BIN>:Ange suddenly jumps to her feet.
-NPC-Light(2)<Speaker>Свет</Speaker>||:Miss Ange?
+NPC-Light(2)<Speaker>Лайт</Speaker>||:Miss Ange?
 NPC-Ange(4)<Speaker>Анже</Speaker>||:12, get me the Commander! +I need to see Morridow!
 RPK16(4)<Speaker>RPK-16</Speaker>||:No problem~ AK-12 at your service~
 NPC-Ange(6)<Speaker>Анже</Speaker>||:...
@@ -70,7 +70,7 @@ NPC-Ange(4)<Speaker>Командир</Speaker>||:<color=#00CCFF>...I'm sorry, bu
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:【Call ended】
 ()<Speaker></Speaker>||<SE1>AVG_21Winter_Phone_Crash</SE1>:Thud! +Ange hurls her communicator at the wall.
 RPK16(4)<Speaker>RPK-16</Speaker>||:That's expensive.
-NPC-Light(2)<Speaker>Свет</Speaker>||:Miss Ange...
+NPC-Light(2)<Speaker>Лайт</Speaker>||:Miss Ange...
 ()<Speaker></Speaker>||:Light opens his mouth seemingly hoping to pacify Ange, but decided against it. +He knows it isn't in his place to say anything right now.
 NPC-Ange(4)<Speaker>Анже</Speaker>||:Goddammit...
 ()<Speaker></Speaker>||:...This hits different. +...This is not like being betrayed by Hopps, Morridow, or anyone else. +Ange never thought the Commander would let her down. +Ange's reason tells her that this isn't exactly betrayal. +But...she is still reeling with disbelief.
@@ -92,13 +92,13 @@ RPK16(4)<Speaker>RPK-16</Speaker>||:You need to calm down. +If AK-12 were here, 
 NPC-Ange(6)<Speaker>Анже</Speaker>;RPK16(4)||:If 12 were here, she'd already be dialing the Earl's number.
 NPC-Ange(6);RPK16(4)<Speaker>RPK-16</Speaker>||:...Unfortunately, I don't have his contact details. +Actually, none of us do. Communication with him has always been one-sided. +We can't get in touch with him.
 NPC-Ange(6)<Speaker>Анже</Speaker>||:Light?
-NPC-Ange(6);NPC-Light(0)<Speaker>Свет</Speaker>||:Miss RPK is right. +We're also only taking orders from above. +Even J doesn't know where these orders come from. +Our superior won't tell us either... Agents' rules.
+NPC-Ange(6);NPC-Light(0)<Speaker>Лайт</Speaker>||:Miss RPK is right. +We're also only taking orders from above. +Even J doesn't know where these orders come from. +Our superior won't tell us either... Agents' rules.
 NPC-Ange(6)<Speaker>Анже</Speaker>;NPC-Light(0)||:...You have a point. Why did I even bother asking you? +I'm really at my wit's end here.
 ()<Speaker></Speaker>||<SE1>AVG_doorknock_wood</SE1>:Ange taps the table softly. Her fury has slowly subsided as she appears to be deep in thought again.
 NPC-Ange(6)<Speaker>Анже</Speaker>||:Athena's Owl...
-NPC-Light(2)<Speaker>Свет</Speaker>||:What?
+NPC-Light(2)<Speaker>Лайт</Speaker>||:What?
 NPC-Ange(6)<Speaker>Анже</Speaker>;NPC-Light(2)||:That's the bar where we first met. +It's also where I met the Commander.
-NPC-Ange(6);NPC-Light(0)<Speaker>Свет</Speaker>||:The one in the Old Town district? That is quite out of the way. +It does make for the perfect place for secret meetings.
+NPC-Ange(6);NPC-Light(0)<Speaker>Лайт</Speaker>||:The one in the Old Town district? That is quite out of the way. +It does make for the perfect place for secret meetings.
 NPC-Ange(6)<Speaker>Анже</Speaker>||:It's not that simple... The Earl owns that place. +The entire bar is under his control. In other words, that's where we'll find him.
 ()<Speaker></Speaker>||:Ange gets up and starts pacing back and forth.
 NPC-Ange(6)<Speaker>Анже</Speaker>||:That's right... We're setting off now. +I need to see the Earl. +I'm going to ask him what exactly he's planning to do.
@@ -109,7 +109,7 @@ NPC-Ange(6)<Speaker>Анже</Speaker>;RPK16(0)||:He simply lost, but at least h
 RPK16(5)<Speaker>RPK-16</Speaker>||:No wonder we're called Task Force DEFY~
 ()<Speaker></Speaker>||:RPK-16 smiles sagely. She shakes her head and stops trying to talk Ange into changing her mind.
 NPC-Ange(6)<Speaker>Анже</Speaker>||:Now that we're all in agreement, get 15 and 94 here. +Light, you're also coming with me.
-NPC-Light(0)<Speaker>Свет</Speaker>||:Right.
+NPC-Light(0)<Speaker>Лайт</Speaker>||:Right.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Ange takes her coat off its hanger and flings it over her shoulders, then makes for the door with determination in her eyes.
 ()||<黑屏1>:
 ()<Speaker>Анже</Speaker>||<BGM>BGM_Empty</BGM><黑屏2><BIN>9</BIN>:...
@@ -136,16 +136,16 @@ AK15(0)<Speaker>AK-15</Speaker>||:The hidden chamber is to the left. There is a 
 NPC-Ange(7)<Speaker>Анже</Speaker>||<SE1>AVG_weapon_reload</SE1>:What did I tell you?
 ()<Speaker>Бармен</Speaker>||:This...!
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Light swings himself over the counter and starts inspecting the location that AK-15 pointed out.
-NPC-Light(3)<Speaker>Свет</Speaker>||<SE1>AVG_door_storehouse</SE1>:Found it.
+NPC-Light(3)<Speaker>Лайт</Speaker>||<SE1>AVG_door_storehouse</SE1>:Found it.
 ()<Speaker></Speaker>||:He pulls at a wine bottle that seems to be fixed to the rack and gives it a turn, and the rack retracts to reveal an opening in the wall.
 NPC-Ange(7)<Speaker>Анже</Speaker>||:How old-school... +If it weren't for 15, no one would've thought to look for this kind of mechanism.
 ()<Speaker>Бармен</Speaker>||:You'll regret this.
 NPC-Ange(7)<Speaker>Анже</Speaker>||:I've been living in regret for many years. +Over all the things I didn't do.
 ()<Speaker></Speaker>||<SE1>AVG_Punch_Hit</SE1>:Thud! +After knocking out the bartender with the butt of her gun, Ange follows Light into the secret passage.
-NPC-Light(0)<Speaker>Свет</Speaker>||:...
+NPC-Light(0)<Speaker>Лайт</Speaker>||:...
 ()<Speaker></Speaker>||:Light suddenly stops in his tracks.
 NPC-Ange(7)<Speaker>Анже</Speaker>||:What? Have you found a comms station?
-NPC-Light(0)<Speaker>Свет</Speaker>||:No...but...
+NPC-Light(0)<Speaker>Лайт</Speaker>||:No...but...
 ()<Speaker></Speaker>||:Light looks hesitant.
 NPC-Ange(7)<Speaker>Анже</Speaker>||:What is it?
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Gate_Close</SE1><BGM>BGM_Empty</BGM>:Ange has a bad feeling. +She brushes past Light and enters the hidden chamber.
@@ -157,7 +157,7 @@ NPC-Ange(6)<Speaker>Анже</Speaker>||:...
 AN94(5)<Speaker>АН-94</Speaker>||:A luxury residential area? +Why is it labeled with your name?
 NPC-Ange(6)<Speaker>Анже</Speaker>||:...The mansion.
 AK15(0)<Speaker>AK-15</Speaker>||:...
-NPC-Light(2)<Speaker>Свет</Speaker>||:What?
+NPC-Light(2)<Speaker>Лайт</Speaker>||:What?
 NPC-Ange(6)<Speaker>Анже</Speaker>||:The mansion. +The mansion is here.
 ()<Speaker></Speaker>||:I see... I see now.
 NPC-Ange(6)<Speaker>Анже</Speaker>||<SE1>Rope</SE1>:It...It's been here all along. +The Earl... He knew, but he never told me.
