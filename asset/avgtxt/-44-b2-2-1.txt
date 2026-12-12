@@ -1,77 +1,77 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()||<黑屏2><BIN>357</BIN><BGM>m_avg_casual</BGM>:...Temporary command post, Berlin. +Utterly exhausted, the Commander flops down on the sofa right after entering the room.
-UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||:<color=#00CCFF>Since you've safely returned to the command post, we'll go get some rest ourselves.</color>
-UMP45Mod(0)<Speaker>Commander</Speaker><scan><通讯框>||:Sure, your work for the day is over too.
-UMP9Mod(0)<Speaker>UMP9</Speaker><scan><通讯框>||:<color=#00CCFF>Hurry, 45! If we don't leave soon, the queues are going to be super long!</color>
-UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||:<color=#00CCFF>Coming. See you tomorrow, Commander.</color>
-()||<SE1>AVG_tele_disconnect</SE1>:The transmission ends, and the Commander lifts a hand up to their forehead.
-RO635Mod(0)<Speaker>RO635</Speaker>||:How was Miss Ange?
-()<Speaker>Commander</Speaker>||:Well enough. At the very least, she looked like she could still easily snap my neck.
-AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Speaking of which, about Machlian—
-()||<SE1>AVG_doorknock_wood</SE1>:Perosa stands in the doorway with a cup of strong tea in hand.
-()<Speaker>Commander</Speaker>||:What happened?
-VP1915(0)<Speaker>Perosa</Speaker>||:She's awake, Commander. +Also, I think you'll need this.
-()||:The Commander accepts the tea, which is at just the right temperature. Its thick aroma fills the nose and lifts the spirits.
-()<Speaker>Commander</Speaker>||:Get Dandelion. We'll begin the interrogation.
-VP1915(0)<Speaker>Perosa</Speaker>||:She's compiling our information on Bohnsdorf.
-()<Speaker>Commander</Speaker>||<黑点1><BGM>BGM_Empty</BGM>:Then we'll start without her.
-()||<黑点2><BIN>82</BIN><BGM>GF_EV9_Story</BGM>:Inside the room, Machlian has already woken up and is sitting on a chair while glaring coldly at the Commander. +The Commander drags a chair over and sits opposite her.
-NPC-Machlian(5)<Speaker>Machlian</Speaker><Position>0,-50</Position>||:...
-()<Speaker>Commander</Speaker>||:Your name is Machlian, is that correct?
-NPC-Machlian(5)<Speaker>Machlian</Speaker><Position>0,-50</Position>||:Yes. +What about you? Are you really called Robin?
-()<Speaker>Commander</Speaker>||:No comment, but you can keep calling me Robin if you like.
-NPC-Machlian(6)<Speaker>Machlian</Speaker><Position>0,-50</Position>||:...I knew it. +Still, you did save me.
-()||:The Commander looks up from the information on the tablet and carefully studies Machlian's appearance. +She's still a little groggy and confused, having just woken up from being knocked out. +She looks practically identical to the picture of Morridow, but her temperament couldn't be any more different. +Is Morridow just that good at disguising herself, or is she really somebody else?
-()<Speaker>Commander</Speaker>||:When did you first join Paradeus?
-NPC-Machlian(5)<Speaker>Machlian</Speaker><Position>0,-50</Position>||:I was never part of Paradeus. I'm just an ordinary person.
-()<Speaker>Commander</Speaker>||:... +From what I know, there is a girl from Paradeus who looks just like you. +You might have heard her name before—Morridow. +What is your relationship with her?
-NPC-Machlian(6)<Speaker>Machlian</Speaker><Position>0,-50</Position>||:...
-()<Speaker>Commander</Speaker>||:Or are you her, perhaps?
-NPC-Machlian(5)<Speaker>Machlian</Speaker><Position>0,-50</Position>||:I have only one name—Machlian. That's the only thing people call me.
-()<Speaker>Commander</Speaker>||:So you refuse to disclose the nature of your relationship with her?
-NPC-Machlian(6)<Speaker>Machlian</Speaker><Position>0,-50</Position>||:I don't care about her affairs and I don't want to hear about her. I want nothing to do with her for the rest of my life.
-()||:Machlian's eyes fill with fear and pain at the mention of Morridow's name.
-()<Speaker>Commander</Speaker>||:Then let's talk about you. When we found you, you were in Bohnsdorf. +Bohnsdorf was a refugee shelter that was built a few years ago. What were you doing there?
-NPC-Machlian(5)<Speaker>Machlian</Speaker><Position>0,-50</Position>||:...Treating ELID patients.
-()<Speaker>Commander</Speaker>||:Why?
-NPC-Machlian(5)<Speaker>Machlian</Speaker><Position>0,-50</Position>||:There's no why to it. Since I have the ability to do so, I ought to use it to treat refugees in need.
-()<Speaker>Commander</Speaker>||:To my knowledge, there is no existing medical cure for ELID. +The most common therapy nowadays involves strengthening the patient's antibodies to gradually defeat the illness. +But I saw you pray over a refugee and perform a certain ritual, and then the refugee got better, just like that. +What did you do? Was it some kind of medicine?
-NPC-Machlian(6)<Speaker>Machlian</Speaker><Position>0,-50</Position>||:Yes...
-()<Speaker>Commander</Speaker>||:Where did your medicine come from?
-NPC-Machlian(5)<Speaker>Machlian</Speaker><Position>0,-50</Position>||:...
-()<Speaker>Commander</Speaker>||:Who supplied you with the medicine?
-NPC-Machlian(5)<Speaker>Machlian</Speaker><Position>0,-50</Position>||:...
-()||:Machlian looks like she wants to say something, but her lips quiver for a long time without uttering a word.
-()<Speaker>Commander</Speaker>||:Are you afraid of something?
-NPC-Machlian(5)<Speaker>Machlian</Speaker><Position>0,-50</Position>||:... +I...
-()||:Machlian goes quiet, avoiding the question.
-NPC-Machlian(5)<Speaker>Machlian</Speaker><Position>0,-50</Position>||:If all you want from me is treatment... +Then you can just bring the patients to me, and I will save them. +But if you kidnapped me because you're after the exact treatment method, then you have wasted your time. +Because I'm the only one who can administer it.
-()<Speaker>Commander</Speaker>||:...
-NPC-Machlian(5)<Speaker>Machlian</Speaker><Position>0,-50</Position>||:We haven't known each other for a long time, but I can sense that you're different from those who profit off anti-ELID products. Profit is not your goal. +I am not saying this to trick you or win your trust. I simply wish for us to meet each other halfway. +If you release me, I am willing to help you.
-()||<SE1>AVG_Door_Open_Close</SE1><BGM>BGM_Empty</BGM>:There is a creak as Dandelion pushes the door open.
-NytoIsomer(7)<Speaker>Dandelion</Speaker>||:Commander, I've finished compiling the information on Bohnsdorf.
-NPC-Machlian(7)<Speaker>Machlian</Speaker><Position>0,-50</Position>||:...
-()||<BGM>10227</BGM>:The moment she sees Dandelion, Machlian's calm features begin to distort...
-NPC-Machlian(7)<Speaker>Machlian</Speaker><Position>0,-50</Position>||<震屏>:Paradeus... You... +You're from Paradeus...
-()<Speaker>Commander</Speaker>||:What?
-()||:Machlian's eyes fill with tears as she glares at the Commander with a look of anger and despair. Disbelief and betrayal are written all over her face.
-NPC-Machlian(7)<Speaker>Machlian</Speaker><Position>0,-50</Position>||:Here you are again! +What are you going to do to me this time?! +You're going to strap me onto a slab and torture me forever, aren't you?!
-()<Speaker>Commander</Speaker>||:We aren't going to do that! Machlian, please, calm down...
-()||:Machlian laughs derisively as she stares blankly.
-NPC-Machlian(7)<Speaker>Machlian</Speaker><Position>0,-50</Position>||:I won't let you have your way. +Neither him, nor YOU.
-()<Speaker>Commander</Speaker>||:...
-NPC-Machlian(7)<Speaker>Machlian</Speaker><Position>0,-50</Position>||:Nobody will—
-NytoIsomer(7)<Speaker>Dandelion</Speaker>||:Commander, her virtual cognition image is disintegrating!
-NPC-Machlian(7)<Speaker>Machlian</Speaker><Position>0,-50</Position>||:She's coming! She's coming! +I can hear her footsteps!
-()<Speaker>Commander</Speaker>||:Dandelion, subdue her!
-NytoIsomer(7)<Speaker>Dandelion</Speaker>||:On it.
-()||<BGM>BGM_Empty</BGM><SE1>AVG_lifttable</SE1>:A second later, Machlian knocks over the table as she slumps limply to the ground.
-M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:What does it mean when a virtual cognition image disintegrates?
-NytoIsomer(7)<Speaker>Dandelion</Speaker>||<BGM>BGM_stage10</BGM>:Simply put, it's like a Doll's neural cloud meltdown.
-RO635Mod(0)<Speaker>RO635</Speaker>||:A virtual cognition image? Is that the Paradeus' equivalent of a neural cloud? Why have I never heard that term before?
-NytoIsomer(7)<Speaker>Dandelion</Speaker>||:Because I just made it up on the spot. +I have already verified the presence of a virtual cognition image in Machlian, which is to say she is 100% a Nyto. +I should also point out that now is when her defenses are the most lax, so I recommend hacking her directly.
+()||<黑屏2><BIN>357</BIN><BGM>m_avg_casual</BGM>:...Временный командный пункт, Берлин. +Совершенно вымотанный Командир падает на диван сразу же, как только входит в комнату.
+UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||:<color=#00CCFF>Раз ты благополучно вернулся на командный пункт, мы пойдем отдохнем.</color>
+UMP45Mod(0)<Speaker>Командир</Speaker><scan><通讯框>||:Конечно, на сегодня твоя работа тоже закончена.
+UMP9Mod(0)<Speaker>UMP9</Speaker><scan><通讯框>||:<color=#00CCFF>Скорее, 45-я! Если мы не выйдем сейчас, очереди будут просто огромными!</color>
+UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||:<color=#00CCFF>Иду. До завтра, Командир.</color>
+()||<SE1>AVG_tele_disconnect</SE1>:Передача заканчивается, и Командир подносит руку ко лбу.
+RO635Mod(0)<Speaker>RO635</Speaker>||:Как дела у мисс Андже?
+()<Speaker>Командир</Speaker>||:Достаточно хорошо. По крайней мере, она выглядела так, будто все еще могла бы запросто свернуть мне шею.
+AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Кстати, насчет Махлиан—
+()||<SE1>AVG_doorknock_wood</SE1>:Пероза стоит в дверях с чашкой крепкого чая в руке.
+()<Speaker>Командир</Speaker>||:Что случилось?
+VP1915(0)<Speaker>Пероза</Speaker>||:Она очнулась, Командир. +И еще, думаю, тебе это понадобится.
+()||:Командир берет чай, который как раз нужной температуры. Его густой аромат заполняет нос и поднимает настроение.
+()<Speaker>Командир</Speaker>||:Позови Данделион. Начнем допрос.
+VP1915(0)<Speaker>Пероза</Speaker>||:Она как раз сводит воедино нашу информацию по Бонсдорфу.
+()<Speaker>Командир</Speaker>||<黑点1><BGM>BGM_Empty</BGM>:Тогда начнем без нее.
+()||<黑点2><BIN>82</BIN><BGM>GF_EV9_Story</BGM>:В комнате Махлиан уже очнулась и сидит на стуле, холодно сверля Командира взглядом. +Командир подтаскивает стул и садится напротив нее.
+NPC-Machlian(5)<Speaker>Махлиан</Speaker><Position>0,-50</Position>||:...
+()<Speaker>Командир</Speaker>||:Тебя зовут Махлиан, верно?
+NPC-Machlian(5)<Speaker>Махлиан</Speaker><Position>0,-50</Position>||:Да. +А ты? Тебя правда зовут Робин?
+()<Speaker>Командир</Speaker>||:Без комментариев, но можешь продолжать звать меня Робин, если хочешь.
+NPC-Machlian(6)<Speaker>Махлиан</Speaker><Position>0,-50</Position>||:...Так и знала. +Но ты ведь спас меня.
+()||:Командир поднимает взгляд от данных на планшете и внимательно изучает внешность Махлиан. +Она все еще немного вялая и растерянная после того, как очнулась от удара. +Она выглядит практически идентично фотографии Морридоу, но по темпераменту они совершенно разные. +Морридоу настолько хорошо маскируется, или это действительно другой человек?
+()<Speaker>Командир</Speaker>||:Когда ты впервые вступила в Парадеус?
+NPC-Machlian(5)<Speaker>Махлиан</Speaker><Position>0,-50</Position>||:Я никогда не была частью Парадеуса. Я обычный человек.
+()<Speaker>Командир</Speaker>||:... +Насколько я знаю, есть девушка из Парадеуса, которая выглядит точно как ты. +Возможно, ты слышала ее имя - Морридоу. +Какие у тебя с ней отношения?
+NPC-Machlian(6)<Speaker>Махлиан</Speaker><Position>0,-50</Position>||:...
+()<Speaker>Командир</Speaker>||:Или, может, ты и есть она?
+NPC-Machlian(5)<Speaker>Махлиан</Speaker><Position>0,-50</Position>||:У меня только одно имя - Махлиан. Только так меня и называют.
+()<Speaker>Командир</Speaker>||:Значит, ты отказываешься раскрывать характер ваших с ней отношений?
+NPC-Machlian(6)<Speaker>Махлиан</Speaker><Position>0,-50</Position>||:Мне плевать на ее дела, и я не хочу о ней слышать. Я не хочу иметь с ней ничего общего до конца своих дней.
+()||:Глаза Махлиан наполняются страхом и болью при упоминании имени Морридоу.
+()<Speaker>Командир</Speaker>||:Тогда поговорим о тебе. Когда мы тебя нашли, ты была в Бонсдорфе. +Бонсдорф был убежищем для беженцев, построенным несколько лет назад. Что ты там делала?
+NPC-Machlian(5)<Speaker>Махлиан</Speaker><Position>0,-50</Position>||:...Лечила пациентов с ЭЛИД.
+()<Speaker>Командир</Speaker>||:Зачем?
+NPC-Machlian(5)<Speaker>Махлиан</Speaker><Position>0,-50</Position>||:Незачем. Раз у меня есть такая способность, я должна использовать ее, чтобы лечить нуждающихся беженцев.
+()<Speaker>Командир</Speaker>||:Насколько мне известно, не существует медицинского средства от ЭЛИД. +Самая распространенная терапия сегодня заключается в укреплении антител пациента, чтобы постепенно побороть болезнь. +Но я видел, как ты молилась над беженцем и проводила некий ритуал, а потом беженцу стало лучше, просто так. +Что ты сделала? Это было какое-то лекарство?
+NPC-Machlian(6)<Speaker>Махлиан</Speaker><Position>0,-50</Position>||:Да...
+()<Speaker>Командир</Speaker>||:Откуда у тебя лекарство?
+NPC-Machlian(5)<Speaker>Махлиан</Speaker><Position>0,-50</Position>||:...
+()<Speaker>Командир</Speaker>||:Кто снабжал тебя лекарством?
+NPC-Machlian(5)<Speaker>Махлиан</Speaker><Position>0,-50</Position>||:...
+()||:Махлиан выглядит так, будто хочет что-то сказать, но ее губы дрожат долгое время, не произнося ни слова.
+()<Speaker>Командир</Speaker>||:Ты чего-то боишься?
+NPC-Machlian(5)<Speaker>Махлиан</Speaker><Position>0,-50</Position>||:... +Я...
+()||:Махлиан замолкает, избегая вопроса.
+NPC-Machlian(5)<Speaker>Махлиан</Speaker><Position>0,-50</Position>||:Если все, что тебе от меня нужно—это лечение... +Тогда просто приводи пациентов ко мне, и я их спасу. +Но если ты похитил меня, потому что тебе нужен сам метод лечения, то ты потратил время зря. +Потому что только я могу его применить.
+()<Speaker>Командир</Speaker>||:...
+NPC-Machlian(5)<Speaker>Махлиан</Speaker><Position>0,-50</Position>||:Мы знакомы недолго, но я чувствую, что ты отличаешься от тех, кто наживается на анти-ЭЛИД продуктах. Прибыль - не твоя цель. +Я говорю это не для того, чтобы обмануть тебя или завоевать доверие. Я просто хочу, чтобы мы пошли друг другу навстречу. +Если ты меня отпустишь, я готова тебе помочь.
+()||<SE1>AVG_Door_Open_Close</SE1><BGM>BGM_Empty</BGM>:Скрипнула дверь — Данделион толкнула её и вошла.
+NytoIsomer(7)<Speaker>Данделион</Speaker>||:Командир, я закончила сводить данные по Бонсдорфу.
+NPC-Machlian(7)<Speaker>Махлиан</Speaker><Position>0,-50</Position>||:...
+()||<BGM>10227</BGM>:Едва увидев Данделион, спокойное лицо Махлиан начинает искажаться...
+NPC-Machlian(7)<Speaker>Махлиан</Speaker><Position>0,-50</Position>||<震屏>:Парадеус... Ты... +Ты из Парадеуса...
+()<Speaker>Командир</Speaker>||:Что?
+()||:Глаза Махлиан наполняются слезами — она сверлит Командира взглядом, полным ярости и отчаяния. На лице — неверие и предательство.
+NPC-Machlian(7)<Speaker>Махлиан</Speaker><Position>0,-50</Position>||:Опять ты! +Что ты со мной сделаешь на этот раз?! +Привяжешь меня к плите и будешь пытать вечно, да?!
+()<Speaker>Командир</Speaker>||:Мы не собираемся этого делать! Махлиан, прошу, успокойся...
+()||:Махлиан смотрит пустым взглядом и презрительно смеётся.
+NPC-Machlian(7)<Speaker>Махлиан</Speaker><Position>0,-50</Position>||:Я не позволю вам добиться своего. +Ни ему, ни ТЕБЕ.
+()<Speaker>Командир</Speaker>||:...
+NPC-Machlian(7)<Speaker>Махлиан</Speaker><Position>0,-50</Position>||:Никто не —
+NytoIsomer(7)<Speaker>Данделион</Speaker>||:Командир, её образ виртуального сознания распадается!
+NPC-Machlian(7)<Speaker>Махлиан</Speaker><Position>0,-50</Position>||:Она идёт! Она идёт! +Я слышу её шаги!
+()<Speaker>Командир</Speaker>||:Данделион, обезвредь её!
+NytoIsomer(7)<Speaker>Данделион</Speaker>||:Есть.
+()||<BGM>BGM_Empty</BGM><SE1>AVG_lifttable</SE1>:Секундой позже Махлиан опрокидывает стол и обмякшим кулём оседает на пол.
+M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:Что значит — образ виртуального сознания распадается?
+NytoIsomer(7)<Speaker>Данделион</Speaker>||<BGM>BGM_stage10</BGM>:Проще говоря — то же самое, что срыв нейронного облака у Куклы.
+RO635Mod(0)<Speaker>RO635</Speaker>||:Образ виртуального сознания? Это у Парадеуса аналог нейронного облака? Почему я раньше не слышала такого термина?
+NytoIsomer(7)<Speaker>Данделион</Speaker>||:Потому что я только что его придумала. +Я уже подтвердила наличие образа виртуального сознания у Махлиан — иными словами, она на сто процентов Нито. +Ещё замечу: сейчас её защита максимально ослаблена, так что рекомендую взломать её напрямую.
 RO635Mod(0)<Speaker>RO635</Speaker>||:...
-()<Speaker>Commander</Speaker>||:Why didn't you tell me earlier? Will it cause her harm?
-NytoIsomer(7)<Speaker>Dandelion</Speaker>||:You never asked. +And her current lack of resistance will actually minimize the damage we inflict.
-()<Speaker>Commander</Speaker>||:Then get started right away. I want answers!
-NytoIsomer(7)<Speaker>Dandelion</Speaker>||<黑点1>:Understood.
+()<Speaker>Командир</Speaker>||:Почему ты не сказала раньше? Это ей не навредит?
+NytoIsomer(7)<Speaker>Данделион</Speaker>||:Ты не спрашивал. +К тому же её текущее отсутствие сопротивления как раз минимизирует ущерб.
+()<Speaker>Командир</Speaker>||:Тогда начинай немедленно. Мне нужны ответы!
+NytoIsomer(7)<Speaker>Данделион</Speaker>||<黑点1>:Поняла.
