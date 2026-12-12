@@ -1,49 +1,49 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<黑屏2><BIN>1</BIN>:...
-()<Speaker></Speaker>||:Under the cover of night, a truck driving along a muddy road emerges from the woods on the outskirts of the city.
-NPC-handyman(0)<Speaker>Smuggler</Speaker>||:Verdammt...
-()<Speaker></Speaker>||:The heavy truck lurches as it goes over a bump on the road. The driver curses. +Fortunately, he won't have to make this blasted trip again for the rest of the week. +The truck slowly comes to a halt in front of a white building. This three-storey warehouse is surrounded by walls on all sides with electrified security fences on top. CCTV cameras are in every corner, leaving no blind spots. +This facility may be remote and secluded, but whoever thinks of burgling this place has to be insane.
-()<Speaker></Speaker>||<SE1>AVG_20Winter_Horn_Car</SE1>:The smuggler chuckles to himself at this amusing thought. But then he remembers his task and hurriedly honks his horn.
-NPC-handyman(0)<Speaker>Smuggler</Speaker>||:I've brought the goods!
-()<Speaker></Speaker>||<SE1>AVG_20Winter_Gate_Close</SE1>:Clatter... +At the sound of his horn, the gates slowly open.
+()<Speaker></Speaker>||:Под покровом ночи из леса на окраине города на раскисшую дорогу выезжает грузовик.
+NPC-handyman(0)<Speaker>Контрабандист</Speaker>||:Черт возьми...
+()<Speaker></Speaker>||:Тяжёлый грузовик подскакивает на ухабе. Водитель чертыхается. +К счастью, эту проклятую ходку ему больше не придётся повторять до конца недели. +Грузовик медленно останавливается перед белым зданием. Этот трёхэтажный склад обнесён стенами со всех сторон, а сверху — электрифицированные ограждения. По всем углам камеры наблюдения, слепых зон нет. +Объект может быть и глухой, и отдалённый, но тот, кто вздумает его обчистить, должен быть полным психом.
+()<Speaker></Speaker>||<SE1>AVG_20Winter_Horn_Car</SE1>:Контрабандист хмыкает про себя от этой забавной мысли. Но тут же вспоминает о задании и торопливо жмёт на клаксон.
+NPC-handyman(0)<Speaker>Контрабандист</Speaker>||:Товар привёз!
+()<Speaker></Speaker>||<SE1>AVG_20Winter_Gate_Close</SE1>:Лязг... +На звук клаксона ворота медленно открываются.
 Nyto(0)<Speaker>???</Speaker>||<BGM>BGM_Brain</BGM>:...
-()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Car_Open</SE1>:The familiar black-clad girl glides out from within. +The smuggler opens his door and jumps off the truck. He rolls his neck to relax his stiff muscles. +No matter how many times he's seen her, he is struck by her unusual prosthetics... But he knows better than to ask questions.
-NPC-handyman(0)<Speaker>Smuggler</Speaker>||:The quantity of this consignment is rather large. Give me a heads-up next time, okay?
-Nyto(0)<Speaker>???</Speaker>||:...Is it all here?
-NPC-handyman(0)<Speaker>Smuggler</Speaker>||:Yes, all of it.
-Nyto(0)<Speaker>???</Speaker>||:Then cease the deliveries for the time being. +We will get in touch when we have need of your service again. +You may go.
-NPC-handyman(0)<Speaker>Smuggler</Speaker>||:Tsk...
-()<Speaker></Speaker>||:They have been working together for quite some time, but this girl in black is as cold and unfriendly as ever. +To corporates like her, he's probably about as insignificant as a piece of rock on the ground.
-NPC-handyman(0)<Speaker>Smuggler</Speaker>||:I'll have to raise the price next time! +Delivering such dangerous stuff to the prison is a very high-risk job!
-()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Car_Close</SE1>:Anxious to leave this spooky place, the smuggler returns to his truck. +Rumble... +The engine comes to life, and the truck slowly drives away in the direction from which it came.
+()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Car_Open</SE1>:Знакомая девушка в чёрном выскальзывает наружу. +Контрабандист открывает дверь и спрыгивает с грузовика. Крутит шеей, разминая затёкшие мышцы. +Сколько бы раз он её ни видел, её необычные протезы каждый раз бьют по глазам... Но он знает: лучше не задавать вопросов.
+NPC-handyman(0)<Speaker>Контрабандист</Speaker>||:Партия в этот раз крупная. Предупреждай заранее в следующий раз, ладно?
+Nyto(0)<Speaker>???</Speaker>||:...Всё здесь?
+NPC-handyman(0)<Speaker>Контрабандист</Speaker>||:Да, всё.
+Nyto(0)<Speaker>???</Speaker>||:Тогда поставки пока прекрати. +Мы свяжемся, когда снова понадобятся твои услуги. +Можешь идти.
+NPC-handyman(0)<Speaker>Контрабандист</Speaker>||:Тц...
+()<Speaker></Speaker>||:Они работают вместе уже давно, но эта девчонка в чёрном всё такая же холодная и неприветливая. +Для таких, как она, корпоратов, он, наверное, не важнее камня под ногами.
+NPC-handyman(0)<Speaker>Контрабандист</Speaker>||:В следующий раз придётся поднять цену! +Доставлять такую опасную дрянь в тюрьму — работа очень рисковая!
+()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Car_Close</SE1>:Стремясь поскорее убраться из этого жуткого места, контрабандист возвращается в грузовик. +Рокот... +Двигатель оживает, и грузовик медленно уезжает туда, откуда приехал.
 Nyto(0)<Speaker>???</Speaker>||:...
-()<Speaker></Speaker>||<SE1>AVG_20Winter_Gate_Close</SE1>:The black-clad girl⁠—or rather, the Nyto⁠—follows the truck's departure with her eyes. Then she checks the surroundings one last time before retreating behind the walls.
-()<Speaker></Speaker>||:The gates close once again.
-()<Speaker></Speaker>||<SE1>AVG_whitenoise</SE1>:Pzzt⁠—
-()<Speaker></Speaker>||:However, the moment she enters the building, an electric fence on the walls suddenly gives off a spark before being deactivated. +Whoosh⁠— +A nimble figure steps onto the wall, vaults over the fence, and lands on the other side. +Three other figures repeat the same motions, all with practiced and nonchalant ease.
-()<Speaker>???</Speaker>||:Surveillance system is jammed.
-()<Speaker>???</Speaker>||:No active units detected.
-()<Speaker>???</Speaker>||:Good. Advance.
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:In a hidden corner, the conspiratorial whispers fade into the shadows along with these figures.
+()<Speaker></Speaker>||<SE1>AVG_20Winter_Gate_Close</SE1>:Девушка в чёрном — точнее, Нито — провожает грузовик взглядом. Затем в последний раз осматривает окрестности и скрывается за стенами.
+()<Speaker></Speaker>||:Ворота закрываются вновь.
+()<Speaker></Speaker>||<SE1>AVG_whitenoise</SE1>:Пшшш—
+()<Speaker></Speaker>||:Однако в тот самый миг, когда она входит в здание, одно из электрифицированных ограждений на стене вдруг искрит и отключается. +Вжух— +Ловкая фигура взбирается на стену, перемахивает через ограждение и приземляется по ту сторону. +Ещё три фигуры повторяют те же движения — отработанно и невозмутимо.
+()<Speaker>???</Speaker>||:Система наблюдения заглушена.
+()<Speaker>???</Speaker>||:Активных единиц не обнаружено.
+()<Speaker>???</Speaker>||:Хорошо. Вперёд.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:В укромном углу еле слышный шёпот стихает, растворяясь в тенях вместе с этими фигурами.
 ()<Speaker></Speaker>||:...
-AK12(0)<Speaker>AK-12</Speaker><Position>0,90</Position>||:No unusual activity in the left wing.
-AK15(0)<Speaker>AK-15</Speaker>||:No unusual activity in the right wing.
-RPK16(0)<Speaker>RPK-16</Speaker>||<SE1>AVG_tele_connect</SE1>:Breaking into their security system.
-NPC-Ange(0)<Speaker>Ange</Speaker>||:...Did you see that at the gates?
-NPC-Ange(0);AK15(0)<Speaker>AK-15</Speaker>||:It was a Nyto.
-NPC-Ange(0);AK12(0)<Speaker>AK-12</Speaker><Position>0,60</Position>||:She didn't even bother to hide her prosthetics. I honestly don't know what to say. +Aren't they concerned about being recognized?
-NPC-Ange(0)<Speaker>Ange</Speaker>;AK12(0)||:Only very few smugglers have channels into Berlin Prison, and even fewer have the means to deliver hallucinogens. +They seem awfully careless with such valuable assets.
-NPC-Ange(0);RPK16(0)<Speaker>RPK-16</Speaker>||:They probably kill these smugglers after one or two deliveries and give the job to someone new. +Their business model will only give them a bad name in the Berlin underground black market. +But they don't seem to have a shortage of slingers, so either the local gangs are really that stupid, or the orchestrator behind the scenes is in charge of the black market itself.
-NPC-Ange(0);AK15(0)<Speaker>AK-15</Speaker>||:This building is owned by Galatea Corporation. +More specifically...by Gray.
-NPC-Ange(0)<Speaker>Ange</Speaker>||:Every clue leads back to her... Looks like we can raise the net soon. +Can we enter the building?
-RPK16(0)<Speaker>RPK-16</Speaker>||<SE1>AVG_21Winter_Error</SE1>:The security system is very sophisticated. I can loop the CCTV cameras and turn off the alarms, but the rest is up to you.
-AK15(0)<Speaker>AK-15</Speaker>||:You shouldn't have come with us. You should've stayed at the apartment with 94.
-NPC-Ange(0)<Speaker>Ange</Speaker>||:94 is perfectly capable of watching the kid on her own. +If I'd stayed, I'd have to deal with his questions about your whereabouts. +Besides...I won't rest easy until I've seen the results with my own eyes.
-NPC-Ange(0);AK12(0)<Speaker>AK-12</Speaker><Position>0,60</Position>||:Just to make it clear... What we're about to do is absolutely illegal. +Depending on the outcome, it could greatly jeopardize your position.
-NPC-Ange(0)<Speaker>Ange</Speaker>;AK12(0)||:Not my problem. The Earl would have to sort it out. +As long as we have the evidence, he can lock this place down. +He'd better be prepared for such contingencies if he wants something from me.
-AK12(4)<Speaker>AK-12</Speaker><Position>0,60</Position>||:I'm surprised Zelinsky even put up with you for so long.
-RPK16(0)<Speaker>RPK-16</Speaker>||<SE1>AVG_tele_connect</SE1>:The emergency exit is open.
-AK12(4)<Speaker>AK-12</Speaker><Position>0,60</Position>||:Then it's a go. Remember to keep your weapons loaded. +And you, Ange, stay behind me and don't do anything rash.
-NPC-Ange(0)<Speaker>Ange</Speaker>||:...Let's go.
+AK12(0)<Speaker>AK-12</Speaker><Position>0,90</Position>||:В левом крыле без активности.
+AK15(0)<Speaker>AK-15</Speaker>||:В правом крыле без активности.
+RPK16(0)<Speaker>РПК-16</Speaker>||<SE1>AVG_tele_connect</SE1>:Взламываю их систему безопасности.
+NPC-Ange(0)<Speaker>Андже</Speaker>||:...Ты видела, что было у ворот?
+NPC-Ange(0);AK15(0)<Speaker>AK-15</Speaker>||:Это была Нито.
+NPC-Ange(0);AK12(0)<Speaker>AK-12</Speaker><Position>0,60</Position>||:Она даже не потрудилась скрыть протезы. Честно, не знаю, что и сказать. +Их что, не волнует, что их могут опознать?
+NPC-Ange(0)<Speaker>Андже</Speaker>;AK12(0)||:Лишь у очень немногих контрабандистов есть каналы в берлинскую тюрьму, и ещё меньше тех, кто способен доставить галлюциногены. +А они обращаются с такими ценными активами на удивление небрежно.
+NPC-Ange(0);RPK16(0)<Speaker>РПК-16</Speaker>||:Скорее всего, они убивают этих контрабандистов после одной-двух поставок и передают дело новому. +Такая схема работы только испортит им репутацию на берлинском чёрном рынке. +Но у них, похоже, нет недостатка в курьерах — значит, либо местные банды и правда настолько тупы, либо кукловод за кулисами сам заправляет чёрным рынком.
+NPC-Ange(0);AK15(0)<Speaker>AK-15</Speaker>||:Это здание принадлежит корпорации «Галатея». +Точнее... Грей.
+NPC-Ange(0)<Speaker>Андже</Speaker>||:Все нити ведут к ней... Похоже, скоро можно затягивать сеть. +Можем войти в здание?
+RPK16(0)<Speaker>РПК-16</Speaker>||<SE1>AVG_21Winter_Error</SE1>:Система безопасности очень серьёзная. Я могу зациклить камеры и отключить сигнализацию, но дальше - на вас.
+AK15(0)<Speaker>AK-15</Speaker>||:Зря ты пошла с нами. Осталась бы в квартире с 94-й.
+NPC-Ange(0)<Speaker>Андже</Speaker>||:94-я прекрасно справится с присмотром за пацаном сама. +Если бы я осталась, пришлось бы отвечать на его вопросы о том, где вы. +К тому же... я не успокоюсь, пока не увижу результат своими глазами.
+NPC-Ange(0);AK12(0)<Speaker>AK-12</Speaker><Position>0,60</Position>||:Чтобы было ясно... То, что мы собираемся сделать, абсолютно незаконно. +В зависимости от исхода это может серьёзно подставить тебя.
+NPC-Ange(0)<Speaker>Андже</Speaker>;AK12(0)||:Не моя проблема. Пусть Граф разбирается. +Будут доказательства — он сможет закрыть это место. +Ему лучше быть готовым к таким форс-мажорам, если он хочет что-то от меня получить.
+AK12(4)<Speaker>AK-12</Speaker><Position>0,60</Position>||:Удивляюсь, как Зелинский вообще столько тебя терпел.
+RPK16(0)<Speaker>РПК-16</Speaker>||<SE1>AVG_tele_connect</SE1>:Запасной выход открыт.
+AK12(4)<Speaker>AK-12</Speaker><Position>0,60</Position>||:Тогда пошли. Не забывайте держать оружие снятым с предохраниетля. +А ты, Андже, держись за мной и не лезь на рожон.
+NPC-Ange(0)<Speaker>Андже</Speaker>||:...Идём.
 ()<Speaker></Speaker>||:...
 ()||<黑屏1>:
