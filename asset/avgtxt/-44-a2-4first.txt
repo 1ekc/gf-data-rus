@@ -1,27 +1,27 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker></Speaker>||<黑屏2><BIN>222</BIN><BGM>BGM_Brain</BGM>:Inside the warehouse, the black-clad Nyto who has just met with the smuggler is walking down an aisle. +On both sides, white soldiers are loading crates of formulations onto conveyor belts in an orderly fashion. +The Nyto passes through the files of soldiers and arrive before a Nyto in white at the end of the aisle.
-NytoWhite(0)<Speaker>White Nyto</Speaker>||:Well?
-NytoWhite(0);Nyto(0)<Speaker>Nyto</Speaker>||:That man has outlived his usefulness.
-NytoWhite(0)<Speaker>White Nyto</Speaker>;Nyto(0)||:And the replacement?
-NytoWhite(0);Nyto(0)<Speaker>Nyto</Speaker>||:The Doctor will send him over soon.
-NytoWhite(0)<Speaker>White Nyto</Speaker>;Nyto(0)||:The next batch is to be delivered to Narciss. +Handle it in person.
-Nyto(0)<Speaker>Nyto</Speaker>||:Understood.
-()<Speaker></Speaker>||:The black Nyto nods. Then she looks up at the white Nyto.
-Nyto(0)<Speaker>Nyto</Speaker>||:How much longer do we have to work here?
-NytoWhite(0)<Speaker>White Nyto</Speaker>||:...
-()<Speaker></Speaker>||:The white Nyto makes no effort to answer the black Nyto's query. +She gazes at her silently, takes two steps closer, and tilts her head up with a hand.
-Nyto(0)<Speaker>Nyto</Speaker>||:...?
-()<Speaker></Speaker>||:The black Nyto is puzzled by the gesture, but she obviously finds it unnerving. +Then...
-()<Speaker></Speaker>||<SE1>AVG_Slap</SE1>:Slap! +The white Nyto smacks her squarely across the face, sending her rolling across the floor.
-NytoWhite(0)<Speaker>White Nyto</Speaker>||:I did not give you permission to ask questions... +...So keep your mouth shut.
-Nyto(0)<Speaker>Nyto</Speaker>||:I'm sorry...
-()<Speaker></Speaker>||:The black Nyto scrambles back onto her feet and keeps her head bowed in repentance.
-NytoWhite(0)<Speaker>White Nyto</Speaker>||:Operation Cocoon takes precedence over everything else. +Since Morridow has ordered us to aid the Doctor... +That's what we'll do. +Do you intend to defy Father?
-Nyto(0)<Speaker>Nyto</Speaker>||:N-No...
-()<Speaker></Speaker>||<SE1>AVG_ElecSpace</SE1><BGM>BGM_Empty</BGM>:While the white Nyto is admonishing the other Nyto, their internal comms suddenly go off.
-NytoWhite(0)<Speaker>White Nyto</Speaker>||:...!
-Nyto(0)<Speaker>Nyto</Speaker>||:...!
-()<Speaker></Speaker>||<BGM>10056</BGM>:The two Nytos freeze for a second before turning to look in the other direction. +Noticing their movement, all the white soldiers also put down the merchandise they've been handling and pick up their weapons.
-NytoWhite(0)<Speaker>White Nyto</Speaker>||:Intruders! +Eliminate them!
+()<Speaker></Speaker>||<黑屏2><BIN>222</BIN><BGM>BGM_Brain</BGM>:Внутри склада, облачённая в чёрное Нито, только что встретившаяся с контрабандистом, идёт по проходу. +По обе стороны белые солдаты размеренно грузят ящики с формуляциями на конвейерные ленты. +Нито проходит мимо шеренг солдат и останавливается перед Нито в белом в конце прохода.
+NytoWhite(0)<Speaker>Белая Нито</Speaker>||:Ну?
+NytoWhite(0);Nyto(0)<Speaker>Нито</Speaker>||:Этот человек отжил своё.
+NytoWhite(0)<Speaker>Белая Нито</Speaker>;Nyto(0)||:А замена?
+NytoWhite(0);Nyto(0)<Speaker>Нито</Speaker>||:Доктор скоро его пришлёт.
+NytoWhite(0)<Speaker>Белая Нито</Speaker>;Nyto(0)||:Следующую партию доставить Нарциссу. +Займись этим лично.
+Nyto(0)<Speaker>Нито</Speaker>||:Поняла.
+()<Speaker></Speaker>||:Чёрная Нито кивает. Затем поднимает взгляд на белую Нито.
+Nyto(0)<Speaker>Нито</Speaker>||:Сколько нам ещё здесь вкалывать?
+NytoWhite(0)<Speaker>Белая Нито</Speaker>||:...
+()<Speaker></Speaker>||:Белая Нито даже не пытается ответить на вопрос чёрной Нито. +Она молча смотрит на неё, делает два шага ближе и приподнимает ей голову рукой.
+Nyto(0)<Speaker>Нито</Speaker>||:...?
+()<Speaker></Speaker>||:Чёрная Нито озадачена этим жестом, но он явно её нервирует. +Затем...
+()<Speaker></Speaker>||<SE1>AVG_Slap</SE1>:Шлёп! +Белая Нито бьёт её наотмашь по лицу, отправляя кувыркаться по полу.
+NytoWhite(0)<Speaker>Белая Нито</Speaker>||:Я не давала тебе разрешения задавать вопросы... +...Так что держи рот на замке.
+Nyto(0)<Speaker>Нито</Speaker>||:Прости...
+()<Speaker></Speaker>||:Чёрная Нито вскакивает на ноги и стоит с опущенной головой, каясь.
+NytoWhite(0)<Speaker>Белая Нито</Speaker>||:Операция «Кокон» важнее всего остального. +Раз Морридоу приказала нам помогать Доктору... +Значит, так и сделаем. +Ты что, собираешься пойти против Отца?
+Nyto(0)<Speaker>Нито</Speaker>||:Н-Нет...
+()<Speaker></Speaker>||<SE1>AVG_ElecSpace</SE1><BGM>BGM_Empty</BGM>:Пока белая Нито отчитывает другую Нито, их внутренняя связь внезапно обрывается.
+NytoWhite(0)<Speaker>Белая Нито</Speaker>||:...!
+Nyto(0)<Speaker>Нито</Speaker>||:...!
+()<Speaker></Speaker>||<BGM>10056</BGM>:Обе Нито замирают на секунду, затем оборачиваются в другую сторону. +Заметив их движение, все белые солдаты тоже бросают товар, который обрабатывали, и хватаются за оружие.
+NytoWhite(0)<Speaker>Белая Нито</Speaker>||:Нарушители! +Уничтожить их!
 ()<Speaker></Speaker>||:...
 ()||<黑点1><BIN>10</BIN>:
