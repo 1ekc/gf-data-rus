@@ -2,62 +2,62 @@
 ()||<黑点2><BIN>447</BIN><BGM>m_avg_labyrinth</BGM>:In the Western Tower.
 ()||<SE1>AVG_Wheelchair</SE1><SE1>AVG_Team_Running</SE1>:The corridor is filled with the sound of footsteps, rolling pushcart wheels, and various objects clanging against each other. +An endless stream of Nytos come and go, steadily clearing out the materials in the storeroom.
 ()||:Ashley enters the elevator expressionlessly. As the doors slowly close, the world returns to silence.
-Nyto(1)<Speaker>Black Nyto</Speaker>||:Big Sister Ashley, are we really going to dump all these supplies?
-NytoWhite(0)<Speaker>Ashley</Speaker>||:They're just ordinary materials. Getting rid of them is no big loss.
+Nyto(1)<Speaker>Чёрная Нито</Speaker>||:Big Sister Ashley, are we really going to dump all these supplies?
+NytoWhite(0)<Speaker>Эшли</Speaker>||:They're just ordinary materials. Getting rid of them is no big loss.
 ()||<SE1>AVG_BaseDoor_Open</SE1>:Ding. The elevator doors open, and Ashley strides into the last storage room.
 ()||<黑点1>:
 ()||<黑点2><BIN>229</BIN><SE1>AVG_BaseDoor_Open</SE1>:The negative-pressure door opens. Ashley scans the expensive supplies around her before making a call.
-NytoWhite(0)<Speaker>Ashley</Speaker>||:Big Sister Nemhran, we've finished destroying the contents of the supply rooms on levels 1 through 18 of the Western Tower. +I've just entered the storeroom on level 19 and sent you the inventory list.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><scan><通讯框>||:<color=#00CCFF>Go straight down. Fourth rack, first shelf. Open the safe you find there.</color>
+NytoWhite(0)<Speaker>Эшли</Speaker>||:Big Sister Nemhran, we've finished destroying the contents of the supply rooms on levels 1 through 18 of the Western Tower. +I've just entered the storeroom on level 19 and sent you the inventory list.
+NPC-Nemhran(0)<Speaker>Немран</Speaker><scan><通讯框>||:<color=#00CCFF>Go straight down. Fourth rack, first shelf. Open the safe you find there.</color>
 ()||<SE1>AVG_tele_connect</SE1>:Beep—keycode received. +Ashley soon locates the safe and opens it carefully. +The safe contains another lockbox. Ashley takes it out; it feels very light in her hands.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><scan><通讯框>||:<color=#00CCFF>Bring that box back—be careful with it.</color>
-NytoWhite(0)<Speaker>Ashley</Speaker>||:What about the other mat—
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><scan><通讯框>||:<color=#00CCFF>Throw them all into Incinerator No. 8 in the power plant.</color>
-NytoWhite(0)<Speaker>Ashley</Speaker>||:Understood!
+NPC-Nemhran(0)<Speaker>Немран</Speaker><scan><通讯框>||:<color=#00CCFF>Bring that box back—be careful with it.</color>
+NytoWhite(0)<Speaker>Эшли</Speaker>||:What about the other mat—
+NPC-Nemhran(0)<Speaker>Немран</Speaker><scan><通讯框>||:<color=#00CCFF>Throw them all into Incinerator No. 8 in the power plant.</color>
+NytoWhite(0)<Speaker>Эшли</Speaker>||:Understood!
 ()||:Ashley gestures at the Nytos behind her, and they start clearing the storeroom.
 ()||<黑点1>:
 ()||<黑点2><BIN>417</BIN>:Bee Sting Control Center, Eastern Tower.
 ()||:Deleting redundant data... +Deleting temporary map data... +Deleting top secret files...
 ()||:On the big screen, countless progress bars appear, fill up and vanish one after the other. +The red progress bar on the bottom is at 35.3% and advancing in small increments.
-NPC-Nemhran(0)<Position>0,30</Position><Speaker>Nemhran</Speaker>||:...
+NPC-Nemhran(0)<Position>0,30</Position><Speaker>Немран</Speaker>||:...
 ()||:Nemhran is standing by the window and looking down on all of Avernus through the glass. +Everything below her looks tiny from her vantage point that is over several hundred meters in the air. +The Nytos move like ants, and bean-sized trucks travel back and forth on the platform at the bottom.
-()<Speaker>System</Speaker>||<SE1>AVG_21Winter_Error</SE1>:<color=#FFFF00>ERROR! Outpost P237 is not responding. Data deletion failed.</color>
-NPC-Nemhran(0)<Position>0,30</Position><Speaker>Nemhran</Speaker>||:Squad E3, head to post P237. Retrieve the operation terminal and storage devices and throw them into Incinerator No. 7.
-()<Speaker>Mellow Voice</Speaker>||:<color=#00CCFF>Yes, Big Sister Nemhran.</color>
-()<Speaker>System</Speaker>||<SE1>AVG_21Winter_Error</SE1>:<color=#FFFF00>ERROR! Abnormality detected in Eastern Tower power circuit W22!</color>
-NPC-Nemhran(0)<Position>0,30</Position><Speaker>Nemhran</Speaker>||:E5, what's going on in the Eastern Tower?
-()<Speaker>Crisp Voice</Speaker>||:<color=#00CCFF>I'll check on it right away!</color>
+()<Speaker>Система</Speaker>||<SE1>AVG_21Winter_Error</SE1>:<color=#FFFF00>ERROR! Outpost P237 is not responding. Data deletion failed.</color>
+NPC-Nemhran(0)<Position>0,30</Position><Speaker>Немран</Speaker>||:Squad E3, head to post P237. Retrieve the operation terminal and storage devices and throw them into Incinerator No. 7.
+()<Speaker>Мягкий голос</Speaker>||:<color=#00CCFF>Yes, Big Sister Nemhran.</color>
+()<Speaker>Система</Speaker>||<SE1>AVG_21Winter_Error</SE1>:<color=#FFFF00>ERROR! Abnormality detected in Eastern Tower power circuit W22!</color>
+NPC-Nemhran(0)<Position>0,30</Position><Speaker>Немран</Speaker>||:E5, what's going on in the Eastern Tower?
+()<Speaker>Четкий голос</Speaker>||:<color=#00CCFF>I'll check on it right away!</color>
 ()||:Shortly afterwards.
-()<Speaker>Crisp Voice</Speaker>||:<color=#00CCFF>Big Sister Morridow was destroying the lab specimens. One of them escaped their containment capsule and caused a bit of a disturbance...</color>
-NPC-Nemhran(0)<Position>0,30</Position><Speaker>Nemhran</Speaker>||:...Send someone over to repair the circuit. The power supply in the Eastern Tower must be secured.
-()<Speaker>Crisp Voice</Speaker>||:<color=#00CCFF>Yes, Big Sister Nemhran.</color>
+()<Speaker>Четкий голос</Speaker>||:<color=#00CCFF>Big Sister Morridow was destroying the lab specimens. One of them escaped their containment capsule and caused a bit of a disturbance...</color>
+NPC-Nemhran(0)<Position>0,30</Position><Speaker>Немран</Speaker>||:...Send someone over to repair the circuit. The power supply in the Eastern Tower must be secured.
+()<Speaker>Четкий голос</Speaker>||:<color=#00CCFF>Yes, Big Sister Nemhran.</color>
 ()||:Nemhran continues giving orders without missing a beat. No matter what happens, she deals with it calmly and efficiently. +It's just like every other day in Avernus, although this one is busier than most. +The clock ticks on. +The red progress bar is slowly advancing...
 ()||<黑点1>:
 ()||<黑点2>:Inside the Bee Sting Control Center.
 ()||<SE1>AVG_File_Put</SE1>:Ashley carefully places the box on the table, rotates it 180 degrees, and slides it over to Nemhran.
-NytoWhite(0)<Speaker>Ashley</Speaker>||:Big Sister Nemhran.
+NytoWhite(0)<Speaker>Эшли</Speaker>||:Big Sister Nemhran.
 ()||:There is a rare look of tenderness on Nemhran's face as her slender fingers caress the box.
-NytoWhite(0)<Speaker>Ashley</Speaker>||:The storerooms on levels 1 through 20 of the Western Tower have been cleared. All expendable items have been destroyed, and 661 terminals containing data have been incinerated.
+NytoWhite(0)<Speaker>Эшли</Speaker>||:The storerooms on levels 1 through 20 of the Western Tower have been cleared. All expendable items have been destroyed, and 661 terminals containing data have been incinerated.
 ()||:Nemhran moves the box behind her without a second thought. +The progress bar on the main screen is now at 67.1%.
-NPC-Nemhran(0)<Position>0,30</Position><Speaker>Nemhran</Speaker>||:What is the progress on the equipment transfer?
-NPC-Nemhran(0)<Position>0,30</Position>;NytoWhite(0)<Speaker>Ashley</Speaker>||:...We've finished taking down the second batch and are loading it onto the trucks now. We are about to begin dismantling the core components for the third batch.
-NPC-Nemhran(0)<Position>0,30</Position><Speaker>Nemhran</Speaker>;NytoWhite(0)||:It's taking too long.
-NPC-Nemhran(0)<Position>0,30</Position>;NytoWhite(0)<Speaker>Ashley</Speaker>||:Most of our people have been transferred to the Eastern Tower, so—
-NPC-Nemhran(0)<Position>0,30</Position><Speaker>Nemhran</Speaker>;NytoWhite(0)||:I don't want excuses. I want results.
-NytoWhite(0)<Speaker>Ashley</Speaker>||:I will take care of it immediately.
+NPC-Nemhran(0)<Position>0,30</Position><Speaker>Немран</Speaker>||:What is the progress on the equipment transfer?
+NPC-Nemhran(0)<Position>0,30</Position>;NytoWhite(0)<Speaker>Эшли</Speaker>||:...We've finished taking down the second batch and are loading it onto the trucks now. We are about to begin dismantling the core components for the third batch.
+NPC-Nemhran(0)<Position>0,30</Position><Speaker>Немран</Speaker>;NytoWhite(0)||:It's taking too long.
+NPC-Nemhran(0)<Position>0,30</Position>;NytoWhite(0)<Speaker>Эшли</Speaker>||:Most of our people have been transferred to the Eastern Tower, so—
+NPC-Nemhran(0)<Position>0,30</Position><Speaker>Немран</Speaker>;NytoWhite(0)||:I don't want excuses. I want results.
+NytoWhite(0)<Speaker>Эшли</Speaker>||:I will take care of it immediately.
 ()||:Just as Ashley bows and prepares to leave, Nemhran speaks again.
-NPC-Nemhran(0)<Position>0,30</Position><Speaker>Nemhran</Speaker>||:Oh yes, as for the half-finished items on the production lines... +Dispose of them.
+NPC-Nemhran(0)<Position>0,30</Position><Speaker>Немран</Speaker>||:Oh yes, as for the half-finished items on the production lines... +Dispose of them.
 ()||:Ashley bows deeply, trying not to let her fear show.
-NytoWhite(0)<Speaker>Ashley</Speaker>||:Yes, Big Sister Nemhran.
+NytoWhite(0)<Speaker>Эшли</Speaker>||:Yes, Big Sister Nemhran.
 ()||:Ashley slowly departs.
 ()||:Nemhran massages her temple and relaxes a little.
-NPC-Nemhran(0)<Position>0,30</Position><Speaker>Nemhran</Speaker>||:Sana.
-NPC-Nemhran(0)<Position>0,30</Position>;NPC-Sana(7)<scan><通讯框><Speaker>Sana</Speaker>||:<color=#00CCFF>...What is it?</color>
-NPC-Nemhran(0)<Position>0,30</Position><Speaker>Nemhran</Speaker>;NPC-Sana(7)||:I have a gift for you, from Moscow. +It'll be in the usual place.
-NPC-Nemhran(0)<Position>0,30</Position>;NPC-Sana(7)<scan><通讯框><Speaker>Sana</Speaker>||:<color=#00CCFF>Is this going to cause problems for you again?</color>
-NPC-Nemhran(0)<Position>0,30</Position><Speaker>Nemhran</Speaker>;NPC-Sana(7)||:No, they're just some dead plant specimens.
-NPC-Nemhran(0)<Position>0,30</Position>;NPC-Sana(7)<scan><通讯框><Speaker>Sana</Speaker>||:<color=#00CCFF>...That's good.</color> +<color=#00CCFF>After waking up this time, will I have to go to sleep again?</color>
-NPC-Nemhran(0)<Position>0,30</Position><Speaker>Nemhran</Speaker>||:...Don't be scared. I'll be with you.
+NPC-Nemhran(0)<Position>0,30</Position><Speaker>Немран</Speaker>||:Sana.
+NPC-Nemhran(0)<Position>0,30</Position>;NPC-Sana(7)<scan><通讯框><Speaker>Сана</Speaker>||:<color=#00CCFF>...What is it?</color>
+NPC-Nemhran(0)<Position>0,30</Position><Speaker>Немран</Speaker>;NPC-Sana(7)||:I have a gift for you, from Moscow. +It'll be in the usual place.
+NPC-Nemhran(0)<Position>0,30</Position>;NPC-Sana(7)<scan><通讯框><Speaker>Сана</Speaker>||:<color=#00CCFF>Is this going to cause problems for you again?</color>
+NPC-Nemhran(0)<Position>0,30</Position><Speaker>Немран</Speaker>;NPC-Sana(7)||:No, they're just some dead plant specimens.
+NPC-Nemhran(0)<Position>0,30</Position>;NPC-Sana(7)<scan><通讯框><Speaker>Сана</Speaker>||:<color=#00CCFF>...That's good.</color> +<color=#00CCFF>After waking up this time, will I have to go to sleep again?</color>
+NPC-Nemhran(0)<Position>0,30</Position><Speaker>Немран</Speaker>||:...Don't be scared. I'll be with you.
 ()||<黑点1>:
 ()||<黑点2><BIN>467</BIN><SE1>AVG_BaseDoor_Open</SE1>:Splash. There is movement in the pipes below the platform.
 ()||<SE1>AVG_2023Slow_Came_to_surface</SE1>:Green-colored waste fluids, mixed with countless artificial humanoids, pour into an underground crevice.
@@ -66,23 +66,23 @@ NPC-Nemhran(0)<Position>0,30</Position><Speaker>Nemhran</Speaker>||:...Don't be 
 ()||:...
 ()||<黑点1><SE1>Stop_AVG_loop</SE1><BGM>BGM_Empty</BGM>:
 ()||<黑点2><BIN>247</BIN><BGM>GF_22W_BGM_3</BGM>:...
-NPC-MorridowNew(0)<scan><通讯框><Speaker>Morridow</Speaker>||:<color=#00CCFF>All the hazardous samples in the specimen rooms have been dealt with.</color>
-NPC-grig(0)<scan><通讯框><Speaker>Grig</Speaker>||:<color=#00CCFF>Defensive forces in the Eastern Tower have been deployed. Awaiting instructions.</color>
-NPC-Bramedb(3)<scan><通讯框><Speaker>Bramedb</Speaker>||:<color=#00CCFF>All expendables in the training rooms have been taken care of.</color>
-NytoWhite(0)<scan><通讯框><Speaker>Ashley</Speaker>||:<color=#00CCFF>The core equipment for the Eastern Tower has been dismantled. All supplies apart from the ones you highlighted are being transported.</color>
-NytoWhite(0)<scan><通讯框><Speaker>White Nyto</Speaker>||:<color=#00CCFF>The power circuit in the Eastern Tower has been repaired. Two backup circuits are now activated.</color>
-Nyto(1)<scan><通讯框><Speaker>Black Nyto</Speaker>||:<color=#00CCFF>The Eastern Tower force field has been examined. Ready for activation at any time.</color>
-NPC-Nemhran(0)<Position>0,30</Position><Speaker>Nemhran</Speaker>||:Activate it now.
-Nyto(1)<scan><通讯框><Speaker>Black Nyto</Speaker>||:<color=#00CCFF>Copy that.</color>
-NPC-Nemhran(0)<Position>0,30</Position><Speaker>Nemhran</Speaker>||<SE1>AVG_whitenoise</SE1>:All Nytos, link your VCIs to mine. +I'm giving a general order.
-NytoWhite(0)<scan><通讯框><Speaker>Ashley</Speaker>||:<color=#00CCFF>At once. Establishing connection.</color>
-NPC-Bramedb(3)<scan><通讯框><Speaker>Bramedb</Speaker>||:<color=#00CCFF>You know I can't, given my attack methods.</color>
-NPC-Nemhran(0)<Position>0,30</Position><Speaker>Nemhran</Speaker>||:You, Morridow, and Grig just have to stick to your allocated positions and timings.
-NPC-Bramedb(3)<scan><通讯框><Speaker>Bramedb</Speaker>||:<color=#00CCFF>No problem.</color>
+NPC-MorridowNew(0)<scan><通讯框><Speaker>Морридоу</Speaker>||:<color=#00CCFF>All the hazardous samples in the specimen rooms have been dealt with.</color>
+NPC-grig(0)<scan><通讯框><Speaker>Григ</Speaker>||:<color=#00CCFF>Defensive forces in the Eastern Tower have been deployed. Awaiting instructions.</color>
+NPC-Bramedb(3)<scan><通讯框><Speaker>Брамедб</Speaker>||:<color=#00CCFF>All expendables in the training rooms have been taken care of.</color>
+NytoWhite(0)<scan><通讯框><Speaker>Эшли</Speaker>||:<color=#00CCFF>The core equipment for the Eastern Tower has been dismantled. All supplies apart from the ones you highlighted are being transported.</color>
+NytoWhite(0)<scan><通讯框><Speaker>Белая Нито</Speaker>||:<color=#00CCFF>The power circuit in the Eastern Tower has been repaired. Two backup circuits are now activated.</color>
+Nyto(1)<scan><通讯框><Speaker>Чёрная Нито</Speaker>||:<color=#00CCFF>The Eastern Tower force field has been examined. Ready for activation at any time.</color>
+NPC-Nemhran(0)<Position>0,30</Position><Speaker>Немран</Speaker>||:Activate it now.
+Nyto(1)<scan><通讯框><Speaker>Чёрная Нито</Speaker>||:<color=#00CCFF>Copy that.</color>
+NPC-Nemhran(0)<Position>0,30</Position><Speaker>Немран</Speaker>||<SE1>AVG_whitenoise</SE1>:All Nytos, link your VCIs to mine. +I'm giving a general order.
+NytoWhite(0)<scan><通讯框><Speaker>Эшли</Speaker>||:<color=#00CCFF>At once. Establishing connection.</color>
+NPC-Bramedb(3)<scan><通讯框><Speaker>Брамедб</Speaker>||:<color=#00CCFF>You know I can't, given my attack methods.</color>
+NPC-Nemhran(0)<Position>0,30</Position><Speaker>Немран</Speaker>||:You, Morridow, and Grig just have to stick to your allocated positions and timings.
+NPC-Bramedb(3)<scan><通讯框><Speaker>Брамедб</Speaker>||:<color=#00CCFF>No problem.</color>
 ()||<黑点1>:
 ()||<黑点2><BIN>417</BIN>:
 ()||:Inside the Bee Sting Control Center, messages pour in and fill the screen like an endless flood.
-NPC-Nemhran(0)<Position>0,30</Position><Speaker>Nemhran</Speaker>||:Time to make yourself useful for the last time, rejects.
+NPC-Nemhran(0)<Position>0,30</Position><Speaker>Немран</Speaker>||:Time to make yourself useful for the last time, rejects.
 ()||<黑屏1>:
 ()||<黑屏2><BIN>487</BIN><SE1>AVG_Tinnitus</SE1>:The power plant's output soars, and the humming of cables slowly spreads up from the bottom of the tower. +Lights flickers all over the looming Eastern Tower. +Invisible shields appear and expand all over its surface, joining together seamlessly until they envelope it completely, like the skin of a banana protecting its "flesh". +The Eastern Tower's force field is now operational.
 ()||<黑点1>:

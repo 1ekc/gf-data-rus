@@ -32,7 +32,7 @@ K5(0);R93(0)<Speaker>R93</Speaker><Position>0,-100</Position>||:No, it wasn't me
 K5(0)<Speaker>K5</Speaker>;R93(0)<Position>0,-100</Position>||:Eh?! Then what's going on?
 K5(0);R93(0)<Speaker>R93</Speaker><Position>0,-100</Position>||:Maybe they accidentally hit a propane tank by the side of the road. Aren't the streets usually littered with those things?
 K5(0)<Speaker>K5</Speaker>||:Maybe...?+Looks like the wheel of fortune has finally started turning in your favor!
-()<Speaker>Sound of Grinding Teeth</Speaker>||:What kind of dumb luck is this...?!
+()<Speaker>Звук скрежета зубов</Speaker>||:What kind of dumb luck is this...?!
 K5(0)<Speaker>K5</Speaker>||:Huh? Did you say something?
 ()<Speaker></Speaker>||:...
 R93(0)<Speaker>R93</Speaker><Position>0,-100</Position>||:Were you...hearing things?+Aw, it doesn't matter. Come, let's see what the enemies dropped, then we'll wait somewhere else.
@@ -59,9 +59,9 @@ K5(0)<Speaker>K5</Speaker>||:I hope this works. See you around!
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN><SE1>AVG_tinnitus_0</SE1>:—
 ()<Speaker>R93</Speaker>||:Oh no...
-()<Speaker>Smug Voice</Speaker>||:Heehee~ you've got nowhere to run now.
+()<Speaker>Самодовольный голос</Speaker>||:Heehee~ you've got nowhere to run now.
 ()<Speaker>R93</Speaker>||:W-wait a minute, aren't you a Griffin Doll?+We're all colleagues, right? Surely we can talk things out!
-()<Speaker>Smug Voice</Speaker>||:Unfortunately, I'm not a member of your company. You'd better savor your last moments in the game.
+()<Speaker>Самодовольный голос</Speaker>||:Unfortunately, I'm not a member of your company. You'd better savor your last moments in the game.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>300</BIN>:...
 HK416Mod(0)<Speaker>416</Speaker>||:Have you gotten your target yet?
@@ -84,7 +84,7 @@ UMP9Mod(0)<Speaker>UMP9</Speaker><Shake>0.1</Shake>||<SE1>AVG_The_Division_Bagga
 HK416Mod(0)<Speaker>416</Speaker>||<SE1>AVG_The_Division_Baggage_bomb_Activation</SE1>:Wait, that's...!
 ()<Speaker></Speaker>||<SE1>Explode</SE1>:Boom!
 ()<Speaker></Speaker>||:An explosion goes off at the terminus of 9's dodge roll. There is a blaze of fiery light, and 9 looks like a squashed frog on the ground, her face blackened by soot.
-()<Speaker>System</Speaker>||:Player "Reina" has been killed by a suitcase bomb.
+()<Speaker>Система</Speaker>||:Player "Reina" has been killed by a suitcase bomb.
 UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||:<color=#00CCFF>...</color>
 HK416Mod(0)<Speaker>416</Speaker>;UMP45Mod(0)||:So, would you like to comment on the dearly departed?
 HK416Mod(0);UMP45Mod(0)<Speaker>UMP45</Speaker>||:<color=#00CCFF>When I catch up to you, I'll let my fists do the talking.</color>+<color=#00CCFF>...What about the target?</color>
@@ -104,23 +104,23 @@ R93()<Speaker>R93</Speaker>||:...Aw, what rotten luck... It's absolutely terribl
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>159</BIN><Night>:—On the other side.
 Vector(0)<Speaker>Vector</Speaker>||<SE1>Select</SE1><BGM>GF_xDivision_Scene3</BGM>:...
-HK416(6)<Speaker>Fang</Speaker>||:...+I thought it would be over soon, but you're more resilient than I expected. I'll give you that much.
+HK416(6)<Speaker>Клык</Speaker>||:...+I thought it would be over soon, but you're more resilient than I expected. I'll give you that much.
 Vector(0)<Speaker>Vector</Speaker>||:I wouldn't be standing here if I couldn't endure this.
-NPC-Dima(1)<Speaker>Dima</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Well done, Agent! You managed to corner her!</color>+<color=#00CCFF>Quick, finish her off while you have the chance!</color>
+NPC-Dima(1)<Speaker>Дима</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Well done, Agent! You managed to corner her!</color>+<color=#00CCFF>Quick, finish her off while you have the chance!</color>
 Vector(0)<Speaker>Vector</Speaker>||:You don't need to remind me.
-HK416(6)<Speaker>Fang</Speaker>||:In that case, I'll need a new plan.
+HK416(6)<Speaker>Клык</Speaker>||:In that case, I'll need a new plan.
 Vector(0)<Speaker>Vector</Speaker>||:...?
-HK416(6)<Speaker>Fang</Speaker>||:You need to save the best for last... I look forward to seeing the look of despair on your face when the time comes.
+HK416(6)<Speaker>Клык</Speaker>||:You need to save the best for last... I look forward to seeing the look of despair on your face when the time comes.
 ()<Speaker></Speaker>||:Fang vanishes after leaving that cryptic comment behind.
-NPC-Dima(1)<Speaker>Dima</Speaker><scan><通讯框>||:<color=#00CCFF>Wait!</color>+<color=#00CCFF>Dammit, she gave me the slip!</color>
+NPC-Dima(1)<Speaker>Дима</Speaker><scan><通讯框>||:<color=#00CCFF>Wait!</color>+<color=#00CCFF>Dammit, she gave me the slip!</color>
 NPC-Dima(1);Vector(0)<Speaker>Vector</Speaker>||:...Why do you sound like you want her dead?
-NPC-Dima(1)<Speaker>Dima</Speaker>;Vector(0)||:<color=#00CCFF>Oh I'd like nothing more than to wipe her off the face of the earth this instant!</color>+<color=#00CCFF>Ah, of course, it's for Manhattan's sake!</color>
+NPC-Dima(1)<Speaker>Дима</Speaker>;Vector(0)||:<color=#00CCFF>Oh I'd like nothing more than to wipe her off the face of the earth this instant!</color>+<color=#00CCFF>Ah, of course, it's for Manhattan's sake!</color>
 NPC-Dima(1);Vector(0)<Speaker>Vector</Speaker>||:...Isn't she a player too? Did you tell her the same thing about me as well?
-NPC-Dima(1)<Speaker>Dima</Speaker>;Vector(0)||:<color=#00CCFF>Huh?</color>
+NPC-Dima(1)<Speaker>Дима</Speaker>;Vector(0)||:<color=#00CCFF>Huh?</color>
 NPC-Dima(1);Vector(0)<Speaker>Vector</Speaker>||:Things aren't adding up, Dima.+Are you hiding something from me?
-NPC-Dima(1)<Speaker>Dima</Speaker>;Vector(0)||:<color=#00CCFF>U-uh, I...!</color>
+NPC-Dima(1)<Speaker>Дима</Speaker>;Vector(0)||:<color=#00CCFF>U-uh, I...!</color>
 NPC-Dima(1);K5(0)<Speaker>K5</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Vivi... Vivi! If you hear me, please respond!</color>+<color=#00CCFF>How are things on your end?</color>
-NPC-Dima(1)<Speaker>Dima</Speaker><scan><通讯框>||:<color=#00CCFF>...</color>
+NPC-Dima(1)<Speaker>Дима</Speaker><scan><通讯框>||:<color=#00CCFF>...</color>
 Vector(0)<Speaker>Vector</Speaker>||:...+This is Vector, the enemy got away. How about you?
 K5(0)<Speaker>K5</Speaker><scan><通讯框>;Vector(0)||:<color=#00CCFF>I just rescued R93.</color>+<color=#00CCFF>You won't believe how pathetic she looked while being chased by the enemy, it was hilarious!</color>
 R93(0)<Speaker>R93</Speaker><scan><通讯框><Position>0,-100</Position>;Vector(0)||:<color=#00CCFF>Shut up! I've had enough bad luck for one day!</color>
@@ -142,33 +142,33 @@ R93(0)<Speaker>R93</Speaker><Position>0,-100</Position><scan><通讯框>||:<colo
 R93(0)<Speaker>R93</Speaker><Position>0,-100</Position>||<SE2>Gunfight</SE2>:<color=#00CCFF>Aaaahhhh—!</color>
 Vector(0)<Speaker>Vector</Speaker>||:K5! R93!
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1><BGM>BGM_Empty</BGM>:【Transmission terminated.】
-()<Speaker>System</Speaker>||<SE1>AVG_The_Division_ISAC_On</SE1>:X Hellfire has killed Good Luck Doesn't Last. +X Hellfire has killed Philosopher Fairy.
+()<Speaker>Система</Speaker>||<SE1>AVG_The_Division_ISAC_On</SE1>:X Hellfire has killed Good Luck Doesn't Last. +X Hellfire has killed Philosopher Fairy.
 Vector(0)<Speaker>Vector</Speaker>||<SE1>AVG_The_Division_ISAC_Off</SE1>:...+...So I have to do this alone in the end?+Still, just you wait.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:...
-()<Speaker>Kalina</Speaker>||:...What an unexpected development!
+()<Speaker>Калина</Speaker>||:...What an unexpected development!
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>295</BIN><BGM>BGM_Hello</BGM>:—In the Griffin command room.
-()<Speaker>Kalina</Speaker>||:Vector's gotten serious now, surely she'll have no problems making it into the finals!
-()<Speaker>Doll A</Speaker>||:I can't wait to see what Vivi does next.
-()<Speaker>Doll B</Speaker>||:Yeah... I'm trembling with anticipation!
+()<Speaker>Калина</Speaker>||:Vector's gotten serious now, surely she'll have no problems making it into the finals!
+()<Speaker>Кукла А</Speaker>||:I can't wait to see what Vivi does next.
+()<Speaker>Кукла Б</Speaker>||:Yeah... I'm trembling with anticipation!
 ()<Speaker>K5</Speaker>||:Ha, don't worry, Vivi will win for sure now that she means business!
-()<Speaker>Doll A</Speaker>||:Huh? How come you logged off so fast?
+()<Speaker>Кукла А</Speaker>||:Huh? How come you logged off so fast?
 ()<Speaker>R93</Speaker>||:Why would I want to hang around on Level II...? +What are the popularity numbers like now?
-()<Speaker>Doll B</Speaker>||:Oh, your team made huge gains, but we don't know what'll happen in the end.
+()<Speaker>Кукла Б</Speaker>||:Oh, your team made huge gains, but we don't know what'll happen in the end.
 ()<Speaker>K5</Speaker>||:Well, we're obviously pretty good since the Commander chose us!
-()<Speaker>Doll C</Speaker>||:Don't oversell her. This game isn't that easy.
+()<Speaker>Кукла В</Speaker>||:Don't oversell her. This game isn't that easy.
 ()<Speaker>K5</Speaker>||:Huh? Do YOU know better, then?
-()<Speaker>Doll C</Speaker>||:Of course I do. Let me get this out of the way, I haven't played this game before, but I HAVE seen it streamed. Vivi lacks experience in how to play "The Division", which is why her team nearly wiped. +I know some streamers are good enough to turn the tables by themselves, but their skills are several levels above Vivi's.
+()<Speaker>Кукла В</Speaker>||:Of course I do. Let me get this out of the way, I haven't played this game before, but I HAVE seen it streamed. Vivi lacks experience in how to play "The Division", which is why her team nearly wiped. +I know some streamers are good enough to turn the tables by themselves, but their skills are several levels above Vivi's.
 ()<Speaker>R93</Speaker>||:You haven't even played before, so who are you to talk?
-()<Speaker>Doll C</Speaker>||:But I've seen it being streamed, which is why I understand how this works. Don't you ever watch livestreams?
+()<Speaker>Кукла В</Speaker>||:But I've seen it being streamed, which is why I understand how this works. Don't you ever watch livestreams?
 ()<Speaker>K5</Speaker>||:Dammit, that's not even an argument!
-()<Speaker>Doll C</Speaker>||:The results will be argument enough. Why don't we see which of the teams we support ends up winning?
+()<Speaker>Кукла В</Speaker>||:The results will be argument enough. Why don't we see which of the teams we support ends up winning?
 ()<Speaker>K5</Speaker>||:Sounds good to me! Come, 93! Let's bet on Vivi!
 ()<Speaker>R93</Speaker>||:No, you need to calm down...
 ()<Speaker>K5</Speaker>||:What's there to be calm about? Vivi will win for sure, just you wait!+Miss Kalina, this is my wager!
 ()<Speaker>K5</Speaker>||<BIN>294</BIN>:Come come come, there's plenty for everyone!+Thanks for your patronage~
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN><BGM>BGM_Empty</BGM>:...
-()<Speaker>System</Speaker>||<SE1>AVG_The_Division_ISAC_On</SE1>:10 Agents remaining.
+()<Speaker>Система</Speaker>||<SE1>AVG_The_Division_ISAC_On</SE1>:10 Agents remaining.
 ()||<黑屏1>:

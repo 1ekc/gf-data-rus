@@ -1,14 +1,14 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<BGM>BGM_TK_face</BGM><BIN>1</BIN><黑屏2><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:After leaving the factory owner's villa, the Commander calls the client.
-()<Speaker>Saul</Speaker>||:<color=#00CCFF>Red curly hair—that's him, that's Hubert!</color>
-()<Speaker>Saul</Speaker>||:<color=#00CCFF>Hecate... I knew it. It's got to be her!</color>
-()<Speaker>Commander</Speaker>||:Hold on, what makes you so sure?
-()<Speaker>Saul</Speaker>||:<color=#00CCFF>Hubert humiliated Hecate in public once—offended her.</color>
-()<Speaker>Saul</Speaker>||:<color=#00CCFF>I've suspected all along that she was settling a personal grudge. That's why I came to you instead of letting Blackgold know.</color>
-()<Speaker>Commander</Speaker>||:But from what I know, Hecate doesn't seem like the type to kill in the shadows...
-()<Speaker>Saul</Speaker>||<CGDelay>0.5</CGDelay>:<color=#00CCFF>You have no idea what happened!</color>
-()<Speaker>Saul</Speaker>||<CGDelay>0.5</CGDelay>:<color=#00CCFF>It was three months ago...</color>
+()<Speaker>Сол</Speaker>||:<color=#00CCFF>Red curly hair—that's him, that's Hubert!</color>
+()<Speaker>Сол</Speaker>||:<color=#00CCFF>Hecate... I knew it. It's got to be her!</color>
+()<Speaker>Командир</Speaker>||:Hold on, what makes you so sure?
+()<Speaker>Сол</Speaker>||:<color=#00CCFF>Hubert humiliated Hecate in public once—offended her.</color>
+()<Speaker>Сол</Speaker>||:<color=#00CCFF>I've suspected all along that she was settling a personal grudge. That's why I came to you instead of letting Blackgold know.</color>
+()<Speaker>Командир</Speaker>||:But from what I know, Hecate doesn't seem like the type to kill in the shadows...
+()<Speaker>Сол</Speaker>||<CGDelay>0.5</CGDelay>:<color=#00CCFF>You have no idea what happened!</color>
+()<Speaker>Сол</Speaker>||<CGDelay>0.5</CGDelay>:<color=#00CCFF>It was three months ago...</color>
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:
 ()||<黑屏1>:
@@ -24,103 +24,103 @@
 ()<Speaker></Speaker>||:Then, the cheering abruptly dies down. Hubert turns around in confusion, A black-haired woman has stepped out of the tent.
 ()<Speaker></Speaker>||:It's Hecate.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1><BGM>GF_EV9_Intermission</BGM>:The Blackgold operatives lounging around quickly scramble to their feet, snapping to attention in unison.
-()<Speaker>Blackgold Operatives</Speaker>||<震屏3>:<size=50>Ma'am!</size>
+()<Speaker>Оперативники Блэкголда</Speaker>||<震屏3>:<size=50>Ma'am!</size>
 ()<Speaker></Speaker>||<SE1>AVG_footsteps_woodfloor</SE1>:Hecate nods. She was heading toward the camp entrance, but she changes course and walks directly toward the sparring ring.
 ()<Speaker></Speaker>||<SE1>Stop_AVG_loop</SE1>:She stops in front of the group, arms crossed, lips tight, chin slightly raised.
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:Don't mind me. Continue.
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:Don't mind me. Continue.
 ()<Speaker></Speaker>||:The Blackgold operatives, previously laughing and relaxed, now stand frozen.
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:Continue.
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:Continue.
 ()<Speaker></Speaker>||:The second time, the word sounds colder. Despite their tension, no one dares disobey. They hesitantly reform a loose circle, leaving space in the center.
-()<Speaker>Blackgold Operative</Speaker>||:...The last winner was Hubert. Anyone else want to challenge?
+()<Speaker>Оперативник Блэкголда</Speaker>||:...The last winner was Hubert. Anyone else want to challenge?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Hubert returns to the center, awkwardly rubbing his hands together and glancing around, carefully avoiding eye contact with Hecate.
-()<Speaker>Blackgold Operative</Speaker>||:...Anyone?
+()<Speaker>Оперативник Блэкголда</Speaker>||:...Anyone?
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:No one responds. One operative at the edge tries to slip away but is yanked back by the teammate beside him.
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:...
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:...
 ()<Speaker></Speaker>||:Realizing her presence is paralyzing the team, Hecate finally lowers her arms, swallows discreetly, and sits down on the spot.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Only then do the others slowly begin to sit down. At Hubert's pleading glance, Saul steps forward.
-()<Speaker>Hubert</Speaker>||<CGDelay>0.5</CGDelay>:...C'mon.
+()<Speaker>Хьюберт</Speaker>||<CGDelay>0.5</CGDelay>:...C'mon.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><回忆><BIN>83</BIN><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<SE1>AVG_Combat_Hits</SE1><震屏3>:They've already been exchanging blows for a while. Both men are overly cautious now—nothing like the energetic combat earlier.
-()<Speaker>Saul</Speaker>||:<size=25>What now?</size>
-()<Speaker>Hubert</Speaker>||:<size=25>A draw?</size>
+()<Speaker>Сол</Speaker>||:<size=25>What now?</size>
+()<Speaker>Хьюберт</Speaker>||:<size=25>A draw?</size>
 ()<Speaker></Speaker>||<震屏3><SE1>AVG_Punch_Hit</SE1>:Taking advantage of a close-range stalemate, they whisper to each other. Then, they simultaneously let go and retreat, ending the match.
-()<Speaker>Hubert</Speaker>||:It's a draw.
+()<Speaker>Хьюберт</Speaker>||:It's a draw.
 ()<Speaker></Speaker>||:This heavily theatrical duel is finally over. The watching operatives seem relieved. Scattered applause echo through the camp.
 ()<Speaker></Speaker>||:Hecate sits expressionless at the front, snapping a dry grass stalk in her hand.
-()<Speaker>Blackgold Operative</Speaker>||<BGM>BGM_Empty</BGM>:...So, can we disperse now?
+()<Speaker>Оперативник Блэкголда</Speaker>||<BGM>BGM_Empty</BGM>:...So, can we disperse now?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Everyone exhales in relief. A few younger operatives start to rise, trying to escape the oppressive atmosphere.
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:I'll have a go.
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:I'll have a go.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>ClothingUp</SE1>:Hecate brushes the crushed grass from her hand and rises to her feet.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><关闭蒙版><BGM>GF_EV9_Story</BGM><BIN>1</BIN><CGDelay>0.5</CGDelay>:
-()<Speaker>Commander</Speaker>||:Hubert beat Hecate in front of everyone??!!
-()<Speaker>Saul</Speaker>||:<color=#00CCFF>Yes.</color>
-()<Speaker>Commander</Speaker>||:How could he even dare?
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:What's the big deal?
-()<Speaker>Saul</Speaker>||:<color=#00CCFF>You wouldn't say that if you knew Hecate's record.</color>
-()<Speaker>Saul</Speaker>||:<color=#00CCFF>She was a decorated Marine before joining Blackgold. After an operative, she became a living legend for how quickly she rose through the ranks.</color>
-()<Speaker>Saul</Speaker>||:<color=#00CCFF>At first, people questioned how someone so young could lead the Abyss Squad. But soon, no one questioned her again—she earned it with her life.</color>
-()<Speaker>Saul</Speaker>||:<color=#00CCFF>In the Abyss Squad, no one disobeys her. Hubert... how could he dare?</color>
-()<Speaker>Commander</Speaker>||:It's surprising, I admit. But there's still no proof that Hecate had anything to do with Hubert's disappearance.
-()<Speaker>Saul</Speaker>||:<color=#00CCFF>Ever since that incident, Hubert has been targeted—on purpose.</color>
-()<Speaker>Saul</Speaker>||<CGDelay>0.5</CGDelay>:<color=#00CCFF>There were so many signs...</color>
+()<Speaker>Командир</Speaker>||:Hubert beat Hecate in front of everyone??!!
+()<Speaker>Сол</Speaker>||:<color=#00CCFF>Yes.</color>
+()<Speaker>Командир</Speaker>||:How could he even dare?
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:What's the big deal?
+()<Speaker>Сол</Speaker>||:<color=#00CCFF>You wouldn't say that if you knew Hecate's record.</color>
+()<Speaker>Сол</Speaker>||:<color=#00CCFF>She was a decorated Marine before joining Blackgold. After an operative, she became a living legend for how quickly she rose through the ranks.</color>
+()<Speaker>Сол</Speaker>||:<color=#00CCFF>At first, people questioned how someone so young could lead the Abyss Squad. But soon, no one questioned her again—she earned it with her life.</color>
+()<Speaker>Сол</Speaker>||:<color=#00CCFF>In the Abyss Squad, no one disobeys her. Hubert... how could he dare?</color>
+()<Speaker>Командир</Speaker>||:It's surprising, I admit. But there's still no proof that Hecate had anything to do with Hubert's disappearance.
+()<Speaker>Сол</Speaker>||:<color=#00CCFF>Ever since that incident, Hubert has been targeted—on purpose.</color>
+()<Speaker>Сол</Speaker>||<CGDelay>0.5</CGDelay>:<color=#00CCFF>There were so many signs...</color>
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><CGDelay>0.5</CGDelay><回忆><BIN>83</BIN>:
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:Is everyone clear on the team assignments for this infiltration mission?
-()<Speaker>Blackgold Operatives</Speaker>||:Yes, ma'am!
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:Is everyone clear on the team assignments for this infiltration mission?
+()<Speaker>Оперативники Блэкголда</Speaker>||:Yes, ma'am!
 ()<Speaker></Speaker>||:In the camp, Hecate is giving out instructions. Two rows of Blackgold operatives stand straight, eyes forward, expressions serious.
-()<Speaker>Hubert</Speaker>||<SE1>ClothingUp</SE1>:One question, ma'am!
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:Go ahead.
-()<Speaker>Hubert</Speaker>||:Why are the others in teams of three or four, and I'm alone?
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:I'm not obligated to answer that.
-()<Speaker>Hubert</Speaker>||:Yes, ma'am.
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||<SE1>ClothingUp</SE1>:Prep yourselves for departure. Dismissed!
+()<Speaker>Хьюберт</Speaker>||<SE1>ClothingUp</SE1>:One question, ma'am!
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:Go ahead.
+()<Speaker>Хьюберт</Speaker>||:Why are the others in teams of three or four, and I'm alone?
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:I'm not obligated to answer that.
+()<Speaker>Хьюберт</Speaker>||:Yes, ma'am.
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||<SE1>ClothingUp</SE1>:Prep yourselves for departure. Dismissed!
 ()<Speaker></Speaker>||:The operatives break formation, heading off in groups to gather gear or discuss strategies. Only Hubert walks alone toward the dorms, dragging his feet.
 ()<Speaker></Speaker>||<SE1>RunStep</SE1>:Seeing this, Saul catches up to him.
-()<Speaker>Saul</Speaker>||:What's going on?
-()<Speaker>Hubert</Speaker>||:I don't know... Could be a mission requirement?
-()<Speaker>Saul</Speaker>||:Could it be... retaliation?
+()<Speaker>Сол</Speaker>||:What's going on?
+()<Speaker>Хьюберт</Speaker>||:I don't know... Could be a mission requirement?
+()<Speaker>Сол</Speaker>||:Could it be... retaliation?
 ()<Speaker></Speaker>||:The two mutter under their breath, not noticing Hecate walking right past them.
-()<Speaker>Hubert</Speaker>||<SE1>ClothingUp</SE1>:Ahem! Cough...
+()<Speaker>Хьюберт</Speaker>||<SE1>ClothingUp</SE1>:Ahem! Cough...
 ()<Speaker></Speaker>||:She gives no sign of having heard anything. Her pace never falters; her eyes remain fixed directly ahead as she walks into her ops room.
 ()<Speaker></Speaker>||<SE1>AVG_Door_Open_Close</SE1><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||:Watching her go, Saul pats Hubert on the shoulder.
-()<Speaker>Saul</Speaker>||<CGDelay>0.5</CGDelay>:Just be careful, alright?
+()<Speaker>Сол</Speaker>||<CGDelay>0.5</CGDelay>:Just be careful, alright?
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>478</BIN><SE1>AVG_wind_grass</SE1><CGDelay>0.5</CGDelay>:
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:Keep up. We've only done 20 kilometers—just about halfway.
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:Keep up. We've only done 20 kilometers—just about halfway.
 ()<Speaker></Speaker>||:A team from Blackgold is silently trekking through mountainous terrain, each person carrying a heavy pack.
 ()<Speaker></Speaker>||:Hecate leads at the front. Even her face is drenched in sweat from the long, grueling hike.
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:If anyone falls behind, it's double training when we return.
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:If anyone falls behind, it's double training when we return.
 ()<Speaker></Speaker>||:No one says a word. They march in sync, focused entirely on conserving breath.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Hubert and Saul are at the rear. At a bend in the trail, Saul stops Hubert.
-()<Speaker>Saul</Speaker>||:Give me five kilos of your load.
+()<Speaker>Сол</Speaker>||:Give me five kilos of your load.
 ()<Speaker></Speaker>||:Hubert's face is pale. Sweat—cold or hot, it's hard to tell—pours from his forehead. He takes a few seconds to catch his breath before replying.
-()<Speaker>Hubert</Speaker>||:Thanks... but no.
-()<Speaker>Saul</Speaker>||:Everyone else is carrying 20 kilos, only you've got 30. She's singling you out!
-()<Speaker>Saul</Speaker>||:Don't push yourself. C'mon, quick—before they notice.
+()<Speaker>Хьюберт</Speaker>||:Thanks... but no.
+()<Speaker>Сол</Speaker>||:Everyone else is carrying 20 kilos, only you've got 30. She's singling you out!
+()<Speaker>Сол</Speaker>||:Don't push yourself. C'mon, quick—before they notice.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>ClothingUp</SE1>:Hubert pats Saul's shoulder, breaks off a tree branch to use as a walking stick, and continues climbing.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><关闭蒙版><BIN>1</BIN><CGDelay>0.5</CGDelay>:
-()<Speaker>Saul</Speaker>||:<color=#00CCFF>Dangerous missions, harsh training... there's been a lot of this.</color>
-()<Speaker>Saul</Speaker>||:<color=#00CCFF>And all of it started after Hubert took Hecate down in front of everyone. I choose to believe that's not a coincidence.</color>
-()<Speaker>Saul</Speaker>||:<color=#00CCFF>Hecate is taking revenge!</color>
-()<Speaker>Commander</Speaker>||:...
-()<Speaker>Commander</Speaker>||:I admit, it sounds pretty convincing, but we still don't have proof. Hubert's just missing—
-()<Speaker>Saul</Speaker>||:<color=#00CCFF>We do!</color>
-()<Speaker>Commander</Speaker>||:What?
-()<Speaker>Saul</Speaker>||:<color=#00CCFF>You mentioned the person who killed Hubert just now...</color>
-()<Speaker>Commander</Speaker>||:They only left together. The factory owner didn't see Hubert actually get shot—
-()<Speaker>Saul</Speaker>||<CGDelay>0.5</CGDelay>:<color=#00CCFF>Regardless, that bald guy with the scar is named Stone. I know where he is.</color>
+()<Speaker>Сол</Speaker>||:<color=#00CCFF>Dangerous missions, harsh training... there's been a lot of this.</color>
+()<Speaker>Сол</Speaker>||:<color=#00CCFF>And all of it started after Hubert took Hecate down in front of everyone. I choose to believe that's not a coincidence.</color>
+()<Speaker>Сол</Speaker>||:<color=#00CCFF>Hecate is taking revenge!</color>
+()<Speaker>Командир</Speaker>||:...
+()<Speaker>Командир</Speaker>||:I admit, it sounds pretty convincing, but we still don't have proof. Hubert's just missing—
+()<Speaker>Сол</Speaker>||:<color=#00CCFF>We do!</color>
+()<Speaker>Командир</Speaker>||:What?
+()<Speaker>Сол</Speaker>||:<color=#00CCFF>You mentioned the person who killed Hubert just now...</color>
+()<Speaker>Командир</Speaker>||:They only left together. The factory owner didn't see Hubert actually get shot—
+()<Speaker>Сол</Speaker>||<CGDelay>0.5</CGDelay>:<color=#00CCFF>Regardless, that bald guy with the scar is named Stone. I know where he is.</color>
 ()||<黑点1>:

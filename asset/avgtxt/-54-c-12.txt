@@ -1,37 +1,37 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()||<黑屏2><BIN>9</BIN>:What lies at the end of the night? +Some say it is death. Some say it is the abyss. +But Tareus disagrees. +That is because she has gained immortality and witnessed a miracle. +But at this moment, a familiar yet sinister silence surrounds her.
 ()||<SE1>AVG_Chimes</SE1>:Ring— +The crisp sound of bells fills the air, and the heavy fog consumes Tareus entirely.
-ColtWalker(1)<Speaker>Maggie</Speaker>||<SE2>AVG_Scene_Transfer</SE2><common_effect>%%code=AVG_chuxian_yan%%</common_effect><黑屏1>:Welcome to the Séance Room.
+ColtWalker(1)<Speaker>Мэгги</Speaker>||<SE2>AVG_Scene_Transfer</SE2><common_effect>%%code=AVG_chuxian_yan%%</common_effect><黑屏1>:Welcome to the Séance Room.
 ()||<黑屏2><narrator><BGM>GF_22W_BGM_1</BGM><黑屏1>:From beneath Hell, I gaze up at Heaven +A crystal glass of Tequila Slammer +Reflects a soul in its truest form +The liquor cleanses the blood vessels +Leaving happiness behind +Leaving sorrow behind +Leaving madness behind +Leaving silence behind...
 ()||<黑屏2><BIN>282</BIN><SE1>AVG_Chimes</SE1>:Ring— +The clear chime of bells sounds again, and Tareus opens her eyes.
-()<Speaker>Tareus</Speaker>||:The same old play again. Such antiquated sense of aesthetics has no place in the modern world. +Much like some Dolls, Maggie.
+()<Speaker>Тареус</Speaker>||:The same old play again. Such antiquated sense of aesthetics has no place in the modern world. +Much like some Dolls, Maggie.
 ()||:However, there is a slight difference. This time, Tareus is not sitting in the audience. +Instead, she is on stage. +She is wearing Christine's lavish gown and holding the hand of a man in black. +The man sings soulfully—
-NPC_girill(0)<Speaker>Man in Black</Speaker>||:And though you turn from me +To glance behind +The Phantom of the Opera is there +Inside your mind...
+NPC_girill(0)<Speaker>Мужчина в чёрном</Speaker>||:And though you turn from me +To glance behind +The Phantom of the Opera is there +Inside your mind...
 ()||<SE1>AVG_Shield_Startup</SE1>:Tareus scoffs and makes to deploy her floating cannons.
 ()||:... +However, she can't seem to do it.
 ()||<SE1>AVG_whitenoise</SE1>:Tareus cautions herself over and over again—she needs to keep calm; her opponent is nothing more than a piece of trash modified by Paradeus. +All the answers are written in her own virtual cognition image.
-()<Speaker>Tareus</Speaker>||:Found it...
+()<Speaker>Тареус</Speaker>||:Found it...
 ()||:She finds the clear code for the Séance Room—the solution to the true riddle.
-NPC-Tareus(3)<Speaker>Tareus</Speaker>||:...Those who have seen your face, +Draw back in fear...
-NPC-Tareus(3)<Speaker>Tareus</Speaker>||:I am the mask you wear.
-NytoWhite(0)<Speaker>Tareus</Speaker>||:I am the mask you wear.
-NPC-Tareus(3)<Speaker>Tareus</Speaker>||:...Shut up.
-Nyto(1)<Speaker>Tareus</Speaker>||:I am the mask you wear.
-NPC-Tareus(3)<Shake>0.1</Shake><Speaker>Tareus</Speaker>||:...SHUT UP, ALL OF YOU!!!
-NytoWhite(0)<Speaker>Tareus</Speaker>||:Those who have seen your face,
-Nyto(1)<Speaker>Tareus</Speaker>||:Draw back in fear.
-()<Speaker>Black & White Nytos</Speaker>||:I am the mask you wear.
+NPC-Tareus(3)<Speaker>Тареус</Speaker>||:...Those who have seen your face, +Draw back in fear...
+NPC-Tareus(3)<Speaker>Тареус</Speaker>||:I am the mask you wear.
+NytoWhite(0)<Speaker>Тареус</Speaker>||:I am the mask you wear.
+NPC-Tareus(3)<Speaker>Тареус</Speaker>||:...Shut up.
+Nyto(1)<Speaker>Тареус</Speaker>||:I am the mask you wear.
+NPC-Tareus(3)<Shake>0.1</Shake><Speaker>Тареус</Speaker>||:...SHUT UP, ALL OF YOU!!!
+NytoWhite(0)<Speaker>Тареус</Speaker>||:Those who have seen your face,
+Nyto(1)<Speaker>Тареус</Speaker>||:Draw back in fear.
+()<Speaker>Чёрно-белые Нито</Speaker>||:I am the mask you wear.
 ()||<白屏2><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake><SE1>AVG_Explosion</SE1>:Boom—
-NPC-Tareus(4)<Shake>0.1</Shake><Speaker>Tareus</Speaker>||<SE1>Rope</SE1>:...Nobody can command me! +And I'm not afraid!
+NPC-Tareus(4)<Shake>0.1</Shake><Speaker>Тареус</Speaker>||<SE1>Rope</SE1>:...Nobody can command me! +And I'm not afraid!
 ()||<SE1>Explode</SE1><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake>:Boom—
 ()||<SE1>AVG_Explo_Close</SE1><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake>:The hovering cannons fall like hailstones and smash the entire stage.
 ()||<SE1>AVG_Chimes</SE1>:Ring—
 ()||<common_effect>%%code=AVG_chuxian_yan%%</common_effect><黑屏1>:Once again, the sound of bells chimes forth.
 ()||<黑屏2><BIN>9</BIN><narrator><黑屏1>:Fox raises this glass of Tequila Slammer. +Her heart and lungs are set aflame. +Desires and deception intertwine. +The devil exposes the angel's hypocrisy.
-NPC-Tareus(4)<Speaker>Tareus</Speaker>||<黑屏2><BIN>139</BIN><SE1>AVG_20Winter_Bar_Cheering_V2</SE1>:...This again!
+NPC-Tareus(4)<Speaker>Тареус</Speaker>||<黑屏2><BIN>139</BIN><SE1>AVG_20Winter_Bar_Cheering_V2</SE1>:...This again!
 ()||:Loud laughter comes from all around her— +The mood is the same, and so is the scene. +Countless faces file past her like before, filling the air with the thick scent of cologne, sneeze-inducing cigar smoke, and the unique fragrance of a casino...
-NPC_baolan(4)<Speaker>Customer</Speaker>||:Miss Tareus, deal me a hand. +I want to play Follow the Queen.
-NPC-Tareus(4)<Shake>0.1</Shake><Speaker>Tareus</Speaker>||<SE1>Rope</SE1>:...TO HELL WITH YOUR FOLLOW THE QUEEN!!!
+NPC_baolan(4)<Speaker>Клиент</Speaker>||:Miss Tareus, deal me a hand. +I want to play Follow the Queen.
+NPC-Tareus(4)<Shake>0.1</Shake><Speaker>Тареус</Speaker>||<SE1>Rope</SE1>:...TO HELL WITH YOUR FOLLOW THE QUEEN!!!
 ()||<SE1>AVG_Explosion</SE1><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake>:Boom!
 ()||<SE1>AVG_Explo_Close</SE1><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake>:Boom-boom-boom—
 ()||<Night><SE1>AVG_Broken_Glass</SE1><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake>:Snap—
@@ -50,40 +50,40 @@ NPC-Tareus(4)<Shake>0.1</Shake><Speaker>Tareus</Speaker>||<SE1>Rope</SE1>:...TO 
 ()||<SE1>AVG_Explo_Distance</SE1><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake><黑屏1><BGM>BGM_Empty</BGM>:Boom—
 ()||<黑屏2><BIN>9</BIN><SE1>AVG_Scene_Transfer</SE1>:...
 ()||:Boom—
-NPC-Tareus(4)<Shake>0.1</Shake><Speaker>Tareus</Speaker>||<SE1>Rope</SE1>:YOU RAT! GET THE HELL OUT HERE!!!
+NPC-Tareus(4)<Shake>0.1</Shake><Speaker>Тареус</Speaker>||<SE1>Rope</SE1>:YOU RAT! GET THE HELL OUT HERE!!!
 ()||<SE1>AVG_File_Put</SE1>:Snap—
 ()||<黑屏1>:The floating blades are like bullets striking cotton. Even the sound of explosions is muted.
 ()||<黑屏2><BIN>460</BIN>:...
-Nyto(2)<Speaker>Black Nyto</Speaker>||<SE1>AVG_21Winter_Girls_Chorus</SE1>:Two suns, each illuminating a path.
-NytoWhite(1)<Speaker>White Nyto</Speaker>||:The path of the mundane world, and the path of the merciful Father.
-()<Speaker>Black & White Nytos</Speaker>||:Sanctum turned into the Devil's pit, the scales into an altar, drenched in sinners' blood. +Each Fury with her nails was tearing at her breast; they smote them with their palms, and shrieked so loud.
-NPC-MrsGray(8)<Speaker>Gray</Speaker>||:When halfway through the journey of our life, +Through this Heaven and Hell art we led,
-NPC-Tareus(4)<Speaker>Tareus</Speaker>||:...Gray +Big Sister Gray...
-NPC-MrsGray(8)<Speaker>Gray</Speaker>||:Thou wast made before I unmade.
-NPC-Tareus(4)<Shake>0.1</Shake><Speaker>Tareus</Speaker>||<SE1>Rope</SE1>:No! You're not Big Sister Gray!
-NPC-MrsGray(8)<Speaker>Gray</Speaker>||:The anguish thou art in perchance withdraws thee from my memory. +We shall be together, in neither Heaven nor Hell, neither cursed nor redeemed. I did not die, nor yet remained alive.
-NPC-Tareus(4)<Shake>0.1</Shake><Speaker>Tareus</Speaker>||<SE1>Rope</SE1>:You trash, how dare you mock up something like this...
+Nyto(2)<Speaker>Чёрная Нито</Speaker>||<SE1>AVG_21Winter_Girls_Chorus</SE1>:Two suns, each illuminating a path.
+NytoWhite(1)<Speaker>Белая Нито</Speaker>||:The path of the mundane world, and the path of the merciful Father.
+()<Speaker>Чёрно-белые Нито</Speaker>||:Sanctum turned into the Devil's pit, the scales into an altar, drenched in sinners' blood. +Each Fury with her nails was tearing at her breast; they smote them with their palms, and shrieked so loud.
+NPC-MrsGray(8)<Speaker>Серый</Speaker>||:When halfway through the journey of our life, +Through this Heaven and Hell art we led,
+NPC-Tareus(4)<Speaker>Тареус</Speaker>||:...Gray +Big Sister Gray...
+NPC-MrsGray(8)<Speaker>Серый</Speaker>||:Thou wast made before I unmade.
+NPC-Tareus(4)<Shake>0.1</Shake><Speaker>Тареус</Speaker>||<SE1>Rope</SE1>:No! You're not Big Sister Gray!
+NPC-MrsGray(8)<Speaker>Серый</Speaker>||:The anguish thou art in perchance withdraws thee from my memory. +We shall be together, in neither Heaven nor Hell, neither cursed nor redeemed. I did not die, nor yet remained alive.
+NPC-Tareus(4)<Shake>0.1</Shake><Speaker>Тареус</Speaker>||<SE1>Rope</SE1>:You trash, how dare you mock up something like this...
 ()||:For the first time, Tareus shows genuine hatred.
-NPC-MrsGray(8)<Speaker>Gray</Speaker>||:Is this what you most fear? +Miss Tareus?
-NPC-Tareus(4)<Shake>0.1</Shake><Speaker>Tareus</Speaker>||<SE1>Rope</SE1>:Trash! Trash!
-NPC-MrsGray(8)<Speaker>Gray</Speaker>||:I wish I could look at myself in the mirror right now. +I want to see what kind of person and situation would fill you with fear and dread...
+NPC-MrsGray(8)<Speaker>Серый</Speaker>||:Is this what you most fear? +Miss Tareus?
+NPC-Tareus(4)<Shake>0.1</Shake><Speaker>Тареус</Speaker>||<SE1>Rope</SE1>:Trash! Trash!
+NPC-MrsGray(8)<Speaker>Серый</Speaker>||:I wish I could look at myself in the mirror right now. +I want to see what kind of person and situation would fill you with fear and dread...
 ()||<SE1>AVG_Explo_Distance</SE1><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake>:Boom—
-NPC-Tareus(4)<Speaker>Tareus</Speaker>||:<size=50>GET LOST!!!</size>
-NPC-MrsGray(8)<Speaker>Maggie</Speaker>||:How disgusting.
-NPC-Tareus(4)<Shake>0.1</Shake><Speaker>Tareus</Speaker>||<SE1>Rope</SE1>:...
-NPC-MrsGray(8)<Speaker>Maggie</Speaker>||:So that's what you are. +Neither completely human nor completely Doll. +Instead... +A half-breed.
-NPC-Tareus(4)<Shake>0.1</Shake><Speaker>Tareus</Speaker>||<SE1>Rope</SE1>:...
+NPC-Tareus(4)<Speaker>Тареус</Speaker>||:<size=50>GET LOST!!!</size>
+NPC-MrsGray(8)<Speaker>Мэгги</Speaker>||:How disgusting.
+NPC-Tareus(4)<Shake>0.1</Shake><Speaker>Тареус</Speaker>||<SE1>Rope</SE1>:...
+NPC-MrsGray(8)<Speaker>Мэгги</Speaker>||:So that's what you are. +Neither completely human nor completely Doll. +Instead... +A half-breed.
+NPC-Tareus(4)<Shake>0.1</Shake><Speaker>Тареус</Speaker>||<SE1>Rope</SE1>:...
 ()||<SE1>AVG_Explo_Distance</SE1><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake><黑屏1>:Boom—
 ()||<黑屏2><BIN>9</BIN>:Tareus exhales heavily—
 ()||<黑屏1>:Fortunately, there are more secrets left to be uncovered.
 ()||<黑屏2><SE1>AVG_Scene_Transfer</SE1><BIN>460</BIN>:Snap—
-Nyto(2)<Speaker>Black Nyto</Speaker>||<SE1>AVG_21Winter_Girls_Chorus</SE1>:Two suns, each illuminating a path.
-NytoWhite(1)<Speaker>White Nyto</Speaker>||:The path of the mundane world, and the path of the merciful Father.
-()<Speaker>Black & White Nytos</Speaker>||:Sanctum turned into the Devil's pit, the scales into an altar, drenched in sinners' blood. +Each Fury with her nails was tearing at her breast; they smote them with their palms, and shrieked so loud.
-NPC-Tareus(4)<Shake>0.1</Shake><Speaker>Tareus</Speaker>||<SE1>Rope</SE1>:...
+Nyto(2)<Speaker>Чёрная Нито</Speaker>||<SE1>AVG_21Winter_Girls_Chorus</SE1>:Two suns, each illuminating a path.
+NytoWhite(1)<Speaker>Белая Нито</Speaker>||:The path of the mundane world, and the path of the merciful Father.
+()<Speaker>Чёрно-белые Нито</Speaker>||:Sanctum turned into the Devil's pit, the scales into an altar, drenched in sinners' blood. +Each Fury with her nails was tearing at her breast; they smote them with their palms, and shrieked so loud.
+NPC-Tareus(4)<Shake>0.1</Shake><Speaker>Тареус</Speaker>||<SE1>Rope</SE1>:...
 ()||<SE1>AVG_Explo_Distance</SE1><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake><黑屏1>:Boom—
 ()||<黑屏2><BIN>9</BIN><黑屏1><SE1>Stop_AVG_loop</SE1>:Snap—
-Nyto(2)<Speaker>Black Nyto</Speaker>||<黑屏2><BIN>460</BIN><SE1>AVG_Scene_Transfer</SE1><SE1>AVG_21Winter_Girls_Chorus</SE1>:Two suns, each illuminating a path.
-NPC-Tareus(4)<Shake>0.1</Shake><Speaker>Tareus</Speaker>||<SE1>Rope</SE1>:<size=50>I'M! GOING! TO! KILL! YOU!</size>
-()<Speaker>Maggie</Speaker>||:—Hey, did you know? There are actually things in my neural cloud that are still completely mine. +Yes, the jammers are old hat, but they're still the most effective. +And regardless of how you modify me, I still love myself best. +Right, Catherine? +Don't worry, I'll make sure I pay her out for you as well.
+Nyto(2)<Speaker>Чёрная Нито</Speaker>||<黑屏2><BIN>460</BIN><SE1>AVG_Scene_Transfer</SE1><SE1>AVG_21Winter_Girls_Chorus</SE1>:Two suns, each illuminating a path.
+NPC-Tareus(4)<Shake>0.1</Shake><Speaker>Тареус</Speaker>||<SE1>Rope</SE1>:<size=50>I'M! GOING! TO! KILL! YOU!</size>
+()<Speaker>Мэгги</Speaker>||:—Hey, did you know? There are actually things in my neural cloud that are still completely mine. +Yes, the jammers are old hat, but they're still the most effective. +And regardless of how you modify me, I still love myself best. +Right, Catherine? +Don't worry, I'll make sure I pay her out for you as well.
 ()||<黑屏1>:

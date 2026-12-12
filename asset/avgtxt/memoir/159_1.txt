@@ -1,24 +1,24 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<黑屏2><BIN>99</BIN><BGM>BGM_Brain</BGM>:Hurried footsteps race through the gravel-strewn valley. Wisps of gunsmoke wind through the air like the coils of some undersea monster... +Men run silently through the mist and the radiation, all of them armed to the teeth, and then they come to a sudden halt in front of a mysterious caped figure.
-NPC-Soldier(0)<Speaker>Armed Men</Speaker>||:Everything is ready.
-()<Speaker>Mysterious Transmission</Speaker>||<黑屏1>:<color=#00CCFF>At last...</color> +<color=#00CCFF>The final restraint has ended. </color> +<color=#00CCFF>Let us sound these wrathful death knells!</color> +<color=#00CCFF>The two keys to the future shall shatter the chains and begin our sojourn into the Green Zone.</color> +<color=#00CCFF>So long as one of them turns, victory will belong to the Knell!</color>
+NPC-Soldier(0)<Speaker>Вооружённые люди</Speaker>||:Everything is ready.
+()<Speaker>Таинственная передача</Speaker>||<黑屏1>:<color=#00CCFF>At last...</color> +<color=#00CCFF>The final restraint has ended. </color> +<color=#00CCFF>Let us sound these wrathful death knells!</color> +<color=#00CCFF>The two keys to the future shall shatter the chains and begin our sojourn into the Green Zone.</color> +<color=#00CCFF>So long as one of them turns, victory will belong to the Knell!</color>
 ()||<BIN>9</BIN><黑屏2><黑屏1><SE1>Explode</SE1><BGM>BGM_Empty</BGM>:Boom— Rumble—
 ()||<BIN>22</BIN><黑屏2><BGM>BGM_Room</BGM>:In the Griffin Neural Cloud Repair Bay. +The system is activated, and logic modules begin their analysis in response to the situation.
-()<Speaker>Unfamiliar Voice</Speaker>||:Please repeat your designation.
+()<Speaker>Незнакомый голос</Speaker>||:Please repeat your designation.
 RMB93(7)<Speaker>RMB-93</Speaker>||:RMB-93...
-RMB93(7)<Speaker>Unfamiliar Voice</Speaker><同时置暗>||:Repeat after me, "Morningstar".
+RMB93(7)<Speaker>Незнакомый голос</Speaker><同时置暗>||:Repeat after me, "Morningstar".
 RMB93(7)<Speaker>RMB-93</Speaker>||:Morningstar.
-RMB93(7)<Speaker>Unfamiliar Voice</Speaker><同时置暗>||:Do you know why you're here?
+RMB93(7)<Speaker>Незнакомый голос</Speaker><同时置暗>||:Do you know why you're here?
 RMB93(7)<Speaker>RMB-93</Speaker>||:I do...
-RMB93(7)<Speaker>Unfamiliar Voice</Speaker><同时置暗>||:Pre-examination protocol complete. +Unit with the designation RMB-93, you will now be subjected to a neural cloud examination for violating orders during an assignment to the Police Special Operations Department.
-RMB93(7)<Speaker>Unfamiliar Voice</Speaker><同时置暗>||:If you understand, then we can begin.
+RMB93(7)<Speaker>Незнакомый голос</Speaker><同时置暗>||:Pre-examination protocol complete. +Unit with the designation RMB-93, you will now be subjected to a neural cloud examination for violating orders during an assignment to the Police Special Operations Department.
+RMB93(7)<Speaker>Незнакомый голос</Speaker><同时置暗>||:If you understand, then we can begin.
 RMB93(7)<Speaker>RMB-93</Speaker>||<黑屏1>:...Understood.
-()<Speaker>Unfamiliar Voice</Speaker>||<BIN>9</BIN><黑屏2><黑屏1>:Examination 1. +Do your personal decisions take precedence over the decisions of the operational plan—
+()<Speaker>Незнакомый голос</Speaker>||<BIN>9</BIN><黑屏2><黑屏1>:Examination 1. +Do your personal decisions take precedence over the decisions of the operational plan—
 ()||<黑屏2><BIN>8</BIN>:In the Griffin Data Room.
-()<Speaker>Griffin Weekly</Speaker>||:The armed militia known as the "Knell" has made Sector C3 their base for a long time now, but recently they have been very active. The Green Zone police force's Special Operations Department has mounted many expeditions to pacify them, but many of those operations have ended in failure. +We predict there will be intense resistance within this sector, so all field Commanders should take heed...
-NPC-Kalin(4)<Speaker>Kalina</Speaker>||:The membership of this Knell militia that's sprung up lately includes a lot of refugees who were repeatedly denied permission to enter the Green Zone, and the Griffin Weekly report just now has already explained the situation regarding this organization. +According to our sources, in three hours' time, "Knell" will blow up a purification facility within the Green Zone and use it as a breach to enter the Green Zone. Your mission is to stop them.
+()<Speaker>Грифон Уикли</Speaker>||:The armed militia known as the "Knell" has made Sector C3 their base for a long time now, but recently they have been very active. The Green Zone police force's Special Operations Department has mounted many expeditions to pacify them, but many of those operations have ended in failure. +We predict there will be intense resistance within this sector, so all field Commanders should take heed...
+NPC-Kalin(4)<Speaker>Калина</Speaker>||:The membership of this Knell militia that's sprung up lately includes a lot of refugees who were repeatedly denied permission to enter the Green Zone, and the Griffin Weekly report just now has already explained the situation regarding this organization. +According to our sources, in three hours' time, "Knell" will blow up a purification facility within the Green Zone and use it as a breach to enter the Green Zone. Your mission is to stop them.
 RMB93(0)<Speaker>RMB-93</Speaker>||:I'm sure these insurgents are resorting to such desperate measures because they know their pleas will not be met.
-RMB93(0);NPC-Kalin(0)<Speaker>Kalina</Speaker>||:Assuming nothing goes wrong, the Special Operations Department will try to open negotiations.
+RMB93(0);NPC-Kalin(0)<Speaker>Калина</Speaker>||:Assuming nothing goes wrong, the Special Operations Department will try to open negotiations.
 RMB93(0)<Speaker>RMB-93</Speaker>;NPC-Kalin(0)||:If nothing goes wrong? Then, if something goes wrong...
 RMB93(0);M1887(2)<Speaker>M1887</Speaker>||:If something goes wrong, then we'll take care of it. 93, what's the current situation?
 RMB93(0)<Speaker>RMB-93</Speaker>;M1887(2)||:Heh, it's just like you to show up without warning. +If Makarov were here, I'm sure she'd give you an earful about it.
@@ -28,19 +28,19 @@ RMB93(0);M1887(2)<Speaker>M1887</Speaker>||:Now this looks interesting.
 RMB93(0)<Speaker>RMB-93</Speaker>;M1887(2)||:Still, I have my doubts. If they really wanted to enter the Green Zone, why would they blow up the only purification facility over there? Do they plan to take everyone with them?
 RMB93(0);M1887(2)<Speaker>M1887</Speaker>||:We can look into their reasons later. Right now, the most important thing is to stop this terror attack.
 RMB93(0)<Speaker>RMB-93</Speaker>;M1887(2)||:You have a point. Kalina, what does our countdown look like?
-RMB93(0);NPC-Kalin(0)<Speaker>Kalina</Speaker>||:You still have 2 hours, 49 minutes and 59 seconds.
+RMB93(0);NPC-Kalin(0)<Speaker>Калина</Speaker>||:You still have 2 hours, 49 minutes and 59 seconds.
 RMB93(0)<Speaker>RMB-93</Speaker>;M1887(2)||:Are you confident in pulling this off?
 RMB93(0);M1887(2)<Speaker>M1887</Speaker>||:You ought to turn the timer back to 3 hours, and you wouldn't need to ask that question.
-RMB93(0);NPC-Kalin(0)<Speaker>Kalina</Speaker>||:Looks like everyone's pretty confident.
-NPC-Kalin(0)<Speaker>Kalina</Speaker>||<黑屏1>:I'll be staying here to keep you updated on the situation in real time. You should head out.
+RMB93(0);NPC-Kalin(0)<Speaker>Калина</Speaker>||:Looks like everyone's pretty confident.
+NPC-Kalin(0)<Speaker>Калина</Speaker>||<黑屏1>:I'll be staying here to keep you updated on the situation in real time. You should head out.
 ()<Speaker></Speaker>||<BIN>169</BIN><黑屏2><BGM>BGM_Empty</BGM>:There is 1 hour and 47 minutes left until the explosion is due to happen. +RMB-93 and M1887 hurry over to the designated purification facility and begin an extensive thermal scan in the hopes of finding some trace of "Knell".
 RMB93(0)<Speaker>RMB-93</Speaker>||<BGM>BGM_Truth</BGM>:Scan complete. No life signs detected.
 RMB93(0);M1887(2)<Speaker>M1887</Speaker>||:That's strange...
 RMB93(0)<Speaker>RMB-93</Speaker>;M1887(2)||:Are you serious? This place is about to explode, why would anyone be here?
 RMB93(0);M1887(2)<Speaker>M1887</Speaker>||:...Were they dispersed by the SOD beforehand?
-RMB93(0)<同时置暗>;M1887(2)<Speaker>Police Supervisor</Speaker>||:<color=#00CCFF>Are you the Dolls from Griffin? This is the Special Operations Department, you...</color>
+RMB93(0)<同时置暗>;M1887(2)<Speaker>Полицейский супервайзер</Speaker>||:<color=#00CCFF>Are you the Dolls from Griffin? This is the Special Operations Department, you...</color>
 M1887(2)<Speaker>M1887</Speaker>||:We've arrived.
-M1887(2)<Speaker>Police Supervisor</Speaker>||:<color=#00CCFF>Got it. I won't waste time on explanations. In short, I am now in command. Go in, defuse the bomb, and leave.</color>
+M1887(2)<Speaker>Полицейский супервайзер</Speaker>||:<color=#00CCFF>Got it. I won't waste time on explanations. In short, I am now in command. Go in, defuse the bomb, and leave.</color>
 M1887(2)<Speaker>M1887</Speaker>||<黑屏1>:Understood.
 ()||<黑屏2><BIN>167</BIN>:Inside the purification facility. +57 minutes until the bomb detonates... +After some searching, RMB-93 and M1887 find the planted bomb. RMB-93 checks it, and her face darkens.
 M1887(2)<Speaker>M1887</Speaker>||:What's the matter?
@@ -50,42 +50,42 @@ M1887(2);RMB93(0)<Speaker>RMB-93</Speaker>||:Simply put, if we disarm this bomb,
 M1887(2)<Speaker>M1887</Speaker>;RMB93(0)||:Now that's troublesome...
 M1887(2);RMB93(0)<Speaker>RMB-93</Speaker>||:Does this mean overtime? Looks like this will be triple the standard rate.
 M1887(2)<Speaker>M1887</Speaker>;RMB93(0)||:<color=#A9A9A9>Does she really have to be so calculative...</color> +Uh, Mr. Supervisor, we have a bit of a situation here.
-M1887(2)<Speaker>Police Supervisor</Speaker>;RMB93(0)<同时置暗>||:<color=#00CCFF>Don't tell me the place has been blasted into a parking lot already.</color>
+M1887(2)<Speaker>Полицейский супервайзер</Speaker>;RMB93(0)<同时置暗>||:<color=#00CCFF>Don't tell me the place has been blasted into a parking lot already.</color>
 M1887(2);RMB93(0)<Speaker>RMB-93</Speaker>||:Ha-ha, very funny. Do you have so little faith in us? Don't underestimate us, eh?
-M1887(2)<Speaker>Police Supervisor</Speaker>;RMB93(0)<同时置暗>||:<color=#00CCFF>Get on with it, I'm in a hurry to knock off.</color>
+M1887(2)<Speaker>Полицейский супервайзер</Speaker>;RMB93(0)<同时置暗>||:<color=#00CCFF>Get on with it, I'm in a hurry to knock off.</color>
 M1887(2);RMB93(0)<Speaker>RMB-93</Speaker>||:Hm? You—
 M1887(2)<Speaker>M1887</Speaker>||:This bomb has a wireless "Cradle" detonator. If we're careless when disarming it...
-M1887(2)<Speaker>Police Supervisor</Speaker><同时置暗>||:<color=#00CCFF>In other words, if you disarm this one, it'll immediately set off another one?</color>
+M1887(2)<Speaker>Полицейский супервайзер</Speaker><同时置暗>||:<color=#00CCFF>In other words, if you disarm this one, it'll immediately set off another one?</color>
 M1887(2)<Speaker>M1887</Speaker>||:That seems to be the case, and we have less than an hour left.
-M1887(2)<Speaker>Police Supervisor</Speaker><同时置暗>||:<color=#00CCFF>So where's the other bomb?</color>
+M1887(2)<Speaker>Полицейский супервайзер</Speaker><同时置暗>||:<color=#00CCFF>So where's the other bomb?</color>
 M1887(2)<Speaker>M1887</Speaker>||:Given the transmission efficiency of this device, it's probably not too far away.
-M1887(2)<Speaker>Police Supervisor</Speaker><同时置暗>||:<color=#00CCFF>Immediately cease all attempts to disarm it and wait for further instructions. Ah, yes, since you're there, pull back three kilometers and establish a defensive perimeter.</color>
+M1887(2)<Speaker>Полицейский супервайзер</Speaker><同时置暗>||:<color=#00CCFF>Immediately cease all attempts to disarm it and wait for further instructions. Ah, yes, since you're there, pull back three kilometers and establish a defensive perimeter.</color>
 M1887(2)<Speaker>M1887</Speaker>||:A defensive perimeter? Against who?
 M1887(2);RMB93(0)<Speaker>RMB-93</Speaker>||:Against the incoming refugees, of course... Eh, since we've been paid, we should prepare ourselves to get blown up.
 M1887(2)<Speaker>M1887</Speaker>;RMB93(0)||:So we're going to stop disarming the bomb and set up a perimeter? Surely they know that the Green Zone isn't going to exist without this purification facility, right?
 M1887(2);RMB93(0)<Speaker>RMB-93</Speaker>||:Let's contact Kalina first.
-NPC-Kalin(0)<Speaker>Kalina</Speaker><scan><通讯框>;RMB93(0)||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>How are things on your end?</color>
+NPC-Kalin(0)<Speaker>Калина</Speaker><scan><通讯框>;RMB93(0)||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>How are things on your end?</color>
 NPC-Kalin(0)<scan><通讯框>;RMB93(0)<Speaker>RMB-93</Speaker>||:Looks like we'll be clocking overtime.
-NPC-Kalin(0)<Speaker>Kalina</Speaker><scan><通讯框>;RMB93(0)||:<color=#00CCFF>I've received your intel. Hm... A "Cradle" mechanism... And the SOD has no idea where the other bomb is?</color>
+NPC-Kalin(0)<Speaker>Калина</Speaker><scan><通讯框>;RMB93(0)||:<color=#00CCFF>I've received your intel. Hm... A "Cradle" mechanism... And the SOD has no idea where the other bomb is?</color>
 NPC-Kalin(0);RMB93(0)<Speaker>RMB-93</Speaker>||:I think it should be close by.
-NPC-Kalin(0)<Speaker>Kalina</Speaker><scan><通讯框>;RMB93(0)||:<color=#00CCFF>It looks like these terrorists really aren't planning on leaving themselves...a...</color> +<color=#00CCFF>Way out...</color>
+NPC-Kalin(0)<Speaker>Калина</Speaker><scan><通讯框>;RMB93(0)||:<color=#00CCFF>It looks like these terrorists really aren't planning on leaving themselves...a...</color> +<color=#00CCFF>Way out...</color>
 RMB93(0)<Speaker>RMB-93</Speaker>||<SE1>AVG_tele_disconnect</SE1>:Hello? Hello? ...Dammit, did the signal cut out?
-RMB93(0)<Speaker>Distorted Voice</Speaker><同时置暗>||<SE1>AVG_whitenoise</SE1>:<color=#00CCFF>Oh my... It's really hard to get the hang of this frequency... Ahem...um... Dear guests from Griffin, I hope you are well.</color> +<color=#00CCFF>I trust the dictators of the Green Zone are tearing their hair out over our outstanding work, hm?</color>
+RMB93(0)<Speaker>Искаженный голос</Speaker><同时置暗>||<SE1>AVG_whitenoise</SE1>:<color=#00CCFF>Oh my... It's really hard to get the hang of this frequency... Ahem...um... Dear guests from Griffin, I hope you are well.</color> +<color=#00CCFF>I trust the dictators of the Green Zone are tearing their hair out over our outstanding work, hm?</color>
 RMB93(0)<Speaker>RMB-93</Speaker>||:! +This is a secure channel, who is this? +What do you want?
-RMB93(0)<Speaker>Distorted Voice</Speaker><同时置暗>||:<color=#00CCFF>As I thought, a question that only a Doll could ask. Hahaha, machines only think of themselves after all.</color>
+RMB93(0)<Speaker>Искаженный голос</Speaker><同时置暗>||:<color=#00CCFF>As I thought, a question that only a Doll could ask. Hahaha, machines only think of themselves after all.</color>
 RMB93(0)<Speaker>RMB-93</Speaker>||:You should cease this scheming if you want to enter the Green Zone.
-RMB93(0)<Speaker>Distorted Voice</Speaker><同时置暗>||:<color=#00CCFF>Let me put it this way. It is the belief of all the residents in the Yellow Zone believe that "Knell" is their only hope.</color> +<color=#00CCFF>Rather than be discarded like beggars and slowly wither away amidst the radiation, why not become a note in the tolling of every bell...</color>
+RMB93(0)<Speaker>Искаженный голос</Speaker><同时置暗>||:<color=#00CCFF>Let me put it this way. It is the belief of all the residents in the Yellow Zone believe that "Knell" is their only hope.</color> +<color=#00CCFF>Rather than be discarded like beggars and slowly wither away amidst the radiation, why not become a note in the tolling of every bell...</color>
 RMB93(0);M1887(2)<Speaker>M1887</Speaker>||:Pardon me, but what you're spouting is as nonsensical as we expected.
-RMB93(0)<Speaker>Distorted Voice</Speaker>;M1887(2)<同时置暗>||:<color=#00CCFF>You're missing one thing, in that we still lack a star for tonight's main event...</color> +<color=#00CCFF>Perhaps we ought to let everyone decide on their own seating, but I'm afraid we don't have enough time for that.</color>
+RMB93(0)<Speaker>Искаженный голос</Speaker>;M1887(2)<同时置暗>||:<color=#00CCFF>You're missing one thing, in that we still lack a star for tonight's main event...</color> +<color=#00CCFF>Perhaps we ought to let everyone decide on their own seating, but I'm afraid we don't have enough time for that.</color>
 RMB93(0)<Speaker>RMB-93</Speaker>;M1887(2)||:Listen up, the SOD won't be joining your little party.
-RMB93(0)<Speaker>Distorted Voice</Speaker><同时置暗>||:<color=#00CCFF>Nonono, you see, I originally invited them, but you ended up taking their place instead. That makes this experiment more valuable.</color>
+RMB93(0)<Speaker>Искаженный голос</Speaker><同时置暗>||:<color=#00CCFF>Nonono, you see, I originally invited them, but you ended up taking their place instead. That makes this experiment more valuable.</color>
 RMB93(0);M1887(2)<Speaker></Speaker><同时点亮>||:RMB-93 glances over to M1887, but the latter shakes her head.
 RMB93(0);M1887(2)<Speaker>M1887</Speaker>||:The signal trace failed. These guys are pretty tricky.
-RMB93(0)<Speaker>Distorted Voice</Speaker><同时置暗>;M1887(2)||:<color=#00CCFF>The "Cradle" bomb before you is simply an appetizer. The main course is in an SOD safe house due northeast from your current position.</color> +<color=#00CCFF>But remember, this dish was originally served for them.</color>
-NPC-Kalin(0)<Speaker>Kalina</Speaker><scan><通讯框>||<SE1>AVG_whitenoise</SE1>:<color=#00CCFF>Uh...</color>
-NPC-Kalin(0)<Speaker>Kalina</Speaker><scan><通讯框>||<SE1>Stop_AVG_loop</SE1>:<color=#00CCFF>What's going on?</color>
+RMB93(0)<Speaker>Искаженный голос</Speaker><同时置暗>;M1887(2)||:<color=#00CCFF>The "Cradle" bomb before you is simply an appetizer. The main course is in an SOD safe house due northeast from your current position.</color> +<color=#00CCFF>But remember, this dish was originally served for them.</color>
+NPC-Kalin(0)<Speaker>Калина</Speaker><scan><通讯框>||<SE1>AVG_whitenoise</SE1>:<color=#00CCFF>Uh...</color>
+NPC-Kalin(0)<Speaker>Калина</Speaker><scan><通讯框>||<SE1>Stop_AVG_loop</SE1>:<color=#00CCFF>What's going on?</color>
 M1887(2)<Speaker>M1887</Speaker>;NPC-Kalin(0)<scan><通讯框>||:This channel isn't secure. Switch to the backup line.
-M1887(2);NPC-Kalin(0)<Speaker>Kalina</Speaker><scan><通讯框>||<SE1>Stop_AVG_loop</SE1>:<color=#00CCFF>They hijacked the mission channel? They actually managed to crack our signal encryption...</color>
+M1887(2);NPC-Kalin(0)<Speaker>Калина</Speaker><scan><通讯框>||<SE1>Stop_AVG_loop</SE1>:<color=#00CCFF>They hijacked the mission channel? They actually managed to crack our signal encryption...</color>
 M1887(2)<Speaker>M1887</Speaker>;NPC-Kalin(0)<scan><通讯框>||:I'm sending you some audio data. Looks like we'll need to hurry over to the northeast safe house. +RMB-93, are you ready?
 M1887(2);RMB93(0)<Speaker>RMB-93</Speaker>||:I am. Huh? I'll be going alone?
 M1887(2)<Speaker>M1887</Speaker>;RMB93(0)||:According to what that man said, the other "Cradle" bomb might be over there. +Between the two of us, you're better at defusing bombs. +I'll establish a perimeter here and help keep an eye on the surroundings for you.
@@ -100,24 +100,24 @@ M1887(2)<Speaker>M1887</Speaker><scan><通讯框>;RMB93(0)||:<color=#00CCFF>Keep
 RMB93(0)<Speaker></Speaker>||:RMB-93 carefully enters the safe house and surveys the interior.
 RMB93(0)<Speaker>RMB-93</Speaker>||:Huh? What...
 NPC-PasserbyF(0)<Speaker></Speaker>||:The room is empty, save for a little girl sitting on a wooden chair. Wires are tangled all over her.
-NPC-PasserbyF(0)<Speaker>Girl</Speaker>||:(Whimpers)
+NPC-PasserbyF(0)<Speaker>Девушка</Speaker>||:(Whimpers)
 NPC-PasserbyF(0);RMB93(0)<Speaker>RMB-93</Speaker>||:Relax, dear, I'm here to save you.
-NPC-PasserbyF(0)<Speaker>Girl</Speaker>;RMB93(0)||:(Cries)
+NPC-PasserbyF(0)<Speaker>Девушка</Speaker>;RMB93(0)||:(Cries)
 NPC-PasserbyF(0);RMB93(0)<Speaker>RMB-93</Speaker>||:Stay still and don't struggle, okay?
-NPC-PasserbyF(0)<Speaker>Girl</Speaker>;RMB93(0)||:...Huh?
+NPC-PasserbyF(0)<Speaker>Девушка</Speaker>;RMB93(0)||:...Huh?
 NPC-PasserbyF(0);RMB93(0)<Speaker>RMB-93</Speaker>||:Do you like this? Then here, you can have it.
 NPC-PasserbyF(0);RMB93(0)<Speaker></Speaker>||:RMB-93 takes off her necklace without any hesitation and gives it to the girl.
 NPC-PasserbyF(0);RMB93(7)<Speaker>RMB-93</Speaker>||:<color=#A9A9A9>The girl's stable for now, but I'll have to be really careful with what comes next.</color> +Pretty, isn't it?
-NPC-PasserbyF(0)<Speaker>Girl</Speaker>;RMB93(7)||:Mm.
+NPC-PasserbyF(0)<Speaker>Девушка</Speaker>;RMB93(7)||:Mm.
 M1887(2)<Speaker>M1887</Speaker><scan><通讯框>;RMB93(7)||:<color=#00CCFF>So this is the "main course"?</color>
 M1887(2)<scan><通讯框>;RMB93(7)<Speaker>RMB-93</Speaker>||:It's a "Cradle" setup, just like the other one...
 M1887(2)<Speaker>M1887</Speaker><scan><通讯框>;RMB93(7)||:<color=#00CCFF>What?!</color>
 M1887(2)<scan><通讯框>;RMB93(7)<Speaker>RMB-93</Speaker>||:No doubt about it.
 M1887(2)<Speaker>M1887</Speaker><scan><通讯框>;RMB93(7)||:<color=#00CCFF>I'll contact the SOD. Don't do anything rash, 93.</color> +<color=#00CCFF>Hailing SOD, the Griffin squad has found the other bomb site, requesting further instructions.</color>
-M1887(2)<Speaker>Police Supervisor</Speaker><scan><通讯框>;RMB93(7)<同时置暗>||:<color=#00CCFF>Griffin...handle...matter...</color>
+M1887(2)<Speaker>Полицейский супервайзер</Speaker><scan><通讯框>;RMB93(7)<同时置暗>||:<color=#00CCFF>Griffin...handle...matter...</color>
 M1887(2)<Speaker>M1887</Speaker><scan><通讯框>;RMB93(7)||:What's going on? Is the transmission being jammed?
 M1887(2)<scan><通讯框>;RMB93(7)<Speaker>RMB-93</Speaker>||:What happened to you? How many more minutes do we have?!
-M1887(2)<Speaker>Police Supervisor</Speaker><scan><通讯框>;RMB93(7)<同时置暗>||:<color=#00CCFF>How many...you need...tell you...</color>
+M1887(2)<Speaker>Полицейский супервайзер</Speaker><scan><通讯框>;RMB93(7)<同时置暗>||:<color=#00CCFF>How many...you need...tell you...</color>
 M1887(2)<Speaker></Speaker><scan><通讯框>;RMB93(7)<同时置暗>||:The intermittent transmission finally cuts out altogether. RMB-93 hears M1887 trying to get through again and again.
 M1887(2)<scan><通讯框>;RMB93(7)<Speaker>RMB-93</Speaker>||:M1887! We're out of time!
 M1887(2)<Speaker>M1887</Speaker><scan><通讯框>;RMB93(7)||:<color=#00CCFF>I can't contact that supervisor, Kalina, or the Commander!</color> +<color=#00CCFF>Wait a minute... Is that... an SOD armored vehicle? They've sent someone over to defuse the bomb, we can...</color>
@@ -127,17 +127,17 @@ M1887(2)<scan><通讯框>;RMB93(7)<Speaker>RMB-93</Speaker>||:I'm not leaving! I
 M1887(2)<Speaker>M1887</Speaker><scan><通讯框>;RMB93(7)||:<color=#00CCFF>The mission is over. All they wanted was for us to find where the other bomb was. The final decision is in their hands.</color>
 M1887(2)<Speaker></Speaker><scan><通讯框>;RMB93(7)||:47 seconds to detonation.
 M1887(2)<Speaker>M1887</Speaker><scan><通讯框>;RMB93(7)||:<color=#00CCFF>Once they start disarming it, the bomb on your end will immediately explode. </color>
-NPC-PasserbyF(0)<Speaker>Girl</Speaker>;RMB93(7)||:Miss... These wires are hurting me...
+NPC-PasserbyF(0)<Speaker>Девушка</Speaker>;RMB93(7)||:Miss... These wires are hurting me...
 NPC-PasserbyF(0);RMB93(7)<Speaker>RMB-93</Speaker>||:Don't worry, I'll sort that out right away...
 M1887(2)<Speaker>M1887</Speaker><scan><通讯框>;RMB93(7)||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Get out of there, that's an order!</color>
 M1887(2)<scan><通讯框>;RMB93(7)<Speaker>RMB-93</Speaker>||:Only 30 seconds left, there's no time to move her out of range of the "Cradle". There's only one thing I can do...
 M1887(2)<Speaker>M1887</Speaker><scan><通讯框>;RMB93(7)||:<color=#00CCFF>RMB-93, what the hell are you doing?</color>
-NPC-PasserbyF(0)<Speaker>Girl</Speaker>;RMB93(7)||:Miss!
+NPC-PasserbyF(0)<Speaker>Девушка</Speaker>;RMB93(7)||:Miss!
 M1887(2)<scan><通讯框>;RMB93(7)<Speaker>RMB-93</Speaker>||:The SOD people haven't moved in yet, right?
 M1887(2)<Speaker>M1887</Speaker><scan><通讯框>;RMB93(7)||:<color=#00CCFF>You!</color>
 ()<Speaker></Speaker>||<黑屏1><BGM>BGM_Empty</BGM>:The beep of the timer reaching zero echoes through all the active frequencies. A single person grins. +Suddenly, everything comes to an abrupt halt...
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN><SE1>Explode</SE1>:Boom...
 ()<Speaker></Speaker>||<BIN>9</BIN>:...
-()<Speaker>Distorted Transmission</Speaker>||<BIN>9</BIN>:So this is your choice?
-()<Speaker>Distorted Transmission</Speaker>||<BIN>9</BIN>:Machines are machines in the end. If their coding forbids them from harming human beings, their actions are bound to be short-sighted.
-()<Speaker>Distorted Transmission</Speaker>||<BIN>9</BIN><黑屏1>:Hahaha, what fascinating hypocrisy.
+()<Speaker>Искаженная передача</Speaker>||<BIN>9</BIN>:So this is your choice?
+()<Speaker>Искаженная передача</Speaker>||<BIN>9</BIN>:Machines are machines in the end. If their coding forbids them from harming human beings, their actions are bound to be short-sighted.
+()<Speaker>Искаженная передача</Speaker>||<BIN>9</BIN><黑屏1>:Hahaha, what fascinating hypocrisy.

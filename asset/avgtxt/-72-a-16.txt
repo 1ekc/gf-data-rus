@@ -1,7 +1,7 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<SE1>AVG_BaseDoor_Open</SE1><BIN>685</BIN><黑点2><BGM>BGM_23S_Crossroads_Warrior</BGM>:...On board the Elmo.+The long-silent mobile base vehicle is finally filled with its usual bustle once more.
 AR18(2)<Speaker>AR-18</Speaker><Position>0,100</Position>||<SE1>AVG_tele_connect</SE1>:Commander, we have completed the handover and are now conducting the final security checks on the Elmo.
-()<Speaker>Commander</Speaker>||:<color=#00CCFF>Right, be extra careful.</color>
+()<Speaker>Командир</Speaker>||:<color=#00CCFF>Right, be extra careful.</color>
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:AR-18 walks over to the control terminal and nods at RO635, who is next to her.
 RO635Mod(0)<Speaker>RO635</Speaker>||:Don't let down your guard. Inspect everything that the Stasi might have touched thoroughly.
 AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Got it.
@@ -9,7 +9,7 @@ M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker><Shake>||<震屏3><SE1>AVG_Cloa
 ()<Speaker></Speaker>||<SE1>RunStep</SE1>:SOP-II's elated shriek interrupts the group's quiet restraint.+Watching her run off into the distance, RO635 can only gesture helplessly for ST AR-15 to follow her.
 ()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Back in the command room, AR-18 activates the Elmo's control system, and begins a search through the logs of recent activity such as browsing history and hacking attempts.
 AR18(2)<Speaker>AR-18</Speaker><Position>0,100</Position>||:Commander, the Stasi tried to breach the Elmo's systems, but they didn't fully succeed.+Aside from logistical data like the driving logs, maintenance records, and supply inventory, no classified intel was compromised.
-AR18(2)<Speaker>Commander</Speaker><Position>0,100</Position><同时置暗>||:<color=#00CCFF>Good. What about the Dolls that were left on board for repairs?</color>
+AR18(2)<Speaker>Командир</Speaker><Position>0,100</Position><同时置暗>||:<color=#00CCFF>Good. What about the Dolls that were left on board for repairs?</color>
 AR18(2)<Speaker>AR-18</Speaker><Position>0,100</Position>||:One moment please. I'll need to contact RO about this.
 AR18(2)<Speaker>AR-18</Speaker><Position>0,100</Position>||<SE1>AVG_tele_connect</SE1>:RO, have your reached the repair bay?
 RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>Yes. We had locked down the repair bay with a system override before we left. There were traces of attempted tampering here too, but they failed.</color>+<color=#00CCFF>It looks like the Stasi then cut power to the entire maintenance area—it only just got restored.</color>
@@ -17,7 +17,7 @@ M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker><scan><通讯框>||:<color=#00C
 AR18(5)<Speaker>AR-18</Speaker><Position>0,100</Position>||:Were the Dolls harmed?
 AR15Mod(0)<Speaker>ST AR-15</Speaker><scan><通讯框>||:<color=#00CCFF>No, they just had their repairs paused. Repairs have now resumed.</color>+<color=#00CCFF>Also, there's a batch of general-purpose Doll parts sitting here—probably left behind by the Stasi...</color>
 M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker><scan><通讯框>||:<color=#00CCFF>Don't think that makes up for anything! Let me check what's in that stash first!</color>
-()<Speaker>Commander</Speaker>||:<color=#00CCFF>It's fine as long as the Dolls are okay. Speed up their repair process.</color>
+()<Speaker>Командир</Speaker>||:<color=#00CCFF>It's fine as long as the Dolls are okay. Speed up their repair process.</color>
 RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>Yes, Commander.</color>+<color=#00CCFF>We'll continue with the Elmo's repairs and diagnostics.</color>
 AR18(2)<Speaker>AR-18</Speaker><Position>0,100</Position>||:Yeah—and keep an eye out. The Stasi may have planted some bugs.
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1><CGDelay>0.5</CGDelay>:
@@ -40,82 +40,82 @@ ColtWalker(1)<Speaker>Colt Walker</Speaker>||:Yeah, yeah... Griffin's meals real
 ()<Speaker></Speaker>||<BIN>685</BIN><黑屏2>:Some time later.
 AR18(2)<Speaker>AR-18</Speaker><Position>0,100</Position>||<SE1>AVG_tele_connect</SE1>:Commander, we have reached our target destination.+I can confirm that all tracking signals have been lost.
 RO635Mod(0)<Speaker>RO635</Speaker>||:The diagnostics on the Elmo are also completed. The Stasi hasn't left anything else behind.
-RO635Mod(0)<Speaker>Commander</Speaker><同时置暗>||:<color=#00CCFF>Copy that. I'm at the emergency exit.</color>
+RO635Mod(0)<Speaker>Командир</Speaker><同时置暗>||:<color=#00CCFF>Copy that. I'm at the emergency exit.</color>
 ()<Speaker></Speaker>||<SE1>AVG_BaseDoor_Open</SE1>:AR-18 opens the door to the passage near the Commander.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>AVG_footsteps_woodfloor</SE1>:A few minutes later, a set of familiar footsteps echo through the ops room.
-()<Speaker>Commander</Speaker>||<SE1>Stop_AVG_loop</SE1>:I'm back.
+()<Speaker>Командир</Speaker>||<SE1>Stop_AVG_loop</SE1>:I'm back.
 AR18(5)<Speaker>AR-18</Speaker><Position>0,100</Position>||:Commander, everything is in place. Shall we begin the conference now?
-()<Speaker>Commander</Speaker>||<BGM>BGM_Empty</BGM>:One sec.
+()<Speaker>Командир</Speaker>||<BGM>BGM_Empty</BGM>:One sec.
 ()<Speaker></Speaker>||<SE1>AVG_va_addingredient</SE1>:The Commander walks over to the coffee machine and eagerly pours themself an Elmo's Special Brew.
 ()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1><CGDelay>0.5</CGDelay><SE1>ClothingUp</SE1>:Returning to their usual seat with the coffee in hand, the Commander unlocks the tactical command terminal via its automatic facial recognition feature.
-()<Speaker>Commander</Speaker>||:There. Now it really feels like I'm back on the Elmo...
+()<Speaker>Командир</Speaker>||:There. Now it really feels like I'm back on the Elmo...
 ColtWalker(1)<Speaker>Colt Walker</Speaker>||:The Aeneas Conference Room has been rebooted and is ready whenever you are.
-ColtWalker(1)<Speaker>Commander</Speaker><同时置暗>||:Right.
+ColtWalker(1)<Speaker>Командир</Speaker><同时置暗>||:Right.
 ColtWalker(1)<Speaker>Colt Walker</Speaker>||:I performed some upgrades to the conference room. You can now issue commands to all Griffin Dolls through the channel.
-()<Speaker>Commander</Speaker>||<CGDelay>0.5</CGDelay>:Great. Then let's begin.
+()<Speaker>Командир</Speaker>||<CGDelay>0.5</CGDelay>:Great. Then let's begin.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>9</BIN><黑屏2>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BGM>BGM_ev2410_LaNuit</BGM><黑屏2><BIN>768</BIN>:In Hebe's villa.
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Car_Open</SE1>:Hebe opens her wine cabinet. Her long and slender index finger brushes over bottles of carefully curated vintage wine.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:Still a fan of Romanée-Conti?
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:Still a fan of Romanée-Conti?
 ()<Speaker></Speaker>||<SE1>Rope</SE1><SE1>ClothingUp</SE1>:Lounging comfortably on a soft leather sofa, Styx rolls over lazily.
-NPC-Styx(1)<Speaker>Styx</Speaker><Position>0,-50</Position>||:Mhm, pour me a glass.+Yours is always the richest.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:What you usually drink is probably far more luxurious than anything I have here.
+NPC-Styx(1)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:Mhm, pour me a glass.+Yours is always the richest.
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:What you usually drink is probably far more luxurious than anything I have here.
 ()<Speaker></Speaker>||<SE1>AVG_va_addingredient</SE1>:Hebe takes out two wine glasses and a bottle of red, pours the crimson liquid, and brings it up to Styx's lips.
-NPC-Styx(1)<Speaker>Styx</Speaker><Position>0,-50</Position>||:Come now, Sister. Don't say that.
-NPC-Hebe(3)<Speaker>Hebe</Speaker>;NPC-Styx(1)<Position>0,-50</Position>||:I've heard all about how extravagant Pandora can be.+They say Bénéteau even had a vintage-style sailing ship custom-built for one of your promotional tours.
-NPC-Hebe(3);NPC-Styx(0)<Speaker>Styx</Speaker><Position>0,-50</Position>||:They say it was for me, but really, it was just a floating billboard—they plastered their logo everywhere, hoping I'd promote their new product line on the side.
-NPC-Hebe(3)<Speaker>Hebe</Speaker>||:Doesn't matter where you are—everyone's chasing their own interests, even if they wave the same banners.
+NPC-Styx(1)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:Come now, Sister. Don't say that.
+NPC-Hebe(3)<Speaker>Геба</Speaker>;NPC-Styx(1)<Position>0,-50</Position>||:I've heard all about how extravagant Pandora can be.+They say Bénéteau even had a vintage-style sailing ship custom-built for one of your promotional tours.
+NPC-Hebe(3);NPC-Styx(0)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:They say it was for me, but really, it was just a floating billboard—they plastered their logo everywhere, hoping I'd promote their new product line on the side.
+NPC-Hebe(3)<Speaker>Геба</Speaker>||:Doesn't matter where you are—everyone's chasing their own interests, even if they wave the same banners.
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Cheers</SE1>:The two wine glasses meet with a pleasant clink.
-NPC-Styx(0)<Speaker>Styx</Speaker><Position>0,-50</Position>||:Indeed... Last time we parted ways, we were still worrying whether we could pull it off.+Who'd have thought—Neither the German brass nor Pandora can match Paradeus in coordination and execution.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>;NPC-Styx(0)<Position>0,-50</Position>||:Last time we parted... It's hard to believe that it's already been years.+We've never seen each other again since we left Avernus.
-NPC-Hebe(0);NPC-Styx(2)<Speaker>Styx</Speaker><Position>0,-50</Position>||:Back then, only the two of us made it through the Baptism.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:The Paradeus today is nothing like what it used to be.
+NPC-Styx(0)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:Indeed... Last time we parted ways, we were still worrying whether we could pull it off.+Who'd have thought—Neither the German brass nor Pandora can match Paradeus in coordination and execution.
+NPC-Hebe(0)<Speaker>Геба</Speaker>;NPC-Styx(0)<Position>0,-50</Position>||:Last time we parted... It's hard to believe that it's already been years.+We've never seen each other again since we left Avernus.
+NPC-Hebe(0);NPC-Styx(2)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:Back then, only the two of us made it through the Baptism.
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:The Paradeus today is nothing like what it used to be.
 ()<Speaker></Speaker>||<SE1>AVG_va_addingredient</SE1>:Styx refills both of their glasses.
-NPC-Styx(0)<Speaker>Styx</Speaker><Position>0,-50</Position>||:So, Sister, what insight could you provide into the current Paradeus?
-NPC-Hebe(3)<Speaker>Hebe</Speaker>;NPC-Styx(0)<Position>0,-50</Position>||:Wouldn't call it insight, but... it feels like nothing coming out of Paradeus these days is of any real use.
-NPC-Hebe(3);NPC-Styx(3)<Speaker>Styx</Speaker><Position>0,-50</Position>||:Nemhran seems rather troubled by that.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>;NPC-Styx(3)<Position>0,-50</Position>||:Hey, she's responsible for the problem. With that kind of authority, she can't expect to avoid the accountability.+But I am curious what she plans to do next.
-NPC-Hebe(0);NPC-Styx(0)<Speaker>Styx</Speaker><Position>0,-50</Position>||:And what about you, Sister? What's your plan?
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:Same as always.
+NPC-Styx(0)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:So, Sister, what insight could you provide into the current Paradeus?
+NPC-Hebe(3)<Speaker>Геба</Speaker>;NPC-Styx(0)<Position>0,-50</Position>||:Wouldn't call it insight, but... it feels like nothing coming out of Paradeus these days is of any real use.
+NPC-Hebe(3);NPC-Styx(3)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:Nemhran seems rather troubled by that.
+NPC-Hebe(0)<Speaker>Геба</Speaker>;NPC-Styx(3)<Position>0,-50</Position>||:Hey, she's responsible for the problem. With that kind of authority, she can't expect to avoid the accountability.+But I am curious what she plans to do next.
+NPC-Hebe(0);NPC-Styx(0)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:And what about you, Sister? What's your plan?
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:Same as always.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>ClothingUp</SE1>:The two quietly sip the lush, aromatic wine.
-NPC-Styx(2)<Speaker>Styx</Speaker><Position>0,-50</Position>||:It's almost time to close the net.
-NPC-Hebe(3)<Speaker>Hebe</Speaker>;NPC-Styx(2)<Position>0,-50</Position>||:I know. The Coronation Storm.
-NPC-Hebe(3);NPC-Styx(0)<Speaker>Styx</Speaker><Position>0,-50</Position>||:Have you thought about the celebration afterward?
-NPC-Hebe(0)<Speaker>Hebe</Speaker>;NPC-Styx(0)<Position>0,-50</Position>||:...What, planning to buy a lottery ticket this early?
-NPC-Hebe(0);NPC-Styx(3)<Speaker>Styx</Speaker><Position>0,-50</Position>||:I just think the spots are limited.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>;NPC-Styx(3)<Position>0,-50</Position>||:So you're hoping to get some credit at the last second?
-NPC-Hebe(0);NPC-Styx(3)<Speaker>Styx</Speaker><Position>0,-50</Position>||:Ah, but it's not my time to act just yet.
-NPC-Styx(1)<Speaker>Styx</Speaker><Position>0,-50</Position>||:In fact, I hope things don't move too fast—I'd hate for it all to be over before we even get to show up in our finest.
-NPC-Hebe(3)<Speaker>Hebe</Speaker>||:...Honestly, I'm getting tired of this body. I just want it all to be over. Preferably without me having to lift a finger.
+NPC-Styx(2)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:It's almost time to close the net.
+NPC-Hebe(3)<Speaker>Геба</Speaker>;NPC-Styx(2)<Position>0,-50</Position>||:I know. The Coronation Storm.
+NPC-Hebe(3);NPC-Styx(0)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:Have you thought about the celebration afterward?
+NPC-Hebe(0)<Speaker>Геба</Speaker>;NPC-Styx(0)<Position>0,-50</Position>||:...What, planning to buy a lottery ticket this early?
+NPC-Hebe(0);NPC-Styx(3)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:I just think the spots are limited.
+NPC-Hebe(0)<Speaker>Геба</Speaker>;NPC-Styx(3)<Position>0,-50</Position>||:So you're hoping to get some credit at the last second?
+NPC-Hebe(0);NPC-Styx(3)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:Ah, but it's not my time to act just yet.
+NPC-Styx(1)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:In fact, I hope things don't move too fast—I'd hate for it all to be over before we even get to show up in our finest.
+NPC-Hebe(3)<Speaker>Геба</Speaker>||:...Honestly, I'm getting tired of this body. I just want it all to be over. Preferably without me having to lift a finger.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>9</BIN><黑屏2><BGM>BGM_Empty</BGM>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BGM>GF_EV9_Intermission</BGM><黑屏2><BIN>72</BIN><SE1>AVG_Shield_Startup</SE1>:...Aeneas Conference Room—activated.
 ()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:The Commander delegates access permissions to all Dolls participating in the operation.
-()<Speaker>Commander</Speaker>||:<color=#00CCFF>Welcome to the Aeneas Conference Room, everyone. From this point forward, all mission orders and intelligence updates will be issued here.</color>
+()<Speaker>Командир</Speaker>||:<color=#00CCFF>Welcome to the Aeneas Conference Room, everyone. From this point forward, all mission orders and intelligence updates will be issued here.</color>
 ()<Speaker></Speaker>||:The Commander gestures for AR-18 to project a map of Frankfurt into the room.+Several flashing red dots mark the locations of Doll teams still operating within the city.
-()<Speaker>Commander</Speaker>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Currently, Squad 404 and Task Force DEFY are still in the urban area of Frankfurt. The AR Team will head over to assist you shortly.</color>+<color=#00CCFF>To counter sweeps and attacks from the Nytos, all teams remaining in the city must change safe houses every 24 hours.</color>
+()<Speaker>Командир</Speaker>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Currently, Squad 404 and Task Force DEFY are still in the urban area of Frankfurt. The AR Team will head over to assist you shortly.</color>+<color=#00CCFF>To counter sweeps and attacks from the Nytos, all teams remaining in the city must change safe houses every 24 hours.</color>
 UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||:<color=#00CCFF>Don't worry—this is 404's specialty.</color>
 UMP9Mod(3)<Speaker>UMP9</Speaker><scan><通讯框>||:<color=#00CCFF>We've also prepared backup locations for the other teams!</color>
-()<Speaker>Commander</Speaker>||<CGDelay>0.5</CGDelay>:<color=#00CCFF>Great work. Please stay safe out there.</color>
+()<Speaker>Командир</Speaker>||<CGDelay>0.5</CGDelay>:<color=#00CCFF>Great work. Please stay safe out there.</color>
 G11Mod(0)<Speaker>Gr G11</Speaker><scan><通讯框>||:<color=#00CCFF>...Commander.</color>+<color=#00CCFF>How's 416 doing?</color>
-G11Mod(0)<Speaker>Commander</Speaker><scan><通讯框><同时置暗>||:<color=#00CCFF>416 has been placed in a repair tank. Her situation is complicated, and repairs can't be completed onboard the Elmo.</color>+<color=#00CCFF>But don't worry—her damaged data have already been sent to Persica and Dier. Their initial assessment is cautiously optimistic.</color>
+G11Mod(0)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:<color=#00CCFF>416 has been placed in a repair tank. Her situation is complicated, and repairs can't be completed onboard the Elmo.</color>+<color=#00CCFF>But don't worry—her damaged data have already been sent to Persica and Dier. Their initial assessment is cautiously optimistic.</color>
 G11Mod(0)<Speaker>Gr G11</Speaker><scan><通讯框>||<CGDelay>0.5</CGDelay>:
 G11Mod(0)<Speaker>Gr G11</Speaker><scan><通讯框>||:<color=#00CCFF>...Okay!</color>
 UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||:<color=#00CCFF>We reviewed the electronic warfare attack that took down 416. The enemy was clearly prepared—the amount of redundant data was overwhelming. I tried every decryption tool available... Honestly, the workload alone could get me archived in a Doll Antique Museum.</color>+<color=#00CCFF>The opponent appears to have used a data compilation structure I've never seen before. We still can't determine her basic profile or combat style.</color>
-UMP45Mod(0)<Speaker>Commander</Speaker><同时置暗><scan><通讯框>||:<color=#00CCFF>The fact that she was able to take out 416 without alerting us makes her extremely dangerous.</color>+<color=#00CCFF>We know far too little about her right now. Don't act rashly.</color>
+UMP45Mod(0)<Speaker>Командир</Speaker><同时置暗><scan><通讯框>||:<color=#00CCFF>The fact that she was able to take out 416 without alerting us makes her extremely dangerous.</color>+<color=#00CCFF>We know far too little about her right now. Don't act rashly.</color>
 UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||:<color=#00CCFF>Understood.</color>
-()<Speaker>Commander</Speaker>||:<color=#00CCFF>I'll also try to dig up intel on this new Nyto from other sources.</color>
+()<Speaker>Командир</Speaker>||:<color=#00CCFF>I'll also try to dig up intel on this new Nyto from other sources.</color>
 NPC-AK12Mod(11)<Speaker>AK-12</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Commander, both DEFY and 404 are continuing real-time monitoring of the Bee Sting System.</color>+<color=#00CCFF>Paradeus has significantly increased the frequency of dynamic key changes, and the security level of those keys has also gone up.</color>
-NPC-AK12Mod(11)<Speaker>Commander</Speaker><同时置暗><scan><通讯框>||:<color=#00CCFF>Any new discoveries concerning Project Cocoon?</color>
+NPC-AK12Mod(11)<Speaker>Командир</Speaker><同时置暗><scan><通讯框>||:<color=#00CCFF>Any new discoveries concerning Project Cocoon?</color>
 NPC-AK12Mod(11)<Speaker>AK-12</Speaker><scan><通讯框>||:<color=#00CCFF>On that subject, all Paradeus factories in Frankfurt have ramped up to full production capacity.</color>+<color=#00CCFF>This is unprecedented—it's like they no longer care about staying hidden, discarding all attempts at concealment just to manufacture Iaso's Boxes.</color>
-()<Speaker>Commander</Speaker>||:<color=#00CCFF>...They're accelerating Project Cocoon's timeline.</color>
+()<Speaker>Командир</Speaker>||:<color=#00CCFF>...They're accelerating Project Cocoon's timeline.</color>
 RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>We can't let them complete the shipment...</color>
-()<Speaker>Commander</Speaker>||:<color=#00CCFF>Right. Locate their production lines and find a way to destroy them.</color>
+()<Speaker>Командир</Speaker>||:<color=#00CCFF>Right. Locate their production lines and find a way to destroy them.</color>
 NPC-AK12Mod(11)<Speaker>AK-12</Speaker><scan><通讯框>||:<color=#00CCFF>We've confirmed that one of the production lines is near Brentanopark in the Eschborn District.</color>
-()<Speaker>Commander</Speaker>||:<color=#00CCFF>AR-18, give me everything we have on that site.</color>
+()<Speaker>Командир</Speaker>||:<color=#00CCFF>AR-18, give me everything we have on that site.</color>
 AR18(2)<Speaker>AR-18</Speaker><Position>0,100</Position><scan><通讯框>||:<color=#00CCFF>Yes, Commander.</color>
 ()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1><CGDelay>0.5</CGDelay>:
 NPC-AK12Mod(11)<Speaker>AK-12</Speaker><scan><通讯框>||:<color=#00CCFF>DEFY is ready to move at any time.</color>

@@ -2,88 +2,88 @@
 ()||<BIN>327</BIN><BGM>10220</BGM>:...In an unknown area in Sector 2Z64.
 ()||<SE1>AVG_Team_Running</SE1>:Tap-tap-tap... Rapid and intense footsteps echo through the prison.
 NPC-HK433(0)<Speaker>433</Speaker><Position>0,130</Position>||:Commander, I have identified Boys' signal. No other signals detected.
-NPC-Motoko(0)<Speaker>Motoko Kusanagi</Speaker><Position>-40,130</Position>||:Keep your eyes peeled, and watch out for an ambush.
-NPC-Motoko(0)<Speaker>Commander</Speaker><Position>-40,130</Position><同时置暗>||:Let's flank them as well—make it a three-pronged attack.
-()<Speaker>Commander</Speaker>||:433, how's your current condition?
+NPC-Motoko(0)<Speaker>Мотоко Кусанаги</Speaker><Position>-40,130</Position>||:Keep your eyes peeled, and watch out for an ambush.
+NPC-Motoko(0)<Speaker>Командир</Speaker><Position>-40,130</Position><同时置暗>||:Let's flank them as well—make it a three-pronged attack.
+()<Speaker>Командир</Speaker>||:433, how's your current condition?
 NPC-HK433(2)<Speaker>433</Speaker><Position>0,130</Position>||:I'm fine!
-NPC-Motoko(0)<Speaker>Motoko Kusanagi</Speaker><Position>-40,130</Position>||:Batou and I will flank them. You and 433 will have to take them head-on.
-NPC-Motoko(0)<Speaker>Commander</Speaker><Position>-40,130</Position><同时置暗>||:Copy that.
-NPC-Batou(0)<Speaker>Batou</Speaker>||:Alrighty, see ya later.
+NPC-Motoko(0)<Speaker>Мотоко Кусанаги</Speaker><Position>-40,130</Position>||:Batou and I will flank them. You and 433 will have to take them head-on.
+NPC-Motoko(0)<Speaker>Командир</Speaker><Position>-40,130</Position><同时置暗>||:Copy that.
+NPC-Batou(0)<Speaker>Бато</Speaker>||:Alrighty, see ya later.
 ()||<SE1>RunStep</SE1>:Batou's and the Major's footsteps split up and head in opposite directions. The Commander follows after 433.
 NPC-HK433(0)<Speaker>433</Speaker><Position>0,130</Position>||:Commander, we'll have contact with our target very soon!
-NPC-HK433(0)<Speaker>Commander</Speaker><Position>0,130</Position><同时置暗>||:Right, I'll cover you.
+NPC-HK433(0)<Speaker>Командир</Speaker><Position>0,130</Position><同时置暗>||:Right, I'll cover you.
 ()||<SE1>Rope</SE1><黑点1>:Gripping their gun tightly, the Commander presses themself against the wall and rounds the final corner...
 ()||<黑点2>:Revealing the final holding cell.
 BoysAntiTank(1)<Speaker>Boys AT Rifle</Speaker>||:Commander...
 ()||:Boys is sitting with her back against the wall. She looks a little haggard.
-()<Speaker>Commander</Speaker>||:Boys!
+()<Speaker>Командир</Speaker>||:Boys!
 BoysAntiTank(1)<Speaker>Boys AT Rifle</Speaker>||:Stay back...!
 NPC-HK433(0)<Speaker>433</Speaker><Position>0,130</Position>||:Watch out, Commander!
 ()||<SE1>AVG_rifle_finalshot_n</SE1>:Bang!+A bullet lands right by the Commander's feet.+The Commander looks in the direction of where the shot came from and finds a familiar figure walking out from a dark corner.
 NPC-QBU191(0)<Speaker>No. 388</Speaker><Position>-80,0</Position>||:Commander, this is a secret area in the Ministry of Love. Are you lost?
-NPC-QBU191(0)<Speaker>Commander</Speaker><Position>-80,0</Position><同时置暗>||:...
+NPC-QBU191(0)<Speaker>Командир</Speaker><Position>-80,0</Position><同时置暗>||:...
 NPC-HK433(3)<Speaker>433</Speaker><Position>0,130</Position>||:Ibis...
-()<Speaker>Commander</Speaker>||:I found some booze. Didn't you promise to share a drink with me?
+()<Speaker>Командир</Speaker>||:I found some booze. Didn't you promise to share a drink with me?
 NPC-QBU191(2)<Speaker>No. 388</Speaker><Position>-80,0</Position>||:Sure. Once this is all over, we'll drink together.
 ()||:A familiar face with a familiar smile.
 ()||<SE1>Select</SE1>:No. 388 drags Boys to her side as a hostage and reloads her weapon.
-NPC-Motoko(0)<Speaker>Motoko Kusanagi</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Commander, I heard a gunshot.</color>+<color=#00CCFF>Have you run into enemies?</color>
-NPC-Motoko(0)<Speaker>Commander</Speaker><scan><通讯框><同时置暗>||:It's one of my Dolls, but her memories are sealed...
-NPC-Motoko(0)<Speaker>Motoko Kusanagi</Speaker><scan><通讯框>||:<color=#00CCFF>I see. Batou and I are in position.</color>
-()<Speaker>Commander</Speaker>||:433, draw her fire and create an opening for the Major and Batou.+Be careful not to harm Boys. I'll cover you.
+NPC-Motoko(0)<Speaker>Мотоко Кусанаги</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Commander, I heard a gunshot.</color>+<color=#00CCFF>Have you run into enemies?</color>
+NPC-Motoko(0)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:It's one of my Dolls, but her memories are sealed...
+NPC-Motoko(0)<Speaker>Мотоко Кусанаги</Speaker><scan><通讯框>||:<color=#00CCFF>I see. Batou and I are in position.</color>
+()<Speaker>Командир</Speaker>||:433, draw her fire and create an opening for the Major and Batou.+Be careful not to harm Boys. I'll cover you.
 NPC-HK433(0)<Speaker>433</Speaker><Position>0,130</Position>||:Roger that.
 ()||<SE1>RunStep</SE1>:433 takes off from the Commander's side without hesitation.
 ()||<SE2>Gunfight</SE2>:Bang-bang-bang! Gunshots follow her footsteps.+The Commander also dives behind cover and fires occasionally to distract No. 388.
-()<Speaker>Commander</Speaker>||<BGM>BGM_Empty</BGM>:Major! Now!
+()<Speaker>Командир</Speaker>||<BGM>BGM_Empty</BGM>:Major! Now!
 ()||<SE1>AVG_lifttable</SE1>:Boom!+At their command, Batou deactivates his optical camouflage and falls on top of No. 388 from the ceiling.+Not being able to get out of the way in time, No. 388 is knocked to the ground heavily and loses consciousness.
-NPC-Batou(0)<Speaker>Batou</Speaker>||:Target acquired!
-NPC-Batou(0)<Speaker>Commander</Speaker><同时置暗>||:Good. Let's withdraw for now! We'll break her memory seal later.
+NPC-Batou(0)<Speaker>Бато</Speaker>||:Target acquired!
+NPC-Batou(0)<Speaker>Командир</Speaker><同时置暗>||:Good. Let's withdraw for now! We'll break her memory seal later.
 ()||<SE2>Gunfight</SE2>:The Commander covers Batou's exit. Just as they are about to follow, the Major stops them.
-NPC-Motoko(2)<Speaker>Motoko Kusanagi</Speaker><Position>-40,130</Position>||<SE1>Rope</SE1>:Watch out!
+NPC-Motoko(2)<Speaker>Мотоко Кусанаги</Speaker><Position>-40,130</Position>||<SE1>Rope</SE1>:Watch out!
 NPC-HK433(4)<Speaker>433</Speaker><Position>0,130</Position>||<白屏1><BGM>10227</BGM>:Commander, something's not right!
 ()||<SE1>AVG_bigglassbreak</SE1><白屏2><BIN>72</BIN>:The prison around them suddenly disintegrates into countless pixels, revealing a different scene.
-NPC-Motoko(2)<Speaker>Motoko Kusanagi</Speaker><Position>-40,130</Position>||:We're trapped.
-NPC-Motoko(2)<Speaker>Commander</Speaker><Position>-40,130</Position><同时置暗>||:...They used Boys and Ibis as bait?
+NPC-Motoko(2)<Speaker>Мотоко Кусанаги</Speaker><Position>-40,130</Position>||:We're trapped.
+NPC-Motoko(2)<Speaker>Командир</Speaker><Position>-40,130</Position><同时置暗>||:...They used Boys and Ibis as bait?
 ()||:Behind the crumbling pixels, a lone girl stands in the distance.
-NPC-Purin(3)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position><GradientShow>2</GradientShow>||:Commander, why?
-NPC-Purin(3)<Speaker>Commander</Speaker><Position>-50,50</Position><同时置暗>||:...
-NPC-Purin(3)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||:Why did you lie to me? Didn't we agree we'd celebrate your decision to stay tonight?
-NPC-Purin(3)<Speaker>Commander</Speaker><Position>-50,50</Position><同时置暗>||:I'm sorry...
-NPC-Purin(3)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||:What exactly went wrong? Are you not happy here?+A world with eternal peace where you can live out your days quietly—isn't that what you want?
-NPC-Purin(3)<Speaker>Commander</Speaker><Position>-50,50</Position><同时置暗>||:...
+NPC-Purin(3)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position><GradientShow>2</GradientShow>||:Commander, why?
+NPC-Purin(3)<Speaker>Командир</Speaker><Position>-50,50</Position><同时置暗>||:...
+NPC-Purin(3)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||:Why did you lie to me? Didn't we agree we'd celebrate your decision to stay tonight?
+NPC-Purin(3)<Speaker>Командир</Speaker><Position>-50,50</Position><同时置暗>||:I'm sorry...
+NPC-Purin(3)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||:What exactly went wrong? Are you not happy here?+A world with eternal peace where you can live out your days quietly—isn't that what you want?
+NPC-Purin(3)<Speaker>Командир</Speaker><Position>-50,50</Position><同时置暗>||:...
 ()||:The Commander remains silent. Purin tries to approach—
 ()||<SE1>Select</SE1>:Whoosh! The Doll next to the Commander raises her weapon in warning.
 NPC-HK433(2)<Speaker>433</Speaker><Position>0,130</Position>||:Not another step closer!
-NPC-Motoko(0)<Speaker>Motoko Kusanagi</Speaker><Position>-40,130</Position>||:...
-NPC-Purin(2)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||:No. 390, Major, Mr. Batou...
-NPC-Purin(1)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||:Are you the ones who talked the Commander into leaving?!
+NPC-Motoko(0)<Speaker>Мотоко Кусанаги</Speaker><Position>-40,130</Position>||:...
+NPC-Purin(2)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||:No. 390, Major, Mr. Batou...
+NPC-Purin(1)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||:Are you the ones who talked the Commander into leaving?!
 ()||:Purin's face is contorted with anger.
-NPC-Purin(1)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||:You want the Dolls to be happy; you want to make the world a better place—did you not actually mean any of these things you said?!+You only really care about yourself! You change your mind after someone tells you a few simple lies!
+NPC-Purin(1)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||:You want the Dolls to be happy; you want to make the world a better place—did you not actually mean any of these things you said?!+You only really care about yourself! You change your mind after someone tells you a few simple lies!
 ()||<SE1>ClothingUp</SE1>:The Major puts a hand on the Commander's shoulder, giving them a bit of comfort.+The Commander takes several deep breaths and shakes their head at Purin.
-()<Speaker>Commander</Speaker>||:Purin, they didn't lie to me.+This was my decision.+It's the same decision as when we first came up with the plan; I simply have more resolve than I did back then.
-NPC-Purin(1)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||:...
-NPC-Purin(1)<Speaker>Commander</Speaker><Position>-50,50</Position><同时置暗>||:I was so desperate to take back everything that was taken from me and even conceived that thoughtless plan. It was you who gave me the confidence to make it happen.+Now that I finally understand, why aren't you on my side anymore?
-NPC-Purin(1)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||:I have always been on your side...
-NPC-Purin(3)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||:But you... you betrayed my trust...
-NPC-Purin(3)<Speaker>Commander</Speaker><Position>-50,50</Position><同时置暗>||:Purin?
+()<Speaker>Командир</Speaker>||:Purin, they didn't lie to me.+This was my decision.+It's the same decision as when we first came up with the plan; I simply have more resolve than I did back then.
+NPC-Purin(1)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||:...
+NPC-Purin(1)<Speaker>Командир</Speaker><Position>-50,50</Position><同时置暗>||:I was so desperate to take back everything that was taken from me and even conceived that thoughtless plan. It was you who gave me the confidence to make it happen.+Now that I finally understand, why aren't you on my side anymore?
+NPC-Purin(1)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||:I have always been on your side...
+NPC-Purin(3)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||:But you... you betrayed my trust...
+NPC-Purin(3)<Speaker>Командир</Speaker><Position>-50,50</Position><同时置暗>||:Purin?
 ()||<SE1>AVG_Scene_Transfer</SE1>:Purin's hand starts glowing with an ominous red light.
-NPC-Motoko(2)<Speaker>Motoko Kusanagi</Speaker><Position>-40,130</Position>||:Be careful.
+NPC-Motoko(2)<Speaker>Мотоко Кусанаги</Speaker><Position>-40,130</Position>||:Be careful.
 ()||:The Commander can sense the obvious fluctuation and the whiff of danger in the air.
 ()||<SE1>AVG_Punch_Hit</SE1>:Bam!+Purin rushes toward the Commander so frighteningly fast she turns into a blur.
-()<Speaker>Purin Esaki</Speaker>||<震屏>:<size=50>I won't let you leave Sector 2Z64! And I sure as hell won't let you destroy all of this!</size>
-NPC-Motoko(0)<Speaker>Motoko Kusanagi</Speaker><Position>-40,130</Position>||:Batou!
+()<Speaker>Пурин Эсаки</Speaker>||<震屏>:<size=50>I won't let you leave Sector 2Z64! And I sure as hell won't let you destroy all of this!</size>
+NPC-Motoko(0)<Speaker>Мотоко Кусанаги</Speaker><Position>-40,130</Position>||:Batou!
 ()||<SE1>AVG_Combat_Hits</SE1>:Batou intercepts Purin just in time.
-NPC-Batou(1)<Speaker>Batou</Speaker>||:Purin, stop!
-NPC-Motoko(0)<Speaker>Motoko Kusanagi</Speaker><Position>-40,130</Position>||:Protect the Commander.
-NPC-Batou(0)<Speaker>Batou</Speaker>||:Sure, I'll handle it.
-NPC-Motoko(2)<Speaker>Motoko Kusanagi</Speaker><Position>-40,130</Position>||:The energy field around here is starting to shift, Commander. Engage with caution.
-NPC-Motoko(2)<Speaker>Commander</Speaker><Position>-40,130</Position><同时置暗>||:Right...
+NPC-Batou(1)<Speaker>Бато</Speaker>||:Purin, stop!
+NPC-Motoko(0)<Speaker>Мотоко Кусанаги</Speaker><Position>-40,130</Position>||:Protect the Commander.
+NPC-Batou(0)<Speaker>Бато</Speaker>||:Sure, I'll handle it.
+NPC-Motoko(2)<Speaker>Мотоко Кусанаги</Speaker><Position>-40,130</Position>||:The energy field around here is starting to shift, Commander. Engage with caution.
+NPC-Motoko(2)<Speaker>Командир</Speaker><Position>-40,130</Position><同时置暗>||:Right...
 NPC-HK433(2)<Speaker>433</Speaker><Position>0,130</Position>||:Commander, stay behind me.
 ()||:Having failed to capture the Commander, Purin backs away and glares at them spitefully.
-NPC-Purin(3)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||:You know better than anyone how precious peace is...+I refuse to believe... that you'd abandon this place!
-NPC-Purin(3)<Speaker>Commander</Speaker><Position>-50,50</Position><同时置暗>||:...
-NPC-Motoko(0)<Speaker>Motoko Kusanagi</Speaker><Position>-40,130</Position>||:Stop wasting your breath.+Focus on the problem at hand! Commander, prepare for battle!
-NPC-Motoko(0)<Speaker>Commander</Speaker><Position>-40,130</Position><同时置暗>||:Understood!
+NPC-Purin(3)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||:You know better than anyone how precious peace is...+I refuse to believe... that you'd abandon this place!
+NPC-Purin(3)<Speaker>Командир</Speaker><Position>-50,50</Position><同时置暗>||:...
+NPC-Motoko(0)<Speaker>Мотоко Кусанаги</Speaker><Position>-40,130</Position>||:Stop wasting your breath.+Focus on the problem at hand! Commander, prepare for battle!
+NPC-Motoko(0)<Speaker>Командир</Speaker><Position>-40,130</Position><同时置暗>||:Understood!
 ()||<黑屏1><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake>:Shielded by the Major and 433, the Commander peers nervously at the girl who is both familiar and unfamiliar.+The Commander suddenly feels a faint tremor coming from the ground and wonders if they are just imagining it...
 ()||<黑屏2><BIN>332</BIN>:But then the entire world starts flashing red, and a formidable aura of menace erupts from Purin...
-()<Speaker>Purin Esaki</Speaker>||<黑点1>:<color=#FF0000>Domain Expansion! None of you are getting away!</color>
+()<Speaker>Пурин Эсаки</Speaker>||<黑点1>:<color=#FF0000>Domain Expansion! None of you are getting away!</color>

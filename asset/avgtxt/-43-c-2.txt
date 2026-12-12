@@ -1,10 +1,10 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:...
 ()<Speaker></Speaker>||<黑屏2><BIN>301</BIN><BGM>GF_xDivision_Scene2</BGM>:0008 hours, on a cleared-out street near Times Square.+After ensuring that there are no enemies in sight, Squad Springfield finally stops to rest, having shaken off M870 and company at last.
-NPC-Dima(1)<Speaker>Dima</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Congratulations on escaping a tight spot, Agents. However, this won't be the last battle where you may have to fight your friends.</color>+<color=#00CCFF>Apart from those who stand with you, there are traitors here as well...they're only going to make this city that much more chaotic.</color>
+NPC-Dima(1)<Speaker>Дима</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Congratulations on escaping a tight spot, Agents. However, this won't be the last battle where you may have to fight your friends.</color>+<color=#00CCFF>Apart from those who stand with you, there are traitors here as well...they're only going to make this city that much more chaotic.</color>
 NPC-Dima(1)<scan><通讯框>;97type(0)<Speaker>Type 97</Speaker>||:We...we made it at last! You should help us too, Dima! +Can't you send out someone to assist us?
-NPC-Dima(1)<Speaker>Dima</Speaker><scan><通讯框>;97type(0)||:<color=#00CCFF>Unfortunately, I am unable to summon assistance for you in most areas, Agents.</color>+<color=#00CCFF>The situation here is too dangerous and we cannot risk our precious airmen without a guarantee of safety. </color>
+NPC-Dima(1)<Speaker>Дима</Speaker><scan><通讯框>;97type(0)||:<color=#00CCFF>Unfortunately, I am unable to summon assistance for you in most areas, Agents.</color>+<color=#00CCFF>The situation here is too dangerous and we cannot risk our precious airmen without a guarantee of safety. </color>
 NPC-Dima(1)<scan><通讯框>;97type(0)<Speaker>Type 97</Speaker>||:Not even a little?
-NPC-Dima(1)<Speaker>Dima</Speaker><scan><通讯框>;97type(0)||:<color=#00CCFF>I am very sorry. Please do your best to reach the Dark Zone and fire the signal flare once the mission is complete. The chopper will take everyone to safety.</color>
+NPC-Dima(1)<Speaker>Дима</Speaker><scan><通讯框>;97type(0)||:<color=#00CCFF>I am very sorry. Please do your best to reach the Dark Zone and fire the signal flare once the mission is complete. The chopper will take everyone to safety.</color>
 M1903(13)<Speaker>Springfield</Speaker>;97type(0)||<SE1>AVG_tele_disconnect</SE1>:Don't make things difficult for Dima, 97. We need to find a place to have a rest. +Whew... we managed to escape battle, at least.
 M1903(13);97type(0)<Speaker>Type 97</Speaker>||:Our gear isn't fantastic either. I wasn't confident in our chances of winning against them just now. +Good thing Springfield and that last Molotov helped us out!
 AA12(0)<Speaker>AA-12</Speaker>;97type(0)||:Where's the next safe house? I want to lie down for a bit, I was so tense earlier that I feel like throwing up now. +They were a strange bunch, though. If Springfield hadn't stopped me, I'd have chopped them all to bits.
@@ -29,7 +29,7 @@ MP7(0);97type(4)<Speaker>Type 97</Speaker>||:And what's wrong with that? As long
 MP7(0)<Speaker>Gr MP7</Speaker>;97type(0)||:Fair enough. This buff is really handy. +Give me some of that water, soda, chocolate and canned rations.
 M1903(10)<Speaker>Springfield</Speaker>;97type(0)||:Hm? You didn't mean it when you said you would take on those people on your own, so please don't force yourself. +There are many dangerous players outside right now and strange local cops as well... We'd better go together.
 MP7(0)<Speaker>Gr MP7</Speaker>;97type(0)||:Sure. I don't mind moving in a group.
-MP7(0)<Speaker>System</Speaker>;97type(0)<同时置暗>||<BGM>BGM_Empty</BGM>:
+MP7(0)<Speaker>Система</Speaker>;97type(0)<同时置暗>||<BGM>BGM_Empty</BGM>:
 MP7(0)<Speaker>Gr MP7</Speaker>;97type(0)||<BGM>BGM_Brain</BGM>:I think there was some fighting in the area just now. +I want to go take a look. Who knows, we might be able to mop up the survivors.
 97type(0)<Speaker>Type 97</Speaker>||:Spoken like a pro gamer!  Wait for me, Gr MP7! I want to go too!
 AA12(0)<Speaker>AA-12</Speaker>||<黑屏1>:I'll go as well.
@@ -49,14 +49,14 @@ M1903(10)<Speaker>Springfield</Speaker>;97type(0)||<BGM>GF_xDivision_Scene2</BGM
 AA12(0)<Speaker>AA-12</Speaker>;97type(0)||:Seriously... Just hearing that word makes me a little nervous. +(Dry-heaves)
 MP7(0)<Speaker>Gr MP7</Speaker>;97type(0)||:At least put more effort into that hurling act. +What did you have in mind, Springfield? Could you go into a little more detail?
 M1903(10)<Speaker>Springfield</Speaker>;97type(0)||:Dima, is there a way to quickly acquire supplies? +Are there stockpiles we can raid or perhaps enemies who guard supply caches?
-M1903(10);NPC-Dima(1)<Speaker>Dima</Speaker><scan><通讯框>||:The local landmarks are usually occupied by tough enemies. +They possess large quantities of supplies and they have excellent equipment. If you could defeat them, you'd be able to obtain plenty of supplies and very good gear in one go.
+M1903(10);NPC-Dima(1)<Speaker>Дима</Speaker><scan><通讯框>||:The local landmarks are usually occupied by tough enemies. +They possess large quantities of supplies and they have excellent equipment. If you could defeat them, you'd be able to obtain plenty of supplies and very good gear in one go.
 MP7(0)<Speaker>Gr MP7</Speaker>;NPC-Dima(1)||:So you want us to challenge the landmark bosses?
 M1903(10)<Speaker>Springfield</Speaker>;NPC-Dima(1)||:That way we won't need to fight with the other players but still be able to quickly gather items.
 M1903(10);97type(0)<Speaker>Type 97</Speaker>||:Oh! We have enough cold-resistant clothing and plenty of food, but we need to be sufficiently threatening. +Therefore, the landmarks are the best choice for quickly upgrading our gear and ensuring we have enough supplies!
 M1903(10)<Speaker>Springfield</Speaker>;97type(0)||:Just so. What does everyone else think?
 AA12(0)<Speaker>AA-12</Speaker>;97type(0)||:I don't mind. Whatever you say, goes.
 MP7(0)<Speaker>Gr MP7</Speaker>;97type(0)||:I don't mind either.
-MP7(0);NPC-Dima(1)<Speaker>Dima</Speaker><scan><通讯框>||<黑屏1>:<color=#00CCFF>Their repeated victories have given these rioters great confidence, and fearless opponents are the toughest foes.</color>+<color=#00CCFF>Be careful, Agents.</color>
+MP7(0);NPC-Dima(1)<Speaker>Дима</Speaker><scan><通讯框>||<黑屏1>:<color=#00CCFF>Their repeated victories have given these rioters great confidence, and fearless opponents are the toughest foes.</color>+<color=#00CCFF>Be careful, Agents.</color>
 ()||<BIN>312</BIN><黑屏2><BGM>BGM_Empty</BGM>:With that, Squad Springfield moves out. Just as Dima said, many local landmarks have tough enemies nearby. +The team members search for traces of the enemy and wipe them out, while also harvesting the items by the roadside and inside the buildings. After many battles, they manage to gather enough supplies to fill their backpacks.+After checking the status of each others' inventories, they decide to rest their feet for a while in a certain safe house near the Dark Zone.
 97type(0)<Speaker>Type 97</Speaker>||<BGM>m_avg_casual</BGM>:What— a— haul—! +Those NPCs were soooo weak, I want to fight more of them!
 MP7(0)<Speaker>Gr MP7</Speaker>;97type(0)||:If I hadn't shot one off your back, you'd be watching us from outside the game.
@@ -72,7 +72,7 @@ M1903(10);97type(0)<Speaker>Type 97</Speaker>||:Sounds awesome! I'm going to car
 M1903(10)<Speaker>Springfield</Speaker>;97type(0)||:Hm...That might turn out to be surprisingly effective. We'll do that, then. +Have we cleared out all the food and medicine in this area?
 M1903(10);97type(0)<Speaker>Type 97</Speaker>||:Nothing spotted by the Eye of the Snow Wolf has been left behind!
 M1903(10)<Speaker>Springfield</Speaker>||:Good. Once our equipment is made, we'll sweep the surrounding streets one more time and then we'll enter the Dark Zone. +We might be late that way, but ample preparation will give us a more stable path to victory.
-NPC-Dima(1)<Speaker>Dima</Speaker><scan><通讯框>||:<color=#00CCFF>I'm sure the mission will be successful with an agent squad that boasts such meticulous planning and excellent overall ability.</color>+<color=#00CCFF>But don't relax just because you've been praised. No matter how perfectly you prepare, there's still a chance you might fail until the mission is actually completed.</color>
+NPC-Dima(1)<Speaker>Дима</Speaker><scan><通讯框>||:<color=#00CCFF>I'm sure the mission will be successful with an agent squad that boasts such meticulous planning and excellent overall ability.</color>+<color=#00CCFF>But don't relax just because you've been praised. No matter how perfectly you prepare, there's still a chance you might fail until the mission is actually completed.</color>
 97type(0)<Speaker>Type 97</Speaker>||<黑屏1>:Yes, yes, we know. This Dima's as naggy as a mom.
 ()||<BIN>301</BIN><黑屏2>:After organizing their equipment, the squad leaves the safe house and begins a carpet search of the surroundings.
 97type(0)<Speaker>Type 97</Speaker>||:There really are no more players harassing us.
@@ -86,7 +86,7 @@ MP7(0)<Speaker></Speaker>;AA12(0)<同时置暗>||:Just then, a mournful howl cut
 MP7(0)<Speaker>???</Speaker>;AA12(0)<同时置暗>||<BGM>BGM_Empty</BGM>:P—P—9—0—
 MP7(0);97type(0)<Speaker>Type 97</Speaker>||:Huh, that sounds like a cry of utter despair. Something must have happened over there. +I want to go over and see what's going on.
 MP7(0);AA12(0)<Speaker>AA-12</Speaker>||:I didn't hear any gunshots. If it's not a big firefight, we should go take a look.
-MP7(0);AA12(0)<Speaker>System</Speaker><同时置暗>||<BGM>m_avg_labyrinth</BGM>:X Not A Wig They're Drills died of hunger.
+MP7(0);AA12(0)<Speaker>Система</Speaker><同时置暗>||<BGM>m_avg_labyrinth</BGM>:X Not A Wig They're Drills died of hunger.
 MP7(0)<Speaker>Gr MP7</Speaker>||:...Springfield.
 M1903(10)<Speaker>Springfield</Speaker>||:What is it? Are you hungry?
 MP7(0)<Speaker>Gr MP7</Speaker>||:No. Look up ahead. There's a light in that street we searched... It's the light of an item drop. +Someone died there, and it's probably...
@@ -114,10 +114,10 @@ MP7(0)<Speaker></Speaker>||:Gr MP7 puts her gun away and walks off.
 M1903(10)<Speaker>Springfield</Speaker>||:Pain will surely let you get more into the game, Vector... +May we meet in the Dark Zone, if all goes well.
 M1903(10)<Speaker></Speaker>||<黑屏1><BGM>BGM_Empty</BGM>:With that, Squad Springfield vanishes into the snowstorm once more.
 ()||<BIN>295</BIN><黑屏2><SE1>AVG_applause_indoor</SE1>:... +In Griffin. +As PP-90 leaves the game, some Dolls sigh, while others cheer.
-()<Speaker>Doll A</Speaker>||<BGM>BGM_Sunshine</BGM>:(Sniffles) Vivi and PP-90 have such a touching bond...
-()<Speaker>Doll B</Speaker>||:Weren't you still calling her Vector yesterday?
-()<Speaker>Doll A</Speaker>||:I now know that she's cold on the outside but warm on the inside! +I want to be her friend and lie in her arms and have her look at me...
-()<Speaker>Doll B</Speaker>||:...You should start by curing your habit of falling for pretty girls at the drop of a hat.
-()<Speaker>Kalina</Speaker>||:Oh, what a shame, Squad Vivi has suffered its first casualty! +Meanwhile, Squad Springfield is steadily growing under Springfield's management skills, Gr MP7's great fighting ability and the wholehearted support of the other two members. +With a chipped blade on one hand and a solid shield on the other, as well as the unique styles of all the other teams, everyone is converging toward a meetup in the Dark Zone!
-()<Speaker>Dolls</Speaker>||:(Cheering)
-()<Speaker>Kalina</Speaker>||<黑屏1>:Who will be the first into the Dark Zone, and who will be the final victor? +Perhaps today's boldness and ambition will win you a landed home in a White Zone tomorrow! +Come, don't hesitate, everyone! Turn your accurate guess into an investment, don't wait until the moment of truth to regret your indecision! Come, come, bet big and win big!
+()<Speaker>Кукла А</Speaker>||<BGM>BGM_Sunshine</BGM>:(Sniffles) Vivi and PP-90 have such a touching bond...
+()<Speaker>Кукла Б</Speaker>||:Weren't you still calling her Vector yesterday?
+()<Speaker>Кукла А</Speaker>||:I now know that she's cold on the outside but warm on the inside! +I want to be her friend and lie in her arms and have her look at me...
+()<Speaker>Кукла Б</Speaker>||:...You should start by curing your habit of falling for pretty girls at the drop of a hat.
+()<Speaker>Калина</Speaker>||:Oh, what a shame, Squad Vivi has suffered its first casualty! +Meanwhile, Squad Springfield is steadily growing under Springfield's management skills, Gr MP7's great fighting ability and the wholehearted support of the other two members. +With a chipped blade on one hand and a solid shield on the other, as well as the unique styles of all the other teams, everyone is converging toward a meetup in the Dark Zone!
+()<Speaker>Куклы</Speaker>||:(Cheering)
+()<Speaker>Калина</Speaker>||<黑屏1>:Who will be the first into the Dark Zone, and who will be the final victor? +Perhaps today's boldness and ambition will win you a landed home in a White Zone tomorrow! +Come, don't hesitate, everyone! Turn your accurate guess into an investment, don't wait until the moment of truth to regret your indecision! Come, come, bet big and win big!

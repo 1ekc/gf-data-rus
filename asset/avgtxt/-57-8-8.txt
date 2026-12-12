@@ -1,105 +1,105 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<震屏3><BIN>613</BIN><BGM>BGM_Sneak</BGM><SE1>AVG_Door_Hit</SE1>:Bang! You rush into the living room of the mansion and start rummaging around in a panic.
-()<Speaker>Commander</Speaker>||:Saki, help me find it!
-NPC-Saki(2)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:Okay!
+()<Speaker>Командир</Speaker>||:Saki, help me find it!
+NPC-Saki(2)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:Okay!
 ()<Speaker></Speaker>||:The performance is only two hours away, but you are forced to return to the mansion riding behind Saki on her motorbike because you've forgotten to bring some important IDs.
 ()<Speaker></Speaker>||<SE1>AVG_Creep</SE1>:You have absolutely no memory of where you've left the IDs, so you are searching through every possible place in the living room frantically. +Your anxiety level increases with every minute.
-()<Speaker>Commander</Speaker>||:C'mon, IDs! We're gonna be late if you don't show yourselves soon!
-NPC-Saki(3)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:What's the rush? Don't worry, I'll make sure we get back in time!
+()<Speaker>Командир</Speaker>||:C'mon, IDs! We're gonna be late if you don't show yourselves soon!
+NPC-Saki(3)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:What's the rush? Don't worry, I'll make sure we get back in time!
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Saki pokes her head out from the messy clutter and thumps her chest confidently. +Your anxiety lets up a little, and you continue with the search.
-()<Speaker>Commander</Speaker>||:Hurry, hurry, hurry... Come out already!
-NPC-Saki(3)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:Where the hell are they?!
+()<Speaker>Командир</Speaker>||:Hurry, hurry, hurry... Come out already!
+NPC-Saki(3)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:Where the hell are they?!
 ()<Speaker></Speaker>||<SE1>AVG_flag</SE1><SE1>AVG_lifttable</SE1><controll_shake>%%type_id=2%%duration=4%%delay=0.1%%range=4</controll_shake>:Clatter... The sound of furious rummaging resounds through every corner of the living room. +At long last, 15 minutes after you started your "demolition"...
-NPC-Saki(0)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||<SE1>ClothingUp</SE1>:<size=50>Commander, I got them!</size>
-NPC-Saki(0)<Speaker>Commander</Speaker><Position>0,-190</Position><Scale>1.4</Scale><同时置暗>||:Great! +Now let's be on our way!
-NPC-Saki(4)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:<size=50>Let's go!!!</size>
+NPC-Saki(0)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||<SE1>ClothingUp</SE1>:<size=50>Commander, I got them!</size>
+NPC-Saki(0)<Speaker>Командир</Speaker><Position>0,-190</Position><Scale>1.4</Scale><同时置暗>||:Great! +Now let's be on our way!
+NPC-Saki(4)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:<size=50>Let's go!!!</size>
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2><BIN>597</BIN>:Ten minutes later. +You look at the map in your hands, then at the street in front of you.
-()<Speaker>Commander</Speaker>||:Saki, I don't think we're on the right path...
-NPC-Saki(3)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:Stop fussing! I'm just taking a shortcut! +We'll get to the venue with time to spare!
-()<Speaker>Commander</Speaker>||:Okay...
+()<Speaker>Командир</Speaker>||:Saki, I don't think we're on the right path...
+NPC-Saki(3)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:Stop fussing! I'm just taking a shortcut! +We'll get to the venue with time to spare!
+()<Speaker>Командир</Speaker>||:Okay...
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Book</SE1>:You put down the map dutifully and decide to trust Saki.
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2><SE1>Rope</SE1><BIN>593</BIN><BGM>BGM_Empty</BGM><controll_shake>%%type_id=2%%duration=3%%delay=0.1%%range=8</controll_shake><SE1>AVG_Car_Skid</SE1>:A while later. +You are shaken awake when the motorbike comes to an abrupt halt.
-()<Speaker>Commander</Speaker>||:What happened? Are we there yet?
-NPC-Saki(2)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:...
-NPC-Saki(2)<Speaker>Commander</Speaker><Position>0,-190</Position><Scale>1.4</Scale><同时置暗>||:Saki?
-NPC-Saki(2)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:I think... I might be lost...
-()<Speaker>Commander</Speaker>||<BGM>Campaion-34</BGM>:<size=50>Huhhh? Didn't you say you knew this shortcut?!</size>
-NPC-Saki(3)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||<SE1>AVG_Punch_Hit</SE1><震屏3>:<size=50>Why are you yelling at me?! The shortcut somehow led me here!</size>
-()<Speaker>Commander</Speaker>||:...
+()<Speaker>Командир</Speaker>||:What happened? Are we there yet?
+NPC-Saki(2)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:...
+NPC-Saki(2)<Speaker>Командир</Speaker><Position>0,-190</Position><Scale>1.4</Scale><同时置暗>||:Saki?
+NPC-Saki(2)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:I think... I might be lost...
+()<Speaker>Командир</Speaker>||<BGM>Campaion-34</BGM>:<size=50>Huhhh? Didn't you say you knew this shortcut?!</size>
+NPC-Saki(3)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||<SE1>AVG_Punch_Hit</SE1><震屏3>:<size=50>Why are you yelling at me?! The shortcut somehow led me here!</size>
+()<Speaker>Командир</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Book</SE1>:The landscape is unfamiliar. The streets are unfamiliar. You flip through the map in a futile attempt to find out where you are.
 ()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:Ring-ring-ring... Your cell phone rings.
-()<Speaker>Commander</Speaker>||:Hello?
-NPC-Ninja(5)<Speaker>Production Assistant</Speaker><scan><通讯框>||:<color=#00CCFF>What the hell are you up to?! The show is set to begin in an hour!</color>+<color=#00CCFF>As the producer and manager, how come you still haven't submitted your papers?!</color>
-NPC-Ninja(5)<Speaker>Commander</Speaker><同时置暗>||:I've found them, and I'm on my way...
-NPC-Ninja(5)<Speaker>Production Assistant</Speaker><scan><通讯框>||:<color=#00CCFF>How far away are you?</color>
-()<Speaker>Commander</Speaker>||:Uh...
+()<Speaker>Командир</Speaker>||:Hello?
+NPC-Ninja(5)<Speaker>Помощник по производству</Speaker><scan><通讯框>||:<color=#00CCFF>What the hell are you up to?! The show is set to begin in an hour!</color>+<color=#00CCFF>As the producer and manager, how come you still haven't submitted your papers?!</color>
+NPC-Ninja(5)<Speaker>Командир</Speaker><同时置暗>||:I've found them, and I'm on my way...
+NPC-Ninja(5)<Speaker>Помощник по производству</Speaker><scan><通讯框>||:<color=#00CCFF>How far away are you?</color>
+()<Speaker>Командир</Speaker>||:Uh...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:You look around the deserted neighborhood helplessly, trying to find something that can clue you in on your current location.
-NPC-Ninja(5)<Speaker>Production Assistant</Speaker><scan><通讯框>||:<color=#00CCFF>...You're not lost, are you?</color>
-NPC-Ninja(5)<Speaker>Commander</Speaker><同时置暗>||:...
-NPC-Ninja(5)<Speaker>Production Assistant</Speaker><scan><通讯框>||:<color=#00CCFF>You... got lost... in Saga?!</color>
-NPC-Ninja(5)<Speaker>Commander</Speaker><同时置暗>||<震屏3><SE1>Rope</SE1>:<size=50>I'm not from around these parts! So what if I got lost?!</size>
-NPC-Ninja(5)<Speaker>Production Assistant</Speaker><scan><通讯框>||:<color=#00CCFF>Didn't you bring No. 2 with you?</color>
+NPC-Ninja(5)<Speaker>Помощник по производству</Speaker><scan><通讯框>||:<color=#00CCFF>...You're not lost, are you?</color>
+NPC-Ninja(5)<Speaker>Командир</Speaker><同时置暗>||:...
+NPC-Ninja(5)<Speaker>Помощник по производству</Speaker><scan><通讯框>||:<color=#00CCFF>You... got lost... in Saga?!</color>
+NPC-Ninja(5)<Speaker>Командир</Speaker><同时置暗>||<震屏3><SE1>Rope</SE1>:<size=50>I'm not from around these parts! So what if I got lost?!</size>
+NPC-Ninja(5)<Speaker>Помощник по производству</Speaker><scan><通讯框>||:<color=#00CCFF>Didn't you bring No. 2 with you?</color>
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:You glance at Saki, who is crouching by the road. She looks away glumly.
-NPC-Ninja(5)<Speaker>Production Assistant</Speaker><scan><通讯框>||:<color=#00CCFF>...</color>+<color=#00CCFF>Alright, tell me what obvious signposts you can see around you. I'll come and get you.</color>
-()<Speaker>Commander</Speaker>||:Okay, I'm seeing...
+NPC-Ninja(5)<Speaker>Помощник по производству</Speaker><scan><通讯框>||:<color=#00CCFF>...</color>+<color=#00CCFF>Alright, tell me what obvious signposts you can see around you. I'll come and get you.</color>
+()<Speaker>Командир</Speaker>||:Okay, I'm seeing...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:You scan the sparse buildings around you carefully.
-()<Speaker>Commander</Speaker>||:A few tall trees with yellowing leaves, and a small river flows right by me. There's a convenience store across the street from me.
-NPC-Ninja(5)<Speaker>Production Assistant</Speaker><scan><通讯框>||:<color=#00CCFF>...</color>+<color=#00CCFF>You got any idea how many places in Saga match this description?</color>
-NPC-Ninja(5)<Speaker>Commander</Speaker><同时置暗>||:Uh... Not really...
-NPC-Ninja(5)<Speaker>Production Assistant</Speaker><scan><通讯框>||<震屏3>:<size=50><color=#00CCFF>Just stay where you are and wait for me!</color></size>
+()<Speaker>Командир</Speaker>||:A few tall trees with yellowing leaves, and a small river flows right by me. There's a convenience store across the street from me.
+NPC-Ninja(5)<Speaker>Помощник по производству</Speaker><scan><通讯框>||:<color=#00CCFF>...</color>+<color=#00CCFF>You got any idea how many places in Saga match this description?</color>
+NPC-Ninja(5)<Speaker>Командир</Speaker><同时置暗>||:Uh... Not really...
+NPC-Ninja(5)<Speaker>Помощник по производству</Speaker><scan><通讯框>||<震屏3>:<size=50><color=#00CCFF>Just stay where you are and wait for me!</color></size>
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:He hangs up angrily.
-NPC-Saki(2)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:Hey, what are we gonna do?
-NPC-Saki(2)<Speaker>Commander</Speaker><Position>0,-190</Position><Scale>1.4</Scale><同时置暗>||:Wait for the production assistant to come and get us?
-NPC-Saki(2)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:How long will that take...?
+NPC-Saki(2)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:Hey, what are we gonna do?
+NPC-Saki(2)<Speaker>Командир</Speaker><Position>0,-190</Position><Scale>1.4</Scale><同时置暗>||:Wait for the production assistant to come and get us?
+NPC-Saki(2)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:How long will that take...?
 ()<Speaker></Speaker>||<SE1>AVG_engine_speedup</SE1>:Rumble... The revving engines of several motorbikes interrupt your conversation. +A dozen young people dressed like biking gangsters appear in these remote suburbs. They pull over to the side of the road while having a heated argument. +You and Saki look at them reflexively.
-NPC-Saki(2)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:I'll see what their deal is.
+NPC-Saki(2)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:I'll see what their deal is.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Saki gets to her feet with the intention to mediate this argument. Remembering what happened before, you pull her back immediately.
-()<Speaker>Commander</Speaker>||<SE1>Rope</SE1>:No, get on the bike! We'll hang around somewhere else.
-NPC-Saki(2)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:Why?
-()<Speaker>Commander</Speaker>||:Just get moving! Stop asking questions!
+()<Speaker>Командир</Speaker>||<SE1>Rope</SE1>:No, get on the bike! We'll hang around somewhere else.
+NPC-Saki(2)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:Why?
+()<Speaker>Командир</Speaker>||:Just get moving! Stop asking questions!
 ()<Speaker></Speaker>||<SE1>Rope</SE1><SE1>AVG_Cloak_Whoosh</SE1>:You jump onto the backseat behind Saki and the two of you drive away.
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2><BIN>262</BIN><BGM>BGM_Empty</BGM>:...Some time later.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1><BGM>m_wv_scenario</BGM><SE1>AVG_tele_connect</SE1>:You're crouching on the side of the road with your phone pressed against your ear.
-NPC-Ninja(5)<Speaker>Production Assistant</Speaker><scan><通讯框>||:<color=#00CCFF>...So you're telling me... While I'm out looking for you, you've moved somewhere else?</color>
-NPC-Ninja(5)<Speaker>Commander</Speaker><同时置暗>||:Yeah...
-NPC-Ninja(5)<Speaker>Production Assistant</Speaker><scan><通讯框>||:<color=#00CCFF>I don't even know what to say.</color>+<color=#00CCFF>No. 1, I'll let you talk to your Commander.</color>
-NPC-Sakura(2)<Speaker>Sakura Minamoto</Speaker><scan><通讯框>||:<color=#00CCFF>Commander, it's me!</color>+<color=#00CCFF>Are there any eye-catching landmarks around you? We've got to return to the venue soon!</color>
-NPC-Saki(2)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:I think we're not far from the Forest Park...
-()<Speaker>Commander</Speaker>||:We're by a lake. There's a sign that says "No Fishing".
-NPC-Sakura(1)<Speaker>Sakura Minamoto</Speaker><scan><通讯框>||:<color=#00CCFF>A lake with a "No Fishing" sign near the Forest Park...</color>+<color=#00CCFF>I understand. We'll find you as soon as we can!</color>
+NPC-Ninja(5)<Speaker>Помощник по производству</Speaker><scan><通讯框>||:<color=#00CCFF>...So you're telling me... While I'm out looking for you, you've moved somewhere else?</color>
+NPC-Ninja(5)<Speaker>Командир</Speaker><同时置暗>||:Yeah...
+NPC-Ninja(5)<Speaker>Помощник по производству</Speaker><scan><通讯框>||:<color=#00CCFF>I don't even know what to say.</color>+<color=#00CCFF>No. 1, I'll let you talk to your Commander.</color>
+NPC-Sakura(2)<Speaker>Сакура Минамото</Speaker><scan><通讯框>||:<color=#00CCFF>Commander, it's me!</color>+<color=#00CCFF>Are there any eye-catching landmarks around you? We've got to return to the venue soon!</color>
+NPC-Saki(2)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:I think we're not far from the Forest Park...
+()<Speaker>Командир</Speaker>||:We're by a lake. There's a sign that says "No Fishing".
+NPC-Sakura(1)<Speaker>Сакура Минамото</Speaker><scan><通讯框>||:<color=#00CCFF>A lake with a "No Fishing" sign near the Forest Park...</color>+<color=#00CCFF>I understand. We'll find you as soon as we can!</color>
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:Sakura hangs up.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:You sit down next to Saki and join her in spacing out.
-NPC-Saki(7)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:...It was my fault.
-NPC-Saki(7)<Speaker>Commander</Speaker><Position>0,-190</Position><Scale>1.4</Scale><同时置暗>||:Huh?
-NPC-Saki(7)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:I shouldn't have tried to be clever and taken any shortcuts!
-NPC-Saki(7)<Speaker>Commander</Speaker><Position>0,-190</Position><Scale>1.4</Scale><同时置暗>||:Don't say that. You just wanted to get us back to the venue quickly. +Besides, it's all thanks to you that we found the IDs in time.
-NPC-Saki(4)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:Heheh, you're right!
+NPC-Saki(7)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:...It was my fault.
+NPC-Saki(7)<Speaker>Командир</Speaker><Position>0,-190</Position><Scale>1.4</Scale><同时置暗>||:Huh?
+NPC-Saki(7)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:I shouldn't have tried to be clever and taken any shortcuts!
+NPC-Saki(7)<Speaker>Командир</Speaker><Position>0,-190</Position><Scale>1.4</Scale><同时置暗>||:Don't say that. You just wanted to get us back to the venue quickly. +Besides, it's all thanks to you that we found the IDs in time.
+NPC-Saki(4)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:Heheh, you're right!
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The grim mood lets up a little. You take out the pouch in which the IDs are stored as you chatter with Saki.
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><SE1>AVG_Zipper</SE1>:Vwoop... You unzip the pouch... to find it completely empty.
-()<Speaker>Commander</Speaker>||<SE1>AVG_Awkward</SE1>:...
-NPC-Saki(3)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:...
+()<Speaker>Командир</Speaker>||<SE1>AVG_Awkward</SE1>:...
+NPC-Saki(3)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:...
 ()<Speaker></Speaker>||<BGM>m_wv_title</BGM>:The tension that has just eased up returns instantly.
 ()<Speaker></Speaker>||<SE1>AVG_Stiff</SE1>:Saki turns her head stiffly to stare at you. She opens her quivering lips, as if to say something...
 ()<Speaker></Speaker>||<SE1>AVG_brake</SE1>:Squeeeak! A sharp braking sound rings out next to you.
-NPC-Sakura(0)<Speaker>Sakura Minamoto</Speaker><Position>0,-270</Position><Scale>1.27</Scale>||<SE1>AVG_20Winter_Door_Open</SE1>:Commander! Saki! We got you, finally!
+NPC-Sakura(0)<Speaker>Сакура Минамото</Speaker><Position>0,-270</Position><Scale>1.27</Scale>||<SE1>AVG_20Winter_Door_Open</SE1>:Commander! Saki! We got you, finally!
 ()<Speaker></Speaker>||:Sakura jumps out of the car cheerfully and runs toward you.
-NPC-MizunoAi(3)<Speaker>Ai Mizuno</Speaker><Position>60,-250</Position><Scale>1.27</Scale>||:Gosh, I wasn't expecting so much drama over some IDs.
-NPC-Junko(1)<Speaker>Junko Konno</Speaker><Position>60,-230</Position><Scale>1.27</Scale>||:Anyway, good thing we've got them back. Now let's get going.
-NPC-Ninja(5)<Speaker>Production Assistant</Speaker><Position>0,-420</Position><Scale>1.6</Scale>||:<size=50>What are you two still waiting for?! Get in the car!</size>+<size=50>The show begins in just 15 minutes!</size>
+NPC-MizunoAi(3)<Speaker>Ай Мидзуно</Speaker><Position>60,-250</Position><Scale>1.27</Scale>||:Gosh, I wasn't expecting so much drama over some IDs.
+NPC-Junko(1)<Speaker>Дзюнко Конно</Speaker><Position>60,-230</Position><Scale>1.27</Scale>||:Anyway, good thing we've got them back. Now let's get going.
+NPC-Ninja(5)<Speaker>Помощник по производству</Speaker><Position>0,-420</Position><Scale>1.6</Scale>||:<size=50>What are you two still waiting for?! Get in the car!</size>+<size=50>The show begins in just 15 minutes!</size>
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Horn_Car</SE1><震屏3>:Honk, honk! The production assistant honks his car horn impatiently.
-()<Speaker>Commander</Speaker>||:...
-NPC-Saki(7)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:...
-NPC-Yugiri(0)<Speaker>Yugiri</Speaker><Position>120,-150</Position><Scale>1.85</Scale>||:What's the matter? Why do you look so deathly pale?
-NPC-Lily(8)<Speaker>Lily Hoshikawa</Speaker><Position>70,-170</Position><Scale>1.21</Scale>||:Do you have an upset stomach?
-NPC-Sakura(1)<Speaker>Sakura Minamoto</Speaker><Position>0,-270</Position><Scale>1.27</Scale>||:Commander?
+()<Speaker>Командир</Speaker>||:...
+NPC-Saki(7)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:...
+NPC-Yugiri(0)<Speaker>Югири</Speaker><Position>120,-150</Position><Scale>1.85</Scale>||:What's the matter? Why do you look so deathly pale?
+NPC-Lily(8)<Speaker>Лили Хосикава</Speaker><Position>70,-170</Position><Scale>1.21</Scale>||:Do you have an upset stomach?
+NPC-Sakura(1)<Speaker>Сакура Минамото</Speaker><Position>0,-270</Position><Scale>1.27</Scale>||:Commander?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:You raise the pouch painfully and show everyone its empty contents.
-NPC-Junko(0)<Speaker>Junko Konno</Speaker><Position>60,-230</Position><Scale>1.27</Scale>||:What is the meaning of this?
-NPC-MizunoAi(3)<Speaker>Ai Mizuno</Speaker><Position>60,-250</Position><Scale>1.27</Scale>||:If I remember correctly, this is the pouch in which the Commander stores our IDs...
-NPC-Sakura(2)<Speaker>Sakura Minamoto</Speaker><Position>0,-270</Position><Scale>1.27</Scale><Shake>0.1</Shake>||<BGM>BGM_Empty</BGM><SE1>AVG_Wonder</SE1><BGM>BGM_Empty</BGM>:<size=50>Huh?!</size>
-()<Speaker>Production Assistant</Speaker>||<controll_shake>%%type_id=2%%duration=3%%delay=0.1%%range=8</controll_shake><SE1>AVG_Thunder_Dry</SE1>:<size=50>WHAAAAAT?!!!</size>
+NPC-Junko(0)<Speaker>Дзюнко Конно</Speaker><Position>60,-230</Position><Scale>1.27</Scale>||:What is the meaning of this?
+NPC-MizunoAi(3)<Speaker>Ай Мидзуно</Speaker><Position>60,-250</Position><Scale>1.27</Scale>||:If I remember correctly, this is the pouch in which the Commander stores our IDs...
+NPC-Sakura(2)<Speaker>Сакура Минамото</Speaker><Position>0,-270</Position><Scale>1.27</Scale><Shake>0.1</Shake>||<BGM>BGM_Empty</BGM><SE1>AVG_Wonder</SE1><BGM>BGM_Empty</BGM>:<size=50>Huh?!</size>
+()<Speaker>Помощник по производству</Speaker>||<controll_shake>%%type_id=2%%duration=3%%delay=0.1%%range=8</controll_shake><SE1>AVG_Thunder_Dry</SE1>:<size=50>WHAAAAAT?!!!</size>
 ()<Speaker></Speaker>||:The production assistant's wretched howl echoes through the quiet lakeside...
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<震屏3><BIN>596</BIN><SE1>AVG_Pause</SE1><BGM>BGM_Saga_AVG_Dusk</BGM>:In the end, you are delayed so much all the audience has left by the time you finally arrive at the venue. +The organizers have angrily blacklisted Franchouchou. +You have no choice but to leave the venue and return to the mansion.
@@ -107,12 +107,12 @@ NPC-Sakura(2)<Speaker>Sakura Minamoto</Speaker><Position>0,-270</Position><Scale
 ()<Speaker></Speaker>||<BIN>606</BIN><黑屏2>:Franchouchou put on the show in the living room of the mansion. +As their only audience, you watch their performance for which they have put in a lot of effort to prepare on the sofa. +You've got to admit that the quality of their performance has room for improvement, but their sincerity and earnestness certainly shine through. +They keep up their dazzling smiles on the stage as you dissolve into a sobbing mess. +If only... you had... +You can't stop beating yourself up for what happened.
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2><BIN>9</BIN><BGM>BGM_Empty</BGM>:... +Then like a sudden power outage, everything goes dark around you.
-()<Speaker>Commander</Speaker>||:A power cut?
+()<Speaker>Командир</Speaker>||:A power cut?
 ()<Speaker></Speaker>||:Nobody answers you.
 ()<Speaker></Speaker>||<SE1>AVG_AMB_waves_and_seagulls_oneshot</SE1>:Splash... +The waves strike the hull of the boat rhythmically. The salty sea air is laced with a barely noticeable tinge of floral fragrance.
-()<Speaker>Commander</Speaker>||:What's going on?
+()<Speaker>Командир</Speaker>||:What's going on?
 ()<Speaker>???</Speaker>||:The wheel of fate has started to turn again. +You may have a chance to put things right.
-()<Speaker>Commander</Speaker>||:What do you mean?
+()<Speaker>Командир</Speaker>||:What do you mean?
 ()<Speaker>???</Speaker>||:It has been set in motion since long ago. It will not stop now.
 ()<Speaker></Speaker>||:The boat suddenly surges forward at high speed. You can hear the sound of its bow cutting through the surface of the sea... +Somehow you have a feeling... you are about to be given a second chance.
 ()||<黑点1>:

@@ -1,41 +1,41 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<BGM>GF_EV9_Story</BGM><黑屏2><BIN>797</BIN><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||:On the deck. Two girls, carrying a box about as tall as they are, crouch carefully in the shadow behind a fire escape.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:We're all set. Once the Commander meets up with us, we move.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:It's been a while, and there's still no sign of them... Do you really think they can handle it alone?
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>;NPC-P90_AB(0)<Position>0,-50</Position>||:Don't worry. Can't you tell? They're not ordinary person.
-NPC-MDR_AB(0);NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:Huh?
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:I've heard of them before...
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:We're all set. Once the Commander meets up with us, we move.
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:It's been a while, and there's still no sign of them... Do you really think they can handle it alone?
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>;NPC-P90_AB(0)<Position>0,-50</Position>||:Don't worry. Can't you tell? They're not ordinary person.
+NPC-MDR_AB(0);NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:Huh?
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:I've heard of them before...
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><回忆><BIN>207</BIN><CGDelay>0.5</CGDelay>:
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:You gave the job to someone else?!
-NPC-MDR_AB(0)<Speaker>Client</Speaker><同时置暗>||:Sorry. They quoted me a lower price.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:We can lower ours too!
-NPC-MDR_AB(0)<Speaker>Client</Speaker><同时置暗>||:A team like yours can't possibly undercut a solo operator like them.
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:You gave the job to someone else?!
+NPC-MDR_AB(0)<Speaker>Клиент</Speaker><同时置暗>||:Sorry. They quoted me a lower price.
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:We can lower ours too!
+NPC-MDR_AB(0)<Speaker>Клиент</Speaker><同时置暗>||:A team like yours can't possibly undercut a solo operator like them.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<关闭蒙版><黑屏2><BIN>797</BIN><CGDelay>0.5</CGDelay>:
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:That job wasn't easy. I thought they'd fail since they were going solo, but they pulled it off. So I asked around.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:They're well-known among elite operatives. Jaw-droppingly high completion rate.
-NPC-MDR_AB(0);NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:That's amazing!
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>;NPC-P90_AB(0)<Position>0,-50</Position>||:Amazing? I don't see it...
-NPC-MDR_AB(0);NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:Kuro, you know everything! YOU are amazing!
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:?
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:That job wasn't easy. I thought they'd fail since they were going solo, but they pulled it off. So I asked around.
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:They're well-known among elite operatives. Jaw-droppingly high completion rate.
+NPC-MDR_AB(0);NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:That's amazing!
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>;NPC-P90_AB(0)<Position>0,-50</Position>||:Amazing? I don't see it...
+NPC-MDR_AB(0);NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:Kuro, you know everything! YOU are amazing!
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Turns out Mityl is complimenting her. Kuro awkwardly fidgets at the unexpected praise.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:Heheh, it's no big deal. I also heard they used to...
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:Heheh, it's no big deal. I also heard they used to...
 ()<Speaker></Speaker>||<SE1>AVG_XXS_kick</SE1><BGM>BGM_Empty</BGM>:Thud.
-()<Speaker>Mityl & Kuro</Speaker>||:!
+()<Speaker>Митиль и Куро</Speaker>||:!
 ()<Speaker></Speaker>||<SE1>AVG_XXS_kick</SE1>:Thud. There comes the soft sound again—something collides with the hull of the boat; several ropes fly up and latch onto the deck.
 ()<Speaker></Speaker>||:In the darkness, the girls exchange a glance. "Someone's here," the silent message is clear between them.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2>:
-()<Speaker>Crewman</Speaker>||:What's that noise?
-()<Speaker>Crewman</Speaker>||<SE1>Rope</SE1><震屏3>:Hm...?!
+()<Speaker>Член экипажа</Speaker>||:What's that noise?
+()<Speaker>Член экипажа</Speaker>||<SE1>Rope</SE1><震屏3>:Hm...?!
 ()<Speaker></Speaker>||:A crewman, the first to notice something amiss, silently has his throat slit.
 ()<Speaker></Speaker>||<SE1>AVG_Team_Running</SE1><BGM>10106</BGM>:Under the cover of darkness, a team of soldiers in identical combat suits silently scale the boat's sides. One of them signals with a hand gesture, and the team instantly disperses into the shadows of the deck.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2>:
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:What's going on?
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:Quiet.
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:What's going on?
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:Quiet.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1><CGDelay>0.3</CGDelay>:
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Only a few muffled thuds can be heard in the wind. The infiltrators take down the crew with practiced efficiency without causing a stir.
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Open</SE1>:Creak. Across from the girls' hiding spot, a hatch opens... A figure emerges. One of Doss' men.
@@ -44,221 +44,221 @@ NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:Quiet.
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2><震屏3><SE2>Gunfight</SE2><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||:A fight has broken out after all. Gunfire erupts across the deck.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:Who are they?
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>;NPC-P90_AB(0)<Position>0,-50</Position>||:No idea.
-NPC-MDR_AB(0);NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:Why are they fighting?
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:Not a clue.
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:Who are they?
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>;NPC-P90_AB(0)<Position>0,-50</Position>||:No idea.
+NPC-MDR_AB(0);NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:Why are they fighting?
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:Not a clue.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Completely confused by the chaos unfolding around them, Mityl raises a hand to measure the height of the box. It's actually a little taller than her.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:Can we still sneak off with it in a lifeboat, what with all this going on?
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:I have no—
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:Can we still sneak off with it in a lifeboat, what with all this going on?
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:I have no—
 ()<Speaker></Speaker>||:Kuro cuts herself off mid-sentence.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:...You didn't do that on purpose, did you?
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:Sorry.
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:...You didn't do that on purpose, did you?
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:Sorry.
 ()<Speaker></Speaker>||:The fighting nearby has already come to an end. Doss' assassins come out on top—a special ops soldier collapses heavily right in front of the Dolls.
 ()<Speaker></Speaker>||<SE1>AVG_Creep</SE1>:Kuro slips out from their hiding spot, rushes to the fallen soldier, and extracts the rifle from beneath his body before running back.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:What are you doing?
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>;NPC-P90_AB(0)<Position>0,-50</Position>||:Get out that gun. The one we picked up at the port.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:Why?
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:What are you doing?
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>;NPC-P90_AB(0)<Position>0,-50</Position>||:Get out that gun. The one we picked up at the port.
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:Why?
 ()<Speaker></Speaker>||<SE1>Select</SE1>:Mityl digs it out of her bag and hands it over. Kuro checks the barrel and magazine carefully.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:No mistake. It's them.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:The people from the port?
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:Yeah. The modifications match exactly. They're after the box. We've got trouble.
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:No mistake. It's them.
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:The people from the port?
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:Yeah. The modifications match exactly. They're after the box. We've got trouble.
 ()<Speaker></Speaker>||<SE2>Gunfight</SE2><震屏3>:Gunfire continues to erupt on the deck under the cloak of night—it's impossible to tell how many people are in the fight.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:The lifeboats are about a hundred meters away at the stern. We sneak over while they're busy.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:But the Commander isn't back yet.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:We can't wait. We move now.
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:The lifeboats are about a hundred meters away at the stern. We sneak over while they're busy.
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:But the Commander isn't back yet.
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:We can't wait. We move now.
 ()<Speaker></Speaker>||<SE1>AVG_XXS_kick</SE1>:Mityl looks at the massive box, then back to the cabin door—still no sign of the Commander. She stomps her foot in frustration and grabs one of the box's handles.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:Fine.
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:Fine.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN><SE1>AVG_Team_Running</SE1>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>469</BIN><黑屏2><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||:Meanwhile, in the bottommost cargo hold.
-()<Speaker>Crewman</Speaker>||:Who's there?!
-()<Speaker>Crewman</Speaker>||<SE1>Select</SE1>:...P-please don't.
+()<Speaker>Член экипажа</Speaker>||:Who's there?!
+()<Speaker>Член экипажа</Speaker>||<SE1>Select</SE1>:...P-please don't.
 ()<Speaker></Speaker>||:A crewman doesn't even get to draw his weapon before the infiltrating Commander presses a gun to the back of his head.
-()<Speaker>Crewman</Speaker>||:What do you want? Money? Just don't shoot.
-()<Speaker>Commander</Speaker>||:The keys.
-()<Speaker>Crewman</Speaker>||:What keys?
-()<Speaker>Commander</Speaker>||:The people you locked up. Where are the keys?
-()<Speaker>Crewman</Speaker>||:...In my pocket.
+()<Speaker>Член экипажа</Speaker>||:What do you want? Money? Just don't shoot.
+()<Speaker>Командир</Speaker>||:The keys.
+()<Speaker>Член экипажа</Speaker>||:What keys?
+()<Speaker>Командир</Speaker>||:The people you locked up. Where are the keys?
+()<Speaker>Член экипажа</Speaker>||:...In my pocket.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The Commander takes the keys and knocks the crewman out with the butt of their gun. After dragging him aside, they move to the cargo hold door that Mityl mentioned earlier.
-()<Speaker>Commander</Speaker>||:Hm?
+()<Speaker>Командир</Speaker>||:Hm?
 ()<Speaker></Speaker>||:The lock is already broken.
 ()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1><震屏3>:Cautious, they slip the keys back into their pocket, disengage the safety on their weapon, and kick the door open—then quickly dart aside to avoid any ambush.
-()<Speaker>Commander</Speaker>||<CGDelay>0.5</CGDelay>:...
-()<Speaker>Commander</Speaker>||:...?
+()<Speaker>Командир</Speaker>||<CGDelay>0.5</CGDelay>:...
+()<Speaker>Командир</Speaker>||:...?
 ()<Speaker></Speaker>||:No movement inside.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1><CGDelay>0.5</CGDelay>:They carefully peek in.
 ()||<黑点1>:
-NPC-M16_AB(0)<Speaker>Beluga</Speaker>||<黑点2><BGM>BGM_Empty</BGM>:Not coming in?
+NPC-M16_AB(0)<Speaker>Белуга</Speaker>||<黑点2><BGM>BGM_Empty</BGM>:Not coming in?
 ()<Speaker></Speaker>||:In the middle of the hold, the mysterious girl from the deck is pointing a gun at a man in the corner—the same one who tried to jump into the river earlier.
-()<Speaker>Commander</Speaker>||:What are you doing?!
+()<Speaker>Командир</Speaker>||:What are you doing?!
 ()<Speaker></Speaker>||<SE1>AVG_pistol_finalshot_n</SE1><震屏3><BGM>BGM_stage11</BGM>:Bang!
 ()<Speaker></Speaker>||:Too late to stop her, the Commander watches as Beluga shoots...
 ()<Speaker></Speaker>||<SE1>AVG_Bullte_Ricochet</SE1><CGDelay>0.5</CGDelay>:But only breaks the innocent man's handcuffs.
 ()<Speaker></Speaker>||<SE1>AVG_pistol_finalshot_n</SE1><震屏3>:Bang!
 ()<Speaker></Speaker>||:And his ankle chains.
-()<Speaker>Commander</Speaker>||:...
+()<Speaker>Командир</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The Commander exhales and holsters their weapon as they enter.
-()<Speaker>Commander</Speaker>||:You broke the lock?
-NPC-M16_AB(0)<Speaker>Beluga</Speaker>||:I told you, there are things on this boat that shouldn't be here.
-NPC-M16_AB(0)<Speaker>Commander</Speaker><同时置暗>||:I thought—
-NPC-M16_AB(0)<Speaker>Beluga</Speaker>||:Thought what?
-NPC-M16_AB(0)<Speaker>Commander</Speaker><同时置暗>||:...Nothing.
-()<Speaker>Commander</Speaker>||:I'll unlock the rest. Gunshots are too loud in here. We'll attract—
+()<Speaker>Командир</Speaker>||:You broke the lock?
+NPC-M16_AB(0)<Speaker>Белуга</Speaker>||:I told you, there are things on this boat that shouldn't be here.
+NPC-M16_AB(0)<Speaker>Командир</Speaker><同时置暗>||:I thought—
+NPC-M16_AB(0)<Speaker>Белуга</Speaker>||:Thought what?
+NPC-M16_AB(0)<Speaker>Командир</Speaker><同时置暗>||:...Nothing.
+()<Speaker>Командир</Speaker>||:I'll unlock the rest. Gunshots are too loud in here. We'll attract—
 ()<Speaker></Speaker>||<SE1>AVG_pistol_finalshot_n</SE1><CGDelay>0.2</CGDelay><震屏3>:
 ()<Speaker></Speaker>||<SE1>AVG_pistol_finalshot_n</SE1>:Bang! Bang!
 ()<Speaker></Speaker>||<SE1>AVG_pistol_finalshot_n</SE1>:
-()<Speaker>Man</Speaker>||:Thank you! Thank you!
-()<Speaker>Commander</Speaker>||:—Enemies.
+()<Speaker>Мужчина</Speaker>||:Thank you! Thank you!
+()<Speaker>Командир</Speaker>||:—Enemies.
 ()<Speaker></Speaker>||:The Commander hasn't even passed the keys, and the second prisoner is already freed.
-NPC-M16_AB(0)<Speaker>Beluga</Speaker>||:What did you say? I didn't catch that over the gunfire.
-()<Speaker>Commander</Speaker>||:Forget it.
+NPC-M16_AB(0)<Speaker>Белуга</Speaker>||:What did you say? I didn't catch that over the gunfire.
+()<Speaker>Командир</Speaker>||:Forget it.
 ()<Speaker></Speaker>||:Without wasting more words, the Commander rushes over to the last prisoner and unlocks his chains.
-NPC-PasserbyM(0)<Speaker>Man on Deck</Speaker>||:Thank you!
-NPC-PasserbyM(0)<Speaker>Commander</Speaker><同时置暗>||:How did you end up here?
-NPC-PasserbyM(0)<Speaker>John</Speaker>||:My name is John. They kidnapped us—said a mine needed workers. Planned to sell us off.
-NPC-PasserbyM(0)<Speaker>John</Speaker>||:We tried escaping a few times, but security is really tight. We finally made it to the deck this time, but they still caught us.
-NPC-PasserbyM(0)<Speaker>John</Speaker>||:I genuinely thought I'd die in a mine.
-NPC-PasserbyM(0)<Speaker>John</Speaker>||:Thank you, seriously!
-NPC-PasserbyM(0)<Speaker>Commander</Speaker><同时置暗>||:Not the time for stories. Are there others?
-NPC-PasserbyM(0)<Speaker>John</Speaker>||:No, it's just the three of us.
+NPC-PasserbyM(0)<Speaker>Мужчина на палубе</Speaker>||:Thank you!
+NPC-PasserbyM(0)<Speaker>Командир</Speaker><同时置暗>||:How did you end up here?
+NPC-PasserbyM(0)<Speaker>Джон</Speaker>||:My name is John. They kidnapped us—said a mine needed workers. Planned to sell us off.
+NPC-PasserbyM(0)<Speaker>Джон</Speaker>||:We tried escaping a few times, but security is really tight. We finally made it to the deck this time, but they still caught us.
+NPC-PasserbyM(0)<Speaker>Джон</Speaker>||:I genuinely thought I'd die in a mine.
+NPC-PasserbyM(0)<Speaker>Джон</Speaker>||:Thank you, seriously!
+NPC-PasserbyM(0)<Speaker>Командир</Speaker><同时置暗>||:Not the time for stories. Are there others?
+NPC-PasserbyM(0)<Speaker>Джон</Speaker>||:No, it's just the three of us.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The Commander glances at Beluga.
 ()<Speaker></Speaker>||:She is once again standing off to the side with arms folded, just like she did on deck—looking as if she didn't care, but clearly doing the right thing.
-()<Speaker>Commander</Speaker>||:How do you plan to get them out?
-NPC-M16_AB(0)<Speaker>Beluga</Speaker>||:There are four lifeboats at the stern. I assume you're heading there too.
-NPC-M16_AB(0)<Speaker>Commander</Speaker><同时置暗>||:...Yeah.
-()<Speaker>Commander</Speaker>||:John, come with us. Under cover of night, we'll escape using the lifeboats—
+()<Speaker>Командир</Speaker>||:How do you plan to get them out?
+NPC-M16_AB(0)<Speaker>Белуга</Speaker>||:There are four lifeboats at the stern. I assume you're heading there too.
+NPC-M16_AB(0)<Speaker>Командир</Speaker><同时置暗>||:...Yeah.
+()<Speaker>Командир</Speaker>||:John, come with us. Under cover of night, we'll escape using the lifeboats—
 ()<Speaker></Speaker>||:Suddenly, distant gunfire echoes outside the hold.
 ()<Speaker></Speaker>||<SE2>Gunfight</SE2>:The door bursts open—a crewman rushes in, but is immediately shot down in the doorway.
 ()<Speaker></Speaker>||<CGDelay>0.2</CGDelay><震屏3><SE1>AVG_rifle_finalshot_n</SE1>:
 ()<Speaker></Speaker>||<SE1>AVG_rifle_finalshot_n</SE1>:
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Close</SE1>:Using the fallen body for cover, the Commander shoots down the intruder and closes the door.
-NPC-PasserbyM(0)<Speaker>John</Speaker>||:What's going on outside?
-NPC-PasserbyM(0)<Speaker>Commander</Speaker><同时置暗>||:Unclear. Can you shoot?
-NPC-PasserbyM(0)<Speaker>John</Speaker>||:I've hunted before.
+NPC-PasserbyM(0)<Speaker>Джон</Speaker>||:What's going on outside?
+NPC-PasserbyM(0)<Speaker>Командир</Speaker><同时置暗>||:Unclear. Can you shoot?
+NPC-PasserbyM(0)<Speaker>Джон</Speaker>||:I've hunted before.
 ()<Speaker></Speaker>||<SE1>AVG_weapon_reload</SE1>:The Commander pulls out a shotgun and hands it over.
-()<Speaker>Commander</Speaker>||:Stay here. Lock the door. We'll come back when it's safe. If we don't...
+()<Speaker>Командир</Speaker>||:Stay here. Lock the door. We'll come back when it's safe. If we don't...
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:Understanding that he'd be a burden, John grips the gun without hesitation. As the Commander pulls their hand away, John holds it tightly.
-NPC-PasserbyM(0)<Speaker>John</Speaker>||:Take care!
-()<Speaker>Commander</Speaker>||:You too.
+NPC-PasserbyM(0)<Speaker>Джон</Speaker>||:Take care!
+()<Speaker>Командир</Speaker>||:You too.
 ()<Speaker></Speaker>||<SE1>Select</SE1>:The Commander looks to Beluga and draws two pistols.
-()<Speaker>Commander</Speaker>||:Ready?
+()<Speaker>Командир</Speaker>||:Ready?
 ()<Speaker></Speaker>||:Beluga nods. The Commander kicks the door open with the pistols in hand.
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2><BIN>797</BIN><SE1>Rope</SE1><CGDelay>0.5</CGDelay>:
-NPC-M16_AB(0)<Speaker>Beluga</Speaker>||:Where are they?
+NPC-M16_AB(0)<Speaker>Белуга</Speaker>||:Where are they?
 ()<Speaker></Speaker>||:After snapping an attacker's neck, Beluga follows the Commander to the rendezvous point with Mityl and Kuro.
-()<Speaker>Commander</Speaker>||:They probably went ahead.
+()<Speaker>Командир</Speaker>||:They probably went ahead.
 ()<Speaker></Speaker>||:Beluga raises an eyebrow.
-NPC-M16_AB(0)<Speaker>Beluga</Speaker>||:You think they left you behind?
-NPC-M16_AB(0)<Speaker>Commander</Speaker><同时置暗>||:...Things are chaotic. For the mission, it was the right call.
+NPC-M16_AB(0)<Speaker>Белуга</Speaker>||:You think they left you behind?
+NPC-M16_AB(0)<Speaker>Командир</Speaker><同时置暗>||:...Things are chaotic. For the mission, it was the right call.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The Commander scans the area and searches the bodies.
-()<Speaker>Commander</Speaker>||:Doss' assassins. But who's the other group?
-NPC-M16_AB(0)<Speaker>Beluga</Speaker>||:No idea. Now let's go. We need to catch up.
+()<Speaker>Командир</Speaker>||:Doss' assassins. But who's the other group?
+NPC-M16_AB(0)<Speaker>Белуга</Speaker>||:No idea. Now let's go. We need to catch up.
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2><SE1>AVG_Team_Running</SE1><SE2>Gunfight</SE2><BGM>BGM_Empty</BGM>:On the chaotic deck, two agile figures weave through the crossfire, making their way toward the stern while avoiding the melee as best they can.
-()<Speaker>Commander</Speaker>||:Over there.
+()<Speaker>Командир</Speaker>||:Over there.
 ()<Speaker></Speaker>||:The lifeboats are just ten meters away, but between them and the two lies an open space with absolutely no cover.
 ()<Speaker></Speaker>||:And the open space happens to be caught in a vehement shoot-out between the mysterious special ops team and Doss' assassins.
-NPC-M16_AB(0)<Speaker>Beluga</Speaker>||:How do we get across?
+NPC-M16_AB(0)<Speaker>Белуга</Speaker>||:How do we get across?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Beluga instinctively looks to the Commander for direction.
-()<Speaker>Commander</Speaker>||:It'll take time to release the lifeboats. We can't brute-force it...
-()<Speaker>Commander</Speaker>||:Those fenders on the right—they'll serve as cover. We breach from this side and take out Doss' men first.
-NPC-M16_AB(0)<Speaker>Beluga</Speaker>||:Got it.
+()<Speaker>Командир</Speaker>||:It'll take time to release the lifeboats. We can't brute-force it...
+()<Speaker>Командир</Speaker>||:Those fenders on the right—they'll serve as cover. We breach from this side and take out Doss' men first.
+NPC-M16_AB(0)<Speaker>Белуга</Speaker>||:Got it.
 ()<Speaker></Speaker>||<SE1>AVG_rifle_finalshot_n</SE1><震屏3><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||:The Commander circles to the right, takes down an enemy, and rolls behind the fender wall.
 ()<Speaker></Speaker>||<白屏2><SE1>AVG_21Winter_Open_Light</SE1>:Under the pale deck lights, their movement inevitably exposes them for a brief moment.
 ()<Speaker></Speaker>||:Gunfire on both sides stops abruptly.
 ()<Speaker></Speaker>||<SE2>Gunfight</SE2><震屏3><BGM>BGM_arenabreakout_battle2</BGM>:Then both factions open fire on the Commander's position without warning.
-()<Speaker>Commander</Speaker>||:?
+()<Speaker>Командир</Speaker>||:?
 ()<Speaker></Speaker>||:Unexpectedly drawing fire from both sides, the Commander is pinned behind a small piece of cover, unable to move.
 ()<Speaker></Speaker>||:With no further action from them, both groups cease fire to conserve ammo. The battle at the stern grinds to a stalemate.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The Commander signals Beluga behind them, but there's no response.
-()<Speaker>Commander</Speaker>||:?
+()<Speaker>Командир</Speaker>||:?
 ()<Speaker></Speaker>||:Beluga is gone.
-()<Speaker>Commander</Speaker>||:Ha...
+()<Speaker>Командир</Speaker>||:Ha...
 ()<Speaker></Speaker>||:They are all alone. No sign of Kuro or Mityl. No sign of Beluga either.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:They chuckle, unfazed, and pull out an incendiary grenade. Then with a deep breath—
 ()<Speaker></Speaker>||<SE1>AVG_The_Division_Flash_Bomb</SE1><common_effect>%%code=AVG_chuxian_yan%%</common_effect>:Pop, hiss—
 ()<Speaker></Speaker>||:A smoke grenade lands in the open, spewing useless white smoke.
-()<Speaker>Commander</Speaker>||:...
+()<Speaker>Командир</Speaker>||:...
 ()||<黑点1>:
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||<黑点2>:<size=25>You threw it wrong!</size>
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:<size=25>It's fine, I've got plenty.</size>
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||<黑点2>:<size=25>You threw it wrong!</size>
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:<size=25>It's fine, I've got plenty.</size>
 ()<Speaker></Speaker>||:From the direction of the lifeboats, the two girls' voices carry clearly across the deck.
 ()<Speaker></Speaker>||<SE1>AVG_The_Division_Flash_Bomb</SE1>:Another smoke grenade sails over, this time landing right next to the Commander's cover.
 ()<Speaker></Speaker>||<common_effect>%%code=AVG_chuxian_yan%%</common_effect><SE1>AVG_The_Division_Burning_Stick</SE1>:Under the veil of smoke, they toss the incendiary grenade at the enemy lines.
 ()<Speaker></Speaker>||<震屏3><SE1>AVG_rifle_finalshot_n</SE1><CGDelay>0.2</CGDelay>:
 ()<Speaker></Speaker>||<SE1>AVG_rifle_finalshot_n</SE1><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<SE1>AVG_rifle_finalshot_n</SE1>:Taking advantage of the brief confusion, they break cover, eliminate another enemy, and relocate.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:I have to do everything.
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:I have to do everything.
 ()<Speaker></Speaker>||:Seeing that the Commander is free, Kuro and Mityl rush forward to reinforce them. With a pincer move, the trio quickly clear out the remaining foes on the right and converge behind cover.
-()<Speaker>Commander</Speaker>||:What happened?
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:We were waiting on deck, then a bunch of spec ops soldiers climbed aboard and started fighting Doss' people.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:We found out they were the same group from the port—they're after the box.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:It's too big to carry, so we stashed it on the lifeboat first, then came back to get you.
-NPC-P90_AB(0)<Speaker>Commander</Speaker><Position>0,-50</Position><同时置暗>||:I thought—
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:Thought what?
-()<Speaker>Commander</Speaker>||:...Nothing.
+()<Speaker>Командир</Speaker>||:What happened?
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:We were waiting on deck, then a bunch of spec ops soldiers climbed aboard and started fighting Doss' people.
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:We found out they were the same group from the port—they're after the box.
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:It's too big to carry, so we stashed it on the lifeboat first, then came back to get you.
+NPC-P90_AB(0)<Speaker>Командир</Speaker><Position>0,-50</Position><同时置暗>||:I thought—
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:Thought what?
+()<Speaker>Командир</Speaker>||:...Nothing.
 ()<Speaker></Speaker>||:The chaos caused by the incendiary grenade soon dies down. On the left, the special ops have regroup and are now staring down the trio on the right.
 ()<Speaker></Speaker>||<SE2>Gunfight</SE2><震屏3>:Kuro peeks from cover, attempting a snipe, but enemy fire drives her back.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:They've been tailing us since the port. Persistent bastards.
-NPC-MDR_AB(0)<Speaker>Commander</Speaker><同时置暗>||:How much time do you need to lower the lifeboat?
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:At least a minute.
-NPC-P90_AB(0)<Speaker>Commander</Speaker><Position>0,-50</Position><同时置暗>||:You have 55 seconds. There's no cover over there. 55 seconds is all we can buy you.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:Got it.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:What's with this haggling? Don't worry, I'll handle the last five.
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:They've been tailing us since the port. Persistent bastards.
+NPC-MDR_AB(0)<Speaker>Командир</Speaker><同时置暗>||:How much time do you need to lower the lifeboat?
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:At least a minute.
+NPC-P90_AB(0)<Speaker>Командир</Speaker><Position>0,-50</Position><同时置暗>||:You have 55 seconds. There's no cover over there. 55 seconds is all we can buy you.
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:Got it.
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:What's with this haggling? Don't worry, I'll handle the last five.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1><CGDelay>0.2</CGDelay>:
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Kuro empties her bag of ammo, secures all the magazines on her body, then tosses the bag aside. She reaches toward Mityl.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:?
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:A little puzzled, Mityl places her hand over Kuro's. The Commander hesitates, then joins in as well.
-()<Speaker>Commander</Speaker>||:Three, two, one...
-NPC-P90_AB(0)<Speaker>Commander & Mityl</Speaker><Position>0,-50</Position>||<SE1>ClothingUp</SE1>:Good luck!!
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker><Shake>||:<size=50>???</size>
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:Who the heck cheers with their palm up?
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||<SE1>ClothingUp</SE1><震屏3>:<size=50>Smoke grenade!</size>
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position><Shake>||<SE1>ClothingUp</SE1>:Huh? ...Oh, oh, oh! Right! I also have regular grenades, incendiary grenades, stun grenades... Want any?
+()<Speaker>Командир</Speaker>||:Three, two, one...
+NPC-P90_AB(0)<Speaker>Командир и Митиль</Speaker><Position>0,-50</Position>||<SE1>ClothingUp</SE1>:Good luck!!
+NPC-MDR_AB(0)<Speaker>Куро</Speaker><Shake>||:<size=50>???</size>
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:Who the heck cheers with their palm up?
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||<SE1>ClothingUp</SE1><震屏3>:<size=50>Smoke grenade!</size>
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position><Shake>||<SE1>ClothingUp</SE1>:Huh? ...Oh, oh, oh! Right! I also have regular grenades, incendiary grenades, stun grenades... Want any?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1><CGDelay>0.2</CGDelay>:
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Mityl rummages through her "Bag of Holding" and hands several smoke grenades to Kuro, who pulls the pins with her teeth.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:This is plenty.
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:This is plenty.
 ()<Speaker></Speaker>||<SE1>AVG_The_Division_Flash_Bomb</SE1>:The three exchange a silent cue as their eyes lock in unspoken coordination.
 ()<Speaker></Speaker>||<common_effect>%%code=AVG_chuxian_yan%%</common_effect><SE1>AVG_The_Division_Burning_Stick</SE1>:The next second, Kuro hurls a smoke grenade to draw enemy attention and dashes across the open space.
 ()<Speaker></Speaker>||<SE1>AVG_Shield_Startup</SE1>:At the same time, Mityl runs for the lifeboat and starts lowering it.
 ()<Speaker></Speaker>||<SE1>AVG_rifle_finalshot_n</SE1><震屏3><CGDelay>0.3</CGDelay>:
 ()<Speaker></Speaker>||<SE1>AVG_rifle_finalshot_n</SE1>:Bang! The Commander snipes a soldier aiming for Mityl.
 ()||<黑屏1>:
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||<黑屏2>:1, 2, 3...
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||<黑屏2>:1, 2, 3...
 ()||<黑屏1>:
-()<Speaker>Commander</Speaker>||<黑屏2>:7, 8, 9...
+()<Speaker>Командир</Speaker>||<黑屏2>:7, 8, 9...
 ()||<黑屏1>:
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||<黑屏2>:11, 12, 13... Gotta hurry up!
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||<黑屏2>:11, 12, 13... Gotta hurry up!
 ()<Speaker></Speaker>||:They count silently, every second stretching like an eternity.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:33, 34...
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:33, 34...
 ()<Speaker></Speaker>||<SE2>Gunfight</SE2><震屏3>:On the left is Kuro, attacking at close-range with a submachine gun, and on the right is the Commander, constantly picking off targets with an assault rifle. Under their cover, Mityl releases the last clamp, and the lifeboat begins its slow descent.
-()<Speaker>Doss' Assassin</Speaker>||:Drop your weapon.
+()<Speaker>Убийца Досс</Speaker>||:Drop your weapon.
 ()<Speaker></Speaker>||<SE1>AVG_weapon_reload</SE1><SE1>Select</SE1>:Four of Doss' assassins have flanked the Commander from behind. The Commander ignores them and fires several shots to force the enemies who are trying to ambush Mityl back behind cover.
-()<Speaker>Commander</Speaker>||:44, 45...
+()<Speaker>Командир</Speaker>||:44, 45...
 ()<Speaker></Speaker>||:The boat is halfway down.
-()<Speaker>Doss' Assassin</Speaker>||:<size=50>Drop your weapon!</size>
+()<Speaker>Убийца Досс</Speaker>||:<size=50>Drop your weapon!</size>
 ()<Speaker></Speaker>||<SE1>AVG_Team_Running</SE1>:Right as the enemies behind them shoot, the Commander drops, rolls to another piece of cover, and promptly throws a grenade behind them.
 ()<Speaker></Speaker>||<SE1>AVG_The_Division_Grenade</SE1><震屏3>:The assassins scatter immediately as the grenade explodes with a boom.
 ()<Speaker></Speaker>||<CGDelay>0.2</CGDelay><SE1>AVG_rifle_finalshot_n</SE1>:
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>AVG_rifle_finalshot_n</SE1>:
 ()<Speaker></Speaker>||<SE1>AVG_rifle_finalshot_n</SE1>:The Commander scrambles up again and raises their weapon to resume their suppressive fire, but having spotted the window of opportunity, a special ops soldier points his gun at Mityl from behind.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:50, 51... Just a bit more!
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:50, 51... Just a bit more!
 ()<Speaker></Speaker>||:The ambusher is poised to fire, but the Commander has just cleaned out their magazine, and there is no time to reload.
-()<Speaker>Commander</Speaker>||<震屏3>:<size=50>Get down! Mityl, get down!!!</size>
+()<Speaker>Командир</Speaker>||<震屏3>:<size=50>Get down! Mityl, get down!!!</size>
 ()<Speaker></Speaker>||:Mityl turns to look—she sees Kuro tackle a nearby enemy, and the Commander screaming something from afar.
 ()<Speaker></Speaker>||<SE1>AVG_rifle_finalshot_h</SE1><震屏3><CGDelay>0.5</CGDelay>:Bang!
 ()<Speaker></Speaker>||:The Commander's pupils dilate.
 ()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=1%%delay=0%%range=3</controll_shake><SE1>AVG_XXS_kick</SE1>:The soldier aiming at Mityl collapses—with a bullet shot clean through the helmet.
 ()||<黑点1>:
-NPC-M16_AB(0)<Speaker>Beluga</Speaker>||<黑点2><BGM>BGM_Empty</BGM>:Heh...
+NPC-M16_AB(0)<Speaker>Белуга</Speaker>||<黑点2><BGM>BGM_Empty</BGM>:Heh...
 ()<Speaker></Speaker>||:On the rooftop of the deckhouse stands Beluga, her right foot on the railing and a sniper rifle braced on her knee. She still has her eye to the scope. A slight smile plays at her lips.
 ()<Speaker></Speaker>||:The Commander exhales in relief.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:54, 55... It's done!
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:54, 55... It's done!
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2><BIN>9</BIN><CGDelay>0.7</CGDelay><SE1>AVG_fall_into_water</SE1>:Splash. The lifeboat hits the water at last.
 ()||<黑点1>:

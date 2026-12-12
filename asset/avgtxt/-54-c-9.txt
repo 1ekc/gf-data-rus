@@ -2,82 +2,82 @@
 ()||<黑屏2><BIN>528</BIN><narrator>:Carriage F09 (Dining Carriage), Intercontinental Railway train "Future".
 ()||<白屏1><BGM>GF_2022_Summer_AVG_3</BGM>:... +The Dolls within the dining carriage seem calm enough, but their real consciousnesses are having a knock-down drag-out fight elsewhere...
 ()||<白屏2><BIN>249</BIN><SE1>AVG_tele_connect</SE1>:...Inside Erma's comms channel.
-()<Speaker>Doll A</Speaker>||:<color=#00CCFF>Fight the VORY?! Are you insane?!</color> +<color=#00CCFF>We're just ordinary civilian Dolls.</color>
-()<Speaker>Doll B</Speaker>||:<color=#00CCFF>I-I can't do it, you don't know how scary these guys are!</color> +<color=#00CCFF>I'm not even armed...</color>
-()<Speaker>Doll C</Speaker>||:<color=#00CCFF>We're kinda fine right now...</color> +<color=#00CCFF>If we behave, they won't cause us trouble...</color> +<color=#00CCFF>Who'd go all out against a toaster anyway?</color>
-NPC-TD_Worker(1)<scan><通讯框><Speaker>Pavel</Speaker>||:<color=#00CCFF>Reporting from Carriage F09.</color> +<color=#00CCFF>12 Vory, 3 sentry droids.</color> +<color=#00CCFF>My body is fully functional.</color>
-()<Speaker>Doll A</Speaker>||:<color=#00CCFF>A-are you for real...</color>
-NPC-TD_Worker(1)<scan><通讯框><Speaker>Pavel</Speaker>||:<color=#00CCFF>I worked on the Siberian Lifeline Project, namely the route this very train travels on.</color> +<color=#00CCFF>I am very familiar with the structure and loadout of this train.</color> +<color=#00CCFF>Once you activate me, I can work with you.</color>
-()<Speaker>Doll D</Speaker>||:<color=#00CCFF>...Hey, don't forget to save me too!</color> +<color=#00CCFF>I, I used to do tricks in a circus, so I'm pretty agile.</color> +<color=#00CCFF>Now that I think about it, humans aren't so scary after all!</color>
+()<Speaker>Кукла А</Speaker>||:<color=#00CCFF>Fight the VORY?! Are you insane?!</color> +<color=#00CCFF>We're just ordinary civilian Dolls.</color>
+()<Speaker>Кукла Б</Speaker>||:<color=#00CCFF>I-I can't do it, you don't know how scary these guys are!</color> +<color=#00CCFF>I'm not even armed...</color>
+()<Speaker>Кукла В</Speaker>||:<color=#00CCFF>We're kinda fine right now...</color> +<color=#00CCFF>If we behave, they won't cause us trouble...</color> +<color=#00CCFF>Who'd go all out against a toaster anyway?</color>
+NPC-TD_Worker(1)<scan><通讯框><Speaker>Павел</Speaker>||:<color=#00CCFF>Reporting from Carriage F09.</color> +<color=#00CCFF>12 Vory, 3 sentry droids.</color> +<color=#00CCFF>My body is fully functional.</color>
+()<Speaker>Кукла А</Speaker>||:<color=#00CCFF>A-are you for real...</color>
+NPC-TD_Worker(1)<scan><通讯框><Speaker>Павел</Speaker>||:<color=#00CCFF>I worked on the Siberian Lifeline Project, namely the route this very train travels on.</color> +<color=#00CCFF>I am very familiar with the structure and loadout of this train.</color> +<color=#00CCFF>Once you activate me, I can work with you.</color>
+()<Speaker>Кукла Г</Speaker>||:<color=#00CCFF>...Hey, don't forget to save me too!</color> +<color=#00CCFF>I, I used to do tricks in a circus, so I'm pretty agile.</color> +<color=#00CCFF>Now that I think about it, humans aren't so scary after all!</color>
 ()||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Beepbeep—</color>
 ()||:<color=#00CCFF>Channel is now muted—</color>
-AR18(2)<scan><通讯框><Speaker>Lyudmila</Speaker>||:<color=#00CCFF>Don't waste time on pointless details.</color> +<color=#00CCFF>Report the situation in the carriages you're in. Follow Mr. Pavel's format.</color> +<color=#00CCFF>I'll be taking command now.</color>
+AR18(2)<scan><通讯框><Speaker>Людмила</Speaker>||:<color=#00CCFF>Don't waste time on pointless details.</color> +<color=#00CCFF>Report the situation in the carriages you're in. Follow Mr. Pavel's format.</color> +<color=#00CCFF>I'll be taking command now.</color>
 ()||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Beepbeep—</color>
 ()||:<color=#00CCFF>Channel is now unmuted—</color>
-()<Speaker>Doll A</Speaker>||:<color=#00CCFF>Reporting from Carriage F12.</color> +<color=#00CCFF>3 Vory, no sentry droids.</color> +<color=#00CCFF>My body is partially damaged.</color>
-()<Speaker>Doll B</Speaker>||:<color=#00CCFF>Reporting from Dining Carriage F18.</color> +<color=#00CCFF>5 Vory, 1 sentry droid.</color> +<color=#00CCFF>My body is fully functional.</color>
+()<Speaker>Кукла А</Speaker>||:<color=#00CCFF>Reporting from Carriage F12.</color> +<color=#00CCFF>3 Vory, no sentry droids.</color> +<color=#00CCFF>My body is partially damaged.</color>
+()<Speaker>Кукла Б</Speaker>||:<color=#00CCFF>Reporting from Dining Carriage F18.</color> +<color=#00CCFF>5 Vory, 1 sentry droid.</color> +<color=#00CCFF>My body is fully functional.</color>
 ()||:...
 ()||<黑点1><BGM>BGM_Empty</BGM>:...
 ()||<黑点2><BIN>528</BIN><BGM>GF_EV9_Story</BGM>:Catherine listens quietly. She's saying surprisingly little. +This is practically silence for her.
-ColtWalker(4)<scan><通讯框><Speaker>Maggie</Speaker>||:<color=#00CCFF>Are you okay?</color>
-ColtWalker(4)<scan><通讯框>;NPC-Scalper(0)<Speaker>Catherine</Speaker>||:<color=#00CCFF>No need to worry about me. You should try to get out of there.</color> +<color=#00CCFF>The mission is still the top priority.</color>
-ColtWalker(3)<scan><通讯框><Speaker>Maggie</Speaker>;NPC-Scalper(0)||:<color=#00CCFF>That gunshot must have hurt, right?</color> +<color=#00CCFF>...It feels like I keep having to feed you to the sharks on all kinds of missions.</color>
-ColtWalker(3)<scan><通讯框>;NPC-Scalper(0)<Speaker>Catherine</Speaker>||:<color=#00CCFF>...Well, I have 80 more backups, so just remember to collect me.</color> +<color=#00CCFF>It's happened before. I know the drill.</color>
-ColtWalker(1)<scan><通讯框><Speaker>Maggie</Speaker>;NPC-Scalper(0)||:<color=#00CCFF>...</color> +<color=#00CCFF>By the way, do you feel sad when I abandon you?</color>
-ColtWalker(1)<scan><通讯框>;NPC-Scalper(0)<Speaker>Catherine</Speaker>||:<color=#00CCFF>...Not like I remember; it's a brand new experience each time.</color>
-ColtWalker(1)<scan><通讯框><Speaker>Maggie</Speaker>;NPC-Scalper(0)||:<color=#00CCFF>You sound pretty upset alright.</color>
-ColtWalker(1)<scan><通讯框>;NPC-Scalper(3)<Speaker>Catherine</Speaker>||:<color=#00CCFF>Who are you, and what have you done with Maggie? Why are you talking about all this crap?</color>
-ColtWalker(1)<scan><通讯框><Speaker>Maggie</Speaker>;NPC-Scalper(3)||:<color=#00CCFF>Just making idle conversation since we've got nothing to do anyway.</color>
-ColtWalker(1);NPC-Scalper(3)<Speaker>Catherine</Speaker>||:<color=#00CCFF>Quit pretending! We're Dolls, not humans.</color> +<color=#00CCFF>If something feels bad, all we have to do is get rid of the memories. It's tiring enough just to survive. Who's got the energy to overthink such things, anyway?</color>
-ColtWalker(1)<scan><通讯框><Speaker>Maggie</Speaker>||:<color=#00CCFF>I'm not pretending, I'm just...</color>
-ColtWalker(4)<scan><通讯框><Speaker>Maggie</Speaker>||:<color=#00CCFF>...Who's that?</color>
+ColtWalker(4)<scan><通讯框><Speaker>Мэгги</Speaker>||:<color=#00CCFF>Are you okay?</color>
+ColtWalker(4)<scan><通讯框>;NPC-Scalper(0)<Speaker>Кэтрин</Speaker>||:<color=#00CCFF>No need to worry about me. You should try to get out of there.</color> +<color=#00CCFF>The mission is still the top priority.</color>
+ColtWalker(3)<scan><通讯框><Speaker>Мэгги</Speaker>;NPC-Scalper(0)||:<color=#00CCFF>That gunshot must have hurt, right?</color> +<color=#00CCFF>...It feels like I keep having to feed you to the sharks on all kinds of missions.</color>
+ColtWalker(3)<scan><通讯框>;NPC-Scalper(0)<Speaker>Кэтрин</Speaker>||:<color=#00CCFF>...Well, I have 80 more backups, so just remember to collect me.</color> +<color=#00CCFF>It's happened before. I know the drill.</color>
+ColtWalker(1)<scan><通讯框><Speaker>Мэгги</Speaker>;NPC-Scalper(0)||:<color=#00CCFF>...</color> +<color=#00CCFF>By the way, do you feel sad when I abandon you?</color>
+ColtWalker(1)<scan><通讯框>;NPC-Scalper(0)<Speaker>Кэтрин</Speaker>||:<color=#00CCFF>...Not like I remember; it's a brand new experience each time.</color>
+ColtWalker(1)<scan><通讯框><Speaker>Мэгги</Speaker>;NPC-Scalper(0)||:<color=#00CCFF>You sound pretty upset alright.</color>
+ColtWalker(1)<scan><通讯框>;NPC-Scalper(3)<Speaker>Кэтрин</Speaker>||:<color=#00CCFF>Who are you, and what have you done with Maggie? Why are you talking about all this crap?</color>
+ColtWalker(1)<scan><通讯框><Speaker>Мэгги</Speaker>;NPC-Scalper(3)||:<color=#00CCFF>Just making idle conversation since we've got nothing to do anyway.</color>
+ColtWalker(1);NPC-Scalper(3)<Speaker>Кэтрин</Speaker>||:<color=#00CCFF>Quit pretending! We're Dolls, not humans.</color> +<color=#00CCFF>If something feels bad, all we have to do is get rid of the memories. It's tiring enough just to survive. Who's got the energy to overthink such things, anyway?</color>
+ColtWalker(1)<scan><通讯框><Speaker>Мэгги</Speaker>||:<color=#00CCFF>I'm not pretending, I'm just...</color>
+ColtWalker(4)<scan><通讯框><Speaker>Мэгги</Speaker>||:<color=#00CCFF>...Who's that?</color>
 ()||<SE1>AVG_whitenoise</SE1>:Halfway through the conversation, Maggie senses something, and the gentle tone she's using with Catherine instantly changes.
-Erma(0)<scan><通讯框><Speaker>Erma</Speaker>||:<color=#00CCFF>Ahem... Uh... I didn't mean to eavesdrop on you guys...</color>
-Erma(0)<scan><通讯框>;NPC-Scalper(3)<Speaker>Catherine</Speaker>||:<color=#00CCFF>But you already did, didn't you?!</color>
-Erma(1)<scan><通讯框><Speaker>Erma</Speaker>;NPC-Scalper(3)||:<color=#00CCFF>...Well, I picked up some signal fluctuations and thought it was something extraordinary.</color> +<color=#00CCFF>Sorry to bother you, please continue.</color>
-NPC-Scalper(3)<Speaker>Catherine</Speaker>||:<color=#00CCFF>What, you think you can just walk in and out as you like?</color>
-ColtWalker(1)<scan><通讯框><Speaker>Maggie</Speaker>;NPC-Scalper(3)||:<color=#00CCFF>Quite the hacker, aren't you?</color> +<color=#00CCFF>Catherine, good job on picking this body for me.</color>
-ColtWalker(1)<scan><通讯框>;NPC-Scalper(3)<Speaker>Catherine</Speaker>||:<color=#00CCFF>...Oi.</color>
-ColtWalker(2)<scan><通讯框><Speaker>Maggie</Speaker>||:<color=#00CCFF>You do know, right? Your train ride isn't free.</color>
-Erma(0)<scan><通讯框><Speaker>Erma</Speaker>||:<color=#00CCFF>...I do now.</color> +<color=#00CCFF>No wonder you didn't want money but rather wanted me to put my body up as collateral.</color> +<color=#00CCFF>So, am I getting back the 2 ounces I earned on the Colt Express?</color>
+Erma(0)<scan><通讯框><Speaker>Эрма</Speaker>||:<color=#00CCFF>Ahem... Uh... I didn't mean to eavesdrop on you guys...</color>
+Erma(0)<scan><通讯框>;NPC-Scalper(3)<Speaker>Кэтрин</Speaker>||:<color=#00CCFF>But you already did, didn't you?!</color>
+Erma(1)<scan><通讯框><Speaker>Эрма</Speaker>;NPC-Scalper(3)||:<color=#00CCFF>...Well, I picked up some signal fluctuations and thought it was something extraordinary.</color> +<color=#00CCFF>Sorry to bother you, please continue.</color>
+NPC-Scalper(3)<Speaker>Кэтрин</Speaker>||:<color=#00CCFF>What, you think you can just walk in and out as you like?</color>
+ColtWalker(1)<scan><通讯框><Speaker>Мэгги</Speaker>;NPC-Scalper(3)||:<color=#00CCFF>Quite the hacker, aren't you?</color> +<color=#00CCFF>Catherine, good job on picking this body for me.</color>
+ColtWalker(1)<scan><通讯框>;NPC-Scalper(3)<Speaker>Кэтрин</Speaker>||:<color=#00CCFF>...Oi.</color>
+ColtWalker(2)<scan><通讯框><Speaker>Мэгги</Speaker>||:<color=#00CCFF>You do know, right? Your train ride isn't free.</color>
+Erma(0)<scan><通讯框><Speaker>Эрма</Speaker>||:<color=#00CCFF>...I do now.</color> +<color=#00CCFF>No wonder you didn't want money but rather wanted me to put my body up as collateral.</color> +<color=#00CCFF>So, am I getting back the 2 ounces I earned on the Colt Express?</color>
 ()||<SE1>AVG_tele_disconnect</SE1><黑点1>:Catherine hangs up without any hesitation.
 ()||<黑点2><BIN>530</BIN><narrator>:At the gangway connection between Carriages F01 and F02 of the Intercontinental Railway train "Future".
 ()||:The faint scent of blood hangs in the air, and the mood is heavy and stagnant.
 ()||<SE1>AVG_20Winter_Gate_Close</SE1>:Click. +That is, until a crisp sound rings out, and everyone turns to the Doll fiddling with the door.
-ColtWalker(1)<Speaker>Maggie</Speaker>||:...♪
+ColtWalker(1)<Speaker>Мэгги</Speaker>||:...♪
 ()||<SE1>AVG_Cloak_Whoosh</SE1>:Maggie turns around, bathing in the audience's attention before executing a stylish bow.
-ColtWalker(1)<Speaker>Maggie</Speaker>||:Greetings, dear passengers. +The carriage F01 that you've booked is now ready. +Enjoy your trip~
-Erma(0)<Speaker>Erma</Speaker>||:...Stewardess Maggie, I'd like a seasonal set meal.
-ColtWalker(2)<Speaker>Maggie</Speaker>||:I'll have to charge an extra fee for that.
+ColtWalker(1)<Speaker>Мэгги</Speaker>||:Greetings, dear passengers. +The carriage F01 that you've booked is now ready. +Enjoy your trip~
+Erma(0)<Speaker>Эрма</Speaker>||:...Stewardess Maggie, I'd like a seasonal set meal.
+ColtWalker(2)<Speaker>Мэгги</Speaker>||:I'll have to charge an extra fee for that.
 ()||<SE1>AVG_footsteps_woodfloor</SE1>:Ignoring the two of them, Lyudmila enters the carriage and gives the interior a quick once-over.
 ()||<SE1>Stop_AVG_loop</SE1>:For some reason, this place is empty. +However, given how dangerous the current situation is, Lyudmila leaves that question aside for now. +She comes back out and nods to everyone.
-AR18(6)<Position>0,70</Position><Speaker>Lyudmila</Speaker>||:Considering the level of the defenses here, we should be able to make it to Poznań if they don't hit us with heavy firepower.
-NPC-Doctor(0)<Speaker>Doctor Rugosa</Speaker>||:I'll be going in first, then... The rest of the "show" is up to you.
-AR18(6)<Position>0,70</Position><Speaker>Lyudmila</Speaker>||:...Right.
+AR18(6)<Position>0,70</Position><Speaker>Людмила</Speaker>||:Considering the level of the defenses here, we should be able to make it to Poznań if they don't hit us with heavy firepower.
+NPC-Doctor(0)<Speaker>Доктор Ругоза</Speaker>||:I'll be going in first, then... The rest of the "show" is up to you.
+AR18(6)<Position>0,70</Position><Speaker>Людмила</Speaker>||:...Right.
 ()||<SE1>AVG_Crowd_Run</SE1>:The passengers hurriedly squeeze into the first-class carriage, leaving Rugosa at the doorway to exchange some final words with the Dolls. +Rugosa looks at Lyudmila and bows solemnly to her.
-NPC-Doctor(0)<Speaker>Doctor Rugosa</Speaker>||<SE1>ClothingUp</SE1>:We're counting on you.
-AR18(6)<Position>0,70</Position><Speaker>Lyudmila</Speaker>||:...
+NPC-Doctor(0)<Speaker>Доктор Ругоза</Speaker>||<SE1>ClothingUp</SE1>:We're counting on you.
+AR18(6)<Position>0,70</Position><Speaker>Людмила</Speaker>||:...
 ()||<SE1>AVG_BaseDoor_Close</SE1><BGM>BGM_Empty</BGM>:Lyudmila silently closes the door to the first-class carriage. +In an instant, there are only three Dolls left at the gangway connection.
-ColtWalker(1)<Speaker>Maggie</Speaker>||<BGM>GF_2022_Summer_AVG_3</BGM>:...It's kind of late to say this now, but... +Can we really do this with just the three of us?
-AR18(6)<Position>0,70</Position><Speaker>Lyudmila</Speaker>||:Well, if you want to back out now... +I can do this myself.
-ColtWalker(1)<Speaker>Maggie</Speaker>||:Really? Your words, not mine.
-Erma(0)<Speaker>Erma</Speaker>||:...
+ColtWalker(1)<Speaker>Мэгги</Speaker>||<BGM>GF_2022_Summer_AVG_3</BGM>:...It's kind of late to say this now, but... +Can we really do this with just the three of us?
+AR18(6)<Position>0,70</Position><Speaker>Людмила</Speaker>||:Well, if you want to back out now... +I can do this myself.
+ColtWalker(1)<Speaker>Мэгги</Speaker>||:Really? Your words, not mine.
+Erma(0)<Speaker>Эрма</Speaker>||:...
 Erma(0)<同时置暗><Speaker></Speaker>||<SE1>ClothingUp</SE1>:Erma looks up at Maggie.
-Erma(0)<Speaker>Erma</Speaker>||:I took a look around your neural cloud while I was reconstructing the comms signal.
-ColtWalker(3)<Speaker>Maggie</Speaker>||:... +That's very rude, Miss Erma.
+Erma(0)<Speaker>Эрма</Speaker>||:I took a look around your neural cloud while I was reconstructing the comms signal.
+ColtWalker(3)<Speaker>Мэгги</Speaker>||:... +That's very rude, Miss Erma.
 ()||:Erma doesn't seem embarrassed at all. Instead, she seems even more righteous than before.
-Erma(0)<Speaker>Erma</Speaker>||:If you don't work with Lyudmila... +I'll scrap your precious Colt Express.
-AR18(6)<Position>0,70</Position><Speaker>Lyudmila</Speaker>||:...
-ColtWalker(3)<Speaker>Maggie</Speaker>||:...
+Erma(0)<Speaker>Эрма</Speaker>||:If you don't work with Lyudmila... +I'll scrap your precious Colt Express.
+AR18(6)<Position>0,70</Position><Speaker>Людмила</Speaker>||:...
+ColtWalker(3)<Speaker>Мэгги</Speaker>||:...
 ColtWalker(3)<同时置暗><Speaker></Speaker>||:Maggie's mouth twitches.
-ColtWalker(1)<Speaker>Maggie</Speaker>||<SE1>Rope</SE1>:...You REALLY know how to pick people, Catherine.
+ColtWalker(1)<Speaker>Мэгги</Speaker>||<SE1>Rope</SE1>:...You REALLY know how to pick people, Catherine.
 ()||:The three of them are briefly silent.
 ()||<SE1>AVG_tele_connect</SE1>:Just then, an encrypted transmission suddenly enters Lyudmila's private channel.
-ColtWalker(1)<Speaker>Maggie</Speaker>||:<color=#00CCFF>...Madam Instructor.</color> +<color=#00CCFF>I hope you haven't forgotten your role and mission?</color>
-AR18(6)<Position>0,70</Position><Speaker>Lyudmila</Speaker>;ColtWalker(1)||:<color=#00CCFF>...Getting rid of you on the spot isn't all that difficult, you know.</color>
-AR18(6)<Position>0,70</Position>;ColtWalker(1)<Speaker>Maggie</Speaker>||:<color=#00CCFF>Now, don't be hasty. Remember what I said—we can have a deal as long as you name the right price?</color>
-AR18(6)<Position>0,70</Position><Speaker>Lyudmila</Speaker>;ColtWalker(1)||:<color=#00CCFF>The way I see it, you're more of a con artist than a businesswoman.</color>
-AR18(6)<Position>0,70</Position>;ColtWalker(1)<Speaker>Maggie</Speaker>||:<color=#00CCFF>It's just a matter of perspective—extortion is still a kind of transaction. In fact, aren't all transactions at least a little extortionate?</color> +<color=#00CCFF>We all use whatever means necessary to obtain what we want for a cheaper price. I don't see how I'm any different.</color>
-AR18(6)<Position>0,70</Position><Speaker>Lyudmila</Speaker>;ColtWalker(1)||:<color=#00CCFF>You silver-tongued devil.</color>
-ColtWalker(1)<Speaker>Maggie</Speaker>||:<color=#00CCFF>So... Madam Instructor.</color> +<color=#00CCFF>Would you like to do business with me?</color>
+ColtWalker(1)<Speaker>Мэгги</Speaker>||:<color=#00CCFF>...Madam Instructor.</color> +<color=#00CCFF>I hope you haven't forgotten your role and mission?</color>
+AR18(6)<Position>0,70</Position><Speaker>Людмила</Speaker>;ColtWalker(1)||:<color=#00CCFF>...Getting rid of you on the spot isn't all that difficult, you know.</color>
+AR18(6)<Position>0,70</Position>;ColtWalker(1)<Speaker>Мэгги</Speaker>||:<color=#00CCFF>Now, don't be hasty. Remember what I said—we can have a deal as long as you name the right price?</color>
+AR18(6)<Position>0,70</Position><Speaker>Людмила</Speaker>;ColtWalker(1)||:<color=#00CCFF>The way I see it, you're more of a con artist than a businesswoman.</color>
+AR18(6)<Position>0,70</Position>;ColtWalker(1)<Speaker>Мэгги</Speaker>||:<color=#00CCFF>It's just a matter of perspective—extortion is still a kind of transaction. In fact, aren't all transactions at least a little extortionate?</color> +<color=#00CCFF>We all use whatever means necessary to obtain what we want for a cheaper price. I don't see how I'm any different.</color>
+AR18(6)<Position>0,70</Position><Speaker>Людмила</Speaker>;ColtWalker(1)||:<color=#00CCFF>You silver-tongued devil.</color>
+ColtWalker(1)<Speaker>Мэгги</Speaker>||:<color=#00CCFF>So... Madam Instructor.</color> +<color=#00CCFF>Would you like to do business with me?</color>
 ()||<黑屏1>:

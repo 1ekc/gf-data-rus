@@ -5,11 +5,11 @@ NZ75(0)<Speaker>NZ75</Speaker>||:Where is this place? There's nobody here.
 64typeMod(0)<Speaker>Type 64</Speaker>||:Shhh! Someone's coming! Let's hide so nobody finds us.
 ()||:The group takes cover.
 ()||:Just then, a mass of footsteps approach them. A middle-aged man drags a young woman up to the metal door.
-NPC-PasserbyF(0)<Speaker>Young Woman</Speaker>||:(Sobs) Please let me go, I don't know anything and I won't say anything.
-NPC-Bodyguard1(0)<Speaker>Middle-Aged Man</Speaker>||:Shut up! +Our plan was perfect, I shouldn't have had to take a hostage. +If not for that escort Doll who suddenly showed up and shot me, I'd have fled with the money and my bros by now.
-NPC-Bodyguard1(0)<Speaker>Middle-Aged Man</Speaker>||:And she's pretty damn stubborn, chasing me all the way here. Looks like I'll have to get inside this door to take cover for a bit.
-NPC-PasserbyF(0)<Speaker>Young Woman</Speaker>||:(Whimpers) Please save me, someone save me...
-NPC-Bodyguard1(0)<Speaker>Middle-Aged Man</Speaker>||:Quiet. Now behave and get in there with me.
+NPC-PasserbyF(0)<Speaker>Молодая женщина</Speaker>||:(Sobs) Please let me go, I don't know anything and I won't say anything.
+NPC-Bodyguard1(0)<Speaker>Мужчина средних лет</Speaker>||:Shut up! +Our plan was perfect, I shouldn't have had to take a hostage. +If not for that escort Doll who suddenly showed up and shot me, I'd have fled with the money and my bros by now.
+NPC-Bodyguard1(0)<Speaker>Мужчина средних лет</Speaker>||:And she's pretty damn stubborn, chasing me all the way here. Looks like I'll have to get inside this door to take cover for a bit.
+NPC-PasserbyF(0)<Speaker>Молодая женщина</Speaker>||:(Whimpers) Please save me, someone save me...
+NPC-Bodyguard1(0)<Speaker>Мужчина средних лет</Speaker>||:Quiet. Now behave and get in there with me.
 ()||:The middle-aged man forces his hostage inside and closes the door behind him, leaving drops of blood splattered outside.
 ()||:Type 56-1 engages comms mode.
 56-1type(0)<Speaker>Type 56-1</Speaker><scan><通讯框>||:<color=#00CCFF>Hey guys, did you hear that? I can't believe that dork is remembering things like this during her neural upgrade.</color>
@@ -24,24 +24,24 @@ NZ75(0)<Speaker>NZ75</Speaker><scan><通讯框>||:<color=#00CCFF>C'mon, what hap
 ()||:Type 97S follows the kidnapper's trail of blood to the metal door.
 97typeS(0)<Speaker>Type 97S</Speaker>||:The stains are forming a pool, which means he stopped here. Looks like he's hiding inside.
 ()||:Type 97S unlocks the metal door with her security clearance. Inside, she sees the kidnapper holding a gun to the girl's head while he limps away.
-NPC-Bodyguard1(0)<Speaker>Middle-Aged Man</Speaker>||:Listen up, Doll, you'd better not make any hasty moves. Try anything funny and the girl dies, got that?
-NPC-PasserbyF(0)<Speaker>Young Woman</Speaker>||:(Wails) Please save me—+What's wrong with you, aren't you programmed to ensure my safety? Why aren't you moving, do you WANT me to die?! Hurry up and shoot him—
+NPC-Bodyguard1(0)<Speaker>Мужчина средних лет</Speaker>||:Listen up, Doll, you'd better not make any hasty moves. Try anything funny and the girl dies, got that?
+NPC-PasserbyF(0)<Speaker>Молодая женщина</Speaker>||:(Wails) Please save me—+What's wrong with you, aren't you programmed to ensure my safety? Why aren't you moving, do you WANT me to die?! Hurry up and shoot him—
 NZ75(0)<Speaker>NZ75</Speaker><scan><通讯框>||:<color=#00CCFF>What's wrong with that woman? She's all timid around the robber but she's laying into Hawk.</color>
 M99(0)<Speaker>M99</Speaker><Position>0,100</Position><scan><通讯框>||:<color=#00CCFF>...</color>
 ()||:Type 97S tightens her grip on her gun, but the hostage is struggling too hard and she can't get a clear shot.
-NPC-Bodyguard1(0)<Speaker>Middle-Aged Man</Speaker>||:Hurry up and put the gun down, or I'll kill her.
+NPC-Bodyguard1(0)<Speaker>Мужчина средних лет</Speaker>||:Hurry up and put the gun down, or I'll kill her.
 ()||:Type 97S slowly puts down her gun and carefully backs off.
 97typeS(0)<Speaker>Type 97S</Speaker>||:I can put the gun down, but please release the hostage—
 ()||<SE1>AVG_pistol_finalshot_n</SE1>:Before she can finish, the kidnapper raises his gun and shoots Type 97S in the head. She crumples to the ground.
-NPC-Bodyguard1(0)<Speaker>Middle-Aged Man</Speaker>||:Humph, she was just an ordinary Doll after all.
+NPC-Bodyguard1(0)<Speaker>Мужчина средних лет</Speaker>||:Humph, she was just an ordinary Doll after all.
 NZ75(0)<Speaker>NZ75</Speaker>||:Why you—
 ()||<黑屏1><BGM>BGM_Empty</BGM>:Fortunately, Type 64 grabs NZ75 fast enough and keeps her from rushing out.
 NZ75(0)<Speaker>NZ75</Speaker>||<黑屏2><BIN>72</BIN>:What the hell, 56-1?! This isn't like your story at all! That big stupid bird really is a big stupid bird, how could she just give in like that?!
 M99(0)<Speaker>M99</Speaker><Position>0,100</Position>||:Didn't you say this was what made her famous? Why are we seeing something like this?
 56-1type(0)<Speaker>Type 56-1</Speaker>||<黑屏1>:I...don't know either.
 ()||<黑屏2><BIN>46</BIN><BGM>BGM_Sneak</BGM>:The scene resets to the metal door, and footsteps come from behind the group once more...
-NPC-PasserbyF(0)<Speaker>Young Woman</Speaker>||:(Sobs) Please let me go, I don't know anything and I won't say anything.
-NPC-Bodyguard1(0)<Speaker>Middle-Aged Man</Speaker>||:Shut up!+Our plan was perfect, I shouldn't have had to take a hostage.+If not for that escort Doll who suddenly showed up and shot me...
+NPC-PasserbyF(0)<Speaker>Молодая женщина</Speaker>||:(Sobs) Please let me go, I don't know anything and I won't say anything.
+NPC-Bodyguard1(0)<Speaker>Мужчина средних лет</Speaker>||:Shut up!+Our plan was perfect, I shouldn't have had to take a hostage.+If not for that escort Doll who suddenly showed up and shot me...
 M99(0)<Speaker>M99</Speaker><Position>0,100</Position><scan><通讯框>||:<color=#00CCFF>Is this...some kind of loop?</color>
 56-1type(0)<Speaker>Type 56-1</Speaker><scan><通讯框>||:<color=#00CCFF>Looks like it. Hawk must be stuck here and can't get out.</color>
 64typeMod(0)<Speaker>Type 64</Speaker><scan><通讯框>||:<color=#00CCFF>What happened back then, 56-1? Finish what you said just now.</color>

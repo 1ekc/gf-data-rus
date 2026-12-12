@@ -3,16 +3,16 @@
 ()<Speaker></Speaker>||<SE1>AVG_21Winter_Fire_Alarm</SE1>:The passers-by, with bouquets of fresh flowers tucked under their arms, rub their hands together or try to warm them with their breath. +A group of people dressed in black start congregating outside a church not far away, their faces solemn and their eyes glimmering with sorrow.
 ()<Speaker></Speaker>||<SE1>AVG_NightVision_Start</SE1>:AK-12 blends silently into the crowd and joins the congregation outside the Frankfurt Cathedral.
 ()||<黑屏1><CGDelay>0.7</CGDelay>:
-()<Speaker>Frankfurt TV Reporter</Speaker>||<BIN>650</BIN><黑屏2>:...We are now at the plaza near the Frankfurt Cathedral. We can see how many people have come forward to pay their respects to Doctor Samantha Shaw. +Even though they can't attend her funeral far away in Moscow, they still mourn this great scientist in their own ways. +A screen has been set up on the street, playing video footage of Doctor Shaw's interviews. The cathedral is also surrounded by flowers and candles...
+()<Speaker>Репортёр Франкфуртского ТВ</Speaker>||<BIN>650</BIN><黑屏2>:...We are now at the plaza near the Frankfurt Cathedral. We can see how many people have come forward to pay their respects to Doctor Samantha Shaw. +Even though they can't attend her funeral far away in Moscow, they still mourn this great scientist in their own ways. +A screen has been set up on the street, playing video footage of Doctor Shaw's interviews. The cathedral is also surrounded by flowers and candles...
 ()<Speaker></Speaker>||:The spires of the cathedral etch a stark line across the gray sky, separating it from the ground. +Faint candlelight spills out through the dark windows carved out of stone. The patches of light flicker in the frigid wind, creating the illusion that the cathedral, too, is shivering in the cold.
 ()<Speaker></Speaker>||:Soft weeps and whispered prayers can be heard from the crowd. +AK-12 gazes at Shaw's youthful face on the screen.
-()<Speaker>Interviewer</Speaker>||:<color=#00CCFF>Doctor Shaw, you were admitted to the St. Petersburg State University of Civil Aviation with top scores, specializing in piloting and flight instruction. Have you always had an interest in aircraft?</color> +<color=#00CCFF>How does it feel to soar in the sky?</color>
-NPC-shaw(7)<Speaker>Samantha Shaw</Speaker><scan><通讯框>||:<color=#00CCFF>Yes, I've loved aircraft since I was very little. Flying brings me great joy.</color>
-()<Speaker>Interviewer</Speaker>||:<color=#00CCFF>Is it the sense of freedom as you look at the blue sky and white clouds all around you, as you peer down at how small everything is below you?</color>
-NPC-shaw(7)<Speaker>Samantha Shaw</Speaker><scan><通讯框>||:<color=#00CCFF>It's more straightforward than that.</color> +<color=#00CCFF>Have you ever flown in a helicopter? If you haven't, I highly recommend you give it a try.</color> +<color=#00CCFF>When you're up there, you'll feel like you've conquered the skies.</color>
-()<Speaker>Interviewer</Speaker>||:<color=#00CCFF>..."Conquer". What an ambitious word.</color>
-NPC-shaw(7)<Speaker>Samantha Shaw</Speaker><scan><通讯框>||:<color=#00CCFF>It was the favorite word of both Peter the Great and Catherine the Great.</color> +<color=#00CCFF>Don't you like it?</color>
-()<Speaker>Interviewer</Speaker>||:<color=#00CCFF>Of course I do. It's like "vodka" for the Russian soul.</color>
+()<Speaker>Интервьюер</Speaker>||:<color=#00CCFF>Doctor Shaw, you were admitted to the St. Petersburg State University of Civil Aviation with top scores, specializing in piloting and flight instruction. Have you always had an interest in aircraft?</color> +<color=#00CCFF>How does it feel to soar in the sky?</color>
+NPC-shaw(7)<Speaker>Саманта Шоу</Speaker><scan><通讯框>||:<color=#00CCFF>Yes, I've loved aircraft since I was very little. Flying brings me great joy.</color>
+()<Speaker>Интервьюер</Speaker>||:<color=#00CCFF>Is it the sense of freedom as you look at the blue sky and white clouds all around you, as you peer down at how small everything is below you?</color>
+NPC-shaw(7)<Speaker>Саманта Шоу</Speaker><scan><通讯框>||:<color=#00CCFF>It's more straightforward than that.</color> +<color=#00CCFF>Have you ever flown in a helicopter? If you haven't, I highly recommend you give it a try.</color> +<color=#00CCFF>When you're up there, you'll feel like you've conquered the skies.</color>
+()<Speaker>Интервьюер</Speaker>||:<color=#00CCFF>..."Conquer". What an ambitious word.</color>
+NPC-shaw(7)<Speaker>Саманта Шоу</Speaker><scan><通讯框>||:<color=#00CCFF>It was the favorite word of both Peter the Great and Catherine the Great.</color> +<color=#00CCFF>Don't you like it?</color>
+()<Speaker>Интервьюер</Speaker>||:<color=#00CCFF>Of course I do. It's like "vodka" for the Russian soul.</color>
 ()<Speaker></Speaker>||:...
 ()||<黑屏1><CGDelay>0.7</CGDelay>:
 ()<Speaker></Speaker>||<黑屏2><CGDelay>0.7</CGDelay><BIN>136</BIN>:
@@ -31,7 +31,7 @@ NPC-AK12Mod#隐身(0)<Speaker>AK-12</Speaker>||:What people commemorate, sing pr
 ()<Speaker></Speaker>||<BGM>BGM_Hume_ImFutue_Full</BGM>:AK-12's nose is assaulted by the pungent smell of alcohol the moment she steps into the lab.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:She follows the smell and catches sight of AN-94, who looks visibly uneasy. AN-94's eyes flicker to the side, directing AK-12's attention to the woman chugging vodka.
 AK12(0)<Speaker>AK-12</Speaker>||:I know it's Vodka Day, but aren't you overdoing it?
-NPC-shaw(0)<Speaker>Shaw</Speaker>||:You're not celebrating Vodka Day right if you're NOT overdoing it. +Since you're back, come join me for a drink.
+NPC-shaw(0)<Speaker>Шоу</Speaker>||:You're not celebrating Vodka Day right if you're NOT overdoing it. +Since you're back, come join me for a drink.
 ()<Speaker></Speaker>||:AK-12 glances at AN-94, who simply shakes her head helplessly.
 AN94(0)<Speaker>АН-94</Speaker>||:The Doctor won't listen to anyone when she's in this state. +Rather than fretting over her, it's better to help her with some of the vodka.
 AK12(0)<Speaker>AK-12</Speaker>||:...Fine.
@@ -40,55 +40,55 @@ AK12(2)<Speaker>AK-12</Speaker>||:...All pure vodka? You know it's not my thing,
 AN94(0)<Speaker>АН-94</Speaker>||:...I've also got some coffee liqueur... +You can have some... Black Russian.
 AK12(0)<Speaker>AK-12</Speaker>||:That's better. Make me a glass.
 ()<Speaker></Speaker>||<CGDelay>0.7</CGDelay><SE1>AVG_20Winter_Drink_Tea</SE1>:
-NPC-shaw(0)<Speaker>Shaw</Speaker>||:Tsk... Tasteless brat...
+NPC-shaw(0)<Speaker>Шоу</Speaker>||:Tsk... Tasteless brat...
 AK12(0)<Speaker>AK-12</Speaker>||:Haha, I'd rather not drink rubbing alcohol.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:AK-12 sits down next to Shaw. AN-94 is now significantly less tense.
 AK12(0)<Speaker>AK-12</Speaker>||:Starting so early today?
-NPC-shaw(4)<Speaker>Shaw</Speaker>||:...
+NPC-shaw(4)<Speaker>Шоу</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:AN-94 points toward the paused video on the monitor. +It's the anniversary news coverage of the Beilan Island Incident.
 AN94(4)<Speaker>АН-94</Speaker>||:The Doctor's entire crew lost their lives in the rescue mission back then.
 ()<Speaker></Speaker>||:As comprehension dawns on AK-12, she opens her mouth to say something comforting.
-NPC-shaw(0)<Speaker>Shaw</Speaker>||:Don't give me that disgusting look. +And don't say anything annoying. +I don't need your commiseration.
+NPC-shaw(0)<Speaker>Шоу</Speaker>||:Don't give me that disgusting look. +And don't say anything annoying. +I don't need your commiseration.
 AK12(0)<Speaker>AK-12</Speaker>||:Humans can find much solace in the memory of their comrades.
-NPC-shaw(0)<Speaker>Shaw</Speaker>||:You're not human.
+NPC-shaw(0)<Speaker>Шоу</Speaker>||:You're not human.
 AK12(0)<Speaker>AK-12</Speaker>||:It's something I've learned recently. +Forget it. Such heart-warming words are wasted on you.
-NPC-shaw(4)<Speaker>Shaw</Speaker>||:...
+NPC-shaw(4)<Speaker>Шоу</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Shaw downs the last sip of vodka in her glass.
-NPC-shaw(5)<Speaker>Shaw</Speaker>||:Humans have the tendency to indulge in self-delusion—that's what makes such words empty and hypocritical. +My only regret was not letting him drink the last sip of vodka...
+NPC-shaw(5)<Speaker>Шоу</Speaker>||:Humans have the tendency to indulge in self-delusion—that's what makes such words empty and hypocritical. +My only regret was not letting him drink the last sip of vodka...
 AK12(0)<Speaker>AK-12</Speaker>;NPC-shaw(5)||:So your Vodka Day wasn't for commemorating your comrades? You just felt like drinking?
-AK12(0);NPC-shaw(0)<Speaker>Shaw</Speaker>||:...Bingo.
+AK12(0);NPC-shaw(0)<Speaker>Шоу</Speaker>||:...Bingo.
 AK12(0)<Speaker>AK-12</Speaker>;NPC-shaw(0)||:Why this day though?
-AK12(0);NPC-shaw(0)<Speaker>Shaw</Speaker>||:Because nobody can say anything about it. +I have every reason to drink today.
+AK12(0);NPC-shaw(0)<Speaker>Шоу</Speaker>||:Because nobody can say anything about it. +I have every reason to drink today.
 AK12(0)<Speaker>AK-12</Speaker>;NPC-shaw(0)||:... +Yeah, another two bottles, and you can go straight to hell and meet Satan.
-AK12(0);NPC-shaw(0)<Speaker>Shaw</Speaker><Shake>||<SE1>ClothingUp</SE1>:I'm tougher than you think, thank you very much. I won't die so easily.
+AK12(0);NPC-shaw(0)<Speaker>Шоу</Speaker><Shake>||<SE1>ClothingUp</SE1>:I'm tougher than you think, thank you very much. I won't die so easily.
 AK12(0)<Speaker>AK-12</Speaker>;NPC-shaw(0)||:Sadly, we are T-Dolls and can't stay by your side forever. I would love to watch how you meet your end. +Will you waste away after getting stuck in some kind of technical bottleneck that causes a project to fail...? +Or will you just die because some rando messes up and makes a goof?
-NPC-shaw(0)<Speaker>Shaw</Speaker>||:I'm a perfectionist. +Why would I die because of someone else's mistake?
+NPC-shaw(0)<Speaker>Шоу</Speaker>||:I'm a perfectionist. +Why would I die because of someone else's mistake?
 ()<Speaker></Speaker>||:AK-12's eyes widen.
 AK12(3)<Speaker>AK-12</Speaker>||:You? A perfectionist? +94, was that a Soviet joke that I just heard?
 ()<Speaker></Speaker>||:AK-12 gestures derisively at the empty bottles scattered haphazardly all over the desk and scoffs in disbelief.
 AK12(3)<Speaker>AK-12</Speaker>||:Say that again, Doctor—what are you?
-NPC-shaw(4)<Speaker>Shaw</Speaker>||:A perfectionist!
-NPC-shaw(4)<Speaker>Shaw</Speaker><Shake>||<SE1>AVG_Punch</SE1>:<size=50>I'M A GODDAMN PERFECTIONIST!</size>
+NPC-shaw(4)<Speaker>Шоу</Speaker>||:A perfectionist!
+NPC-shaw(4)<Speaker>Шоу</Speaker><Shake>||<SE1>AVG_Punch</SE1>:<size=50>I'M A GODDAMN PERFECTIONIST!</size>
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:AN-94 grabs a wet towel and places it on the Doctor's forehead in concern.
 AN94(4)<Speaker>АН-94</Speaker>||:I think that's enough for today. +The Doctor isn't making a lot of sense.
 AK12(3)<Speaker>AK-12</Speaker>||:...Tsk. Hey, Doctor, what's the security code of your bank account?
-NPC-shaw(4)<Speaker>Shaw</Speaker>||<CGDelay>0.5</CGDelay>:
-NPC-shaw(4)<Speaker>Shaw</Speaker>||:...Six zeroes.
+NPC-shaw(4)<Speaker>Шоу</Speaker>||<CGDelay>0.5</CGDelay>:
+NPC-shaw(4)<Speaker>Шоу</Speaker>||:...Six zeroes.
 AK12(4)<Speaker>AK-12</Speaker>||:See? She's not drunk.
-()<Speaker>Nadia</Speaker>||:<color=#00CCFF>Probabilistically speaking, it is extremely unlikely for the Doctor to die because of external reasons. Disregarding any random factors, the most probable cause of Doctor Shaw's death is herself.</color>
-NPC-shaw(4)<Speaker>Shaw</Speaker>||:...
+()<Speaker>Надя</Speaker>||:<color=#00CCFF>Probabilistically speaking, it is extremely unlikely for the Doctor to die because of external reasons. Disregarding any random factors, the most probable cause of Doctor Shaw's death is herself.</color>
+NPC-shaw(4)<Speaker>Шоу</Speaker>||:...
 AK12(0)<Speaker>AK-12</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>AVG_Wheelchair</SE1>:Clank. +The automated logistics cart in the lab wheels up to Shaw.
-()<Speaker>Nadia</Speaker>||:<color=#00CCFF>Doctor, the vodka you ordered has been delivered. Please sign for it.</color>
+()<Speaker>Надя</Speaker>||:<color=#00CCFF>Doctor, the vodka you ordered has been delivered. Please sign for it.</color>
 AN94(4)<Speaker>АН-94</Speaker>||<SE1>ClothingUp</SE1>:Let me help.
-()<Speaker>Nadia</Speaker>||:<color=#00CCFF>If the Doctor dies because of an avoidable error, she will never rest in peace.</color>
+()<Speaker>Надя</Speaker>||:<color=#00CCFF>If the Doctor dies because of an avoidable error, she will never rest in peace.</color>
 AK12(4)<Speaker>AK-12</Speaker>||:She's screwed then. +Judging from the likelihood of human error, she will most probably never rest in peace.
 ()||<黑屏1><CGDelay>0.7</CGDelay>:
 ()<Speaker></Speaker>||<黑屏2><关闭蒙版><BIN>136</BIN><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<SE1>AVG_Cloak_Whoosh</SE1><SE1>AVG_wind_grass</SE1>:The cold winds howling incessantly outside the cathedral make people's clothes rustle. +The air is filled with a deathly chill even for those standing on the porch.
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:In the middle of the crowd, a young mother holds her little daughter tightly in her arms. The girl stares bemused at the black-clad crowd around her, baffled by the overwhelming sadness that permeates the place.
-()<Speaker>Little Girl</Speaker>||:Mutti, who is this lady?
-()<Speaker>Mother</Speaker>||:Someone amazing. We're here to say our last goodbyes.
+()<Speaker>Маленькая девочка</Speaker>||:Mutti, who is this lady?
+()<Speaker>Мать</Speaker>||:Someone amazing. We're here to say our last goodbyes.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay>:
 ()||<黑屏1><CGDelay>0.7</CGDelay>:
 ()<Speaker></Speaker>||<黑屏2><关闭蒙版><BIN>84</BIN>:

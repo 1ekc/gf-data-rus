@@ -1,84 +1,84 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<BGM>BGM_Saga_Song_2</BGM><黑点2><BIN>600</BIN><SE1>AVG_Rromantic</SE1><common_effect>%%code=CJ_piaodai%%</common_effect>:...Thump, thump, thump!
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:As the last beat hits the ground, the Franchouchou girls all execute their final dance move in perfect unison!
-()<Speaker>Audience</Speaker>||<SE1>AVG_20Winter_Bar_Cheering_V2</SE1><controll_shake>%%type_id=2%%duration=3%%delay=0.1%%range=8</controll_shake>:<size=50>AAAAAAAAAAHHHH!!!</size>
+()<Speaker>Публика</Speaker>||<SE1>AVG_20Winter_Bar_Cheering_V2</SE1><controll_shake>%%type_id=2%%duration=3%%delay=0.1%%range=8</controll_shake>:<size=50>AAAAAAAAAAHHHH!!!</size>
 ()<Speaker></Speaker>||:Every member of Franchouchou has performed their routine with great accuracy. In fact, they have outdone themselves. +Your ears are ringing loudly. You can't tell if it's from your own heartbeat or the crowd's cheering.
-()<Speaker>Sakura Minamoto</Speaker>||:Thank you!!!
-()<Speaker>Audience</Speaker>||<震屏3>:<size=50>ENCORE! ENCORE!</size>
+()<Speaker>Сакура Минамото</Speaker>||:Thank you!!!
+()<Speaker>Публика</Speaker>||<震屏3>:<size=50>ENCORE! ENCORE!</size>
 ()<Speaker></Speaker>||:Sakura's voice is drowned out by the audience's fervent plea for an encore. +The Franchouchou girls wipe the sweat off their faces and look at each other with glistening eyes. +Having received the signals from her teammates, Sakura nods solemnly.
-()<Speaker>Sakura Minamoto</Speaker>||:Thank you all, we will end the night with an original song!
-()<Speaker>Saki Nikaido</Speaker>||<震屏3>:<size=50>This is for you!!!</size>
-()<Speaker>Audience</Speaker>||<BGM>BGM_Empty</BGM><controll_shake>%%type_id=2%%duration=3%%delay=0.1%%range=8</controll_shake>:<size=50>WAAAAAAHHHH!!!</size>
+()<Speaker>Сакура Минамото</Speaker>||:Thank you all, we will end the night with an original song!
+()<Speaker>Саки Никайдо</Speaker>||<震屏3>:<size=50>This is for you!!!</size>
+()<Speaker>Публика</Speaker>||<BGM>BGM_Empty</BGM><controll_shake>%%type_id=2%%duration=3%%delay=0.1%%range=8</controll_shake>:<size=50>WAAAAAAHHHH!!!</size>
 ()<Speaker></Speaker>||<BGM>BGM_Saga_AVG_Live_Good</BGM>:Franchouchou assumes a new formation. A perfect concert requires a perfect finale. +But your work is already done. +Now it's time for you to head backstage and wait to celebrate together with them.
 ()||<黑点1>:
-()<Speaker>Commander</Speaker>||<黑点2><BIN>595</BIN><关闭蒙版>:Excuse me, passing through...
+()<Speaker>Командир</Speaker>||<黑点2><BIN>595</BIN><关闭蒙版>:Excuse me, passing through...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:To remain as unobtrusive as possible, you crouch down and make your way quietly to the exit.
-NPC-Fans(0)<Speaker>Die-Hard Fan</Speaker><Position>0,-250</Position><Scale>1.7</Scale><Shake>0.1</Shake>||<SE1>AVG_flag</SE1><controll_shake>%%type_id=2%%duration=3%%delay=0.1%%range=8</controll_shake>:<size=50>AAAAAAAAH FRANCHOUCHOU!</size>
-()<Speaker>Commander</Speaker>||:...
+NPC-Fans(0)<Speaker>Заядлый фанат</Speaker><Position>0,-250</Position><Scale>1.7</Scale><Shake>0.1</Shake>||<SE1>AVG_flag</SE1><controll_shake>%%type_id=2%%duration=3%%delay=0.1%%range=8</controll_shake>:<size=50>AAAAAAAAH FRANCHOUCHOU!</size>
+()<Speaker>Командир</Speaker>||:...
 ()<Speaker></Speaker>||:The masked girl with silver hair is headbanging wildly in her seat, the exaggerated movement makes you worry about the health of her cervical spine. +You hesitate for a moment, but ultimately decide to keep walking towards the exit.
-NPC-Ninja(5)<Speaker>Production Assistant</Speaker><Position>0,-420</Position><Scale>1.6</Scale><Shake>0.1</Shake>||<SE1>AVG_flag</SE1><controll_shake>%%type_id=2%%duration=3%%delay=0.1%%range=8</controll_shake>:<size=50>AAAAAAAAH FRANCHOUCHOU!</size>
-()<Speaker>Commander</Speaker>||:...
+NPC-Ninja(5)<Speaker>Помощник по производству</Speaker><Position>0,-420</Position><Scale>1.6</Scale><Shake>0.1</Shake>||<SE1>AVG_flag</SE1><controll_shake>%%type_id=2%%duration=3%%delay=0.1%%range=8</controll_shake>:<size=50>AAAAAAAAH FRANCHOUCHOU!</size>
+()<Speaker>Командир</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>Stop_AVG_loop</SE1>:You shove past the fanatical audience in your way and make for the exit with great determination.
 ()||<黑点1><SE1>AVG_20Winter_Door_Open</SE1>:
 ()<Speaker></Speaker>||<黑点2><BIN>553</BIN><Night><BGM>BGM_Empty</BGM><SE1>AVG_20Winter_Door_Close</SE1>:Once you are in the backstage corridor, Franchouchou's singing is barely audible, and everything seems silent. Even the backstage crew are huddled around the stage monitor, watching the performance intently. +While the whole world is enjoying Franchouchou's show, you pass by silently. +A woman leaning against the wall outside the VVVIP dressing room awaits you.
-NPC-Kalin(1)<Speaker>Kalina?</Speaker><Position>0,-180</Position><Scale>1.3</Scale>||<BGM>m_19christmas_theme</BGM>:Congratulations, Commander. Franchouchou's show was a great success.
-NPC-Kalin(1)<Speaker>Commander</Speaker><Position>0,-180</Position><Scale>1.3</Scale><同时置暗>||:Are you here to discuss collaborations? +Come back tomorrow. I'm exhausted and done for the day.
-NPC-Kalin(3)<Speaker>Kalina?</Speaker><Position>0,-180</Position><Scale>1.3</Scale>||:I just... wanted to offer my felicitations.
-()<Speaker>Commander</Speaker>||:I see. Thank you.
+NPC-Kalin(1)<Speaker>Калина?</Speaker><Position>0,-180</Position><Scale>1.3</Scale>||<BGM>m_19christmas_theme</BGM>:Congratulations, Commander. Franchouchou's show was a great success.
+NPC-Kalin(1)<Speaker>Командир</Speaker><Position>0,-180</Position><Scale>1.3</Scale><同时置暗>||:Are you here to discuss collaborations? +Come back tomorrow. I'm exhausted and done for the day.
+NPC-Kalin(3)<Speaker>Калина?</Speaker><Position>0,-180</Position><Scale>1.3</Scale>||:I just... wanted to offer my felicitations.
+()<Speaker>Командир</Speaker>||:I see. Thank you.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:You make room and gesture politely for Kalina to leave. +But she just blinks at you curiously.
-NPC-Kalin(0)<Speaker>Kalina?</Speaker><Position>0,-180</Position><Scale>1.3</Scale>||:Didn't you hold my hands and beg me to bring you back to the Griffin base? +Why are you treating me so coldly now...
-NPC-Kalin(0)<Speaker>Commander</Speaker><Position>0,-180</Position><Scale>1.3</Scale><同时置暗>||:Because I've realized that you are not the Kalina I know.
-NPC-Kalin(2)<Speaker>Kalina?</Speaker><Position>0,-180</Position><Scale>1.3</Scale>||:Huh...?
-NPC-Kalin(2)<Speaker>Commander</Speaker><Position>0,-180</Position><Scale>1.3</Scale><同时置暗>||:But you still have my gratitude for sending a Gray Tree member disguised as a fan to help Franchouchou.
-NPC-Kalin(3)<Speaker>Kalina?</Speaker><Position>0,-180</Position><Scale>1.3</Scale>||:I have no idea what you're talking about...
-NPC-Kalin(3)<Speaker>Commander</Speaker><Position>0,-180</Position><Scale>1.3</Scale><同时置暗>||:Gr G11, Gray Tree's mysterious keyboardist. +Back when I was at a loss as to how to defeat Gray Tree, she came to my aid.
-NPC-Kalin(2)<Speaker>Kalina?</Speaker><Position>0,-180</Position><Scale>1.3</Scale>||:She did?!
-()<Speaker>Commander</Speaker>||:... +Well, I'd better head inside.
+NPC-Kalin(0)<Speaker>Калина?</Speaker><Position>0,-180</Position><Scale>1.3</Scale>||:Didn't you hold my hands and beg me to bring you back to the Griffin base? +Why are you treating me so coldly now...
+NPC-Kalin(0)<Speaker>Командир</Speaker><Position>0,-180</Position><Scale>1.3</Scale><同时置暗>||:Because I've realized that you are not the Kalina I know.
+NPC-Kalin(2)<Speaker>Калина?</Speaker><Position>0,-180</Position><Scale>1.3</Scale>||:Huh...?
+NPC-Kalin(2)<Speaker>Командир</Speaker><Position>0,-180</Position><Scale>1.3</Scale><同时置暗>||:But you still have my gratitude for sending a Gray Tree member disguised as a fan to help Franchouchou.
+NPC-Kalin(3)<Speaker>Калина?</Speaker><Position>0,-180</Position><Scale>1.3</Scale>||:I have no idea what you're talking about...
+NPC-Kalin(3)<Speaker>Командир</Speaker><Position>0,-180</Position><Scale>1.3</Scale><同时置暗>||:Gr G11, Gray Tree's mysterious keyboardist. +Back when I was at a loss as to how to defeat Gray Tree, she came to my aid.
+NPC-Kalin(2)<Speaker>Калина?</Speaker><Position>0,-180</Position><Scale>1.3</Scale>||:She did?!
+()<Speaker>Командир</Speaker>||:... +Well, I'd better head inside.
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Open</SE1>:You open the door, ready to leave Kalina behind and enter the VVVIP dressing room.
-NPC-Kalin(0)<Speaker>Kalina?</Speaker><Position>0,-180</Position><Scale>1.3</Scale>||:By the way, Commander, this Griffin base that you mentioned...
-NPC-Kalin(0)<Speaker>Commander</Speaker><Position>0,-180</Position><Scale>1.3</Scale><同时置暗>||:Yes?
-NPC-Kalin(1)<Speaker>Kalina?</Speaker><Position>0,-180</Position><Scale>1.3</Scale>||<BGM>BGM_Empty</BGM>:Is the woman also named "Kalina" still waiting for you?
-()<Speaker>Commander</Speaker>||:...
+NPC-Kalin(0)<Speaker>Калина?</Speaker><Position>0,-180</Position><Scale>1.3</Scale>||:By the way, Commander, this Griffin base that you mentioned...
+NPC-Kalin(0)<Speaker>Командир</Speaker><Position>0,-180</Position><Scale>1.3</Scale><同时置暗>||:Yes?
+NPC-Kalin(1)<Speaker>Калина?</Speaker><Position>0,-180</Position><Scale>1.3</Scale>||<BGM>BGM_Empty</BGM>:Is the woman also named "Kalina" still waiting for you?
+()<Speaker>Командир</Speaker>||:...
 ()<Speaker></Speaker>||:You suddenly feel a little conflicted. You turn around to say something to Kalina, only to find that she has already left.
 ()||<黑点1><SE1>AVG_20Winter_Door_Close</SE1>:
 ()<Speaker></Speaker>||<黑点2><BIN>470</BIN><关闭蒙版><BGM>BGM_Saga_AVG_Dusk</BGM>:In the silent and empty VVVIP dressing room.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:You caress Franchouchou's decorations on the wall. You can almost still hear their laughter from when they put them up.
-()<Speaker>Commander</Speaker>||:...
+()<Speaker>Командир</Speaker>||:...
 ()<Speaker></Speaker>||:Through the stage monitor, you see that Franchouchou has vacated the stage. +It looks like the perfect show has finally come to an end.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:You lounge comfortably on the sofa, enjoying this idle moment when you have nothing to do but wait.
 ()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:Beep. Your phone chirps as you receive a text message.
-()<Speaker>Sakura Minamoto</Speaker>||:<color=#00CCFF>Commander, we're coming!</color>
+()<Speaker>Сакура Минамото</Speaker>||:<color=#00CCFF>Commander, we're coming!</color>
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:You smile gently as you reach for the champagne, but after a moment of hesitation, you decide to pour yourself a cup of coffee instead. +It's better to save the champagne for later so that you can drink it with Franchouchou.
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Drink_Tea</SE1>:You relax and close your eyes contently as you wait for the perfect moment to arrive. +You raise the dark liquid slowly up to your lips...
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:As you savor the bitter instant coffee, your world seems to be plunged into darkness.
 ()<Speaker></Speaker>||<SE1>AVG_AMB_waves_and_seagulls_oneshot</SE1><BGM>BGM_Empty</BGM>:Splash... +The waves strike the hull of the boat rhythmically. The salty sea air is laced with a barely noticeable tinge of floral fragrance.
-()<Speaker>Commander</Speaker>||:... +Hold on! What is happening?
+()<Speaker>Командир</Speaker>||:... +Hold on! What is happening?
 ()<Speaker></Speaker>||:Your eyes snap open, but it is still dark all around.
 ()<Speaker>???</Speaker>||:You have worked hard to give these children a perfect ending. +The wheel of fate is spinning once again.
-()<Speaker>Commander</Speaker>||:What does that mean? Who are you?!
+()<Speaker>Командир</Speaker>||:What does that mean? Who are you?!
 ()<Speaker>???</Speaker>||:Life is a tree, and time flows like water from the crown to each branch. +Don't you want to find out what fruit is borne at the end of each branch?
-()<Speaker>Commander</Speaker>||:Stop talking to me in riddles!
+()<Speaker>Командир</Speaker>||:Stop talking to me in riddles!
 ()<Speaker>???</Speaker>||:It has been set in motion since long ago. It will not stop now.
 ()<Speaker></Speaker>||:The boat suddenly surges forward at high speed. You can hear the sound of its bow cutting through the surface of the sea...
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<SE1>Stop_AVG_loop</SE1><睁眼><BIN>82</BIN>:... +You open your eyes. At this very moment, you seem to be lying on the floor with a blanket wrapped haphazardly around you.
-NPC-Kalin(4)<Speaker>Kalina</Speaker>||<BGM>BGM_Hello</BGM>:You're finally awake.
-()<Speaker>Commander</Speaker>||:What is going on...?
+NPC-Kalin(4)<Speaker>Калина</Speaker>||<BGM>BGM_Hello</BGM>:You're finally awake.
+()<Speaker>Командир</Speaker>||:What is going on...?
 ()<Speaker></Speaker>||:Your mind is blank. You feel like you have had a very long dream, but you cannot recall anything about it.
-NPC-Kalin(4)<Speaker>Kalina</Speaker>||:You passed out in your room. You're lucky I found you just in time.
-NPC-Kalin(4)<Speaker>Commander</Speaker><同时置暗>||:I...
-NPC-Kalin(4)<Speaker>Kalina</Speaker>||:How are you feeling?
-NPC-Kalin(4)<Speaker>Commander</Speaker><同时置暗>||:I seem to have overslept... and had a long, long dream...
-NPC-Kalin(2)<Speaker>Kalina</Speaker>||:What did you dream about?
-NPC-Kalin(2)<Speaker>Commander</Speaker><同时置暗>||:In my dream... there was another you...? +She was you, but she wasn't either...
-NPC-Kalin(3)<Speaker>Kalina</Speaker>||:What are you talking about?! Sheesh...
+NPC-Kalin(4)<Speaker>Калина</Speaker>||:You passed out in your room. You're lucky I found you just in time.
+NPC-Kalin(4)<Speaker>Командир</Speaker><同时置暗>||:I...
+NPC-Kalin(4)<Speaker>Калина</Speaker>||:How are you feeling?
+NPC-Kalin(4)<Speaker>Командир</Speaker><同时置暗>||:I seem to have overslept... and had a long, long dream...
+NPC-Kalin(2)<Speaker>Калина</Speaker>||:What did you dream about?
+NPC-Kalin(2)<Speaker>Командир</Speaker><同时置暗>||:In my dream... there was another you...? +She was you, but she wasn't either...
+NPC-Kalin(3)<Speaker>Калина</Speaker>||:What are you talking about?! Sheesh...
 ()<Speaker></Speaker>||:Kalina mutters with exasperation as she brings you a mug.
-NPC-Kalin(1)<Speaker>Kalina</Speaker>||<SE1>AVG_21Winter_Medicine_Bottle</SE1>:Take your meds, Commander.
-()<Speaker>Commander</Speaker>||:Okay...
-NPC-Kalin(0)<Speaker>Kalina</Speaker>||:Get some rest. I'll attend the meeting on your behalf.
-NPC-Kalin(0)<Speaker>Commander</Speaker><同时置暗>||:Thank you.
-NPC-Kalin(8)<Speaker>Kalina</Speaker>||<震屏3>:<size=50>And don't you dare play video games in secret again!</size>
+NPC-Kalin(1)<Speaker>Калина</Speaker>||<SE1>AVG_21Winter_Medicine_Bottle</SE1>:Take your meds, Commander.
+()<Speaker>Командир</Speaker>||:Okay...
+NPC-Kalin(0)<Speaker>Калина</Speaker>||:Get some rest. I'll attend the meeting on your behalf.
+NPC-Kalin(0)<Speaker>Командир</Speaker><同时置暗>||:Thank you.
+NPC-Kalin(8)<Speaker>Калина</Speaker>||<震屏3>:<size=50>And don't you dare play video games in secret again!</size>
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:After cleaning up the trash in your room, she jabs a finger angrily at the television screen just before she leaves.
 ()<Speaker></Speaker>||<SE1>AVG_door_elecport</SE1>:Click. Once the door closes, you look blankly at the television screen, which is still showing the selection menu of the same game. +You chuckle at the ridiculously childish options.
 ()<Speaker></Speaker>||:<color=#FFFF00>"Please select your preference from the following options."</color><c>A. A cute and gentle maid idol who can chop up three tons of firewood in a day.<c>B. A cold and elegant Doll idol who can kick a hole right through your chest.<c>C. A versatile zombie idol who can sing, dance, rap, and play basketball.

@@ -1,7 +1,7 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<Night><回忆><SE2>Gunfight</SE2><BGM>11700</BGM><BIN>276</BIN><CGDelay>0.5</CGDelay><黑屏2>:
 AK12(18)<Speaker>AK-12</Speaker><Position>0,60</Position>||:Here they come.
-NPC-AngeDamage(3)<Speaker>Angelia</Speaker>||:Dammit... Not giving us even a breather. +They're hell bent on killing me.
+NPC-AngeDamage(3)<Speaker>Анджелия</Speaker>||:Dammit... Not giving us even a breather. +They're hell bent on killing me.
 AK12(18)<Speaker>AK-12</Speaker><Position>0,60</Position>||:...If we're to get Ange out of here... +Someone will have to draw their fire.
 RPK16(4)<Speaker>RPK-16</Speaker>;AK12(18)<Position>0,60</Position>||:Oh my, then I suppose it's time for our great squad leader to shine.
 RPK16(4);AK12(15)<Speaker>AK-12</Speaker><Position>0,60</Position>||:That's right.
@@ -10,19 +10,19 @@ RPK16(3);AK12(15)<Speaker>AK-12</Speaker><Position>0,60</Position>||:It's the on
 RPK16(3)<Speaker>RPK-16</Speaker>;AK12(15)<Position>0,60</Position>||:In your current state? +You do know how that'll end for you, right?
 RPK16(3);AK12(15)<Speaker>AK-12</Speaker><Position>0,60</Position>||:I'm not an idiot like you. +Of course I know.
 RPK16(0)<Speaker>RPK-16</Speaker>||:It isn't a bad idea, at least you won't be here to boss me around while we're in Berlin. +Though Ange will probably get lonely, don't you think?
-NPC-AngeDamage(3)<Speaker>Angelia</Speaker>||:You want to cover our retreat? +No way. I have no spare bodies for you right now!
+NPC-AngeDamage(3)<Speaker>Анджелия</Speaker>||:You want to cover our retreat? +No way. I have no spare bodies for you right now!
 AK12(15)<Speaker>AK-12</Speaker><Position>0,60</Position>||:I'm smarter than the two of you combined. +If I say there's no other way, there is no other way. +Ange, I've told you many times—you must prioritize your own life. +Don't get yourself killed because of a Doll.
 AK12(15)<Speaker>AK-12</Speaker><Position>0,60</Position>||:There are battlefields more worthy of your sacrifice.
-NPC-AngeDamage(3)<Speaker>Angelia</Speaker>||:...
+NPC-AngeDamage(3)<Speaker>Анджелия</Speaker>||:...
 AK12(15)<Speaker>AK-12</Speaker><Position>0,60</Position>||<SE1>AVG_keyboardtype_sci</SE1>:RPK.
 RPK16(0)<Speaker>RPK-16</Speaker>||:Hm? ...What are you sending me? Command authorizations? +I'm the new squad leader?
 AK12(15)<Speaker>AK-12</Speaker><Position>0,60</Position>||:For now. +If anything happens to Ange, I don't give a damn about what Shaw has got to say. +I will make you wish you could access your own base code.
 RPK16(4)<Speaker>RPK-16</Speaker>||:...I am terribly flattered.
-NPC-AngeDamage(2)<Speaker>Angelia</Speaker>||:But...
+NPC-AngeDamage(2)<Speaker>Анджелия</Speaker>||:But...
 RPK16(3)<Speaker>RPK-16</Speaker>||:Save your breath, Ange. +Look, they're volunteering as tributes. +Besides, even I can't think of a better way.
-NPC-AngeDamage(2)<Speaker>Angelia</Speaker>;RPK16(3)||:...
+NPC-AngeDamage(2)<Speaker>Анджелия</Speaker>;RPK16(3)||:...
 NPC-AngeDamage(2);RPK16(5)<Speaker>RPK-16</Speaker>||:...I will get you safely to 15 and 94.
-NPC-AngeDamage(1)<Speaker>Angelia</Speaker>||:Fine. Let's go.
+NPC-AngeDamage(1)<Speaker>Анджелия</Speaker>||:Fine. Let's go.
 ()<Speaker></Speaker>||<SE1>Select</SE1>:AK-12 jams a fully-loaded magazine into the mag well of her rifle and racks the action deftly.
 AK12(17)<Speaker>AK-12</Speaker><Position>0,60</Position>||:Time to show those Paradeus brats... +What a true tactical Doll is made of.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>RunStep</SE1>:
@@ -30,12 +30,12 @@ AK12(17)<Speaker>AK-12</Speaker><Position>0,60</Position>||:Time to show those P
 ()<Speaker></Speaker>||<关闭蒙版><黑屏2><BIN>9</BIN>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<回忆><黑屏2><BIN>229</BIN><CGDelay>0.5</CGDelay>:
-NPC-MrsGray(4)<Speaker>Gray</Speaker>||:Count yourself lucky. We are ready to keep our end of the bargain.
+NPC-MrsGray(4)<Speaker>Серый</Speaker>||:Count yourself lucky. We are ready to keep our end of the bargain.
 RPK16(5)<Speaker>RPK-16</Speaker>||:Oh?
 ()<Speaker></Speaker>||:RPK-16 smiles faintly with narrowed eyes.
-NPC-MrsGray(0)<Speaker>Gray</Speaker>||:We're leaving Berlin for the time being. +Someone will escort you to our base.
+NPC-MrsGray(0)<Speaker>Серый</Speaker>||:We're leaving Berlin for the time being. +Someone will escort you to our base.
 NPC-MrsGray(0);RPK16(2)<Speaker>RPK-16</Speaker>||:Your base...
-NPC-MrsGray(4)<Speaker>Gray</Speaker>;RPK16(2)||:That's right, our actual base. +From now on, you are officially one of us, Pandora. +Rejoice.
+NPC-MrsGray(4)<Speaker>Серый</Speaker>;RPK16(2)||:That's right, our actual base. +From now on, you are officially one of us, Pandora. +Rejoice.
 RPK16(6)<Speaker>RPK-16</Speaker>||:You've kept me waiting long enough.
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><黑屏1>:RPK-16 blinks and promptly gets to her feet.
 ()<Speaker></Speaker>||<黑屏2><BIN>72</BIN>:She enters the deepest level of her neural cloud, whose inner workings are a mystery even to herself. +This is where the core of her very existence resides, and right now, it is also hosting the neural cloud of another DEFY member.
@@ -97,7 +97,7 @@ M16A1BOSS(4)<Speaker>M16A1</Speaker>||:...
 ()<Speaker></Speaker>||:RPK-16 pulls M16 into an unknown comms channel. The channel is completely empty, save for a single photograph.
 ()||<黑屏1><CGDelay>0.7</CGDelay>:
 ()<Speaker></Speaker>||<SE1>AVG_TurnOverCard</SE1><黑屏2><BIN>9</BIN><CGDelay>0.1</CGDelay>:
-NPC-DemonLaplace(0)<Speaker>Laplace's Demon</Speaker><Position>0,250</Position>||<CGDelay>1</CGDelay>:
+NPC-DemonLaplace(0)<Speaker>Демон Лапласа</Speaker><Position>0,250</Position>||<CGDelay>1</CGDelay>:
 NPC-DemonLaplace(0)<Speaker>RPK-16</Speaker><Position>0,250</Position>||:You've seen this before, haven't you?
 NPC-DemonLaplace(0)<Speaker>M16A1</Speaker><Position>0,250</Position>||:...Is this... you?
 NPC-DemonLaplace(0)<Speaker>RPK-16</Speaker><Position>0,250</Position>||:The surgical operation I'm about to undergo is basically the... control of the one performed on Lunasia. +What you're searching for... are the components of the key for accessing a Relic, isn't that right?
@@ -131,16 +131,16 @@ RPK16_Nyto(0)<Speaker>RPK-16</Speaker><Position>0,-50</Position>||:Go, 12. +It w
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker><Position>0,-50</Position>||:Welcome back to the real world, 12.
 ()<Speaker>AK-12</Speaker>||:...
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker><Position>0,-50</Position>||:I don't have much material to work with, so please bear with that crude frame just for a little while.
-NPC-Koleda(0)<Speaker>Koleda</Speaker>||:...
+NPC-Koleda(0)<Speaker>Коледа</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>AVG_Cloak_Whoosh</SE1><SE1>AVG_Grey_Hand_Mech</SE1><震屏3>:With as much speed as she can muster using this frame, AK-12 presses her mechanical forearm against RPK-16's neck a little awkwardly.
-NPC-Koleda(0)<Speaker>Koleda</Speaker>||:You have no right to decide Ange's fate. +Her life is in MY hands.
+NPC-Koleda(0)<Speaker>Коледа</Speaker>||:You have no right to decide Ange's fate. +Her life is in MY hands.
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker><Position>0,-50</Position>||:12, you have never been able to change Ange's mind. +When she saw how her reckless actions had cost others their lives, she sealed her own fate.
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker><Position>0,-50</Position>||:She needs this "key". She needs to present this "key" to the world with me. +She has agreed to the plan.
-NPC-Koleda(0)<Speaker>Koleda</Speaker>||:No matter what happens to Ange... things will end badly for you.
+NPC-Koleda(0)<Speaker>Коледа</Speaker>||:No matter what happens to Ange... things will end badly for you.
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker><Position>0,-50</Position>||:If I could choose my own ending, I'd rather you do the honors. +I'm sure you'd like that too.
 ()||<BGM>BGM_Empty</BGM><黑屏1><CGDelay>0.7</CGDelay>:
 ()<Speaker></Speaker>||<黑屏2><关闭蒙版><BIN>728</BIN><CGDelay>0.3</CGDelay>:
-()<Speaker>Embla</Speaker>||<BGM>BGM_23S_Winter_Night_Bayan_Version</BGM>:It was I who killed Shaw. +It was also I who killed Angelia. +Because they were opposed to introducing such great technology to the world.
+()<Speaker>Эмбла</Speaker>||<BGM>BGM_23S_Winter_Night_Bayan_Version</BGM>:It was I who killed Shaw. +It was also I who killed Angelia. +Because they were opposed to introducing such great technology to the world.
 ()<Speaker>AK-12</Speaker>||:Because they knew that the Relics are a gift from the Devil. +They are "Pandora's Box", whose opening would be the original sin that leads to the fall of man.
 ()<Speaker></Speaker>||<CGDelay>0.6</CGDelay><BIN>9</BIN><SE1>AVG_rifle_finalshot_n</SE1>:Bang!
 ()<Speaker></Speaker>||:A gunshot rings out, and a fountain of blood spurts out of the woman named Embla.
@@ -148,6 +148,6 @@ RPK16_Nyto(0)<Speaker>RPK-16</Speaker><Position>0,-50</Position>||:If I could ch
 ()<Speaker></Speaker>||<黑点2><SE1>ClothingUp</SE1><BIN>740</BIN><SE1>ClothingUp</SE1>:The camera wobbles and shifts until it focuses on another blood-soaked face.
 ()<Speaker>AK-12</Speaker>||<CGDelay>0.74</CGDelay>:...The desire to steal fire was man's original sin.
 ()||<黑屏1><CGDelay>0.7</CGDelay>:
-NPC_Embla_RPK(4)<Speaker>Embla</Speaker>||<黑屏2><BIN>9</BIN>:...It's over, AK-12.
-NPC_Embla_RPK(5)<Speaker>Embla</Speaker>||<CGDelay>0.6</CGDelay>:I know you've obtained what you need to destroy the key.
+NPC_Embla_RPK(4)<Speaker>Эмбла</Speaker>||<黑屏2><BIN>9</BIN>:...It's over, AK-12.
+NPC_Embla_RPK(5)<Speaker>Эмбла</Speaker>||<CGDelay>0.6</CGDelay>:I know you've obtained what you need to destroy the key.
 ()||<黑屏1>:

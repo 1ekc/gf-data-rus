@@ -43,10 +43,10 @@ AR57(0)<Speaker>AR-57</Speaker>||<SE1>ClothingUp</SE1>:...Please don't remind me
 ()||<关闭蒙版>:
 ()||<白屏2><BIN>418</BIN><回忆><BGM>m_avg_casual</BGM>:Two weeks ago, city streets.
 AR57(0)<Speaker>AR-57</Speaker>||:<color=#00CCFF>We have arrived at the target site. All is normal.</color>
-NPC-Kalin(0)<Speaker>Kalina</Speaker><scan><通讯框>；AR57(0)||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Our target is a workshop conducting illegal Doll remodeling. The objective is to arrest all associated personnel without disturbing the civilian population.</color>
-NPC-Kalin(0)<Speaker>Kalina</Speaker><scan><通讯框>；AR57(0)||:<color=#00CCFF>The possibility of opposing modified T-Dolls can't be ruled out. Keep in mind you're in downtown; if a firefight breaks out, contain the impact to a minimum.</color>
+NPC-Kalin(0)<Speaker>Калина</Speaker><scan><通讯框>；AR57(0)||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Our target is a workshop conducting illegal Doll remodeling. The objective is to arrest all associated personnel without disturbing the civilian population.</color>
+NPC-Kalin(0)<Speaker>Калина</Speaker><scan><通讯框>；AR57(0)||:<color=#00CCFF>The possibility of opposing modified T-Dolls can't be ruled out. Keep in mind you're in downtown; if a firefight breaks out, contain the impact to a minimum.</color>
 NPC-Kalin(0)<scan><通讯框>；AR57(0)<Speaker>AR-57</Speaker>||:<color=#00CCFF>Roger! </color>
-NPC-Kalin(0)<Speaker>Kalina</Speaker><scan><通讯框>；AR57(0)||:<color=#00CCFF>Be safe and be swift.</color>
+NPC-Kalin(0)<Speaker>Калина</Speaker><scan><通讯框>；AR57(0)||:<color=#00CCFF>Be safe and be swift.</color>
 AR57(0)<Speaker>AR-57</Speaker>||<SE1>AVG_tele_disconnect</SE1>:What's with that look?
 ()||:On the second-floor balcony of a bookstore around the block, SPAS-12, holding a copy of “Baking at Home for Beginners” as a disguise, stares across the street at a cafe's sign with mixed feelings.
 SPAS12(0)<Speaker>SPAS-12</Speaker>||:The target's entrance is concealed within the cafe, I would've never suspected it...
@@ -109,51 +109,51 @@ AR57(0)<Speaker>AR-57</Speaker>||:Will you please put the cupcakes down?
 ()||:In the hidden workshop underneath the cafe, all sorts of parts lie scattered on the ground or cluttered in the corners, with spilled motor oil turning the floor into a greasy mess.
 ()||:SPAS-12 still holds onto her last 2 cupcakes. The pungent smell of motor oil doesn't seem to affect her appetite.
 SPAS12(0)<Speaker>SPAS-12</Speaker>||:You know, we shouldn't waste food. Besides, we're customers now.
-NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Crook</Speaker>||<SE1>AVG_Door_Open</SE1><BGM>m_avg_tension</BGM>:Miss Casey? The boss didn't inform me that you and your friend were T-Dolls.
+NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Мошенник</Speaker>||<SE1>AVG_Door_Open</SE1><BGM>m_avg_tension</BGM>:Miss Casey? The boss didn't inform me that you and your friend were T-Dolls.
 ()||:A leader-looking Doll emerges from the warehouse. "Casey" being the alias SPAS-12 used to contact the shop owner.
 SPAS12(0)<Speaker>SPAS-12</Speaker>||:Uh, don't worry about it. Truth is, we're not here for weapon upgrades.
 SPAS12(0)<Speaker>SPAS-12</Speaker>||:I need to replace my frame with a lighter one, as for my friend here...
 AR57(0)<Speaker>AR-57</Speaker>||:I want a facial remodeling to make it more amiable... Preferably the kind that can maintain a full smile at all times.
-NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Crook</Speaker>||:...Rest assured, my ladies. We satisfy all your wants here...
+NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Мошенник</Speaker>||:...Rest assured, my ladies. We satisfy all your wants here...
 AR57(0)<Speaker>AR-57</Speaker>||:Show us around. I don't want to hand my face to some half-assed mechanic.
 ()||<CGDelay>0.3</CGDelay>:
 ()||<bg_move>%%pivot_x=0.45%%pivot_y=0.5%%scale=1.2%%duration=0.5%%</bg_move><CGDelay>0.1</CGDelay>:
-NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Crook</Speaker>||:This is our warehouse. As you can see, it's fully stocked with all the materials one will need. If you have any special requirements, our boss has the means to get them for you.
+NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Мошенник</Speaker>||:This is our warehouse. As you can see, it's fully stocked with all the materials one will need. If you have any special requirements, our boss has the means to get them for you.
 ()||<CGDelay>0.3</CGDelay>:
 ()||<bg_move>%%pivot_x=0.55%%pivot_y=0.5%%scale=1.2%%duration=0.7%%</bg_move><CGDelay>0.1</CGDelay>:
-NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Crook</Speaker>||:Here, this is our refit room. Hey, come here!
-NPC-PasserbyF(0)<Scale>1.05</Scale><Speaker>Human Girl</Speaker>||:...
+NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Мошенник</Speaker>||:Here, this is our refit room. Hey, come here!
+NPC-PasserbyF(0)<Scale>1.05</Scale><Speaker>Девочка-человек</Speaker>||:...
 ()||:It's the girl they saw at the door.
-NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Crook</Speaker>||:She's our mechanic.
+NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Мошенник</Speaker>||:She's our mechanic.
 AR57(0)<Speaker>AR-57</Speaker>||:A human? Humans operate with far less precision than Dolls. Your lack of sophistication worries me.
-NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Crook</Speaker>||:Don't you worry. Despite being a human, her skills are second to none; she's our ace in the hole.
-NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Crook</Speaker>||:As for your concern about precision, you can rest assured that a dedicated Doll will help her out during the procedure.
+NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Мошенник</Speaker>||:Don't you worry. Despite being a human, her skills are second to none; she's our ace in the hole.
+NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Мошенник</Speaker>||:As for your concern about precision, you can rest assured that a dedicated Doll will help her out during the procedure.
 AR57(0)<Speaker>AR-57</Speaker>||:So all your mechanics are humans, huh? That's unique.
-NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Crook</Speaker>||:No, she's the only human in our shop. We arranged Ann for you specifically because you are the boss' friend.
+NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Мошенник</Speaker>||:No, she's the only human in our shop. We arranged Ann for you specifically because you are the boss' friend.
 ()||:Hearing this, AR-57 and SPAS-12 both breathe a sigh of relief; it seems there is no need to call for support.
 ()||:Having carefully examined everything along the way, they concluded that despite the workshop stashing a handful of weapons, none of them could pose a threat to a Griffin T-Doll.
 ()||:If she really is the only human present, all they have to do is make sure she's out of the way...
 SPAS12(0)<Speaker>SPAS-12</Speaker>||:Come here, little girl.
-NPC-PasserbyF(0)<Scale>1.05</Scale><Speaker>Ann</Speaker>||:...
-NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Crook</Speaker>||:You heard what they said, go.
-NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Crook</Speaker>||:<color=#A9A9A9>The boss made it clear. This Doll buys his overpriced coffee almost every day. She's a money bag, so "look after" her nicely. </color>
-NPC-PasserbyF(0)<Scale>1.05</Scale><Speaker>Ann</Speaker>||:Hi.
+NPC-PasserbyF(0)<Scale>1.05</Scale><Speaker>Энн</Speaker>||:...
+NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Мошенник</Speaker>||:You heard what they said, go.
+NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Мошенник</Speaker>||:<color=#A9A9A9>The boss made it clear. This Doll buys his overpriced coffee almost every day. She's a money bag, so "look after" her nicely. </color>
+NPC-PasserbyF(0)<Scale>1.05</Scale><Speaker>Энн</Speaker>||:Hi.
 ()||:The girl, no more than 15 or 16 years of age, keeps her head lowered, seemingly dreading the man next to her.
 ()||:She wears no gloves, her nails are stained black in the crevices, and her fingers are dotted with thick swelling; all signs she's been through a lot of menial labor.
 SPAS12(0)<Speaker>SPAS-12</Speaker>||:I'd like to chat with her alone to see if she's qualified to service us. We'll step outside for a few minutes. Don't follow us.
-NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Crook</Speaker>||:Chat alone?
+NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Мошенник</Speaker>||:Chat alone?
 ()||:The crook glances at his T-Doll guarding the entrance, their previously relaxed muzzle is immediately raised.
-NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Crook</Speaker>||:Miss Casey, our shop's fair and our price's just. Since you're already here, you should go through with the remodeling before you leave. Otherwise, I'll have a hard time explaining to the boss. 
-NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Crook</Speaker>||:After all, as you know, there has been a slight problem on our side when it comes to business procedures.
+NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Мошенник</Speaker>||:Miss Casey, our shop's fair and our price's just. Since you're already here, you should go through with the remodeling before you leave. Otherwise, I'll have a hard time explaining to the boss. 
+NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Мошенник</Speaker>||:After all, as you know, there has been a slight problem on our side when it comes to business procedures.
 AR57(0)<Speaker>AR-57</Speaker>||<SE1>AVG_rifle_finalshot_n</SE1>:Cut the crap, get her out of here.
 ()||:AR-57 puts a bullet right into the T-Doll guarding the entrance; her already unflattering demeanor looking even colder than before.
 ()||:As long as the human girl named Ann isn't in her way, cleaning up these worthless goons is a piece of cake.
 SPAS12(0)<Speaker>SPAS-12</Speaker>||<SE1>ClothingUp</SE1>:Go!
 ()||:The moment AR-57 springs to action, SPAS-12 pulls the girl aside by her arm.
-NPC-PasserbyF(0)<Scale>1.05</Scale><Speaker>Ann</Speaker>||:Wait, I can't...
+NPC-PasserbyF(0)<Scale>1.05</Scale><Speaker>Энн</Speaker>||:Wait, I can't...
 ()||:Not hearing the girl's hesitation, SPAS-12 drags her towards the exit.
 ()||:Can't let the gunfire reach her, SPAS-12 thinks to herself.
-NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Crook</Speaker>||:Heh!
+NPC-Bodyguard1(0)<Scale>1.05</Scale><Speaker>Мошенник</Speaker>||:Heh!
 ()||<震屏3>:Whether she was hit or something else, Ann plummets to the ground. Unable to stop in time, SPAS-12 feels a sudden tug at her arm, causing her to slip as well.
 ()||:It's the motor oil.
 ()||:The last cupcake topped with bright red cherries flies off and lands on AR-57.
@@ -162,7 +162,7 @@ AR57(0)<Speaker>AR-57</Speaker>||:How's there still cupcakes!
 ()||:With no time to answer, SPAS-12 rushes to check on the girl.
 SPAS12(0)<Speaker>SPAS-12</Speaker>||:Are you alright?
 ()||:The girl sits on her knees, cold sweat dampening her hair, revealing her agonized brown eyes underneath.
-NPC-PasserbyF(0)<Scale>1.05</Scale><Speaker>Ann</Speaker>||:It hurts...
+NPC-PasserbyF(0)<Scale>1.05</Scale><Speaker>Энн</Speaker>||:It hurts...
 ()||:No gunshot wound nor visible injury, yet the girl's agony does look genuine.
 ()||<SE1>AVG_rifle_finalshot_n</SE1>:AR-57 takes down the Doll that guided them in moments ago.
 AR57(0)<Speaker>AR-57</Speaker>||:What's the matter? Get her out of here.

@@ -3,19 +3,19 @@
 ()<Speaker></Speaker>||<BGM>BGM_23S_War_Sacrifice</BGM><SE1>AVG_magic_circle_start</SE1><白屏2>:Snap... +The beautiful rainbow slowly splits open.
 ()||<白屏1>:
 ()||<白屏2><BIN>462</BIN>:Gradually, it converges into a single color—the color of the sun. +A radiant gold. +The color of hope.
-NPC-MrsGray(1)<Speaker>Gray</Speaker><GradientShow>1.5</GradientShow>||:At long last... +I see sunshine again.
-NPC-Ange(0)<Speaker>Ange</Speaker><GradientShow>1.5</GradientShow>||:...So we got out?
+NPC-MrsGray(1)<Speaker>Серый</Speaker><GradientShow>1.5</GradientShow>||:At long last... +I see sunshine again.
+NPC-Ange(0)<Speaker>Андже</Speaker><GradientShow>1.5</GradientShow>||:...So we got out?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Gray shoves a paper bag into Ange's hands. +It contains a vinyl record.
-NPC-MrsGray(1)<Speaker>Gray</Speaker>||:Take this... +Head toward the sun. When you reach the door on the surface of the lake... +That's the key.
+NPC-MrsGray(1)<Speaker>Серый</Speaker>||:Take this... +Head toward the sun. When you reach the door on the surface of the lake... +That's the key.
 ()<Speaker></Speaker>||:Written in bright red marker on the paper bag is... 9367.
 ()<Speaker></Speaker>||<SE1>AVG_2023Slow_Fall_into_water_v2</SE1>:Having handed the key over to Ange, Gray lets go of her and... starts sinking like a drowning person.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Ange can't help but grab her hand.
-NPC-Ange(0)<Shake>0.1</Shake><Speaker>Ange</Speaker>||:What are you doing?
-NPC-MrsGray(1)<Speaker>Gray</Speaker>||:I am a string of data stored as a test. +The moment I set foot in this passage, I'll be discovered and rectified...
-NPC-MrsGray(1)<Speaker>Gray</Speaker>||:...Talking to you has brought me great joy. +Thank you, Ange. +You said you must go back, didn't you? +So go. Go and do what you must...
-NPC-Ange(0)<Speaker>Ange</Speaker>||:...
-()<Speaker>Gray</Speaker>||:...Even if I am just a snapshot of Gray Blackwell... +Please let me... +Please let me die a dignified death as a human, just as she did...
-NPC-Ange(0)<Speaker>Ange</Speaker>||:...
+NPC-Ange(0)<Shake>0.1</Shake><Speaker>Андже</Speaker>||:What are you doing?
+NPC-MrsGray(1)<Speaker>Серый</Speaker>||:I am a string of data stored as a test. +The moment I set foot in this passage, I'll be discovered and rectified...
+NPC-MrsGray(1)<Speaker>Серый</Speaker>||:...Talking to you has brought me great joy. +Thank you, Ange. +You said you must go back, didn't you? +So go. Go and do what you must...
+NPC-Ange(0)<Speaker>Андже</Speaker>||:...
+()<Speaker>Серый</Speaker>||:...Even if I am just a snapshot of Gray Blackwell... +Please let me... +Please let me die a dignified death as a human, just as she did...
+NPC-Ange(0)<Speaker>Андже</Speaker>||:...
 ()||<controll_shake>%%type_id=2%%duration=2%%delay=0.1%%range=5</controll_shake><SE1>AVG_2023Slow_Came_to_surface</SE1><白屏1>:Ange slowly rises to the surface of the lake...
 ()||<白屏2>:Those letters are like the countless bubbles in the water. +Trickling through Ange's mind...
 ()||<黑屏1>:
@@ -28,9 +28,9 @@ NPC-Ange(0)<Speaker>Ange</Speaker>||:...
 ()<Speaker></Speaker>||<边框>2</边框>:Meitner, Berlin, morning of the 7th, 2058.
 ()<Speaker></Speaker>||<边框>2</边框>:Blackwell, Berlin, afternoon of the 7th, 2051.
 ()||<黑屏1><边框>2</边框>:
-NPC-MrsGray(1)<Speaker>Gray</Speaker>||<黑屏2><BIN>569</BIN><边框>2</边框>:If you had known Martha back in those days, you would know just how brilliant, just how dazzling she was.
+NPC-MrsGray(1)<Speaker>Серый</Speaker>||<黑屏2><BIN>569</BIN><边框>2</边框>:If you had known Martha back in those days, you would know just how brilliant, just how dazzling she was.
 ()||<黑屏1><边框>2</边框>:
-NPC-Ange(3)<Speaker>Ange</Speaker>||<关闭蒙版><黑屏2><BIN>9</BIN><hide_dialogue><InputBox>%%code=UGUIPrefabs/AVG/InputBox%%password=9367%%errormsg=1'密码错误;2'密码错误;3'密码错误%%</InputBox>:Yes, I did know her. +Gray, I knew her... +Which is why I must kill her... +I've got to kill her... +I need to kill this monster who killed Martha... +She is no longer Martha Meitner... +But Laplace's Demon.
+NPC-Ange(3)<Speaker>Андже</Speaker>||<关闭蒙版><黑屏2><BIN>9</BIN><hide_dialogue><InputBox>%%code=UGUIPrefabs/AVG/InputBox%%password=9367%%errormsg=1'密码错误;2'密码错误;3'密码错误%%</InputBox>:Yes, I did know her. +Gray, I knew her... +Which is why I must kill her... +I've got to kill her... +I need to kill this monster who killed Martha... +She is no longer Martha Meitner... +But Laplace's Demon.
 ()<Speaker></Speaker>||<SE1>AVG_The_Division_Baggage_bomb_Activation</SE1>:Click.
 ()<Speaker></Speaker>||:...
 ()||<白屏1>:
@@ -41,7 +41,7 @@ NPC-Ange(3)<Speaker>Ange</Speaker>||<关闭蒙版><黑屏2><BIN>9</BIN><hide_dia
 ()||<SE1>AVG_BaseDoor_Open</SE1>:Pssst... The door to the white room opens.
 ()||<SE1>RunStep</SE1>:RO635 sprints right back to the white room. By the time she reaches it, Koleda is already helping Ange sit up on her bed.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Ange is ashen-faced and covered in injuries, but when she sees RO635, she squeezes out a feeble smile.
-()<Speaker>Ange</Speaker>||:I have a message for the Commander...
+()<Speaker>Андже</Speaker>||:I have a message for the Commander...
 RO635Mod(3)<Speaker>RO635</Speaker>||:We can't contact the outside world...
 RO635Mod(3)<Speaker>RO635</Speaker>||:Oh! But you can use this. +This is "Strongarm". It's still under research and development. Miss Persica asked me to give it to you.
 ()||<SE1>ClothingUp</SE1>:RO635 takes out the "Strongarm" that Persica has entrusted to her and puts it on carefully around Ange's right wrist.
@@ -49,78 +49,78 @@ RO635Mod(3)<Speaker>RO635</Speaker>||:Oh! But you can use this. +This is "Strong
 RO635Mod(0)<Speaker>RO635</Speaker>||<BGM>GF_2022_Summer_Main_1</BGM><SE1>AVG_tele_connect</SE1>:45, do you copy? +I'm about to connect Ange to the Aeneas Conference Room!
 UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||:<color=#00CCFF>Ange! Copy that!</color>
 ()<Speaker></Speaker>||:Ange's voice is weak but firm.
-()<Speaker>Ange</Speaker>||<SE1>AVG_tele_connect</SE1>:...Long time no see, Commander.
-()<Speaker>Ange</Speaker>||:Time is short so I'll get to the point. +I'm really sorry, but I can't leave this place just yet.
+()<Speaker>Андже</Speaker>||<SE1>AVG_tele_connect</SE1>:...Long time no see, Commander.
+()<Speaker>Андже</Speaker>||:Time is short so I'll get to the point. +I'm really sorry, but I can't leave this place just yet.
 ()||<黑点1>:
-()<Speaker>Ange</Speaker>||<黑点2>:Listen, Commander. +Here's my plan – Operation Muromets.
+()<Speaker>Андже</Speaker>||<黑点2>:Listen, Commander. +Here's my plan – Operation Muromets.
 ()<Speaker></Speaker>||<narrator>:"Как пряму ехати, +живу не бывати; +нет пути ни прохожему, ни проезжему, ни пролетному."( Inscription from "Knight at the Crossroads")
-()<Speaker>Ange</Speaker>||:That's all I have to say.
+()<Speaker>Андже</Speaker>||:That's all I have to say.
 RO635Mod(5)<Speaker>RO635</Speaker>||:We'll get you out immediately.
-RO635Mod(5)<Speaker>Ange</Speaker><同时置暗>||:No, I have an urgent mission for you right now.
+RO635Mod(5)<Speaker>Андже</Speaker><同时置暗>||:No, I have an urgent mission for you right now.
 RO635Mod(3)<Speaker>RO635</Speaker>||:But the radiation levels are rising on this floor...
-RO635Mod(3)<Speaker>Ange</Speaker><同时置暗>||:We have a more important task. +We must buy time for the Commander.
+RO635Mod(3)<Speaker>Андже</Speaker><同时置暗>||:We have a more important task. +We must buy time for the Commander.
 RO635Mod(2)<Speaker>RO635</Speaker>||:...Understood.
 ()<Speaker></Speaker>||<SE1>AVG_BaseDoor_Close</SE1>:...
 ()||<黑屏1>:
 ()||<黑屏2><BIN>9</BIN><BGM>BGM_Empty</BGM>:...
 ()<Speaker>???</Speaker>||:Ange, you surprise me. I never thought you'd go so far.
-()<Speaker>Ange</Speaker>||<BGM>Campaion-58-2</BGM>:I can say the same about you, RPK.
-()<Speaker>Ange</Speaker>||:...
+()<Speaker>Андже</Speaker>||<BGM>Campaion-58-2</BGM>:I can say the same about you, RPK.
+()<Speaker>Андже</Speaker>||:...
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker><GradientShow>1.5</GradientShow>||:Have you heard... of the "Ship of Theseus" paradox?
-RPK16_Nyto(0)<Speaker>Ange</Speaker><同时置暗>||:...Who are you?
+RPK16_Nyto(0)<Speaker>Андже</Speaker><同时置暗>||:...Who are you?
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker>||:A long time ago, a human raised a question. +If each individual plank of the Ship of Theseus was replaced, one at a time, until none of the original planks remained, was it still the same ship? +By the same token, if each individual part of a Doll is replaced, one at a time, or if she simply switches to a new Doll frame, would she still be the same Doll?
-RPK16_Nyto(0)<Speaker>Ange</Speaker><同时置暗>||:RPK-16...
+RPK16_Nyto(0)<Speaker>Андже</Speaker><同时置暗>||:RPK-16...
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker>||:Let's take this puzzle a bit further... +If I take over your face, your body, your thoughts... who is to say I am not you?
-()<Speaker>Ange</Speaker>||:...
+()<Speaker>Андже</Speaker>||:...
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2><边框>2</边框><BIN>654</BIN><SE1>AVG_21Winter_Fire_Alarm</SE1>:Once again, Ange finds herself back where it all started. +However, this time, she isn't alone in the classroom.
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker>||<边框>2</边框>:Ange, long time no see.
-()<Speaker>Ange</Speaker>||<边框>2</边框>:...
+()<Speaker>Андже</Speaker>||<边框>2</边框>:...
 ()<Speaker></Speaker>||<边框>2</边框>:Ange gazes at the familiar face before her and fights the urge to punch the smirk off that face.
-()<Speaker>Ange</Speaker>||<边框>2</边框>:Long time no see? You've been here all along.
+()<Speaker>Андже</Speaker>||<边框>2</边框>:Long time no see? You've been here all along.
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker>||<边框>2</边框>:Oh, if you mean in your memories, then yes, I'm everywhere.
-RPK16_Nyto(0)<Speaker>Ange</Speaker><同时置暗>||<边框>2</边框>:My memories... have been implanted with a lot of things that never happened.
+RPK16_Nyto(0)<Speaker>Андже</Speaker><同时置暗>||<边框>2</边框>:My memories... have been implanted with a lot of things that never happened.
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker>||<边框>2</边框>:You actually noticed. I thought you'd prefer this version.
 ()||<边框>2</边框><黑屏1>:
 NPC-Sinia(0)<Speaker>RPK-16</Speaker>||<黑屏2><边框>2</边框>:...
-NPC-Sinia(0)<Speaker>Ange</Speaker><同时置暗>||<边框>2</边框>:At Beslan High School No. 1, you were Ksenia.
+NPC-Sinia(0)<Speaker>Андже</Speaker><同时置暗>||<边框>2</边框>:At Beslan High School No. 1, you were Ksenia.
 NPC-Sinia(0)<Speaker>RPK-16</Speaker>||<边框>2</边框>:You're reading Strugatsky?
 ()||<边框>2</边框>:RPK-16 rests her chin in one hand and flashes Ange an innocent smile.
 ()||<边框>2</边框><黑屏1>:
-()<Speaker>Ange</Speaker>||<边框>2</边框><黑屏2><BIN>480</BIN>:On the battlefield, you were Alexander.
+()<Speaker>Андже</Speaker>||<边框>2</边框><黑屏2><BIN>480</BIN>:On the battlefield, you were Alexander.
 NPC-Alexander(0)<Speaker>RPK-16</Speaker>||<边框>2</边框>:...You heard all that?
 ()||<边框>2</边框><黑屏1>:
-()<Speaker>Ange</Speaker>||<边框>2</边框><黑屏2><BIN>8</BIN>:At the Griffin base, you were LAMG.
+()<Speaker>Андже</Speaker>||<边框>2</边框><黑屏2><BIN>8</BIN>:At the Griffin base, you were LAMG.
 LAMG(0)<Speaker>RPK-16</Speaker>||<边框>2</边框>:Commander Angelia, are we not heading out on a mission today?
 ()||<边框>2</边框><黑屏1>:
-()<Speaker>Ange</Speaker>||<边框>2</边框><黑屏2><BIN>168</BIN>:Then in Bremen, you were you.
+()<Speaker>Андже</Speaker>||<边框>2</边框><黑屏2><BIN>168</BIN>:Then in Bremen, you were you.
 RPK16(0)<Speaker>RPK-16</Speaker>||<边框>2</边框>:Heh, you saw right through me.
 ()||<边框>2</边框><黑屏1>:
-()<Speaker>Ange</Speaker>||<BIN>9</BIN><黑屏2>:Why did you do this?
+()<Speaker>Андже</Speaker>||<BIN>9</BIN><黑屏2>:Why did you do this?
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker>||:I just wanted to... get closer to you. Closer still... +So that I could see you more clearly...
-RPK16_Nyto(0)<Speaker>Ange</Speaker><同时置暗>||:...
+RPK16_Nyto(0)<Speaker>Андже</Speaker><同时置暗>||:...
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker>||:Also, I was curious... If you could do it all over again, would you choose differently?
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker>||:If everything in life is futile, then what is the point in struggling?
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker>||:Unfortunately, Ange... You're as stubborn as a mule.
-()<Speaker>Ange</Speaker>||:...
+()<Speaker>Андже</Speaker>||:...
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker>||:Even if you went through the whole ordeal 1,000 times, you would still make the same choices.
-RPK16_Nyto(0)<Speaker>Ange</Speaker><同时置暗>||:If you've been here all along, are my memories even genuine?
+RPK16_Nyto(0)<Speaker>Андже</Speaker><同时置暗>||:If you've been here all along, are my memories even genuine?
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker>||:What do you think? If you believe them to be genuine, then they are genuine.
-RPK16_Nyto(0)<Speaker>Ange</Speaker><同时置暗>||:Even if my memories have been tampered with, my decision and the task I must complete will not change in the slightest.
+RPK16_Nyto(0)<Speaker>Андже</Speaker><同时置暗>||:Even if my memories have been tampered with, my decision and the task I must complete will not change in the slightest.
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker>||:I know... Of course I know... +I have borne witness to everything you've been through, both real and fabricated...
-()<Speaker>Ange</Speaker>||:...
+()<Speaker>Андже</Speaker>||:...
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker>||:Ange, you're exhausted. Your body and mind don't have the strength to take you where you want to go.
-RPK16_Nyto(0)<Speaker>Ange</Speaker><同时置暗>||:I can carry on...
+RPK16_Nyto(0)<Speaker>Андже</Speaker><同时置暗>||:I can carry on...
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker>||:You have been trudging through the snowy wilderness for far too long... +So long that you don't even remember collapsing onto the snow, completely worn out.
-RPK16_Nyto(0)<Speaker>Ange</Speaker><同时置暗>||:...
+RPK16_Nyto(0)<Speaker>Андже</Speaker><同时置暗>||:...
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker>||:I have come to you. I will consume your flesh, don your skin, and finally... become you.
-RPK16_Nyto(0)<Speaker>Ange</Speaker><同时置暗>||:...
+RPK16_Nyto(0)<Speaker>Андже</Speaker><同时置暗>||:...
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker>||:I will seize your memories, your thoughts, your everything.
-RPK16_Nyto(0)<Speaker>Ange</Speaker><同时置暗>||:... +Can you really get me there?
+RPK16_Nyto(0)<Speaker>Андже</Speaker><同时置暗>||:... +Can you really get me there?
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker>||:At first, I may struggle to adapt to the human body—the sensation of pain, the fear of death... +But I will remember your will. I will continue to move forward with this heavy body. +I will keep heading toward where you want to go.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:RPK-16 caresses Ange's cheek.
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker>||:I will reach the destination—wearing your face, your voice, your identity... +Or should I say... I will make sure Angelia reaches the destination.
-()<Speaker>Ange</Speaker>||:...
+()<Speaker>Андже</Speaker>||:...
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker>||:Ange, you're too tired to carry on. Leave the rest to me.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Ange's eyelids slowly begin to droop, but she still grips RPK-16's hand tightly with her remaining strength.
 RPK16_Nyto(0)<Speaker>RPK-16</Speaker>||:I understand, Ange. You don't have to say a word.
@@ -131,10 +131,10 @@ RPK16_Nyto(0)<Speaker>RPK-16</Speaker>||<BGM>BGM_Empty</BGM>:I will be reborn in
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BGM>GF_22W_SFX_chant</BGM><黑屏2><BIN>634</BIN>:Ange opens her eyes. She is standing before a mirror. The curtain has been pulled back. +She gazes at her own reflection in the mirror...
 ()||<黑屏1>:
-()<Speaker>Ange</Speaker>||<黑屏2><BIN>635</BIN>:...
+()<Speaker>Андже</Speaker>||<黑屏2><BIN>635</BIN>:...
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>636</BIN><SE1>ClothingUp</SE1>:She manipulates the muscles around her mouth and forms a smile.
-()<Speaker>Ange</Speaker>||:Hello, Ange...
+()<Speaker>Андже</Speaker>||:Hello, Ange...
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN><narrator>:From now on, I am you, and you are me. +We are one.
 ()||<黑点1>:

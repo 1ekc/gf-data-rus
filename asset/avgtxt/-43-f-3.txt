@@ -28,7 +28,7 @@ R93(0)<Speaker>R93</Speaker><Position>0,-100</Position>||:Holy... That scared th
 K5(0)<Speaker>K5</Speaker>||:Haha, you looked so lame.
 R93(0)<Speaker>R93</Speaker><Position>0,-100</Position>||:Hey! You think this is funny? I thought that was the end for me!
 K5(0)<Speaker>K5</Speaker>||:Relax. It turned out alright in the end, didn't it? +At least the enemy's been repelled and we're safe! +Aren't we, Miss Dima?
-NPC-Dima(1)<Speaker>Dima</Speaker><scan><通讯框>||:<color=#00CCFF>Please retain your composure at all times, Agents.</color>+<color=#00CCFF>A cool head is the key to victory.</color>
+NPC-Dima(1)<Speaker>Дима</Speaker><scan><通讯框>||:<color=#00CCFF>Please retain your composure at all times, Agents.</color>+<color=#00CCFF>A cool head is the key to victory.</color>
 R93(0)<Speaker>R93</Speaker><Position>0,-100</Position>||:She's talking like it isn't any of her business... Forget it. I think I just heard an explosion. What happened?
 K5(0)<Speaker>K5</Speaker>||:I'm not too sure either. Want to go check it out?
 R93(0)<Speaker>R93</Speaker><Position>0,-100</Position>||:Nah, I don't want to get caught up in troublesome stuff again. +Let's just move along and meet up with Vivi. +She'll nag us if we're late for the rendezvous.
@@ -67,11 +67,11 @@ HK416Mod(0)<Speaker>416</Speaker>||:She looks a bit different...but it's definit
 UMP45Mod(0)<Speaker>UMP45</Speaker>||:It's definitely fishy. Who knows if—
 ()||<SE1>AVG_rifle_finalshot_h</SE1>:Bang—
 ()||:Before 45 can even finish, the nearby battle has kicked off with a gunshot. +Like 45 has foretold, R93 and K5's luck finally runs out — within a few seconds, they are swarmed by rogue agents in a corner of the abandoned city.
-()<Speaker>System</Speaker>||:X Hellfire has killed Good Luck Doesn't Last. +X Hellfire has killed Philosopher Fairy.
+()<Speaker>Система</Speaker>||:X Hellfire has killed Good Luck Doesn't Last. +X Hellfire has killed Philosopher Fairy.
 HK416Mod(0)<Speaker>416</Speaker>||:Hell...fire?! +What the hell is going on?!
-NPC-Dima(1)<Speaker>Dima</Speaker><scan><通讯框>||:<color=#00CCFF>...The situation is extremely dangerous, Agents.</color>+<color=#00CCFF>Please leave the scene immediately.</color>+<color=#00CCFF>I repeat, Agents! Please leave the scene immediately!</color>
+NPC-Dima(1)<Speaker>Дима</Speaker><scan><通讯框>||:<color=#00CCFF>...The situation is extremely dangerous, Agents.</color>+<color=#00CCFF>Please leave the scene immediately.</color>+<color=#00CCFF>I repeat, Agents! Please leave the scene immediately!</color>
 HK416Mod(0)<Speaker>416</Speaker>||:Do you know what's going on?
-NPC-Dima(1)<Speaker>Dima</Speaker><scan><通讯框>||:<color=#00CCFF>The enemy is extremely powerful, Agents.</color>+<color=#00CCFF>Do not clash with her. While she hasn't noticed you yet...</color>+<color=#00CCFF>Head to the Dark Zone right away!</color>
+NPC-Dima(1)<Speaker>Дима</Speaker><scan><通讯框>||:<color=#00CCFF>The enemy is extremely powerful, Agents.</color>+<color=#00CCFF>Do not clash with her. While she hasn't noticed you yet...</color>+<color=#00CCFF>Head to the Dark Zone right away!</color>
 UMP45Mod(0)<Speaker>UMP45</Speaker>||:A very practical proposition.+Leaving that weirdo aside, that huge pack of mobs around her is enough to get rid of us. +Looks like no amount of luck would be enough to deal with them...
 ()||:45's voice suddenly trails off. She looks at 416 with a shifty gaze. There's no telling what she has in mind.
 HK416Mod(0)<Speaker>416</Speaker>||:...What's with that weird look?
@@ -82,7 +82,7 @@ HK416Mod(0)<Speaker>416</Speaker>||:Experience? +Look here—
 HK416Mod(0)<Speaker>416</Speaker>||:(Coughs heavily) +W-what the hell was that?
 UMP45Mod(0)<Speaker>UMP45</Speaker>||:Hey! On your feet!
 ()||:A note of panic creeps into 45's voice, and a gunshot brings down the shadowy figure behind 416. +Rogue agents have started surrounding them at some point. +Among them, their imposing leader looks at 45 and 416 with palpable disdain and menace.
-Vector(6)<Speaker>Hellfire</Speaker>||:Found you...
+Vector(6)<Speaker>Адское пламя</Speaker>||:Found you...
 HK416Mod(0)<Speaker>416</Speaker>||:Tsk! We've been spotted! +Gott verdammt... We're totally outclassed here.
 UMP45Mod(0)<Speaker>UMP45</Speaker>||:Not just that, she's incredibly vicious too. +Are you sure this is Vector?
 HK416Mod(0)<Speaker>416</Speaker>||:Not anymore. +Her combat tactics aren't Griffin's style. +And look at her. Something's definitely off about her.
@@ -90,7 +90,7 @@ UMP45Mod(0)<Speaker>UMP45</Speaker>||:Good point. +At this rate, we might not ev
 HK416Mod(0)<Speaker>416</Speaker>||:...Why are you grabbing that stun grenade?
 UMP45Mod(0)<Speaker>UMP45</Speaker>||:It's been fun partnering with you, 416. +I think I'll treasure the time we spent together.
 HK416Mod(0)<Speaker>416</Speaker>||:What are you talking about?!
-Vector(6)<Speaker>Hellfire</Speaker>||:!!
+Vector(6)<Speaker>Адское пламя</Speaker>||:!!
 ()||<SE1>Explode</SE1><震屏>:BOOM—!!
 ()||<SE1>AVG_tinnitus_0</SE1>:Whum— whum—
 ()||:The "immobilized" debuff icon appears over 416's head thanks to the stun grenade. For a moment, she has lost all ability to react to her surroundings.
@@ -99,26 +99,26 @@ UMP45Mod(0)<Speaker>UMP45</Speaker>||:Oho, mad enough to call me by my full name
 ()||:As white noise fills 416's ears, 45's voice gradually fades away.
 HK416Mod(0)<Speaker>416</Speaker>||:Stop screwing around! Hey! Get back here!
 ()||:Whum—
-Vector(6)<Speaker>Hellfire</Speaker>||:...So one of them escaped? +No matter. Only one sinner will bleed tonight.
+Vector(6)<Speaker>Адское пламя</Speaker>||:...So one of them escaped? +No matter. Only one sinner will bleed tonight.
 ()||:By the time her vision is restored, all 416 can see are Hellfire and the rogue agents.
-Vector(6)<Speaker>Hellfire</Speaker>||:...Judgment is nigh.
+Vector(6)<Speaker>Адское пламя</Speaker>||:...Judgment is nigh.
 HK416Mod(0)<Speaker>416</Speaker>||:...What is this gibberish?! +I'm not fitted with translation software!
 ()||<SE1>Explode</SE1>:BOOM!
 HK416Mod(0)<Speaker>416</Speaker>||:You've got to be kidding me!! Don't think I'll let this slide! 45, you bitch!!
 ()||<SE2>Gunfight</SE2>:Bang bang—!
 ()||:The moment the stun debuff wears off, 416 realizes that she won't be able to escape Hellfire unscathed and resolves to fight. +Though this was not her original decision, the old habits from when she was a professional elite Doll are deeply ingrained in her. +She reacts swiftly, dispensing a hail of blinding gunfire from her weapon's chamber, and in moments she has pulled away from Hellfire.
 HK416Mod(0)<Speaker>416</Speaker>||:I knew it... This isn't Vector! +Is she another Doll of the same model? +Hey! Do you know anything about this?!
-NPC-Dima(1)<Speaker>Dima</Speaker><scan><通讯框>||:<color=#00CCFF>Do not engage!</color>+<color=#00CCFF>I repeat! Withdraw swiftly—</color>
+NPC-Dima(1)<Speaker>Дима</Speaker><scan><通讯框>||:<color=#00CCFF>Do not engage!</color>+<color=#00CCFF>I repeat! Withdraw swiftly—</color>
 HK416Mod(0)<Speaker>416</Speaker>||:Cut the crap! I'd disengage if I could!
 ()||<SE1>Explode</SE1>:Boom!
 HK416Mod(0)<Speaker>416</Speaker>||:(Grunts) Tsk! Forget it! +Now's not the time to be distracted, there's way too many of them here!
 ()||:Fortunately, being accustomed to working from the shadows, 416 is highly proficient in the use of cover. +Besides, there's something else that works very much to her advantage... +This game doesn't have a terrain destruction system, so to some extent, what seems to be flimsy cover is actually completely invincible.
 HK416Mod(0)<Speaker>416</Speaker>||:<color=#A9A9A9>This wall would have gone down long ago if this were real life.</color>+<color=#A9A9A9>Fortunately, I can play some hide-and-seek with them thanks to it!</color>
-()<Speaker>Rogue Agent</Speaker>||:!
+()<Speaker>Агент-отступник</Speaker>||:!
 HK416Mod(0)<Speaker>416</Speaker>||:Go to hell!
 ()||<SE2>Gunfight</SE2>:Bangbangbang—!!
 ()||:The rogue agents around Hellfire aren't very skilled, and to 416 they are nothing but amateurs. +The only thing about them that worries her is their numbers.
-Vector(6)<Speaker>Hellfire</Speaker>||:...
+Vector(6)<Speaker>Адское пламя</Speaker>||:...
 ()||:The enemy that resembles Vector has extraordinary abilities, but it's obvious that she lacks the ability to think tactically and on the fly. +This greatly puzzles 416.
 HK416Mod(0)<Speaker>416</Speaker>||:<color=#A9A9A9>What the hell is that...?</color>+<color=#A9A9A9>Why does it look like Vector?</color>
 ()||:It's practically impossible to face such numerous foes with the amount of ammunition she is carrying. +However, escaping also proves difficult. "Vector" is very persistent and 416 is finding it impossible to withdraw in one piece.
@@ -127,38 +127,38 @@ HK416Mod(0)<Speaker>416</Speaker>||:...What's this?
 HK416Mod(0)<Speaker>416</Speaker>||:...I have it. +This just might work.
 ()||:After checking the two pillars of light, 416 grabs the items she needs, then repositions herself behind another piece of cover, while also taking the chance to return fire in order to thin out the enemy's numbers.
 ()||<SE1>AVG_footsteps_cave</SE1>:Step—
-Vector(6)<Speaker>Hellfire</Speaker>||<SE1>Stop_AVG_loop</SE1>:You're struggling in vain... +The star of death is engraved in your destiny.
+Vector(6)<Speaker>Адское пламя</Speaker>||<SE1>Stop_AVG_loop</SE1>:You're struggling in vain... +The star of death is engraved in your destiny.
 HK416Mod(0)<Speaker>416</Speaker>||:Sorry about that, but trampling destiny underfoot is my motto!
 HK416Mod(0)<Speaker>416</Speaker>||:<color=#A9A9A9>I'll have to take a gamble here.</color>+<color=#A9A9A9>Don't screw with me now—</color>
 ()||<SE2>Gunfight</SE2>:Bang bang—
 ()||:The sound of brass casings tinkle crisply throughout the battlefield while 416's muzzle flashes more and more rapidly.
-Vector(6)<Speaker>Hellfire</Speaker>||:...Tsk.
+Vector(6)<Speaker>Адское пламя</Speaker>||:...Tsk.
 ()||:The rogue agents' offensive actually falters for a moment under 416's ferocious counterattack. +Hellfire might be the leader of this enemy force, but she doesn't seem inclined to give any orders.
 ()||<BGM>BGM_Empty</BGM>:...
 ()||:416's torrent of firepower can only lasts for so long. For a moment, all noise is suspended. The abandoned city is shrouded in deathly silence.
-Vector(6)<Speaker>Hellfire</Speaker>||<BGM>10254</BGM>:...Advance.
+Vector(6)<Speaker>Адское пламя</Speaker>||<BGM>10254</BGM>:...Advance.
 ()||:Vision is already poor because of the bad weather, but it's even harder to discern the details of the environment amidst the dust and smoke. +Even Hellfire and the other enemies are susceptible to this impediment.
 ()||:Apart from the footsteps of the searching forces, there is no sound, not even that of breathing, on this silent battlefield.
 ()||:...Something is not quite right.
-Vector(6)<Speaker>Hellfire</Speaker>||:...
+Vector(6)<Speaker>Адское пламя</Speaker>||:...
 ()||:Hellfire stops moving, but the rogue agents around her continue forward. +She looks up, and her cold gaze sweeps the obstacles in the distance before it settles on a section of ruined wall.
 ()||:She raises her gun, and the other agents, taking that as an instruction, all make a beeline for that location. Naturally, they are peering through their scopes, fully focused in their combat stance.
 ()||:—Checkmate.
 ()||:—Click!
-Vector(6)<Speaker>Hellfire</Speaker>||<BGM>BGM_Empty</BGM>:!
+Vector(6)<Speaker>Адское пламя</Speaker>||<BGM>BGM_Empty</BGM>:!
 HK416Mod(0)<Speaker>416</Speaker>||<BGM>BGM_stage3</BGM>:Don't look down on me—!!!
 ()||<SE1>Explode</SE1>:Boom—! +As the battlefield holds its breath, an explosion goes off under the feet of the rogue agents! +Before they even realize 416 is speaking from behind them, more explosions go off, one after the other.
 ()||<SE1>Explode</SE1><震屏>:Boom!
 ()||<SE1>Explode</SE1><震屏>:Boom!!
 ()||<SE1>Explode</SE1><震屏>:BOOM!!!
 ()||:—It's a booby trap!
-Vector(7)<Speaker>Hellfire</Speaker>||:...!
+Vector(7)<Speaker>Адское пламя</Speaker>||:...!
 ()||:Hellfire's gaze seems to be asking, "How did you appear from behind me?"
 ()||:Clang!
 ()||:416 gives Hellfire neither an answer nor the chance to react. The blade of her knife slashes upward, carving a vicious wound onto Hellfire's arm.
 HK416Mod(0)<Speaker>416</Speaker>||:If you want to blame someone for this, blame 45.
 ()||:With that, a cold gun muzzle is pressed against Hellfire's forehead.
-Vector(7)<Speaker>Hellfire</Speaker>||:...
+Vector(7)<Speaker>Адское пламя</Speaker>||:...
 ()||:Hellfire looks at 416, whose breathing is slightly erratic. Despite being so obviously overpowered, her expression remains unchanged. +She returns 416's gaze haughtily... +Though 416 can't fathom what justifies such insolence.
 ()||:—Whoosh!
 ()||<SE1>AVG_rifle_finalshot_n</SE1>:—Bang!
@@ -166,7 +166,7 @@ Vector(7)<Speaker>Hellfire</Speaker>||:...
 ()||<SE1>AVG_tele_disconnect</SE1>:Pzzt... Pzzzzzt....
 HK416Mod(0)<Speaker>416</Speaker>||<BGM>BGM_Empty</BGM>:What—?!
 ()||<BGM>BGM_Room</BGM>:However, 416's foe did not collapse like she expected. +Hellfire's body suddenly twists and warps like the image on a damaged videotape.
-Vector(7)<Speaker>Hellfire</Speaker>||:... +...Congratulations, 416. +But blood...will be paid in blood.
+Vector(7)<Speaker>Адское пламя</Speaker>||:... +...Congratulations, 416. +But blood...will be paid in blood.
 ()||:Pzzzzt—
 ()||:A dazzling light flares. 416 instinctively closes her eyes, and by the time she can see again... +Hellfire is already gone.
 HK416Mod(0)<Speaker>416</Speaker>||:...What the hell?

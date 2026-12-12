@@ -68,7 +68,7 @@ HK416Mod(0)<Speaker>416</Speaker>;UMP9Mod(0)||:I didn't even want to take part i
 HK416Mod(0);UMP45Mod(0)<Speaker>UMP45</Speaker>||:But of course. However, I think we ought to recover some useful items from our opposition before we enter the Dark Zone.
 HK416Mod(0)<Speaker>416</Speaker>;UMP45Mod(0)||:We could have obtained all their supplies if we had attacked just now!
 UMP45Mod(0)<Speaker>UMP45</Speaker>||:Attack them? It's more fun to watch them run around like headless chickens for the sake of a little resource grab.+Once they've worn themselves out, we can reap the harvest. Their supplies will be as good as ours.
-()<Speaker>System</Speaker>||<SE1>AVG_The_Division_ISAC_On</SE1>:An Agent has entered the Dark Zone.
+()<Speaker>Система</Speaker>||<SE1>AVG_The_Division_ISAC_On</SE1>:An Agent has entered the Dark Zone.
 HK416Mod(0)<Speaker>416</Speaker>||<SE1>AVG_The_Division_ISAC_Off</SE1>:Oi, you saw the notification, right?
 HK416Mod(0);UMP45Mod(0)<Speaker>UMP45</Speaker>||:Ja.
 HK416Mod(0)<Speaker>416</Speaker>;UMP45Mod(0)||:Tsk, this is a waste of time.
@@ -118,25 +118,25 @@ P7(0)<Speaker>P7</Speaker>||:Look, over there!
 VectorAgent(0)<Speaker>???</Speaker>||:Are you alright?
 P7(0)<Speaker>P7</Speaker>||<BGM>GF_xDivision_Scene2</BGM>:Vivi? It's Vivi! 556, Vivi saved us!
 ART556(0)<Speaker>ART556</Speaker><Position>0,40</Position>||:Is-is that really you, Vivi?! Thank goodness! We didn't know you were playing too!+Speaking of which, what's with that outfit of yours...?
-NPC-Dima(1)<Speaker>Dima</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Looks like you're alright, Agents.</color>
+NPC-Dima(1)<Speaker>Дима</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Looks like you're alright, Agents.</color>
 P7(0)<Speaker>P7</Speaker>||:Dima! Where the hell were you?! We got into so much crap because you didn't warn us!
-NPC-Dima(1)<Speaker>Dima</Speaker><scan><通讯框>||:<color=#00CCFF>I've brought a new agent, haven't I? That should help a little, right?</color>
+NPC-Dima(1)<Speaker>Дима</Speaker><scan><通讯框>||:<color=#00CCFF>I've brought a new agent, haven't I? That should help a little, right?</color>
 ART556(0)<Speaker>ART556</Speaker><Position>0,40</Position>||:What do you mean "a little"? If Vivi teams up with us, winning will be a cinch!
-NPC-Dima(1)<Speaker>Dima</Speaker><scan><通讯框>||:<color=#00CCFF>Is she really that amazing?</color>+<color=#00CCFF>Looks like I backed the right horse, then.</color>
+NPC-Dima(1)<Speaker>Дима</Speaker><scan><通讯框>||:<color=#00CCFF>Is she really that amazing?</color>+<color=#00CCFF>Looks like I backed the right horse, then.</color>
 P7(0)<Speaker>P7</Speaker>||:This NPC keeps saying weird things, doesn't she? +Right, Vivi, let's team up. You can't just leave us to face the enemy alone on such a cold night, can you?
-NPC-Dima(1)<Speaker>Dima</Speaker><scan><通讯框>||:<color=#00CCFF>Don't you two already have a team?</color>
+NPC-Dima(1)<Speaker>Дима</Speaker><scan><通讯框>||:<color=#00CCFF>Don't you two already have a team?</color>
 ART556(0)<Speaker>ART556</Speaker><Position>0,40</Position>||:Silence, NPC!
 VectorAgent(0)<Speaker>Vector?</Speaker>;ART556(0)<Position>0,40</Position>||:Sorry, but I prefer to work alone.
 ART556(0)<Speaker>ART556</Speaker><Position>0,40</Position>||:(Sighs) Well, that's a shame. If you were willing to join us, I'm sure we could give those "criminals" a good smackdown.
 ()<Speaker>???</Speaker>||<SE1>AVG_whitenoise</SE1><BGM>BGM_Empty</BGM>:...Obey...
 P7(0)<Speaker>P7</Speaker>||:Huh, did you guys hear that?
 P7(0);ART556(0)<Speaker>ART556</Speaker><Position>0,40</Position>||:Sounded like...a radio transmission.+Did you say something just now, Dima?
-NPC-Dima(1)<Speaker>Dima</Speaker><scan><通讯框>;ART556(0)<Position>0,40</Position>||:<color=#00CCFF>No...</color>
+NPC-Dima(1)<Speaker>Дима</Speaker><scan><通讯框>;ART556(0)<Position>0,40</Position>||:<color=#00CCFF>No...</color>
 VectorAgent(0)<Speaker>Vector?</Speaker>;ART556(0)<Position>0,40</Position>||:Hang on, take cover!
 ART556(0)<Speaker>ART556</Speaker><Position>0,40</Position>||<SE1>ClothingUp</SE1>:Eeehhhhhh?! W-what now?
 P7(0)<Speaker>P7</Speaker>||<SE1>ClothingUp</SE1>:Whoa, why are the three of us squeezing behind the same piece of cover?!
 ()<Speaker>???</Speaker>||<SE1>AVG_whitenoise</SE1>:...Must...obey.+If you refuse...
-NPC-Dima(1)<Speaker>Dima</Speaker><scan><通讯框>||:<color=#00CCFF>...!</color>+<color=#00CCFF>This is bad, it's... You guys...hurry up and...!</color>
+NPC-Dima(1)<Speaker>Дима</Speaker><scan><通讯框>||:<color=#00CCFF>...!</color>+<color=#00CCFF>This is bad, it's... You guys...hurry up and...!</color>
 ART556(0)<Speaker>ART556</Speaker><Position>0,40</Position>||:It's who? Hey, did the signal cut out?+Seriously, at a time like this...mmmmppph!
 ()<Speaker></Speaker>||:Just as ART556 is about to launch into a round of complaints, Vector claps a hand over her mouth. Outside the cover, another figure steps off the road and approaches them.
 HK416(6)<Speaker>???</Speaker>||<BGM>GF_xDivision_Scene3</BGM>:...
@@ -186,21 +186,21 @@ PP90(0)<Speaker>PP-90</Speaker>||:Uh, wait for me!
 ()<Speaker></Speaker>||:Upon further examination of the area, they conclude that there are no more present threats. All players have most likely moved on already after scouring the place clean of supplies.+PP-90 collects the ammunition before following Vector to their next destination — Grand Central Station.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN><BGM>BGM_Empty</BGM>:...<火焰销毁></火焰销毁>
-NPC-Kalin(8)<Speaker>Kalina</Speaker>||:Now who could have seen that coming?+In a stunning reversal, Squad M870 went through an unexpected twist!+During the face-off with Springfield, a mysterious third party threw the scene into chaos, but they ended up getting nothing out of the confusion.
+NPC-Kalin(8)<Speaker>Калина</Speaker>||:Now who could have seen that coming?+In a stunning reversal, Squad M870 went through an unexpected twist!+During the face-off with Springfield, a mysterious third party threw the scene into chaos, but they ended up getting nothing out of the confusion.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>295</BIN><BGM>BGM_Hello</BGM>:...
-()<Speaker>Doll A</Speaker>||:Squad Springfield had a real close call just now.
-()<Speaker>Doll B</Speaker>||:But the adventures of ART556 and P7 after that were pretty fun. They managed to take out an enemy even when fighting with each other!
-()<Speaker>Doll A</Speaker>||:Didn't SKS die the same way before?
+()<Speaker>Кукла А</Speaker>||:Squad Springfield had a real close call just now.
+()<Speaker>Кукла Б</Speaker>||:But the adventures of ART556 and P7 after that were pretty fun. They managed to take out an enemy even when fighting with each other!
+()<Speaker>Кукла А</Speaker>||:Didn't SKS die the same way before?
 ()<Speaker>SKS</Speaker>||:What, talking about me?
-()<Speaker>Doll B</Speaker>||:Wow, you reek of vodka...
+()<Speaker>Кукла Б</Speaker>||:Wow, you reek of vodka...
 ()<Speaker>SKS</Speaker>||:What do you mean I reek? I didn't even drink that much!
-()<Speaker>Doll A</Speaker>||:Then do you remember how you died?
+()<Speaker>Кукла А</Speaker>||:Then do you remember how you died?
 ()<Speaker>SKS</Speaker>||:Er... I didn't see anything before I...
-()<Speaker>Doll A</Speaker>||:So you DID drink too much.
-()<Speaker>Doll B</Speaker>||:Yeah, she's so unreliable, I guess I shouldn't support Squad AK-47 anymore...
+()<Speaker>Кукла А</Speaker>||:So you DID drink too much.
+()<Speaker>Кукла Б</Speaker>||:Yeah, she's so unreliable, I guess I shouldn't support Squad AK-47 anymore...
 ()<Speaker>SKS</Speaker>||<SE1>AVG_Door_Hit</SE1>:Say what?! Of COURSE you should support them! Whyever not?!
 ()<Speaker>SKS</Speaker>||<SE1>AVG_rifle_finalshot_h</SE1>:We're going to win for sure! Everything will get better once AK-47 goes on the offensive!
-()<Speaker>Doll A</Speaker>||:Aaaah! SKS is going berserk!
-()<Speaker>Doll B</Speaker>||:Quick, someone pin her down!
+()<Speaker>Кукла А</Speaker>||:Aaaah! SKS is going berserk!
+()<Speaker>Кукла Б</Speaker>||:Quick, someone pin her down!
 ()||<黑屏1>:

@@ -1,61 +1,61 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-NytoWhite(0)<Speaker>Ashley</Speaker><Position>0,50</Position>||<白屏1>:"Gatekeeper of Hell" – activate.
+NytoWhite(0)<Speaker>Эшли</Speaker><Position>0,50</Position>||<白屏1>:"Gatekeeper of Hell" – activate.
 ()<Speaker></Speaker>||<白屏2><BIN>460</BIN><common_effect>%%code=CJ_WC_piaofu%%</common_effect>:...Eastern Tower Main Hall, Avernus.
 ()<Speaker></Speaker>||<SE1>AVG_Door_Open</SE1>:Grig opens the Eastern Tower door and slowly makes her way toward the statue of the goddess.
-NPC-MorridowNew(2)<Speaker>Morridow</Speaker>||:...Everyone's here except Narciss and Nemhran. +Right, let's begin.
+NPC-MorridowNew(2)<Speaker>Морридоу</Speaker>||:...Everyone's here except Narciss and Nemhran. +Right, let's begin.
 ()<Speaker></Speaker>||<BGM>GF_22W_SFX_chant</BGM>:The ceremony begins, and the sonorous prayers resound through the hall.
-NPC-MorridowNew(2)<Speaker>Morridow</Speaker>||:...Through me you pass into the city of woe, +Through me you pass into eternal pain, +Through me among the people lost for aye.
-NPC-grig(4)<Speaker>Grig</Speaker>||:...Justice the founder of my fabric mov'd, +To rear me was the task of power divine, +Supremest wisdom, and primeval love.
-NPC-MorridowNew(2)<Speaker>Morridow</Speaker>||:Before me things create were none, save things eternal, +And eternal I endure.
-Nyto(2)<Speaker>Black Nyto</Speaker><Position>0,50</Position>||:Abandon all hope ye who enter here,
-NytoWhite(1)<Speaker>White Nyto</Speaker><Position>0,50</Position>||:Abandon all doubt ye who enter here,
-NytoWhite(1)<Speaker>Black/White Nyto</Speaker><Position>0,50</Position>;Nyto(2)<Position>0,50</Position><同时点亮>||:Abandon all fear ye who enter here...
+NPC-MorridowNew(2)<Speaker>Морридоу</Speaker>||:...Through me you pass into the city of woe, +Through me you pass into eternal pain, +Through me among the people lost for aye.
+NPC-grig(4)<Speaker>Григ</Speaker>||:...Justice the founder of my fabric mov'd, +To rear me was the task of power divine, +Supremest wisdom, and primeval love.
+NPC-MorridowNew(2)<Speaker>Морридоу</Speaker>||:Before me things create were none, save things eternal, +And eternal I endure.
+Nyto(2)<Speaker>Чёрная Нито</Speaker><Position>0,50</Position>||:Abandon all hope ye who enter here,
+NytoWhite(1)<Speaker>Белая Нито</Speaker><Position>0,50</Position>||:Abandon all doubt ye who enter here,
+NytoWhite(1)<Speaker>Чёрная/белая Нито</Speaker><Position>0,50</Position>;Nyto(2)<Position>0,50</Position><同时点亮>||:Abandon all fear ye who enter here...
 NytoWhite(1)<Speaker></Speaker><Position>0,50</Position>||<BGM>BGM_Empty</BGM><SE1>Explode</SE1>:Boom—
 ()<Speaker></Speaker>||<SE1>Explode</SE1>:Boom—
 ()<Speaker></Speaker>||<SE1>Explode</SE1><震屏3>:Boom—
 ()<Speaker></Speaker>||:A loud crash resounds from above their heads. +Something seems to have... awakened. +The Nytos fall silent in apprehension.
-NPC-MorridowNew(2)<Speaker>Morridow</Speaker>||:Why did you stop? +Continue.
-Nyto(2)<Speaker>Black Nyto</Speaker><Position>0,50</Position>||:Um... Okay...
-Nyto(2)<Speaker>Black Nyto</Speaker><Position>0,50</Position><Shake>0.1</Shake>||<BGM>GF_22W_SFX_chant</BGM>:Abandon all hope ye who enter here,
-NytoWhite(1)<Speaker>White Nyto</Speaker><Position>0,50</Position><Shake>0.1</Shake>||:Abandon all doubt ye who enter here,
+NPC-MorridowNew(2)<Speaker>Морридоу</Speaker>||:Why did you stop? +Continue.
+Nyto(2)<Speaker>Чёрная Нито</Speaker><Position>0,50</Position>||:Um... Okay...
+Nyto(2)<Speaker>Чёрная Нито</Speaker><Position>0,50</Position><Shake>0.1</Shake>||<BGM>GF_22W_SFX_chant</BGM>:Abandon all hope ye who enter here,
+NytoWhite(1)<Speaker>Белая Нито</Speaker><Position>0,50</Position><Shake>0.1</Shake>||:Abandon all doubt ye who enter here,
 ()<Speaker></Speaker>||<关闭蒙版><黑屏1>:...
 ()<Speaker></Speaker>||<黑屏2><Night><BIN>229</BIN>:Production line on level 19, Western Tower. +After the power conduits cut out, the girls still in the specimen tank awaiting their modifications sit up uneasily.
-()<Speaker>Sobbing Voice</Speaker>||:Why... has the sky gone dark...?
-()<Speaker>Trembling Voice</Speaker>||:I'm so cold... My whole body hurts...
-()<Speaker>Surprised Voice</Speaker>||:There's still a little warmth in there... It's mine!
+()<Speaker>Рыдающий голос</Speaker>||:Why... has the sky gone dark...?
+()<Speaker>Дрожащий голос</Speaker>||:I'm so cold... My whole body hurts...
+()<Speaker>Удивлённый голос</Speaker>||:There's still a little warmth in there... It's mine!
 ()<Speaker></Speaker>||<SE1>RunStep</SE1><BGM>BGM_Empty</BGM>:The identical-looking girls in the batch all leap at the power conduit, greedily trying to suck up the last bit of warmth inside.
-()<Speaker>Angry Voice</Speaker>||<SE1>AVG_Combat_Hits</SE1>:Quit fighting with me! There isn't enough even for me! Just die already!
+()<Speaker>Злой голос</Speaker>||<SE1>AVG_Combat_Hits</SE1>:Quit fighting with me! There isn't enough even for me! Just die already!
 ()<Speaker></Speaker>||<SE1>AVG_Cut_Watermelon</SE1>:One of the stronger girls in black stabs her hand through her peer's heart.
-()<Speaker>Sad Voice</Speaker>||:No... Someone, save me...
+()<Speaker>Печальный голос</Speaker>||:No... Someone, save me...
 ()<Speaker></Speaker>||<黑屏1><SE1>AVG_20Winter_Knife_Whoosh</SE1>:Another, more agile girl in black slices her neck open with her fingertips. +The corpses of black-clad girls pile up near the power conduit's interface, and blood washes across the ground... +More power flows toward level 35...
 ()<Speaker></Speaker>||<黑屏2><BIN>460</BIN><common_effect>%%code=CJ_WC_piaofu%%</common_effect><BGM>GF_22W_SFX_chant</BGM>:Main Hall, Eastern Tower. +Light from the sky shines upon the statue, making it appear radiant and holy.
-NPC-MorridowNew(2)<Speaker>Morridow</Speaker>||:Sanctum turned into the Devil's pit, the scales into an altar, drenched in sinners' blood.
-NPC-Bramedb(6)<Speaker>Bramedb</Speaker>||:Each Fury with her nails was tearing at her breast; they smote them with their hands and cried so loud.
+NPC-MorridowNew(2)<Speaker>Морридоу</Speaker>||:Sanctum turned into the Devil's pit, the scales into an altar, drenched in sinners' blood.
+NPC-Bramedb(6)<Speaker>Брамедб</Speaker>||:Each Fury with her nails was tearing at her breast; they smote them with their hands and cried so loud.
 ()<Speaker></Speaker>||<关闭蒙版><黑屏1>:...
 ()<Speaker></Speaker>||<黑屏2><Night><BIN>229</BIN>:Production line on level 31, Western Tower. +It is dark.
-()<Speaker>Clueless Girl</Speaker>||<SE1>AVG_Water_Drip</SE1>:Sister, have I been chosen?
-Nyto(1)<Speaker>Black Nyto</Speaker>||:...Don't open your eyes.
-()<Speaker>Clueless Girl</Speaker>||:If this is Father's will...
-Nyto(1)<Speaker>Black Nyto</Speaker>||:...Don't ask.
-()<Speaker>Clueless Girl</Speaker>||<BGM>BGM_Empty</BGM>:Huh? What did my foot just run into? It's soft...
-Nyto(1)<Speaker>Black Nyto</Speaker>||:...It's just a rag doll. +Don't talk.
+()<Speaker>Непонимающая девушка</Speaker>||<SE1>AVG_Water_Drip</SE1>:Sister, have I been chosen?
+Nyto(1)<Speaker>Чёрная Нито</Speaker>||:...Don't open your eyes.
+()<Speaker>Непонимающая девушка</Speaker>||:If this is Father's will...
+Nyto(1)<Speaker>Чёрная Нито</Speaker>||:...Don't ask.
+()<Speaker>Непонимающая девушка</Speaker>||<BGM>BGM_Empty</BGM>:Huh? What did my foot just run into? It's soft...
+Nyto(1)<Speaker>Чёрная Нито</Speaker>||:...It's just a rag doll. +Don't talk.
 ()<Speaker></Speaker>||<黑屏1>:Over a dozen such "rag dolls" lie in the corner of the specimen disintegration pod. +Within this boundless darkness, motes of green light flow along the pod's power conduits to level 35...
 ()<Speaker></Speaker>||<黑屏2><BIN>460</BIN><common_effect>%%code=CJ_WC_piaofu%%</common_effect><BGM>GF_22W_SFX_chant</BGM>:Main Hall, Eastern Tower.
 ()<Speaker></Speaker>||:The chanting grows louder. +The noises from above grow more dreadful.
 ()<Speaker></Speaker>||<SE1>Explode</SE1>:Rumble...
 ()<Speaker></Speaker>||:The rumbling and chanting create an uncanny combination, as though angels were singing in Hell.
-NPC-grig(4)<Speaker>Grig</Speaker>||:When halfway through the journey of our life, +Through this Heaven and Hell art we led, +Thou wast made before I unmade. +The anguish thou art in perchance withdraws thee from my memory. 
+NPC-grig(4)<Speaker>Григ</Speaker>||:When halfway through the journey of our life, +Through this Heaven and Hell art we led, +Thou wast made before I unmade. +The anguish thou art in perchance withdraws thee from my memory. 
 ()<Speaker></Speaker>||<关闭蒙版><黑屏1>:...
 ()<Speaker></Speaker>||<黑屏2><BIN>320</BIN>:Material Screening Center, Level 2, Western Tower.
 ()<Speaker></Speaker>||:Over 40 girls are floating in a pool with their eyes closed. +A small quantity of Collapse particles enter through the water inlet, slowly spreading through the fluid and entering the girls' bodies. +There is an occasional grunt of pain, but for the most part everyone bears with it. If they can't pass the selection, their fate will be to rot in the bottomless pit beneath the platform.
 ()<Speaker></Speaker>||<SE1>AVG_21Winter_Open_Light</SE1><BIN>321</BIN>:Snap! The power cuts out.
 ()<Speaker></Speaker>||:The girls raise their heads incredulously and look around.
-()<Speaker>Girl</Speaker>||:What happened?
+()<Speaker>Девушка</Speaker>||:What happened?
 ()<Speaker></Speaker>||<SE1>AVG_fall_into_water</SE1><BGM>BGM_Empty</BGM>:Suddenly, there is a visible influx of Collapse particles which makes the entire pool boil and churn.
-()<Speaker>Blue-Eyed Girl</Speaker>||:Over here! Take my hand!
-()<Speaker>Girl</Speaker>||:Ahhhhhhhhh!
+()<Speaker>Голубоглазая девушка</Speaker>||:Over here! Take my hand!
+()<Speaker>Девушка</Speaker>||:Ahhhhhhhhh!
 ()<Speaker></Speaker>||<SE1>AVG_fall_into_water</SE1>:The girls scream and flounder toward the edge of the pool. +One girl who is shoved aside ends up deeper in the pool, but she soon comes up again. +The high concentration of Collapse particles swiftly causes the girls' skin to silicify. More and more girls die, their bodies bobbing up and down in the pool's water. +The surviving girl has no choice but to leave her friend. She pounds on the door in despair.
-()<Speaker>Blue-Eyed Girl</Speaker>||<SE1>AVG_Door_Hit</SE1>:Help! Open up! Please help!
+()<Speaker>Голубоглазая девушка</Speaker>||<SE1>AVG_Door_Hit</SE1>:Help! Open up! Please help!
 ()<Speaker></Speaker>||<SE1>AVG_fall_into_water</SE1>:A mist infused with a massive amount of Collapse particles fills the workshop. +The blue-eyed girl scratches at her throat and mouth before slowly slumping to the ground... +Splash! The boiling water churns in the pool, washing everyone toward the disposal chute. +Clack—the disposal chute opens, dumping them into the sorting facility below. +The automated process sorts and selects the materials, and the purified energy is channeled into the conduit, where it is sent to level 35...
 ()<Speaker></Speaker>||<黑屏1>:...
 ()<Speaker></Speaker>||<BGM>Campaion-58-2</BGM><黑屏2><BIN>566</BIN>:Inside a top-secret lab, level 35.
@@ -68,16 +68,16 @@ NPC-Sana(7)<Speaker>??</Speaker><Position>0,-40</Position><GradientShow>3</Gradi
 ()<Speaker></Speaker>||<黑屏2><BIN>563</BIN>:...
 ()<Speaker></Speaker>||:At last, she comes to a stop in front of Nemhran.
 NPC-Sana(7)<Speaker>??</Speaker><Position>0,-40</Position>||:Why did you awaken me now, Nemhran? +I should not have been completed yet... +Does Mama need me?
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>0,100</Position>||<BGM>BGM_Empty</BGM>:...Avernus needs you. +Welcome back, Sana.
-NPC-Sana(7)<Speaker>Sana</Speaker><Position>0,-40</Position>||<黑屏1>:...
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>0,100</Position>||<BGM>BGM_Empty</BGM>:...Avernus needs you. +Welcome back, Sana.
+NPC-Sana(7)<Speaker>Сана</Speaker><Position>0,-40</Position>||<黑屏1>:...
 ()<Speaker></Speaker>||<黑屏2><BIN>460</BIN><common_effect>%%code=CJ_WC_piaofu%%</common_effect><BGM>GF_22W_SFX_chant</BGM>:Main Hall, Eastern Tower.
-NPC-MorridowNew(2)<Speaker>Morridow</Speaker>||:We shall be together, in neither Heaven nor Hell, neither cursed nor redeemed. I did not die, nor yet remained alive.
+NPC-MorridowNew(2)<Speaker>Морридоу</Speaker>||:We shall be together, in neither Heaven nor Hell, neither cursed nor redeemed. I did not die, nor yet remained alive.
 ()<Speaker></Speaker>||:All the Nytos bow piously before the statue bathed in light. +They can all sense an indescribably oppressive presence in their VCIs.
 ()<Speaker></Speaker>||<SE1>AVG_footsteps_cave</SE1>:Tap, tap, tap... The sound of footsteps seems to echo right by their ears.
-NPC-MorridowNew(2)<Speaker>Morridow</Speaker>||:Love led us to one life. +Love led us to one death.
+NPC-MorridowNew(2)<Speaker>Морридоу</Speaker>||:Love led us to one life. +Love led us to one death.
 ()<Speaker></Speaker>||<SE1>Stop_AVG_loop</SE1>:Tap. The footsteps stop. +The Nytos, feeling both fearful and captivated, can't help but look up... +It is Nemhran, holding the hand of a new sister. +The terrifying and oppressive presence is emanating from this sister they have never seen before.
-NPC-MorridowNew(2)<Speaker>Morridow</Speaker>||:You're late for the prayer today... +Nemhran.
+NPC-MorridowNew(2)<Speaker>Морридоу</Speaker>||:You're late for the prayer today... +Nemhran.
 ()<Speaker></Speaker>||:Nemhran's gaze sweeps across the hall.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>0,100</Position>||<BGM>BGM_Empty</BGM>:This is the "Gatekeeper of Hell". +You will respect her and address her as Lady Sana.
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>0,100</Position>||<BGM>BGM_Empty</BGM>:This is the "Gatekeeper of Hell". +You will respect her and address her as Lady Sana.
 ()<Speaker></Speaker>||:The Nytos are all taken aback. +They have never seen or heard of her, but they all know that she is a force to be reckoned with.
 ()||<黑屏1>:

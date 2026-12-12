@@ -1,9 +1,9 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<BIN>9</BIN><黑屏2><黑屏1>:Darkness. Crushing darkness.+...+"I heard the summons of Destiny from afar..."+"Aw, why so mean, we're both Griffin Dolls, right? Shouldn't we get along?"+"Hehe, relax, I simply want to take part in your antics for once."+...+"Good morning, O Chosen One."
 KSVK(0)<Speaker>KSVK</Speaker>||<BIN>82</BIN><睁眼><BGM>BGM_Hello</BGM>:It seems my slumber has persisted too long. How far has the world turned?+I thought I had engraved the phantasms I just saw into my mind, but they faded and scattered with the opening of my eyes. Is this the nature of dreams, or are memories as ephemeral as smoke... +In that case, tell me, oh Chronicler. What time is it now?
-FairyTaunt(0)<Speaker>Alarm Clock</Speaker><Position>0,200</Position>;KSVK(0)||:Ding dong— I have been summoned by the great Lady KSVK! The time now is 19:03 pm!
+FairyTaunt(0)<Speaker>Будильник</Speaker><Position>0,200</Position>;KSVK(0)||:Ding dong— I have been summoned by the great Lady KSVK! The time now is 19:03 pm!
 FairyTaunt(0)<Position>0,200</Position>;KSVK(0)<Speaker>KSVK</Speaker>||:...I have tarried far longer than I expected. I must move now for the sake of the destined gathering. +I will face the oncoming storm in perfect form.
-FairyTaunt(0)<Speaker>Alarm Clock</Speaker><Position>0,200</Position>;KSVK(0)||:Go go, Lady KSVK, go!
+FairyTaunt(0)<Speaker>Будильник</Speaker><Position>0,200</Position>;KSVK(0)||:Go go, Lady KSVK, go!
 FairyTaunt(0)<Speaker>QBU-88</Speaker><Position>0,200</Position>;KSVK(0)||<震屏>:Are you awake yet, KSVK?!+Hurry and open up if you are, I've been waiting a long time for you!
 KSVK(0)<Speaker>KSVK</Speaker>||:The aperture never bars those who wish to enter. If you draw near with the purpose to visit, then...
 QBU88(0)<Speaker>QBU-88</Speaker>||:It's not locked, right? Then I'm coming in.
@@ -22,7 +22,7 @@ QBU88(0)<Speaker>QBU-88</Speaker>;KSVK(5)||:Ah, yes, you really pulled a fast on
 QBU88(0);KSVK(5)<Speaker>KSVK</Speaker>||:I do not recall encountering you, whether in the corridor, in the main hall, or in any location our feet could have taken us.
 QBU88(0)<Speaker>QBU-88</Speaker>;KSVK(5)||:Cut the crap! I recorded what you told me! + "Those who never give anything will never receive anything. There is no escaping this principle during tonight's activities. Among the prizes which this year's organizers have furnished is a 20%-off discount coupon, valid at all supermarkets."
 QBU88(0);KSVK(5)<Speaker>KSVK</Speaker>||:It did sound like something I would say, and it was indeed my voice. But I have no recollection of this... +And my internal clock states that today is Halloween.
-FairyTaunt(0)<Speaker>Alarm Clock</Speaker><Position>0,200</Position>;KSVK(5)||:Lady KSVK! Lady KSVK! Halloween was yesterday!
+FairyTaunt(0)<Speaker>Будильник</Speaker><Position>0,200</Position>;KSVK(5)||:Lady KSVK! Lady KSVK! Halloween was yesterday!
 QBU88(0)<Speaker>QBU-88</Speaker>;KSVK(5)||:See, even your...what is that, anyway? An abandoned Fairy?
 QBU88(0);KSVK(5)<Speaker>KSVK</Speaker>||:It is a broken Fairy. At least when it is with me, it can still contribute its remaining vigor as an alarm clock.
 QBU88(0)<Speaker>QBU-88</Speaker>;KSVK(5)||:Alright, then your Fairy alarm clock knows the date better than you do. +Honestly, how clueless can someone be...
@@ -40,18 +40,18 @@ QBU88(0)<Speaker>QBU-88</Speaker>;KSVK(0)||:...You were standing in that spot wh
 QBU88(0);KSVK(0)<Speaker>KSVK</Speaker>||:Things are becoming more and more intriguing now... I took leave of my senses, dreamed a dream that was not my own...and even went so far as to sleepwalk within it?
 QBU88(0)<Speaker>QBU-88</Speaker><Shake>;KSVK(0)||:P-perhaps? This is starting to sound like a ghost story, but Halloween's over, isn't it?
 QBU88(0);KSVK(0)<Speaker>KSVK</Speaker>||<黑屏1>:Though we stand in light, the truth is hidden in the mists, is it... Let me check her records.
-NPC-Kalin(0)<Speaker>Kalina</Speaker>||<黑屏2><回忆>:This is it! Thank you, Welrod. We couldn't have brought KSVK here without you. Thanks!
+NPC-Kalin(0)<Speaker>Калина</Speaker>||<黑屏2><回忆>:This is it! Thank you, Welrod. We couldn't have brought KSVK here without you. Thanks!
 Welrod(4)<Speaker>Welrod MkII/Speaker>;NPC-Kalin(0)||:It is simply what I should have done.
 Welrod(4)<Speaker></Speaker>||<BGM>BGM_Empty</BGM>:Welrod drags KSVK onto the bed before leaving with Kalina.
 ()<Speaker></Speaker>||<BGM>m_avg_labyrinth</BGM>:After a while, the camera angle shifts.
 KSVK(4)<Speaker>KSVK?</Speaker>||:Startup complete.+Humph...I can't believe hacking into a piece of trash like this without being detected would be so troublesome.+In any case, let's give the control systems a try.
-KSVK(4);FairyTaunt(0)<Speaker>Alarm Clock</Speaker><Position>0,200</Position>||:Good morning, my lady! Happy Halloween!
+KSVK(4);FairyTaunt(0)<Speaker>Будильник</Speaker><Position>0,200</Position>||:Good morning, my lady! Happy Halloween!
 KSVK(4)<Speaker>KSVK</Speaker>;FairyTaunt(0)<Position>0,200</Position>||:What is this...a drone? It's even less sophisticated than a Dinergate... Oh, Halloween, is it? +So Griffin celebrates such an event...
-KSVK(4);FairyTaunt(0)<Speaker>Alarm Clock</Speaker><Position>0,200</Position>||:I was recovered and rebuilt into an alarm clock! Celebrate! Celebrate! Your clothes are ready, you must celebrate!
+KSVK(4);FairyTaunt(0)<Speaker>Будильник</Speaker><Position>0,200</Position>||:I was recovered and rebuilt into an alarm clock! Celebrate! Celebrate! Your clothes are ready, you must celebrate!
 KSVK(4)<Speaker>KSVK?</Speaker>;FairyTaunt(0)<Position>0,200</Position>||:And there are even specially prepared clothes... +Hey, what's going on tonight?
-KSVK(4);FairyTaunt(0)<Speaker>Alarm Clock</Speaker><Position>0,200</Position>||:The Test of Courage! You're the host; you're going to heat things up!
+KSVK(4);FairyTaunt(0)<Speaker>Будильник</Speaker><Position>0,200</Position>||:The Test of Courage! You're the host; you're going to heat things up!
 KSVK(4)<Speaker>KSVK?</Speaker>;FairyTaunt(0)<Position>0,200</Position>||:Heat things up...an excellent idea. +I'll set the place on fire with this body, then. It'll be a grand fireworks display.+...Hm?+So this body has a shred of self-awareness despite being a Dummy? It has a will that's resisting me. How interesting.
-KSVK(4);FairyTaunt(0)<Speaker>Alarm Clock</Speaker><Position>0,200</Position>||:Danger, fire! Danger, fire!
+KSVK(4);FairyTaunt(0)<Speaker>Будильник</Speaker><Position>0,200</Position>||:Danger, fire! Danger, fire!
 KSVK(4)<Speaker>KSVK?</Speaker>;FairyTaunt(0)<Position>0,200</Position>||<黑屏1>:Now then, let's try something else.+You gave me a hard time, so don't expect to get off easily.+Let's have a look at the data in your main unit...
 KSVK(4)||<BIN>18</BIN><黑屏2><回忆>:The transmission goes through.
 KSVK(4)<Speaker>KSVK?</Speaker>||:Is that QBU-88? +There is something you might covet in tonight's festivities.
@@ -87,4 +87,4 @@ KSVK(0)<Speaker></Speaker>||:The Dummy that the two Dolls were messing with sudd
 KSVK(4)<Speaker>KSVK?</Speaker>||<黑屏1>:<color=#FF0000>That was me just now.</color>+<color=#FF0000>Thanks to your loss of consciousness, I was finally able to free myself.</color>+<color=#FF0000>And now, it is time! </color>+<color=#FF0000>Come! Give me back everything you took from me!</color>
 QBU88&KSVK()<Speaker>QBU-88&KSVK</Speaker>||<BIN>9</BIN><黑屏2><BGM>BGM_Empty</BGM><SE1>Runstep</SE1>:... +AAAAAAAAAAAHHHHHHHHHHHHH—
 ()<Speaker></Speaker>||:... +...
-炼金术士的声音()<Speaker>Alchemist's Voice</Speaker>||<黑屏1><黑屏2>:<color=#FF0000>How was that? Did you like my gift?</color>+<color=#FF0000>Happy Halloween, you worthless Griffin Dolls.</color>
+炼金术士的声音()<Speaker>Голос Алхимика</Speaker>||<黑屏1><黑屏2>:<color=#FF0000>How was that? Did you like my gift?</color>+<color=#FF0000>Happy Halloween, you worthless Griffin Dolls.</color>

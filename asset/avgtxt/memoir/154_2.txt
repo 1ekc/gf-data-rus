@@ -1,21 +1,21 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker>Soldier A</Speaker>||<BGM>BGM_Room</BGM><BIN>99</BIN><黑屏2>:She should be close. All units, keep your eyes peeled in case you get ambushed.
-()<Speaker>Soldier B</Speaker>||:Relax, we've started closing the net, there's no way the rabbit will escape.
-()<Speaker>Soldier A</Speaker>||:The trail ends here... Hey, come over and take a look.
-()<Speaker>Soldier B</Speaker>||:Huh, that would hurt if you stepped into it. Simple traps like this are easy to make, but still very useful.
-()<Speaker>Soldier A</Speaker>||:So that civilian Doll made them?
-()<Speaker>Soldier B</Speaker>||:Dolls are Dolls. She was just naive, thinking that she could trick human eyes with camouflage like this.
-()<Speaker>Soldier A</Speaker>||:A rabbit would have fallen for it, though.
-()<Speaker>Soldier B</Speaker>||:Since she set a trap here, that must mean she's hiding over there. +Hurry up and get rid of her, we've wasted enough time as it is and we need to catch up with the others.
-()<Speaker>Soldier A</Speaker>||:Roger! +...Wait a minute, what's that by your foot?
-NPC-Soldier(0)<Speaker>Soldier B</Speaker>||:Th-that's— +Crap! The trap just now was a deco—!
+()<Speaker>Солдат A</Speaker>||<BGM>BGM_Room</BGM><BIN>99</BIN><黑屏2>:She should be close. All units, keep your eyes peeled in case you get ambushed.
+()<Speaker>Солдат B</Speaker>||:Relax, we've started closing the net, there's no way the rabbit will escape.
+()<Speaker>Солдат A</Speaker>||:The trail ends here... Hey, come over and take a look.
+()<Speaker>Солдат B</Speaker>||:Huh, that would hurt if you stepped into it. Simple traps like this are easy to make, but still very useful.
+()<Speaker>Солдат A</Speaker>||:So that civilian Doll made them?
+()<Speaker>Солдат B</Speaker>||:Dolls are Dolls. She was just naive, thinking that she could trick human eyes with camouflage like this.
+()<Speaker>Солдат A</Speaker>||:A rabbit would have fallen for it, though.
+()<Speaker>Солдат B</Speaker>||:Since she set a trap here, that must mean she's hiding over there. +Hurry up and get rid of her, we've wasted enough time as it is and we need to catch up with the others.
+()<Speaker>Солдат A</Speaker>||:Roger! +...Wait a minute, what's that by your foot?
+NPC-Soldier(0)<Speaker>Солдат B</Speaker>||:Th-that's— +Crap! The trap just now was a deco—!
 ()||<震屏><SE1>Explode</SE1>:BOOOOM!
 m500(0)<Speaker>M500</Speaker>||:Ugh... Did I only manage to get one of them? +Guess I can't take them too lightly...
 ()<Speaker>???</Speaker>||:Awoo...
 m500(0)<Speaker>M500</Speaker>||<黑屏1>:Don't worry, "Dowel"... +It takes a patient hunter to catch the prey...
 ()||<BGM>BGM_Empty</BGM><BIN>73</BIN><黑屏2>:In the Griffin base.
 m500(0)<Speaker>M500</Speaker>||<BGM>BGM_Hello</BGM>:So the most important quality a hunter can have is patience. +Am I right, "Dowel"?
-m500Mod(3)<Speaker>"Dowel"</Speaker>||:Arf!
+m500Mod(3)<Speaker>Доуэл</Speaker>||:Arf!
 M590(0)<Speaker>M590</Speaker>||:Patience?
 m500(0)<Speaker>M500</Speaker>||:That's right, patience! +A true hunter doesn't always run into prey. +Even when you do, there's no telling what kind of terrain you'll find yourself in. +You need to wait patiently, move when you have to, and pick the right moment to act. +That's what it means to be an excellent hunter!
 M590(0)<Speaker>M590</Speaker>||:For some reason, none of that seems to apply to you. +But in the end you still registered for that competition, didn't you?
@@ -36,8 +36,8 @@ PDW(0)<Speaker>Honey Badger</Speaker>||:Hunting requires you to consider the sam
 M590(0)<Speaker>M590</Speaker>||:I see... That does sound quite complex. +I'm impressed that you managed to figure all that out, 500.
 m500(0)<Speaker>M500</Speaker>||:Hehe... Aw, you don't have to praise me like that.
 PDW(0)<Speaker>Honey Badger</Speaker>||:In M500's case... She's not so much a veteran hunter, but more of someone who acts on instinct all the time...
-m500Mod(3)<Speaker>Dowel</Speaker>||:Arf!
-()<Speaker>Pett</Speaker>||:...
+m500Mod(3)<Speaker>Доуэл</Speaker>||:Arf!
+()<Speaker>Петт</Speaker>||:...
 PDW(0)<Speaker>Honey Badger</Speaker>||:Is he your partner? +I see, he looks very talented. +But he looks a little skinny, have you been feeding him properly?
 m500(0)<Speaker>M500</Speaker>||:Dowel is still growing, he'll grow super fast!
 M590(0)<Speaker>M590</Speaker>||:"Partner?" +What are you talking about, Miss Honey Badger?
@@ -46,4 +46,4 @@ M590(0)<Speaker>M590</Speaker>||:I see, so that's why M500 made such a fuss abou
 m500(0)<Speaker>M500</Speaker>||:...
 M590(0)<Speaker>M590</Speaker>||:...You didn't forget about that, did you, 500?
 PDW(0)<Speaker>Honey Badger</Speaker>||:...Let me get this out of the way first; a Doll without a hunting partner can't take part in the competition.
-m500Mod(3)<Speaker>Dowel</Speaker>||<黑屏1>:Arf?
+m500Mod(3)<Speaker>Доуэл</Speaker>||<黑屏1>:Arf?

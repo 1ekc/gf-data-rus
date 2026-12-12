@@ -1,15 +1,15 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()||<BGM>BGM_Sad</BGM>:...
-NPC-Maid(0)<Speaker>Sofiya</Speaker>||<BIN>9</BIN>:When can I get the result of the interview? +I... I really need a job...
-NPC-Kalin(1)<Speaker>Kalina</Speaker><scan><通讯框>||:<color=#00CCFF>Thank you for attending our online interview. I will notify you of the results in three days.</color>
-NPC-Maid(0)<Speaker>Sofiya</Speaker>||:Three days?
-NPC-Kalin(0)<Speaker>Kalina</Speaker><scan><通讯框>||:<color=#00CCFF>I'm very sorry—</color>
+NPC-Maid(0)<Speaker>София</Speaker>||<BIN>9</BIN>:When can I get the result of the interview? +I... I really need a job...
+NPC-Kalin(1)<Speaker>Калина</Speaker><scan><通讯框>||:<color=#00CCFF>Thank you for attending our online interview. I will notify you of the results in three days.</color>
+NPC-Maid(0)<Speaker>София</Speaker>||:Three days?
+NPC-Kalin(0)<Speaker>Калина</Speaker><scan><通讯框>||:<color=#00CCFF>I'm very sorry—</color>
 ()||<SE1>AVG_doorknock_wood</SE1>:Knocks can be heard from the other side of the call. Kalina turns to answer someone off-screen.
-NPC-Kalin(0)<Speaker>Kalina</Speaker><scan><通讯框>||:<color=#00CCFF>Hold on, I'm coming—Miss Sofia, the procedure will take some time, please understand.</color>
-NPC-Maid(0)<Speaker>Sofiya</Speaker>||:I see... Goodbye.
+NPC-Kalin(0)<Speaker>Калина</Speaker><scan><通讯框>||:<color=#00CCFF>Hold on, I'm coming—Miss Sofia, the procedure will take some time, please understand.</color>
+NPC-Maid(0)<Speaker>София</Speaker>||:I see... Goodbye.
 ()||<SE1>AVG_tele_disconnect</SE1>:...
 ()||:...
-()<Speaker>Sofiya</Speaker>||<controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake><SE1>AVG_rifle_finalshot_n</SE1>:...
+()<Speaker>София</Speaker>||<controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake><SE1>AVG_rifle_finalshot_n</SE1>:...
 ()||<黑屏1>:
 ()||<黑屏2><BGM>10381</BGM><BIN>562</BIN>:
 ()||<SE1>AVG_amb_wilderness</SE1>:Downtown, in an amusement park. +The roller coaster whizzes by the twisting tracks raised high up in the sky— +The terrified scream of a T-Doll can be heard wailing against the wind.
@@ -42,11 +42,11 @@ C96(0)<Speaker>C96</Speaker>||:Do you have some misconception about the word "bo
 ()||:She vows that if she ever goes to an amusement park with M1919A4 again she'll— +She'll make sure that M1919A4 can never taste her beloved canned foods again!
 ()||:A call suddenly comes in.
 M1919A4(0)<Speaker>M1919A4</Speaker>||<SE1>AVG_tele_connect</SE1>:Hello, Miss Kalina?
-NPC-Kalin(0)<Speaker>Kalina</Speaker><scan><通讯框>||:<color=#00CCFF>Hey, are you having fun at the amusement park?</color>
+NPC-Kalin(0)<Speaker>Калина</Speaker><scan><通讯框>||:<color=#00CCFF>Hey, are you having fun at the amusement park?</color>
 ()||:M1919A4 glances at C96, her eyes curving into a smile.
 M1919A4(0)<Speaker>M1919A4</Speaker>||<SE1>ClothingUp</SE1>:Despite the attractions being quite boring, the—Hmpf—!
 ()||:M1919A4's mouth is covered by her companion. Just when she's about to push C96 away, she suddenly remembers something and capitulates. She then waves her hands before pointing at her mouth. +C96 stares at her with a threatening look and a pouting face before letting go of her hand.
-NPC-Kalin(1)<Speaker>Kalina</Speaker><scan><通讯框>||:<color=#00CCFF>Haha, sorry to interrupt you on your day off. However, we have an urgent mission, one that only Miss M1919A4 can handle. </color>
+NPC-Kalin(1)<Speaker>Калина</Speaker><scan><通讯框>||:<color=#00CCFF>Haha, sorry to interrupt you on your day off. However, we have an urgent mission, one that only Miss M1919A4 can handle. </color>
 M1919A4(0)<Speaker>M1919A4</Speaker>||:Whew, one that "only M1919A4 can handle?" Say no more, Miss Kalina!
 ()||:Kalina immediately sends her two resumes.
 M1919A4(0)<Speaker>M1919A4</Speaker>||:A Doll looking for a job! Sofia... Looking at her resume, her life must've been worse than even mine back in the day...
@@ -54,32 +54,32 @@ M1919A4(0)<Speaker>M1919A4</Speaker>||:A Doll looking for a job! Sofia... Lookin
 M1919A4(0)<Speaker>M1919A4</Speaker>||:Huh, is that me?
 ()||:A picture of M1919A4 sits front and center on the second resume; her name is simply the letter "M". As for her occupation—
 M1919A4(0)<Speaker>M1919A4</Speaker>||:An unemployed... bodyguard???
-NPC-Kalin(0)<Speaker>Kalina</Speaker><scan><通讯框>||:<color=#00CCFF>Here's what happened. Few days ago, Miss Sofiya attended our online interview. Today, I tried to notify her that she was hired, but I couldn't reach her no matter what.</color>
-NPC-Kalin(0)<Speaker>Kalina</Speaker><scan><通讯框>||:<color=#00CCFF>While it's quite normal for Dolls to pass the interview but decline the job, Miss Sofia was clearly very eager that day. Now she has just disappeared. </color>
-NPC-Kalin(0)<Speaker>Kalina</Speaker><scan><通讯框>||:<color=#00CCFF>We ran an analysis at the base, only to discover that there had been eight similar cases of job-seeking Dolls disappearing during the past two months! That's nonsensical! </color>
+NPC-Kalin(0)<Speaker>Калина</Speaker><scan><通讯框>||:<color=#00CCFF>Here's what happened. Few days ago, Miss Sofiya attended our online interview. Today, I tried to notify her that she was hired, but I couldn't reach her no matter what.</color>
+NPC-Kalin(0)<Speaker>Калина</Speaker><scan><通讯框>||:<color=#00CCFF>While it's quite normal for Dolls to pass the interview but decline the job, Miss Sofia was clearly very eager that day. Now she has just disappeared. </color>
+NPC-Kalin(0)<Speaker>Калина</Speaker><scan><通讯框>||:<color=#00CCFF>We ran an analysis at the base, only to discover that there had been eight similar cases of job-seeking Dolls disappearing during the past two months! That's nonsensical! </color>
 M1919A4(0)<Speaker>M1919A4</Speaker>||:So you suspect that Sofiya had an accident?
-NPC-Kalin(0)<Speaker>Kalina</Speaker><scan><通讯框>||:<color=#00CCFF>Yep, according to our investigation, Sofia was last spotted at Worf Playground on the city outskirts. </color> +<color=#00CCFF>So, your mission go undercover as "M" and...</color>
+NPC-Kalin(0)<Speaker>Калина</Speaker><scan><通讯框>||:<color=#00CCFF>Yep, according to our investigation, Sofia was last spotted at Worf Playground on the city outskirts. </color> +<color=#00CCFF>So, your mission go undercover as "M" and...</color>
 ()||:...
 ()||<黑屏1><BGM>BGM_Empty</BGM>:...
 ()||<黑屏2><BGM>10082</BGM><BIN>72</BIN>:City outskirts, Worf Playground's waiting room.
-()<Speaker>Gentle Female Voice</Speaker>||:Once upon a time, Void City was a peaceful place where humanity lived and thrived happily... +Unfortunately, one day, streams of Collapse particles encircled the city and are slowly encroaching towards its center. +In order to compete for the only seat of the last escape craft, survivors of Void City are engaged in a brutal struggle for survival... +Who will be the last one standing to pilot the golden vehicle out of Void City?
+()<Speaker>Мягкий женский голос</Speaker>||:Once upon a time, Void City was a peaceful place where humanity lived and thrived happily... +Unfortunately, one day, streams of Collapse particles encircled the city and are slowly encroaching towards its center. +In order to compete for the only seat of the last escape craft, survivors of Void City are engaged in a brutal struggle for survival... +Who will be the last one standing to pilot the golden vehicle out of Void City?
 ()||<BGM>BGM_Dorm</BGM>:The promotional video plays on the big screen of the waiting room. +M1919A4, having filled out her registration form and purchased her ticket, lowers her head to look at the promotional flyers in her hand. +A golden blimp sits in the middle of the frame, above the ruins of the city. On the ground, two figures hold up a pistol to the other's face, and a green mist surges around the city.
 ()||:At the bottom of the flyer, the tagline goes—"The Last of Survivors", Bountiful rewards. Excitement guaranteed.
 M1919A4(0)<Speaker>M1919A4</Speaker>||:...Looks like a classic battle royale game. +But, only one can survive... Guess that means we can only rely on ourselves.
 M1919A4(0)<Speaker>M1919A4</Speaker>||:<color=#A9A9A9>(Speaking of which, I'm definitely more used to providing covering fire for my teammates. I should've left a task where I have to fight solo to someone else.) </color>
 ()||:Hearing her mumbles, a Doll in front of M1919A4 turns around.
-()<Speaker>Tall Doll</Speaker>||:You can certainly team up with others. Is this your first time playing?
+()<Speaker>Высокая кукла</Speaker>||:You can certainly team up with others. Is this your first time playing?
 M1919A4(0)<Speaker>M1919A4</Speaker>||:Yeah, I heard this game was really fun! Have you played it before?
-()<Speaker>Tall Doll</Speaker>||:It's my second time around. +You know, simulated shooting games feel all the same once you've played enough of them. Look at the other players; most of them are actually here for the winner's prize. It's on the flyer, look it up.
+()<Speaker>Высокая кукла</Speaker>||:It's my second time around. +You know, simulated shooting games feel all the same once you've played enough of them. Look at the other players; most of them are actually here for the winner's prize. It's on the flyer, look it up.
 ()||:M1919A4 turns the flyer around. Its back side is printed with the rules and the reward mechanics.
 M1919A4(0)<Speaker>M1919A4</Speaker>||:There's a winner's prize? It's... Woah! That's a lot of money!!!
 ()||:Her eyes are gleaming gold. M1919A4 can't help but picture her winning the prize money and getting herself her beloved 7th-generation smart goggles.
 ()||<SE1>AVG_Card_Reader</SE1>:A notification only M1919A4 can hear comes through her comm.
 ()||<SE1>AVG_21Winter_Ink_Drop_Single</SE1>:Her fancying about her goggles soon turns into a giant question mark.
 M1919A4(0)<Speaker>M1919A4</Speaker>||:Wait... If the prize is that high, yet the tickets are this cheap... Even with 50 players, the organizers can't be making a profit, right?
-()<Speaker>Tall Doll</Speaker>||:Perhaps they want popularity over profit? Either way, I'm just here for my prize money. +Your body's specs look pretty good, want to team up?
-()<Speaker>Waiting Room Intercom</Speaker>||:Welcome, dear players! We have 5 minutes before the game starts, so please proceed to the entrance marked on your ticket. Prepare to retrieve your gaming gear and enter the game.
-()<Speaker>Tall Doll</Speaker>||:It's time to go. I'll see you on the field!
+()<Speaker>Высокая кукла</Speaker>||:Perhaps they want popularity over profit? Either way, I'm just here for my prize money. +Your body's specs look pretty good, want to team up?
+()<Speaker>Переговорное устройство в зале ожидания</Speaker>||:Welcome, dear players! We have 5 minutes before the game starts, so please proceed to the entrance marked on your ticket. Prepare to retrieve your gaming gear and enter the game.
+()<Speaker>Высокая кукла</Speaker>||:It's time to go. I'll see you on the field!
 ()||:The tall Doll gets up and heads out of the door. +M1919A4 checks her surroundings, making sure no one is paying attention. She then covertly opens her comms. +Turns out it was just C96 who sent her an emoji of a kitten daydreaming.
 M1919A4(0)<Speaker>M1919A4</Speaker>||:Don't just message me like that! +I can't read them anyway, and the notification bugs me!
 C96(0)<Speaker>C96</Speaker><scan><通讯框>||:<color=#00CCFF>You're the one drooling and daydreaming after hearing about the prize money. Time to wake up. </color>
@@ -89,18 +89,18 @@ M1919A4(0)<Speaker>M1919A4</Speaker>||:The mission will be accomplished!!
 C96(0)<Speaker>C96</Speaker><scan><通讯框>||:Stay in touch; we're ready to back you up at any time!
 ()||<黑屏1><BGM>BGM_Empty</BGM>:
 ()||<黑屏2><BGM>m_avg_casual</BGM><BIN>322</BIN>:Outside entrance no. 2, M1919A4 looks around like a curious baby, inquisitive of everything. +Behind the fences, a vast abandoned factory is encircled by buildings and vegetation. +While walking over to collect her equipment, M1919A4 estimates the size of the playground.
-()<Speaker>Worker</Speaker>||:This is your gear. A dummy gun, rubber bullets, communication headset, and wrist terminal. Please take care of them. +The wrist terminal is equipped with sensors that record your battle performance, stamina, and real-time position. +After the game starts, Collapse particle streams will gradually spread. You need to retreat into a safe zone in time, otherwise...
+()<Speaker>Рабочий</Speaker>||:This is your gear. A dummy gun, rubber bullets, communication headset, and wrist terminal. Please take care of them. +The wrist terminal is equipped with sensors that record your battle performance, stamina, and real-time position. +After the game starts, Collapse particle streams will gradually spread. You need to retreat into a safe zone in time, otherwise...
 M1919A4(0)<Speaker>M1919A4</Speaker>||:I'll become an ELID?
-()<Speaker>Worker</Speaker>||:You'll continuously lose stamina points. +Rest assured, the Collapse particles are not real. They're just a game mechanic.
+()<Speaker>Рабочий</Speaker>||:You'll continuously lose stamina points. +Rest assured, the Collapse particles are not real. They're just a game mechanic.
 M1919A4(0)<Speaker>M1919A4</Speaker>||:It would be quite dangerous if such a thing really appeared in the city.
-()<Speaker>Worker</Speaker>||:Yes indeed. Also, your stamina will be deducted if you get hit. Once it drops to zero, you're eliminated. +Is there anything else you'd like to ask?
+()<Speaker>Рабочий</Speaker>||:Yes indeed. Also, your stamina will be deducted if you get hit. Once it drops to zero, you're eliminated. +Is there anything else you'd like to ask?
 M1919A4(0)<Speaker>M1919A4</Speaker>||:Ehm... +That's it.
 ()||<黑屏1>:
 ()||<黑屏2><BIN>55</BIN>:M1919A4 leaves the pickup station, surveying the others around her.+There's six Dolls lined up at entrance no. 2. They're mostly civilian models, some new and some old. +The first-timers look curious, while the veterans appear much more composed. +The afternoon sun is warm. The staff guides the players to the entrance... Everything seems to be in order.
 M1919A4(0)<Speaker>M1919A4</Speaker>||:<color=#A9A9A9>(That resume... Sofia... Will she be in the game as well?) </color>
-()<Speaker>Staff Member</Speaker>||:Miss "M", please, this way.
+()<Speaker>Сотрудник</Speaker>||:Miss "M", please, this way.
 M1919A4(0)<Speaker>M1919A4</Speaker>||:You know my name too?
-()<Speaker>Staff Member</Speaker>||:Every customer is an honored guest at Worf Playground.
+()<Speaker>Сотрудник</Speaker>||:Every customer is an honored guest at Worf Playground.
 ()||<SE1>AVG_BaseDoor_Open</SE1>:The staff member opens the iron gate of the entrance. +M1919A4 walks into the playground. The dense foliage instantly blocks out the sun with its shade. +The staff member can be seen with a typical smile on their face.
-()<Speaker>Staff Member</Speaker>||:Miss "M", we wish you a good game and successful survival.
+()<Speaker>Сотрудник</Speaker>||:Miss "M", we wish you a good game and successful survival.
 ()||<黑点1><BGM>BGM_Empty</BGM>:

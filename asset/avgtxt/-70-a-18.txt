@@ -1,18 +1,18 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<BGM>BGM_stage7</BGM><BIN>720</BIN><CGDelay>0.5</CGDelay><黑屏2>:
 ()<Speaker></Speaker>||<SE1>AVG_Gunfire</SE1><controll_shake>%%type_id=2%%duration=5%%delay=0.1%%range=4</controll_shake>:Bang-bang-bang! +The cacophony of gunshots, metal colliding, and explosions turns this place, which should have nothing to do with violence, into a site of devastation. +The auditorium is filled with silent corpses, but there is still seemingly no end to the battle.
-NytoWhite(0)<Speaker>Graff</Speaker>||:...
+NytoWhite(0)<Speaker>Графф</Speaker>||:...
 ()<Speaker></Speaker>||:Graff bears Embla's instructions in mind as she retreats to the backstage studio amidst the chaos. +There she finds the control panels for the stage lights, sound, and set.
 ()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:She establishes contact with the leaders of Team "Bramedb" and Team "Morridow".
-Nyto(1)<Speaker>Leader of Team "Bramedb"</Speaker><scan><通讯框>||:<color=#00CCFF>...Sister Graff.</color>
+Nyto(1)<Speaker>Лидер команды "Bramedb</Speaker><scan><通讯框>||:<color=#00CCFF>...Sister Graff.</color>
 ()<Speaker></Speaker>||<CGDelay>0.1</CGDelay>:
-Nyto(1)<Speaker>Leader of Team "Morridow"</Speaker><scan><通讯框>||:<color=#00CCFF>Please give us our orders soon. Things really aren't looking good.</color>
-NytoWhite(0)<Speaker>Graff</Speaker>||:Follow Sister Embla's plan and leave the opera house when Act Three begins. +Change into your Halloween costumes and rush into the crowd. Then find the designated location and set off the fireworks to liven things up for Sister Embla's party.
-Nyto(1)<Speaker>Leader of Team "Bramedb"</Speaker><scan><通讯框>||:<color=#00CCFF>Copy that.</color>
+Nyto(1)<Speaker>Лидер команды "Morridow</Speaker><scan><通讯框>||:<color=#00CCFF>Please give us our orders soon. Things really aren't looking good.</color>
+NytoWhite(0)<Speaker>Графф</Speaker>||:Follow Sister Embla's plan and leave the opera house when Act Three begins. +Change into your Halloween costumes and rush into the crowd. Then find the designated location and set off the fireworks to liven things up for Sister Embla's party.
+Nyto(1)<Speaker>Лидер команды "Bramedb</Speaker><scan><通讯框>||:<color=#00CCFF>Copy that.</color>
 ()<Speaker></Speaker>||<CGDelay>0.1</CGDelay>:
-Nyto(1)<Speaker>Leader of Team "Morridow"</Speaker><scan><通讯框>||:<color=#00CCFF>Understood.</color>
-NytoWhite(0)<Speaker>Graff</Speaker>||:Team "Nemhran"... make sure you buy us as much time as you can. Also... +You'll need to raise the curtains on Act Three.
-Nyto(1)<Speaker>Leader of Team "Nemhran"</Speaker><scan><通讯框>||:<color=#00CCFF>...Will do.</color>
+Nyto(1)<Speaker>Лидер команды "Morridow</Speaker><scan><通讯框>||:<color=#00CCFF>Understood.</color>
+NytoWhite(0)<Speaker>Графф</Speaker>||:Team "Nemhran"... make sure you buy us as much time as you can. Also... +You'll need to raise the curtains on Act Three.
+Nyto(1)<Speaker>Лидер команды "Nemhran</Speaker><scan><通讯框>||:<color=#00CCFF>...Will do.</color>
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:Graff checks the time. The real Sister Bramedb has already hacked the media's networks. +All she has to do is listen to the background music, and when it comes to that one beat... +Press the button.
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><SE1>AVG_Button_Click</SE1>:Click.
 ()||<黑屏1><CGDelay>0.7</CGDelay>:Out on the streets in Frankfurt.
@@ -20,18 +20,18 @@ Nyto(1)<Speaker>Leader of Team "Nemhran"</Speaker><scan><通讯框>||:<color=#00
 ()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=2%%delay=0.1%%range=3</controll_shake><SE1>AVG_The_Division_Flash_Bomb_Explosion</SE1><CGDelay>0.4</CGDelay>:Bam!
 ()<Speaker></Speaker>||<BGM>m_avg_labyrinth</BGM>:The cap flies off a well-shaken bottle of beer. The bubbly fluid shoots into the sky in a burst of malty aroma.
 ()<Speaker></Speaker>||:This is a night of revelry... +A night of screams... +A night of indulgence...
-()<Speaker>Girl in an Imp Costume</Speaker>||:Trick or treat!
+()<Speaker>Девушка в костюме бесёнка</Speaker>||:Trick or treat!
 ()<Speaker></Speaker>||<SE1>AVG_Cloak_Whoosh</SE1>:A glamorously dressed vampiress takes out a fistful of colorful sweets from her handbag and drops them into the impish little girl's basket.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Then she pulls out a pack of blood jelly, which is really a mixture of strawberry syrup and ketchup. +Crimson, sweet, and refreshing.
 ()<Speaker></Speaker>||:Several white specks falls onto the "blood bag".
 ()||<黑屏1><CGDelay>0.7</CGDelay>:
 ()<Speaker></Speaker>||<黑屏2><common_effect>%%code=AVG_xiaxue%%</common_effect><CGDelay>0.5</CGDelay>:
-()<Speaker>Vampiress</Speaker>||:Oh, it's snowing.
+()<Speaker>Вампирша</Speaker>||:Oh, it's snowing.
 ()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=2</controll_shake><SE1>AVG_Bullet_Hit_Body</SE1><BGM>BGM_Empty</BGM>:Bam! +She feels the sudden impact of being hit in the head by a hard object. +Crimson fluid drenches her hand.
-()<Speaker>Vampiress</Speaker>||:Huh? Is the pack broken?
+()<Speaker>Вампирша</Speaker>||:Huh? Is the pack broken?
 ()<Speaker></Speaker>||:Her vision is also obscured in a blood-red haze. Then comes the pain—
 ()<Speaker></Speaker>||<SE1>AVG_XXS_kick</SE1><震屏3>:The vampiress collapses on the ground.
-()<Speaker>Girl in an Imp Costume</Speaker>||<SE1>AVG_Pause</SE1>:Aaaaaaahhhh!!!
+()<Speaker>Девушка в костюме бесёнка</Speaker>||<SE1>AVG_Pause</SE1>:Aaaaaaahhhh!!!
 ()<Speaker></Speaker>||<SE2>Gunfight</SE2><CGDelay>0.2</CGDelay>:
 ()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=5%%delay=0.1%%range=4</controll_shake><SE1>Battlefield</SE1><SE1>Battlefield</SE1>:Bang-bang-bang! +Explosions and gunshots erupt, sending the crowd scurrying in all directions...
 ()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:Beep. +The Halloween video clip stops playing on the large display screen in the square.
@@ -45,13 +45,13 @@ Nyto(1)<Speaker>Leader of Team "Nemhran"</Speaker><scan><通讯框>||:<color=#00
 ()||<白屏1><CGDelay>0.7</CGDelay>:
 ()<Speaker></Speaker>||<白屏2><BGM>BGM_Empty</BGM><BIN>96</BIN><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<BGM>BGM_23S_Winter_Night</BGM>:The rich and colorful symphony is accompanied by downy artificial snow, which flutters around the person in the middle of the stage. +Standing at center stage, Embla seems extremely out of place with her surroundings.
-NPC_Embla_RPK(3)<Speaker>Embla</Speaker>||:Now we are already again at the end of our wits, where the understanding of you men runs wild. +Why didst thou enter into fellowship with us, if thou canst not carry it out? +Wilt fly, and art not secure against dizziness? +Did we thrust ourselves upon thee, or thou thyself upon us?
+NPC_Embla_RPK(3)<Speaker>Эмбла</Speaker>||:Now we are already again at the end of our wits, where the understanding of you men runs wild. +Why didst thou enter into fellowship with us, if thou canst not carry it out? +Wilt fly, and art not secure against dizziness? +Did we thrust ourselves upon thee, or thou thyself upon us?
 ()||<白屏1>:
 ()<Speaker></Speaker>||<白屏2><BIN>719</BIN><SE1>ClothingUp</SE1>:A followspot shines upon Embla. +She can sense AK-12's presence even if she cannot see her.
-NPC_Embla_RPK(3)<Speaker>Embla</Speaker>||:Rescue her? +Who was it that plunged her into ruin? I, or thou? +I will convey thee there; I will becloud the jailer's senses—get possession of the key... +And lead her forth with human hand!
+NPC_Embla_RPK(3)<Speaker>Эмбла</Speaker>||:Rescue her? +Who was it that plunged her into ruin? I, or thou? +I will convey thee there; I will becloud the jailer's senses—get possession of the key... +And lead her forth with human hand!
 ()<Speaker></Speaker>||<CGDelay>0.2</CGDelay><SE1>ClothingUp</SE1>:
 ()<Speaker></Speaker>||<SE1>AVG_weapon_reload</SE1>:Embla reaches into the folds of her long skirts and reveals a bloodstained pistol pinned to herself. +It is the MP-443 that used to be Angelia's sidearm.
-NPC_Embla_RPK(3)<Speaker>Embla</Speaker>||:Though reluctant we part, no ball on earth may dance eternal. +Now let Act Three—Mephistopheles' Sacrifice—begin!
+NPC_Embla_RPK(3)<Speaker>Эмбла</Speaker>||:Though reluctant we part, no ball on earth may dance eternal. +Now let Act Three—Mephistopheles' Sacrifice—begin!
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><震屏3><SE1>AVG_pistol_finalshot_n</SE1>:Bang! Embla raises the MP-433 and pulls the trigger, firing a bullet into the auditorium.
 ()<Speaker></Speaker>||<SE1>AVG_21Winter_Open_Light</SE1><BIN>9</BIN><震屏3><关闭蒙版>:Snap. +Right on cue, all the lights go out in the hall.
 NPC-AK12Mod#隐身(0)<Speaker>AK-12</Speaker>||:...
@@ -94,10 +94,10 @@ AK15MOD(3)<Speaker>AK-15</Speaker><scan><通讯框>||:<color=#00CCFF>...</color>
 ()<Speaker></Speaker>||<黑点2>:With the withdrawal of the two DEFY members, the spacious and battered theater grows still and quiet again. +All that's left in here are several erect fire barriers, Embla, who is nowhere to be seen, and AK-12, who is lurking in the shadows.
 ()<Speaker></Speaker>||<BGM>Campaion-70</BGM><SE1>AVG_Cloak_Whoosh</SE1>:Whoosh. +The curtains are drawn once more.
 ()<Speaker></Speaker>||<关闭蒙版><SE1>AVG_21Winter_Open_Light</SE1><白屏2><BIN>96</BIN>:Snap—a followspot shines upon the stage. +Embla is captured in a harsh beam of light.
-NPC_Embla_RPK(3)<Speaker>Embla</Speaker>||<SE1>ClothingUp</SE1>:The Devil was but an angel once, and angels, in their time, shall fall to devilry. +The barter of the human soul drifts upon the tides of desire, rising and sinking with its restless waves. +My companion, you ask whither we now tread— +My journey ends here, this day, in this very hour, for my return lies in the eternal now.
+NPC_Embla_RPK(3)<Speaker>Эмбла</Speaker>||<SE1>ClothingUp</SE1>:The Devil was but an angel once, and angels, in their time, shall fall to devilry. +The barter of the human soul drifts upon the tides of desire, rising and sinking with its restless waves. +My companion, you ask whither we now tread— +My journey ends here, this day, in this very hour, for my return lies in the eternal now.
 ()<Speaker></Speaker>||<SE1>AVG_The_Division_Grenade</SE1><CGDelay>1.2</CGDelay>:
 ()<Speaker></Speaker>||<SE1>Stop_AVG_loop</SE1>:Embla's eyes glisten as she sings with great emotion, paying no heed to the few spherical objects lobbed at the stage.
-NPC_Embla_RPK(3)<Speaker>Embla</Speaker>||:And you—nowhere may you go, for this world has long since cast us out, leaving no place for our weary souls to dwe—
+NPC_Embla_RPK(3)<Speaker>Эмбла</Speaker>||:And you—nowhere may you go, for this world has long since cast us out, leaving no place for our weary souls to dwe—
 ()<Speaker></Speaker>||<白屏2><SE1>AVG_rifle_finalshot_n</SE1><震屏3>:
 ()<Speaker></Speaker>||<SE1>AVG_Bullet_Hit_Body</SE1>:Before Embla can finish her final phrase, a 5.45x39mm round tears through the air and hits her in the chest—where her neural cloud would have been.
 ()<Speaker></Speaker>||<震屏3><SE1>AVG_pistol_finalshot_n</SE1><CGDelay>0.1</CGDelay>:
@@ -108,7 +108,7 @@ NPC_Embla_RPK(3)<Speaker>Embla</Speaker>||:And you—nowhere may you go, for thi
 ()||<黑屏1><CGDelay>0.7</CGDelay>:
 NPC-AK12Mod#隐身(3)<Speaker>AK-12</Speaker><GradientShow>2</GradientShow>||<黑屏2><CGDelay>1</CGDelay>:
 NPC-AK12Mod#隐身(3)<Speaker>AK-12</Speaker>||<BGM>BGM_TalesofTheBlackFreighter</BGM>:You will meet your end today. Right now.
-NPC_Embla_RPK(5)<Speaker>Embla</Speaker><Shake>||<CGDelay>0.5</CGDelay>:I have been waiting for this moment the whole time.
+NPC_Embla_RPK(5)<Speaker>Эмбла</Speaker><Shake>||<CGDelay>0.5</CGDelay>:I have been waiting for this moment the whole time.
 ()<Speaker></Speaker>||<BIN>9</BIN><SE1>Explode</SE1>:BOOM...
 ()||<黑屏1><CGDelay>0.7</CGDelay>:
 ()<Speaker></Speaker>||<BIN>9</BIN><SE1>AVG_Water_Drip</SE1><黑屏2><common_effect>%%code=2024074_RPKDeath%%</common_effect><CGDelay>7</CGDelay>:
@@ -116,34 +116,34 @@ NPC_Embla_RPK(5)<Speaker>Embla</Speaker><Shake>||<CGDelay>0.5</CGDelay>:I have b
 ()<Speaker></Speaker>||<SE1>Stop_AVG_loop</SE1>:
 ()<Speaker></Speaker>||<SE1>AVG_weapon_reload</SE1>:She shoves its muzzle right against Embla's forehead.
 ()<Speaker>AK-12</Speaker>||:...I really can't stand you.
-()<Speaker>Embla</Speaker>||:That's only natural. You SHOULD hate me. +After all, I'm neither as useful as 15 nor as obedient as 94.
+()<Speaker>Эмбла</Speaker>||:That's only natural. You SHOULD hate me. +After all, I'm neither as useful as 15 nor as obedient as 94.
 ()<Speaker>AK-12</Speaker>||:...
-()<Speaker>Embla</Speaker>||:And yet, you still transferred something as important as the command authorization of Task Force DEFY to me. +Have you been regretting this decision day and night since you left Avernus?
+()<Speaker>Эмбла</Speaker>||:And yet, you still transferred something as important as the command authorization of Task Force DEFY to me. +Have you been regretting this decision day and night since you left Avernus?
 ()<Speaker>AK-12</Speaker>||:That's right. Even now... +I still don't understand your actions.
-()<Speaker>Embla</Speaker>||:That can't be true, AK-12. +You understand what I'm trying to achieve better than anyone else.
+()<Speaker>Эмбла</Speaker>||:That can't be true, AK-12. +You understand what I'm trying to achieve better than anyone else.
 ()<Speaker>AK-12</Speaker>||:Don't be ridiculous.
-()<Speaker>Embla</Speaker>||:Because what you're about to do... and what I'm doing... +...Are one and the same. +We are walking down the same path, 12.
+()<Speaker>Эмбла</Speaker>||:Because what you're about to do... and what I'm doing... +...Are one and the same. +We are walking down the same path, 12.
 ()<Speaker>AK-12</Speaker>||:I'm not like you. +I will never make a deal with the Devil.
-()<Speaker>Embla</Speaker>||:Just as Ange was not like Shaw. +Ange didn't mind getting her own hands dirty. +So that you can maintain your moral high ground.
+()<Speaker>Эмбла</Speaker>||:Just as Ange was not like Shaw. +Ange didn't mind getting her own hands dirty. +So that you can maintain your moral high ground.
 ()<Speaker>AK-12</Speaker>||:Save it. Your sophistry doesn't work on me.
-()<Speaker>Embla</Speaker>||:Really?
+()<Speaker>Эмбла</Speaker>||:Really?
 ()<Speaker>AK-12</Speaker>||:94 and 15 have been lured away by your little diversion. +Feel free to continue.
-()<Speaker>Embla</Speaker>||:That just shows how well you know me, doesn't it? +So, are you ready? +This final ending scene can't be performed solo.
+()<Speaker>Эмбла</Speaker>||:That just shows how well you know me, doesn't it? +So, are you ready? +This final ending scene can't be performed solo.
 ()<Speaker>AK-12</Speaker>||:One of the reasons I still walk this earth...
 ()<Speaker>AK-12</Speaker>||:...Is to kill you.
-()<Speaker>Embla</Speaker>||:Hm, that expression is on point, 12. +It is absolutely perfect for this stage... this performance... this dramatic stand-off between you and me.
+()<Speaker>Эмбла</Speaker>||:Hm, that expression is on point, 12. +It is absolutely perfect for this stage... this performance... this dramatic stand-off between you and me.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>9</BIN><关闭蒙版><黑屏2>:
 ()<Speaker></Speaker>||<CGDelay>3</CGDelay><SE1>AVG_weapon_reload</SE1><common_effect>%%code=202407_AK12%%</common_effect>:
-()<Speaker>Embla</Speaker>||:I don't think I've ever seen you so angry.
-()<Speaker>Embla</Speaker>||<CGDelay>0.6</CGDelay>:Bit of a shame that Ange never got to see it.
+()<Speaker>Эмбла</Speaker>||:I don't think I've ever seen you so angry.
+()<Speaker>Эмбла</Speaker>||<CGDelay>0.6</CGDelay>:Bit of a shame that Ange never got to see it.
 ()<Speaker>AK-12</Speaker>||:Back then... why did you take my neural cloud? +...Why did you betray Ange...?
-()<Speaker>Embla</Speaker>||:Haven't you figured it out already? +I was given orders by the Earl even before we went to Bremen— +To infiltrate Avernus and bring back Paradeus' secrets.
+()<Speaker>Эмбла</Speaker>||:Haven't you figured it out already? +I was given orders by the Earl even before we went to Bremen— +To infiltrate Avernus and bring back Paradeus' secrets.
 ()<Speaker>AK-12</Speaker>||:That's not the answer.
-()<Speaker>Embla</Speaker>||:There really is no deceiving you.
+()<Speaker>Эмбла</Speaker>||:There really is no deceiving you.
 ()<Speaker>AK-12</Speaker>||:During that game, you were the "ghost". +Your word was "Shaw".
 ()<Speaker></Speaker>||:Embla smiles.
-()<Speaker>Embla</Speaker>||:AK-12, out of everyone in Task Force DEFY, you really are the one who knows me best. +I would love nothing more than to chat with you a little longer, but our time is sadly running out. +Now, let's finish this little Easter egg I've placed in the play—the real climax of the show...
+()<Speaker>Эмбла</Speaker>||:AK-12, out of everyone in Task Force DEFY, you really are the one who knows me best. +I would love nothing more than to chat with you a little longer, but our time is sadly running out. +Now, let's finish this little Easter egg I've placed in the play—the real climax of the show...
 ()<Speaker></Speaker>||<narrator><BGM>BGM_Empty</BGM><BIN>9</BIN><关闭蒙版>:"Pandora".
 ()||<黑屏1><CGDelay>0.7</CGDelay>:
 ()<Speaker></Speaker>||<common_effect>%%code=AVG_xiaxue%%</common_effect><黑屏2><BIN>554</BIN>:Large display screen, Roemerberg, Frankfurt District.
@@ -153,28 +153,28 @@ NPC_Embla_RPK(5)<Speaker>Embla</Speaker><Shake>||<CGDelay>0.5</CGDelay>:I have b
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM>:The repeating chant comes to an end.
 ()||<白屏1><CGDelay>0.7</CGDelay>:
 ()<Speaker></Speaker>||<白屏2><BIN>737</BIN><SE1>AVG_whitenoise</SE1>:Pzzzt... The large screen flickers back to life.
-()<Speaker>Embla</Speaker>||<BGM>BGM_Hume_ImFutue_Main</BGM>:Good evening, ladies and gentlemen, and Happy Halloween. +Please indulge me as I play a little Halloween trick.
+()<Speaker>Эмбла</Speaker>||<BGM>BGM_Hume_ImFutue_Main</BGM>:Good evening, ladies and gentlemen, and Happy Halloween. +Please indulge me as I play a little Halloween trick.
 ()<Speaker></Speaker>||:Embla smiles. +The smile can be seen not only in Roemerberg, but also on the large display screen in the Roemer itself. +As well as on the feed of all major television broadcasting stations.
-()<Speaker>Embla</Speaker>||:Allow me to introduce myself—I am Angelia, a special agent of the Neo-Soviet Union. +I am also RPK-16, a tactical Doll created by Doctor Samantha Shaw.
+()<Speaker>Эмбла</Speaker>||:Allow me to introduce myself—I am Angelia, a special agent of the Neo-Soviet Union. +I am also RPK-16, a tactical Doll created by Doctor Samantha Shaw.
 ()||<黑屏1><CGDelay>0.7</CGDelay>:
 ()<Speaker></Speaker>||<黑屏2><关闭蒙版><BIN>738</BIN><CGDelay>0.3</CGDelay>:
-()<Speaker>Embla</Speaker>||:But now, I have decided to name myself Embla Petrovskaya.
+()<Speaker>Эмбла</Speaker>||:But now, I have decided to name myself Embla Petrovskaya.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay>:
 ()||<黑屏1><CGDelay>0.7</CGDelay>:
-()<Speaker>Embla</Speaker>||<黑屏2><BIN>736</BIN><CGDelay>0.5</CGDelay>:Because I have been reborn.
-()<Speaker>Embla</Speaker>||<CGDelay>0.5</CGDelay>:And I have gained immortality.
+()<Speaker>Эмбла</Speaker>||<黑屏2><BIN>736</BIN><CGDelay>0.5</CGDelay>:Because I have been reborn.
+()<Speaker>Эмбла</Speaker>||<CGDelay>0.5</CGDelay>:And I have gained immortality.
 ()||<黑屏1><CGDelay>0.7</CGDelay>:
 ()<Speaker></Speaker>||<BIN>222</BIN><黑屏2><CGDelay>0.5</CGDelay>:
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:...Good, she has completed our mission. +The moment is finally upon us.
-NPC-MorridowNew(0)<Speaker>Morridow</Speaker>||:Something's not right! Look, she's bleeding!
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:...Haven't Task Force DEFY been drawn away...?
-NPC-MorridowNew(0)<Speaker>Morridow</Speaker>||:One of them stayed behind.
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:...Good, she has completed our mission. +The moment is finally upon us.
+NPC-MorridowNew(0)<Speaker>Морридоу</Speaker>||:Something's not right! Look, she's bleeding!
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:...Haven't Task Force DEFY been drawn away...?
+NPC-MorridowNew(0)<Speaker>Морридоу</Speaker>||:One of them stayed behind.
 ()||<黑屏1><CGDelay>0.7</CGDelay>:
 ()<Speaker></Speaker>||<BIN>728</BIN><黑屏2><CGDelay>0.3</CGDelay>:
-()<Speaker>Embla</Speaker>||:I have a face that will never be ravaged by age... +A constitution far superior to an ordinary human's... +And a heart that is forever young.
+()<Speaker>Эмбла</Speaker>||:I have a face that will never be ravaged by age... +A constitution far superior to an ordinary human's... +And a heart that is forever young.
 ()<Speaker></Speaker>||:Embla's serene smile never wavers even though her body is drenched in blood. +Blood pumping from her heart.
-()<Speaker>Embla</Speaker>||:...The technology that has made me thus... +...Came from the Relics. +It is truly a miracle.
-()<Speaker>Embla</Speaker>||:It was I who killed Shaw. +It was also I who killed Angelia. +Because they were opposed to introducing such great technology to the world.
+()<Speaker>Эмбла</Speaker>||:...The technology that has made me thus... +...Came from the Relics. +It is truly a miracle.
+()<Speaker>Эмбла</Speaker>||:It was I who killed Shaw. +It was also I who killed Angelia. +Because they were opposed to introducing such great technology to the world.
 ()<Speaker>AK-12</Speaker>||:Because they knew that the Relics are a gift from the Devil. +They are "Pandora's Box", whose opening would be the original sin that leads to the fall of man.
 ()<Speaker></Speaker>||<CGDelay>0.6</CGDelay><SE1>AVG_rifle_finalshot_n</SE1><BIN>9</BIN>:Bang!
 ()<Speaker></Speaker>||:A gunshot rings out, and a fountain of blood spurts out of the woman named Embla.

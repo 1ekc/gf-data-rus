@@ -1,44 +1,44 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<BIN>356</BIN><黑屏2><BGM>BGM_Brain</BGM>:A week later, in a temporary Vory hideout.
 ()<Speaker></Speaker>||<SE1>AVG_weapon_reload</SE1>:Gleb checks his guns and ammo, then stands up and stares intently at the model of the bar in front of him.
-NPC_girill(2)<Speaker>Gleb</Speaker>||:Has the message been relayed? Do they know their respective tasks?
-NPC-Elijah(0)<Speaker>Valeriya</Speaker>||:Yes, I've checked and double-checked.
+NPC_girill(2)<Speaker>Глеб</Speaker>||:Has the message been relayed? Do they know their respective tasks?
+NPC-Elijah(0)<Speaker>Валерия</Speaker>||:Yes, I've checked and double-checked.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Valeriya slowly steps out of the shadowed doorway and adjusts her husband's tie with her cold hands.
-NPC-Elijah(0)<Speaker>Valeriya</Speaker>||:Per your instructions, their submachine guns have been fitted with suppressors and they're all wearing soft-soled shoes, so they won't make noise while walking on wooden floorboards.
-NPC_girill(2)<Speaker>Gleb</Speaker>||:What about the axe I asked for?
+NPC-Elijah(0)<Speaker>Валерия</Speaker>||:Per your instructions, their submachine guns have been fitted with suppressors and they're all wearing soft-soled shoes, so they won't make noise while walking on wooden floorboards.
+NPC_girill(2)<Speaker>Глеб</Speaker>||:What about the axe I asked for?
 ()<Speaker></Speaker>||:Valeriya points to the sofa beside the door—an arc of gleaming white light lies on the tattered black leather, radiating cold menace.
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:Gleb smiles and hefts the axe. He strokes its blade carefully before swiftly fastening it behind him.
-NPC_girill(2)<Speaker>Gleb</Speaker>||:There's nothing better than this for chopping off fingers. +The "Chief Financier" will surely be happy with our gift... Don't you think, my dear Valyusha?
-NPC-Elijah(0)<Speaker>Valeriya</Speaker>||:...
+NPC_girill(2)<Speaker>Глеб</Speaker>||:There's nothing better than this for chopping off fingers. +The "Chief Financier" will surely be happy with our gift... Don't you think, my dear Valyusha?
+NPC-Elijah(0)<Speaker>Валерия</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Open</SE1>:Gleb laughs as he pushes the door open. Four henchmen are outside, waiting for orders.
-NPC_girill(2)<Speaker>Gleb</Speaker>||:Tonight, we drink our enemies' blood! +<size=50>MOVE OUT!</size>
+NPC_girill(2)<Speaker>Глеб</Speaker>||:Tonight, we drink our enemies' blood! +<size=50>MOVE OUT!</size>
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>9</BIN><黑屏2><BGM>BGM_Empty</BGM>:...
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>168</BIN><黑屏2><BGM>GF_21winter_avg_nightbar</BGM>:It is in the dead of winter, and the city is shrouded in darkness—naturally, this also includes a little bar called the "Lubyanka". +However, very few people know that this unassuming bar often receives guests from the Neo-Soviet government—they come here to relax and wash away the fatigue of daily life with alcohol. +This is their heaven of intoxication, and also Gleb's current hunting ground.
 ()<Speaker></Speaker>||<SE1>AVG_footsteps_woodfloor</SE1><SE1>AVG_footsteps_cave</SE1>:Early in the morning, two men in black walk up to the door of the "Lubyanka" bar, and then they suddenly stop.
-()<Speaker>Guard</Speaker>||<SE1>Stop_AVG_loop</SE1>:Please show—
+()<Speaker>Стражник</Speaker>||<SE1>Stop_AVG_loop</SE1>:Please show—
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=6</controll_shake><SE1>AVG_gun_silencer</SE1><SE1>AVG_Bullet_Drop</SE1>:Bang!
 ()<Speaker></Speaker>||<BGM>GF_21winter_battle_3</BGM><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=6</controll_shake><SE1>AVG_gun_silencer</SE1><SE1>AVG_Bullet_Drop</SE1>:Bang! +Before the two guards can finish, they are shot dead by the men in black.
 ()<Speaker></Speaker>||<震屏3><BIN>313</BIN><SE1>AVG_Door_Hit</SE1>:The men in black kick open the "Lubyanka" bar's main door—
 ()<Speaker></Speaker>||<BIN>9</BIN><SE1>AVG_The_Division_Machine_Gun_Tower_Shooting</SE1>:Bangbangbang— +They sweep the counter with withering firepower, like they've rehearsed this before...
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>313</BIN><黑点2><SE1>AVG_Team_Running</SE1>:A moment later, six people emerge from the three doors of the bar and meet again in the center of the first floor.
-NPC-Elijah(0)<Speaker>Valeriya</Speaker>||:We've executed all the guards outside. The interior of the first floor has been cleared. No sign of the target.
-NPC_girill(2)<Speaker>Gleb</Speaker>||:Very good. Stay here and fortify a position. I'll handle the second floor.
+NPC-Elijah(0)<Speaker>Валерия</Speaker>||:We've executed all the guards outside. The interior of the first floor has been cleared. No sign of the target.
+NPC_girill(2)<Speaker>Глеб</Speaker>||:Very good. Stay here and fortify a position. I'll handle the second floor.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Gleb smiles savagely as he pats Valeriya's shoulder, then pivots on his heel before stepping over the remains of the ruined crystal chandeliers and treading on a bloodstained icon. He raises his gun and head upstairs...
 ()||<黑点1>:
 ()<Speaker></Speaker>||<BIN>9</BIN><黑点2>:Inside a certain room on the second floor of the "Lubyanka" bar.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>97</BIN><Night>:An important government official lies on a sofa under the flickering candlelight in the darkness. It's clear from the smile on his face that he is still lost in his warm, inebriated dreams.
 ()<Speaker></Speaker>||<震屏3><SE1>AVG_Punch_Hit</SE1>:With a "thud", a mighty force flings him to the ground and the back of his half-bald head smashes into the ground.
-()<Speaker>Political Dignitary</Speaker>||:(Winces) ...Who the f*ck hit me...?!
+()<Speaker>Политический сановник</Speaker>||:(Winces) ...Who the f*ck hit me...?!
 ()<Speaker></Speaker>||:The dignitary rubs his head and sits up groggily, half-awake and half asleep as he belches several times, releasing the stench of alcohol into the air.
 ()<Speaker></Speaker>||<SE1>Select</SE1>:Gleb smiles and takes a handgun out of its holster. +The combination of the sensation of cool metal on his forehead, the heavy smell of gun oil and the sound of a round chambering are what bring the official to his senses.
-()<Speaker>Political Dignitary</Speaker>||:You... What the hell are you doing?! Do you know who I am?!
+()<Speaker>Политический сановник</Speaker>||:You... What the hell are you doing?! Do you know who I am?!
 ()<Speaker></Speaker>||:Gleb laughs, and there is an added layer of nuance to his mirth—how could a mover and shaker like him possibly remember a petty little KGB agent like himself? +And he's not the only one; why would any of these so-called "cake-eaters", who never wanted for anything, even bother worrying about maggots like him?
-()<Speaker>Political Dignitary</Speaker>||:I-I'll pay you anything, just name your price! I stake my life on it...
-NPC_girill(2)<Speaker>Gleb</Speaker>||:No need for that, sir. I'm simply here on behalf of the "Chief Financier" to give you his regards. +Sweet dreams.
+()<Speaker>Политический сановник</Speaker>||:I-I'll pay you anything, just name your price! I stake my life on it...
+NPC_girill(2)<Speaker>Глеб</Speaker>||:No need for that, sir. I'm simply here on behalf of the "Chief Financier" to give you his regards. +Sweet dreams.
 ()<Speaker></Speaker>||<SE1>AVG_gun_silencer</SE1><controll_shake>%%type_id=2%%duration=0.5%%delay=0.1%%range=8</controll_shake><SE1>AVG_Bullet_Drop</SE1>:Bang! +After a gunshot, the political dignitary collapses into a pool of blood.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Gleb smiles in satisfaction and lifts the man's right hand—just as he remembered, he has a ruby ring on his right ring finger that proves his identity.
 ()<Speaker></Speaker>||:Gleb grins as he takes out the axe at his back...

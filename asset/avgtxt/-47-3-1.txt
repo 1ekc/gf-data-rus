@@ -1,20 +1,20 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker>Server</Speaker>||<BIN>97</BIN><BGM>GF_Swim_Marnie</BGM><黑屏2>:Miss Snow, we have been looking forward to your arrival! +We have arranged a private waiting area for you. Should I escort you there?
-NPC_baolan(2)<Speaker>Paula Snow</Speaker>||:...Uh, no thank you. I can make my way there on my own.
-NPC_baolan(2)<Speaker>Server</Speaker>||:This bottle of champagne has been reserved specially for you—your favorite year.
+()<Speaker>Сервер</Speaker>||<BIN>97</BIN><BGM>GF_Swim_Marnie</BGM><黑屏2>:Miss Snow, we have been looking forward to your arrival! +We have arranged a private waiting area for you. Should I escort you there?
+NPC_baolan(2)<Speaker>Пола Сноу</Speaker>||:...Uh, no thank you. I can make my way there on my own.
+NPC_baolan(2)<Speaker>Сервер</Speaker>||:This bottle of champagne has been reserved specially for you—your favorite year.
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Drink_Tea</SE1>:The server hands over a champagne flute filled with pale golden liquid smelling of aromatic mixed fruit.
-NPC_baolan(2)<Speaker>Paula Snow</Speaker>||:...Thank you.
-NPC_baolan(2)<Speaker>Server</Speaker>||:I hope it is to your liking. +Please enjoy the ball tonight.
-NPC_baolan(2)<Speaker>Paula Snow</Speaker>||:...Sure.
+NPC_baolan(2)<Speaker>Пола Сноу</Speaker>||:...Thank you.
+NPC_baolan(2)<Speaker>Сервер</Speaker>||:I hope it is to your liking. +Please enjoy the ball tonight.
+NPC_baolan(2)<Speaker>Пола Сноу</Speaker>||:...Sure.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>139</BIN><黑屏2><SE1>AVG_door_elecport</SE1>:Backstage area of the charity ball.
-NPC_baolan(0)<Speaker>Paula Snow</Speaker>||:Phew... I'm finally in!
+NPC_baolan(0)<Speaker>Пола Сноу</Speaker>||:Phew... I'm finally in!
 NPC_baolan(0);MDR(4)<Speaker>MDR</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Please, you just walked through the door! Why are you so nervous?!</color>
-NPC_baolan(0);NPC_baolan(4)<Speaker>Paula Snow</Speaker><scan><通讯框>||:<color=#00CCFF>Miss Lewis is doing a wonderful job.</color> +<color=#00CCFF>Even I can't impersonate someone else with so little time to prepare.</color>
+NPC_baolan(0);NPC_baolan(4)<Speaker>Пола Сноу</Speaker><scan><通讯框>||:<color=#00CCFF>Miss Lewis is doing a wonderful job.</color> +<color=#00CCFF>Even I can't impersonate someone else with so little time to prepare.</color>
 NPC_baolan(2)<Speaker>Lewis</Speaker>;NPC_baolan(4)<scan><通讯框>||:You're too kind, Lady Paula!!!
-NPC_baolan(2);NPC_baolan(4)<Speaker>Paula Snow</Speaker><scan><通讯框>||:<color=#00CCFF>Just Paula, please. That's what my friends call me.</color>
+NPC_baolan(2);NPC_baolan(4)<Speaker>Пола Сноу</Speaker><scan><通讯框>||:<color=#00CCFF>Just Paula, please. That's what my friends call me.</color>
 NPC_baolan(0)<Speaker>Lewis</Speaker>;NPC_baolan(4)<scan><通讯框>||:P...Paula, c-can I really call you that?
-NPC_baolan(0);NPC_baolan(4)<Speaker>Paula Snow</Speaker><scan><通讯框>||:<color=#00CCFF>Of course, you are all my friends.</color>
+NPC_baolan(0);NPC_baolan(4)<Speaker>Пола Сноу</Speaker><scan><通讯框>||:<color=#00CCFF>Of course, you are all my friends.</color>
 NPC_baolan(2)<Speaker>Lewis</Speaker>;NPC_baolan(4)<scan><通讯框>||:This...This makes me so happy!!!
 NPC_baolan(2);Welrod(2)<Speaker>Welrod MkII</Speaker><scan><通讯框>||:<color=#00CCFF>May I remind you that you're on a mission here.</color>
 NPC_baolan(0)<Speaker>Lewis</Speaker>||:Oh, right, I am the superstar Paula Snow, here to find the man with feather cufflinks!
@@ -31,25 +31,25 @@ NPC_baolan(4)<Speaker>???</Speaker>||:That's a real shame.
 NPC-handyman(0)<Speaker>???</Speaker>||:I thought you're the main act tonight. Why are you here so early?
 NPC_baolan(0)<Speaker>Lewis</Speaker>;NPC-handyman(0)||:...That's none of your business.
 NPC_baolan(0);NPC-handyman(0)<Speaker>???</Speaker>||:??? +Paula?
-NPC_baolan(0);NPC_baolan(0)<Speaker>Paula Snow</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>...Um, that's Kane, the male lead in "The Wave Wrangler".</color>
+NPC_baolan(0);NPC_baolan(0)<Speaker>Пола Сноу</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>...Um, that's Kane, the male lead in "The Wave Wrangler".</color>
 NPC_baolan(1)<Speaker>Lewis</Speaker>;NPC_baolan(0)||:Oh my god, he looks so different in real life! Even his fans wouldn't recognize him in person!
-NPC_baolan(1);NPC-handyman(0)<Speaker>Kane</Speaker>||:Paula? +Who are you talking to?
+NPC_baolan(1);NPC-handyman(0)<Speaker>Кейн</Speaker>||:Paula? +Who are you talking to?
 NPC_baolan(1);MDR(4)<Speaker>MDR</Speaker><scan><通讯框>||:<color=#00CCFF>He means you!</color>
 NPC_baolan(4)<Speaker>Lewis</Speaker>||<SE1>AVG_tele_disconnect</SE1>:Oh, nothing. I'm just feeling a bit tired today. I thought I'd come early so that I can leave and turn in early as well.
-NPC_baolan(4);NPC-handyman(0)<Speaker>Kane</Speaker>||:Are you drunk? +These kinds of charity balls don't tend to end before midnight, not to mention you're the final act. You can't leave early...
-NPC_baolan(4);NPC-handyman(0)<Speaker>Kane</Speaker>||:You should go easy on the booze and drink some more coffee. +Or...we could do something else to clear your head?
+NPC_baolan(4);NPC-handyman(0)<Speaker>Кейн</Speaker>||:Are you drunk? +These kinds of charity balls don't tend to end before midnight, not to mention you're the final act. You can't leave early...
+NPC_baolan(4);NPC-handyman(0)<Speaker>Кейн</Speaker>||:You should go easy on the booze and drink some more coffee. +Or...we could do something else to clear your head?
 NPC_baolan(0)<Speaker>Lewis</Speaker>||:...I don't need booze or coffee.
 NPC_baolan(0);M200(4)<Speaker>M200</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Jeez, even celebrities have to suffer so much harassment.</color>
-NPC_baolan(0);NPC_baolan(0)<Speaker>Paula Snow</Speaker><scan><通讯框>||:<color=#00CCFF>...Actors are always different from the roles they play in movies.</color> +<color=#00CCFF>Movies are art, after all, and ordinary people have no place in art.</color>
+NPC_baolan(0);NPC_baolan(0)<Speaker>Пола Сноу</Speaker><scan><通讯框>||:<color=#00CCFF>...Actors are always different from the roles they play in movies.</color> +<color=#00CCFF>Movies are art, after all, and ordinary people have no place in art.</color>
 NPC_baolan(0);NPC_baolan(4)<Speaker>Lewis</Speaker>;NPC_baolan(0)||:I feel so sorry that you have to deal with people like this, Paula!
 NPC_baolan(0);Thunder50(2)<Speaker>Thunder</Speaker><scan><通讯框>||:<color=#00CCFF>Your priority is to search for the man with the feather cufflinks. Don't get distracted.</color>
 NPC_baolan(0)<Speaker>Lewis</Speaker>||<SE1>AVG_tele_disconnect</SE1>:Alright!
-NPC-handyman(0)<Speaker>Kane</Speaker>||:Paula, what's wrong with you today? You don't seem to be paying any attention to me.
+NPC-handyman(0)<Speaker>Кейн</Speaker>||:Paula, what's wrong with you today? You don't seem to be paying any attention to me.
 NPC_baolan(0)<Speaker>Lewis</Speaker>;NPC-handyman(0)||:(You've got to have something that's worth my attention, for god's sake!) +...No, I'm just not feeling very well.
-NPC_baolan(0);NPC-handyman(0)<Speaker>Kane</Speaker>||:Does seeing me not cheer you up? Shouldn't that have cured you of whatever it is?
+NPC_baolan(0);NPC-handyman(0)<Speaker>Кейн</Speaker>||:Does seeing me not cheer you up? Shouldn't that have cured you of whatever it is?
 NPC_baolan(0)<Speaker>Lewis</Speaker>;NPC-handyman(0)||:...
 NPC_baolan(0)<Speaker>Lewis</Speaker>;NPC-handyman(0)||:Sorry, I need to go!
-NPC_baolan(0);NPC-handyman(0)<Speaker>Kane</Speaker>||:Wait, you've got to explain yourself...!
+NPC_baolan(0);NPC-handyman(0)<Speaker>Кейн</Speaker>||:Wait, you've got to explain yourself...!
 NPC_baolan(0)<Speaker>Lewis</Speaker><Shake>0.1</Shake>||<SE1>ClothingUp</SE1>:Ugh... Don't touch me... Whoa!
 ()<Speaker></Speaker>||:While pulling away from Kane, Lewis slips, but just before she falls, another pair of arms catch her.
 NPC_baolan(0)<Speaker>Lewis</Speaker>||:Oh, sorry...
@@ -68,7 +68,7 @@ NPC_baolan(2);NPC_girill(0)<Speaker>???</Speaker>||:Huh... I thought female cele
 NPC_baolan(2)<Speaker>Lewis</Speaker>;NPC_girill(0)||:...Fruit is fine.
 NPC_baolan(2);NPC_girill(0)<Speaker>???</Speaker>||:Then should we head over to the resting area now?
 NPC_baolan(4)<Speaker>Lewis</Speaker>||:Sure.
-NPC-handyman(0)<Speaker>Kane</Speaker>||:Hey, Paula! You're just leaving with him? Do you know him?
+NPC-handyman(0)<Speaker>Кейн</Speaker>||:Hey, Paula! You're just leaving with him? Do you know him?
 NPC_baolan(0)<Speaker>Lewis</Speaker>||:...
 Welrod(2)<Speaker>Welrod MkII</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Paula, do you know this man?</color>
 M200(4)<Speaker>M200</Speaker><scan><通讯框>||:<color=#00CCFF>Paula?</color>
@@ -78,24 +78,24 @@ Welrod(2)<Speaker>Welrod MkII</Speaker><scan><通讯框>||:<color=#00CCFF>It cou
 NPC_baolan(1)<Speaker>Lewis</Speaker>||<SE1>AVG_tele_disconnect</SE1>:Huh?! But I...
 NPC_girill(2)<Speaker>???</Speaker>||<BGM>BGM_Empty</BGM>:Alright, missy. He's gone now, so you can drop the act. +Hand it to me.
 NPC_baolan(0)<Speaker>Lewis</Speaker>;NPC_girill(2)||:...Who are you?
-NPC_baolan(0);NPC_girill(2)<Speaker>Valentin</Speaker>||:You can call me Valentin. +I'm generally very patient with pretty girls, but there's a limit even to my patience.
+NPC_baolan(0);NPC_girill(2)<Speaker>Валентин</Speaker>||:You can call me Valentin. +I'm generally very patient with pretty girls, but there's a limit even to my patience.
 NPC_baolan(4)<Speaker>Lewis</Speaker>;NPC_girill(2)||:Really? Same here! +Actually, I don't quite understand...
-NPC_girill(2)<Speaker>Valentin</Speaker>||:...Don't play dumb with me. Surely you know what's good for you, missy?
+NPC_girill(2)<Speaker>Валентин</Speaker>||:...Don't play dumb with me. Surely you know what's good for you, missy?
 Welrod(2)<Speaker>Welrod MkII</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>What's going on?</color>
 Thunder50(2)<Speaker>Thunder</Speaker><scan><通讯框>||:<color=#00CCFF>I have a bad feeling about this...</color>
 ()<Speaker></Speaker>||<SE1>AVG_alarm</SE1><BGM>BGM_Empty</BGM>:...!
 ()<Speaker></Speaker>||<BGM>BGM_Danger</BGM>:The alarm suddenly goes off, and everyone at the resting area instantly becomes uneasy.
 NPC_baolan(1)<Speaker>Lewis</Speaker>||:! +What just happened?
-NPC_baolan(1);NPC_girill(2)<Speaker>Valentin</Speaker>||:That sounds like a fire alarm. There's probably an accident somewhere on the ship... +But that doesn't concern you. Just hand over the stuff...
+NPC_baolan(1);NPC_girill(2)<Speaker>Валентин</Speaker>||:That sounds like a fire alarm. There's probably an accident somewhere on the ship... +But that doesn't concern you. Just hand over the stuff...
 NPC_baolan(0)<Speaker>Lewis</Speaker>||:Seriously, what on earth are you talking about?
-()<Speaker>Staff</Speaker>||:Sir, I have bad news!
-NPC_girill(2)<Speaker>Valentin</Speaker>||:Pull yourself together and slow down. Don't frighten the lady.
-NPC_girill(2)<Speaker>Staff</Speaker>||:Uh...
+()<Speaker>Персонал</Speaker>||:Sir, I have bad news!
+NPC_girill(2)<Speaker>Валентин</Speaker>||:Pull yourself together and slow down. Don't frighten the lady.
+NPC_girill(2)<Speaker>Персонал</Speaker>||:Uh...
 NPC_baolan(0)<Speaker>Lewis</Speaker>||:...?
-()<Speaker>Staff</Speaker>||:Sorry... But we just discovered that a fire has broken out in your room and sounded the alarm...
-NPC_girill(3)<Speaker>Valentin</Speaker>||:What about my contracts… +I mean, is it possible to get any of my personal belongings out of the room?
-NPC_girill(3)<Speaker>Staff</Speaker>||:I'm sorry, the fire is very big... It's impossible to enter the room right now. I'm afraid...
-NPC_girill(3)<Speaker>Valentin</Speaker><Shake>0.1</Shake>||<SE1>Rope</SE1>:<size=55>What?!</size> +This goddamned...!! Escort this lady back to her room for now. I'll go and have a look myself.
+()<Speaker>Персонал</Speaker>||:Sorry... But we just discovered that a fire has broken out in your room and sounded the alarm...
+NPC_girill(3)<Speaker>Валентин</Speaker>||:What about my contracts… +I mean, is it possible to get any of my personal belongings out of the room?
+NPC_girill(3)<Speaker>Персонал</Speaker>||:I'm sorry, the fire is very big... It's impossible to enter the room right now. I'm afraid...
+NPC_girill(3)<Speaker>Валентин</Speaker><Shake>0.1</Shake>||<SE1>Rope</SE1>:<size=55>What?!</size> +This goddamned...!! Escort this lady back to her room for now. I'll go and have a look myself.
 NPC_baolan(0)<Speaker>Lewis</Speaker>||:...
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>82</BIN><黑屏2><BGM>BGM_Empty</BGM>:Back in the room.
@@ -113,5 +113,5 @@ Lewis(9)<Speaker>Lewis</Speaker>||:But it looks really familiar. I must've seen 
 ()<Speaker></Speaker>||<SE1>AVG_doorknock_wood</SE1>:...
 Lewis(7)<Speaker>Lewis</Speaker>||:Hm? Who's there?
 ()<Speaker></Speaker>||<震屏3><SE1>AVG_Door_Hit</SE1><BGM>BGM_Empty</BGM>:Slam! +The door is forced open and ten security droids file into the room.
-()<Speaker>Security Droid</Speaker>||:You are under arrest for arson and theft.
+()<Speaker>Охранный дроид</Speaker>||:You are under arrest for arson and theft.
 ()||<黑点1><BIN>10</BIN>:

@@ -27,14 +27,14 @@ NPC-lnxy(1)<Speaker>M4A1</Speaker>||:Who are you? And who's Martini-Henry...?
 NPC-Bill(0)<Speaker>???</Speaker>||:...
 ()<Speaker></Speaker>||:The boy's childish features darken with bleak anger.
 NPC-lnxy(1)<Speaker>M4A1</Speaker>||:I'm sorry, I don't quite understand what is going on. Please tell me where I am and who you are.
-NPC-lnxy(1);NPC-Bill(0)<Speaker>Bill</Speaker>||:...Bill. +That's what you always call me.
+NPC-lnxy(1);NPC-Bill(0)<Speaker>Билл</Speaker>||:...Bill. +That's what you always call me.
 NPC-lnxy(1)<Speaker>M4A1</Speaker>;NPC-Bill(0)||:Okay, Bill. You said this is your garden? Could you please provide the specific coordinates or—
-NPC-lnxy(1);NPC-Bill(0)<Speaker>Bill</Speaker>||:OUR garden.
+NPC-lnxy(1);NPC-Bill(0)<Speaker>Билл</Speaker>||:OUR garden.
 NPC-lnxy(1)<Speaker>M4A1</Speaker>;NPC-Bill(0)||:What?
-NPC-Bill(0)<Speaker>Bill</Speaker>||<SE1>ClothingUp</SE1>:This is our home! Come with me!
+NPC-Bill(0)<Speaker>Билл</Speaker>||<SE1>ClothingUp</SE1>:This is our home! Come with me!
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2>:The inexplicably angry little boy drags M4 to the other end of the garden. +M4 takes in the verdant garden, but feels only a pang of melancholy. +It feels as if she has forgotten something that must never be forgotten.
-NPC-Bill(0)<Speaker>Bill</Speaker>||:Martini-Henry!
+NPC-Bill(0)<Speaker>Билл</Speaker>||:Martini-Henry!
 ()<Speaker></Speaker>||<SE1>AVG_tableware</SE1>:Beneath a large parasol, an armed girl is setting some afternoon tea on the table. At the sight of the boy and M4, she drops what she is doing and bobs them a small curtsy.
 NPC-MartiniHenry(1)<Speaker>Martini-Henry</Speaker><Position>200,150</Position>||:Good afternoon, young master, my lady.
 NPC-lnxy(1)<Speaker>M4A1</Speaker>||:Who are you...? Why did you call me a lady?
@@ -43,16 +43,16 @@ NPC-lnxy(1)<Speaker>M4A1</Speaker>||:My maid...?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The girl who claims to be a maid runs her fingers through M4's tousled hair with concern.
 NPC-MartiniHenry(1)<Speaker>Martini-Henry</Speaker><Position>200,150</Position>||:You're finally back. Everybody has been looking for you.
 NPC-lnxy(1)<Speaker>M4A1</Speaker>||:Looking for me?
-NPC-Bill(0)<Speaker>Bill</Speaker>||:Where is Mother?
+NPC-Bill(0)<Speaker>Билл</Speaker>||:Where is Mother?
 NPC-MartiniHenry(1)<Speaker>Martini-Henry</Speaker><Position>200,150</Position>||:Her Ladyship has taken ill after moving about under the sun and has retired to her room. +If there is anything you need, please let me know.
-NPC-Bill(0)<Speaker>Bill</Speaker>||:Luci has suddenly lost her memory. She doesn't even know who I am.
+NPC-Bill(0)<Speaker>Билл</Speaker>||:Luci has suddenly lost her memory. She doesn't even know who I am.
 NPC-lnxy(1)<Speaker>M4A1</Speaker>||:...
 NPC-MartiniHenry(1)<Speaker>Martini-Henry</Speaker><Position>200,150</Position>||:What on earth happened, my lady?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The maid fishes out a clean handkerchief and dabs gently at the many light scratches all over M4's face and body.
 NPC-MartiniHenry(1)<Speaker>Martini-Henry</Speaker><Position>200,150</Position>||:Did you fight with the young master again?
-NPC-Bill(0)<Speaker>Bill</Speaker><Shake>||:<size=50>Shut it already! Stop making it sound like it was my fault!</size> +None of you imbeciles found her! It was I who found her trapped inside that glass case!
+NPC-Bill(0)<Speaker>Билл</Speaker><Shake>||:<size=50>Shut it already! Stop making it sound like it was my fault!</size> +None of you imbeciles found her! It was I who found her trapped inside that glass case!
 NPC-MartiniHenry(1)<Speaker>Martini-Henry</Speaker><Position>200,150</Position>||:Trapped inside a case?
-NPC-Bill(0)<Speaker>Bill</Speaker>||:Stay here and watch her closely! Don't let her run off and get into trouble again! I'm getting Mother.
+NPC-Bill(0)<Speaker>Билл</Speaker>||:Stay here and watch her closely! Don't let her run off and get into trouble again! I'm getting Mother.
 ()<Speaker></Speaker>||<SE1>RunStep</SE1>:The boy with the perpetual scowl storms off and disappears.
 NPC-MartiniHenry(1)<Speaker>Martini-Henry</Speaker><Position>200,150</Position>||:My lady, you can now speak truthfully. +What really happened?
 NPC-lnxy(1)<Speaker>M4A1</Speaker>||:...
@@ -101,14 +101,14 @@ NPC-lnxy(1)<Speaker>M4A1</Speaker>||:Looks like this is my only way out.
 ()<Speaker>???</Speaker>||:<color=#FFCCCC>I wish that idiot would stop running into trouble.</color>
 NPC-lnxy(1)<Speaker>M4A1</Speaker>||:Is that you? I'm here!
 ()<Speaker></Speaker>||:The figures are heading deeper into the fog, and their voices also drift further and further away. +Just as M4 is about to chase after them, a different voice comes from the other path.
-()<Speaker>Bill</Speaker>||:Luci! Where have you run off to this time?! +Stop doing stupid things and hurting yourself!
+()<Speaker>Билл</Speaker>||:Luci! Where have you run off to this time?! +Stop doing stupid things and hurting yourself!
 NPC-lnxy(1)<Speaker>M4A1</Speaker>||:...
-()<Speaker>Bill</Speaker>||:Why won't you answer me?! Are you also avoiding me?! +You promised... +<size=50>You would always stay by my side!!!</size>
+()<Speaker>Билл</Speaker>||:Why won't you answer me?! Are you also avoiding me?! +You promised... +<size=50>You would always stay by my side!!!</size>
 NPC-lnxy(1)<Speaker>M4A1</Speaker>||:Bill, go back...
-()<Speaker>Bill</Speaker>||:You liar! You coward who always runs away!
+()<Speaker>Билл</Speaker>||:You liar! You coward who always runs away!
 NPC-lnxy(1)<Speaker>M4A1</Speaker>||:...
-()<Speaker>Bill</Speaker>||:They're all scared of me! They all avoid me! Only you... +But now even you are running away from me?! Have I done something wrong...?
-()<Speaker>Bill</Speaker>||:Big sis...
+()<Speaker>Билл</Speaker>||:They're all scared of me! They all avoid me! Only you... +But now even you are running away from me?! Have I done something wrong...?
+()<Speaker>Билл</Speaker>||:Big sis...
 ()<Speaker></Speaker>||:The boy trying to act tough slumps dejectedly by the fountain in the hot afternoon sun. Servants keep streaming past him calling out for "Lady Lunasia", but not a single one of them stops for him.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:M4 looks away and murmurs to her own shadow.
 NPC-lnxy(1)<Speaker>M4A1</Speaker>||:I'm sorry, but I'm not your sister. I am M4, a Griffin T-Doll.
@@ -239,21 +239,21 @@ NPC-lnxy(1)<Speaker>M4A1</Speaker>||:Yeah.
 ()<Speaker></Speaker>||<SE1>AVG_footsteps_cave</SE1>:The figure pays no heed to the weapons trained on her and strides toward M4 with determination.
 M16(0)<Speaker>M16A1 (?)</Speaker><Position>0,80</Position>||<SE1>Select</SE1>:What do you want?!
 NPC-lnxy(1)<Speaker>M4A1</Speaker>||:...
-BOSS-12(0)<Speaker>Elisa (?)</Speaker><Position>0,100</Position>||<SE1>Stop_AVG_loop</SE1>:I want... +...To finish what AR-15 had failed to do for me... +To get the answer that you haven't been able to give me...
+BOSS-12(0)<Speaker>Элиза (?)</Speaker><Position>0,100</Position>||<SE1>Stop_AVG_loop</SE1>:I want... +...To finish what AR-15 had failed to do for me... +To get the answer that you haven't been able to give me...
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>9</BIN><黑屏2><SE1>ClothingUp</SE1>:Elisa reaches through M16's body and enfolds M4 in a tight embrace...
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>463</BIN><黑屏2><SE1>AVG_whitenoise</SE1>:A sharp buzzing noise.
 ()<Speaker></Speaker>||<SE1>AVG_Bubble</SE1>:Bubbles surging from the depths of an ocean. Weeping girls trudging down a dark, bloodsoaked alleyway. +Countless fragmented scenes flash before M4's eyes...
 NPC-lnxy(1)<Speaker>M4A1</Speaker>||:... +What exactly do you want, Elisa?
-BOSS-12(0)<Speaker>Elisa (?)</Speaker><Position>0,100</Position>;NPC-lnxy(1)||:I want to find out... +Who... you really are.
+BOSS-12(0)<Speaker>Элиза (?)</Speaker><Position>0,100</Position>;NPC-lnxy(1)||:I want to find out... +Who... you really are.
 BOSS-12(0)<Position>0,100</Position>;NPC-lnxy(1)<Speaker>M4A1</Speaker>||:I am a T-Doll under the employment of Griffin and a member of the AR Team. +Other than that I don't know how else to answer.
-BOSS-12(0)<Speaker>Elisa (?)</Speaker><Position>0,100</Position>;NPC-lnxy(1)||:But this isn't what I want, so c'mon, tell me the answer.
+BOSS-12(0)<Speaker>Элиза (?)</Speaker><Position>0,100</Position>;NPC-lnxy(1)||:But this isn't what I want, so c'mon, tell me the answer.
 BOSS-12(0)<Position>0,100</Position>;NPC-lnxy(1)<Speaker>M4A1</Speaker>||:I told you, I do not know...
-BOSS-12(0)<Speaker>Elisa (?)</Speaker><Position>0,100</Position>;NPC-lnxy(1)||:How can you not know the reason you were made? +Tell me. C'mon, tell me!
+BOSS-12(0)<Speaker>Элиза (?)</Speaker><Position>0,100</Position>;NPC-lnxy(1)||:How can you not know the reason you were made? +Tell me. C'mon, tell me!
 NPC-lnxy(1)<Speaker>M4A1</Speaker><Shake>||<震屏3><SE1>AVG_Punch</SE1>:<size=50>I don't know! I'm M4A1! I'm just a Doll!</size>
 ()<Speaker></Speaker>||:Almost the entire world is demanding an answer from M4—an answer that even M4 herself doesn't have. +"Who am I?" Is that really a question that one must know the answer to?
-BOSS-12(0)<Speaker>Elisa (?)</Speaker><Position>0,100</Position>||:Come to me. Let me analyze your memories. +This way, we'll finally know who exactly you are.
+BOSS-12(0)<Speaker>Элиза (?)</Speaker><Position>0,100</Position>||:Come to me. Let me analyze your memories. +This way, we'll finally know who exactly you are.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Elisa raises her hand. The already cramped space becomes even more oppressive.
 ()<Speaker></Speaker>||<SE1>Rope</SE1><SE1>Select</SE1>:Cornered by the overbearing Elisa, M4 can only raise her weapon in desperation—
 M16(0)<Speaker>M16A1 (?)</Speaker><Position>0,80</Position><Shake>||<SE1>RunStep</SE1><BGM>BGM_Empty</BGM>:M4, don't let her touch you!
@@ -266,13 +266,13 @@ M16(0)<Speaker>M16A1 (?)</Speaker><Position>0,80</Position>||:Why would it not b
 ()<Speaker></Speaker>||<黑屏2><CGDelay>0.5</CGDelay><BIN>22</BIN><回忆>:
 ()||<BGM>BGM_Scar_Shenzhizi</BGM><SE1>ClothingUp</SE1><CGDelay>0.6</CGDelay>:
 M4A1(0)<Speaker>M4A1</Speaker>||:Who... are you...?
-NPC-Persica(0)<Speaker>Persica</Speaker>;M4A1(0)||:Persicaria, your creator.
+NPC-Persica(0)<Speaker>Персика</Speaker>;M4A1(0)||:Persicaria, your creator.
 NPC-Persica(0);M4A1(0)<Speaker>M4A1</Speaker>||:Why... did you create me?
-NPC-Persica(0)<Speaker>Persica</Speaker>;M4A1(0)||:You are to be the leader of the AR Team and lead the best T-Dolls that I've ever created.
+NPC-Persica(0)<Speaker>Персика</Speaker>;M4A1(0)||:You are to be the leader of the AR Team and lead the best T-Dolls that I've ever created.
 NPC-Persica(0);M4A1(0)<Speaker>M4A1</Speaker>||:T-Dolls... Am I... a T-Doll?
-NPC-Persica(2)<Speaker>Persica</Speaker>;M4A1(0)||:From now on, yes. +You're much cuter than I imagined, now that you've recovered... I hope you can... give me answers that Lyco couldn't...
+NPC-Persica(2)<Speaker>Персика</Speaker>;M4A1(0)||:From now on, yes. +You're much cuter than I imagined, now that you've recovered... I hope you can... give me answers that Lyco couldn't...
 NPC-Persica(2);M4A1(0)<Speaker>M4A1</Speaker>||:...Lyco? What answers?
-NPC-Persica(0)<Speaker>Persica</Speaker>||:Well... it's too early for that. Why don't we meet your new comrades first?
+NPC-Persica(0)<Speaker>Персика</Speaker>||:Well... it's too early for that. Why don't we meet your new comrades first?
 ()<Speaker></Speaker>||<CGDelay>1</CGDelay><SE1>AVG_door_elecport</SE1>:
 M16(0)<Speaker>M16A1</Speaker><Position>0,80</Position>||:So you're M4A1? M16A1, a T-Doll like you. +Pleasure. Guess I'll be taking orders from you.
 M16(0)<Position>0,80</Position>;M4A1(0)<Speaker>M4A1</Speaker>||:Your... eye?
@@ -336,9 +336,9 @@ NPC-MartiniHenry(1)<Speaker>Martini-Henry</Speaker><Position>200,150</Position>|
 NPC-lnxy(1)<Speaker>M4A1</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>AVG_whitenoise</SE1><白屏2>:In the depths of her mind, a strange noise is growing sharper, like whirring drills boring small holes... +Something buried deep in her memory flows out of these holes and becomes lost forever.
 NPC-lnxy(1)<Speaker>M4A1</Speaker>||:No... that's not true...
-NPC-Bill(0)<Speaker>Bill</Speaker>||:Go away! Get away from me! +It's all because of you that Luci refuses to come back! I'm gonna kill you all!
+NPC-Bill(0)<Speaker>Билл</Speaker>||:Go away! Get away from me! +It's all because of you that Luci refuses to come back! I'm gonna kill you all!
 NPC-MartiniHenry(1)<Speaker>Martini-Henry</Speaker><Position>200,150</Position>||:Lady Lunasia...
-NPC-Bill(0)<Speaker>Bill</Speaker>||:If Luci doesn't come back, then what's the point of all this?!
+NPC-Bill(0)<Speaker>Билл</Speaker>||:If Luci doesn't come back, then what's the point of all this?!
 NPC-lnxy(1)<Speaker>M4A1</Speaker>||:... +No... I'm M4A1...
 ()<Speaker></Speaker>||<SE1>Stop_AVG_loop</SE1><关闭蒙版>:
 ()<Speaker></Speaker>||<SE1>AVG_Pause</SE1>:
@@ -349,109 +349,109 @@ NPC-lnxy(1)<Speaker>M4A1</Speaker>||:No... This isn't right...
 ()<Speaker></Speaker>||:The whirring noise in her head grows sharper and sharper, making it difficult just to stay conscious. +M4 can't think anymore.
 ()<Speaker></Speaker>||<SE1>AVG_Slap</SE1><BGM>BGM_Empty</BGM>:Smack—the sound of a slap.
 NPC-Nemhran(4)<Speaker>???</Speaker><Position>0,70</Position>||:You made your sister angry with your silly antics again, didn't you?
-NPC-Bill(0)<Speaker>Bill</Speaker>||:...I'm sorry, Mother.
+NPC-Bill(0)<Speaker>Билл</Speaker>||:...I'm sorry, Mother.
 NPC-MartiniHenry(1)<Speaker>Martini-Henry</Speaker><Position>200,150</Position>||:Lady Hanna! You shouldn't be up and about when you're feeling unwell.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:A thin and frail woman withdraws her slender hand, which is still stinging from the slap. She looks in M4's direction, her lips quivering a little.
-NPC-Nemhran(4)<Speaker>Lady Hanna</Speaker><Position>0,70</Position>||<BGM>GF_21summer_avg_Demon</BGM>:Luci...
-NPC-Bill(0)<Speaker>Bill</Speaker>||:Mother, please take care.
+NPC-Nemhran(4)<Speaker>Леди Ханна</Speaker><Position>0,70</Position>||<BGM>GF_21summer_avg_Demon</BGM>:Luci...
+NPC-Bill(0)<Speaker>Билл</Speaker>||:Mother, please take care.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Leaning on the little boy, Lady Hanna walks up to M4. +She stops to catch her breath when she is only a few paces away, as if the handful of steps that she took has already used up all of her strength.
-NPC-Nemhran(4)<Speaker>Lady Hanna</Speaker><Position>0,70</Position>||:My dear daughter, please come home for dinner...
+NPC-Nemhran(4)<Speaker>Леди Ханна</Speaker><Position>0,70</Position>||:My dear daughter, please come home for dinner...
 NPC-Nemhran(4)<Position>0,70</Position>;NPC-lnxy(1)<Speaker>M4A1</Speaker>||:...
 NPC-Nemhran(4)<Position>0,70</Position>;NPC-lnxy(1)<Speaker>M4A1</Speaker>||:...Mommy...?
-NPC-Nemhran(4)<Speaker>Lady Hanna</Speaker><Position>0,70</Position>;NPC-lnxy(1)||:I'm here, sweetheart. I'm always here.
+NPC-Nemhran(4)<Speaker>Леди Ханна</Speaker><Position>0,70</Position>;NPC-lnxy(1)||:I'm here, sweetheart. I'm always here.
 NPC-Nemhran(4)<Position>0,70</Position>;NPC-lnxy(1)<Speaker>M4A1</Speaker>||:What... what's wrong with me?
-NPC-Nemhran(4)<Speaker>Lady Hanna</Speaker><Position>0,70</Position>;NPC-lnxy(1)||:Will you come to me, Luci?
+NPC-Nemhran(4)<Speaker>Леди Ханна</Speaker><Position>0,70</Position>;NPC-lnxy(1)||:Will you come to me, Luci?
 NPC-lnxy(1)<Speaker>M4A1</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:M4 stumbles into the pale woman's embrace.
 ()<Speaker></Speaker>||<SE1>AVG_Bell</SE1>:Bong— +The clear toll of a bell comes from afar, banishing the noise in M4's head.
 ()<Speaker></Speaker>||:M4 heaves a sigh of relief. When she looks back, the foggy path is nowhere to be seen.
 NPC-MartiniHenry(1)<Speaker>Martini-Henry</Speaker><Position>200,150</Position>||:Lady Lunasia, you have finally returned...
-NPC-lnxy(1)<Speaker>Lunasia (?)</Speaker>||:...
-NPC-Nemhran(4)<Speaker>Lady Hanna</Speaker><Position>0,70</Position>||:Go on and apologize to your sister.
-NPC-Bill(0)<Speaker>Bill</Speaker>||:I'm sorry, Luci. I shouldn't have made you angry.
-NPC-lnxy(1)<Speaker>Lunasia (?)</Speaker>||:No... you did nothing wrong, Bill. It was me...
+NPC-lnxy(1)<Speaker>Луназия (?)</Speaker>||:...
+NPC-Nemhran(4)<Speaker>Леди Ханна</Speaker><Position>0,70</Position>||:Go on and apologize to your sister.
+NPC-Bill(0)<Speaker>Билл</Speaker>||:I'm sorry, Luci. I shouldn't have made you angry.
+NPC-lnxy(1)<Speaker>Луназия (?)</Speaker>||:No... you did nothing wrong, Bill. It was me...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Small, gentle hands take hers, telling her to drop the matter.
-NPC-Nemhran(4)<Speaker>Lady Hanna</Speaker><Position>0,70</Position>||:Come on, let's go home.
+NPC-Nemhran(4)<Speaker>Леди Ханна</Speaker><Position>0,70</Position>||:Come on, let's go home.
 ()<Speaker></Speaker>||:Surrounded by the warmth of her family, "Lunasia" is led towards her home in the distance.
 ()||<黑屏1><CGDelay>1</CGDelay>:
 ()<Speaker></Speaker>||<黑屏2><BIN>206</BIN><SE1>AVG_wind_grass</SE1>:The wind blows across the lawn and through the unfamiliar open door of the mansion. Standing by the entrance, "Lunasia" feels the breeze on her face.
-NPC-Nemhran(4)<Speaker>Lady Hanna</Speaker><Position>0,70</Position>||:Bill, stay here and keep Luci company. Don't make her angry again.
-NPC-Nemhran(4)<Position>0,70</Position>;NPC-Bill(0)<Speaker>Bill</Speaker>||:Yes, Mother.
-NPC-Nemhran(4)<Speaker>Lady Hanna</Speaker><Position>0,70</Position>||:Martini-Henry, come with me to fetch that bottle of red wine in my private collection.
+NPC-Nemhran(4)<Speaker>Леди Ханна</Speaker><Position>0,70</Position>||:Bill, stay here and keep Luci company. Don't make her angry again.
+NPC-Nemhran(4)<Position>0,70</Position>;NPC-Bill(0)<Speaker>Билл</Speaker>||:Yes, Mother.
+NPC-Nemhran(4)<Speaker>Леди Ханна</Speaker><Position>0,70</Position>||:Martini-Henry, come with me to fetch that bottle of red wine in my private collection.
 NPC-MartiniHenry(1)<Speaker>Martini-Henry</Speaker><Position>200,150</Position>||:Yes, Lady Hanna.
 ()<Speaker></Speaker>||:Leaving the siblings where they are, Martini-Henry helps Lady Hanna toward the wine cellar.
-NPC-Bill(0)<Speaker>Bill</Speaker>||:Go on then. Don't just stand there.
-NPC-Bill(0);NPC-lnxy(1)<Speaker>Lunasia (?)</Speaker>||:This place... feels a bit unfamiliar... +Like I don't actually belong here...
-NPC-Bill(0)<Speaker>Bill</Speaker>;NPC-lnxy(1)||:Are you stuck in your daydream again? +You still think you're a Doll called M4A1?
-NPC-Bill(0);NPC-lnxy(1)<Speaker>Lunasia (?)</Speaker>||:Even you know about the story of M4A1...?
-NPC-Bill(0)<Speaker>Bill</Speaker>;NPC-lnxy(1)||:Of course I do. You've been yammering on and on about it, or have you forgotten? +I always play the big baddie in your story.
-NPC-Bill(0);NPC-lnxy(1)<Speaker>Lunasia (?)</Speaker>||:Why though? I remember there are lots of other characters...
-NPC-Bill(0)<Speaker>Bill</Speaker>||:I always play the villain. That's just the way it is. I'm used to it.
+NPC-Bill(0)<Speaker>Билл</Speaker>||:Go on then. Don't just stand there.
+NPC-Bill(0);NPC-lnxy(1)<Speaker>Луназия (?)</Speaker>||:This place... feels a bit unfamiliar... +Like I don't actually belong here...
+NPC-Bill(0)<Speaker>Билл</Speaker>;NPC-lnxy(1)||:Are you stuck in your daydream again? +You still think you're a Doll called M4A1?
+NPC-Bill(0);NPC-lnxy(1)<Speaker>Луназия (?)</Speaker>||:Even you know about the story of M4A1...?
+NPC-Bill(0)<Speaker>Билл</Speaker>;NPC-lnxy(1)||:Of course I do. You've been yammering on and on about it, or have you forgotten? +I always play the big baddie in your story.
+NPC-Bill(0);NPC-lnxy(1)<Speaker>Луназия (?)</Speaker>||:Why though? I remember there are lots of other characters...
+NPC-Bill(0)<Speaker>Билл</Speaker>||:I always play the villain. That's just the way it is. I'm used to it.
 ()<Speaker></Speaker>||:The surly boy pauses for a moment.
-NPC-Bill(0)<Speaker>Bill</Speaker>||:Everyone hates me. They would ignore me altogether if it weren't for my status.
-NPC-Bill(0);NPC-lnxy(1)<Speaker>Lunasia (?)</Speaker>||:...
-NPC-Bill(0)<Speaker>Bill</Speaker>;NPC-lnxy(1)||:Even Mother is the same. She's only nice to me when you're around.
-NPC-Bill(0);NPC-lnxy(1)<Speaker>Lunasia (?)</Speaker>||:Bill...
-NPC-Bill(0)<Speaker>Bill</Speaker>||:But I don't care. You're different. You're not like them. +You're nice to me because I am me, not because of my status or our blood ties. +That's good enough for me. I don't need to be understood by stupid proles. I'm happy as long as you understand me.
+NPC-Bill(0)<Speaker>Билл</Speaker>||:Everyone hates me. They would ignore me altogether if it weren't for my status.
+NPC-Bill(0);NPC-lnxy(1)<Speaker>Луназия (?)</Speaker>||:...
+NPC-Bill(0)<Speaker>Билл</Speaker>;NPC-lnxy(1)||:Even Mother is the same. She's only nice to me when you're around.
+NPC-Bill(0);NPC-lnxy(1)<Speaker>Луназия (?)</Speaker>||:Bill...
+NPC-Bill(0)<Speaker>Билл</Speaker>||:But I don't care. You're different. You're not like them. +You're nice to me because I am me, not because of my status or our blood ties. +That's good enough for me. I don't need to be understood by stupid proles. I'm happy as long as you understand me.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:"Lunasia" pats Bill on the head silently. His short hair feels a bit prickly.
-NPC-Bill(0)<Speaker>Bill</Speaker>||:Don't touch my head. Now go inside. Mother is coming back.
+NPC-Bill(0)<Speaker>Билл</Speaker>||:Don't touch my head. Now go inside. Mother is coming back.
 ()||<黑屏1><CGDelay>1</CGDelay><BGM>BGM_Empty</BGM><SE1>AVG_20Winter_Gate_Close</SE1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>240</BIN>:In the spacious living room, the three are seated at the long table.
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Drink_Tea</SE1>:Martini-Henry uncorks the bottle of red wine and pours it into glasses. She hands "Lunasia" one of them.
 NPC-MartiniHenry(1)<Speaker>Martini-Henry</Speaker><Position>200,150</Position>||:Please drink this gift from Heaven. +Your choice has changed [The World].
-NPC-lnxy(1)<Speaker>Lunasia (?)</Speaker>||:...What do you mean?
-NPC-Nemhran(4)<Speaker>Lady Hanna</Speaker><Position>0,70</Position>||:Let us pray.
+NPC-lnxy(1)<Speaker>Луназия (?)</Speaker>||:...What do you mean?
+NPC-Nemhran(4)<Speaker>Леди Ханна</Speaker><Position>0,70</Position>||:Let us pray.
 ()||<黑屏1><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<黑屏2><CGDelay>0.7</CGDelay><BGM>GF_22W_SFX_chant</BGM><BIN>490</BIN>:
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Lady Hanna closes her eyes piously, and so does Bill.
-()<Speaker>Lady Hanna</Speaker>||:...Through me you pass into the city of woe, +Through me you pass into eternal pain, +Through me among the people lost for aye.
-()<Speaker>Bill</Speaker>||:Two suns, each illuminating a path. +The path of the mundane world, and the path of the merciful Father.
+()<Speaker>Леди Ханна</Speaker>||:...Through me you pass into the city of woe, +Through me you pass into eternal pain, +Through me among the people lost for aye.
+()<Speaker>Билл</Speaker>||:Two suns, each illuminating a path. +The path of the mundane world, and the path of the merciful Father.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:"Lunasia" feels a light tap on her shoulder.
 ()<Speaker>Martini-Henry</Speaker>||:Lady Lunasia, please finish this glass of wine before the end of the prayer.
-()<Speaker>Lunasia (?)</Speaker>||:Alright.
-()<Speaker>Lady Hanna</Speaker>||:Sanctum turned into the Devil's pit, the scales into an alter, drenched in sinners' blood. +Each Fury with her nails was tearing at her breast; they smote them with their hands, and cried so loud.
-()<Speaker>Bill</Speaker>||:When half way through the journey of our life, +Through this Heaven and Hell art we led...
+()<Speaker>Луназия (?)</Speaker>||:Alright.
+()<Speaker>Леди Ханна</Speaker>||:Sanctum turned into the Devil's pit, the scales into an alter, drenched in sinners' blood. +Each Fury with her nails was tearing at her breast; they smote them with their hands, and cried so loud.
+()<Speaker>Билл</Speaker>||:When half way through the journey of our life, +Through this Heaven and Hell art we led...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1><CGDelay>0.7</CGDelay>:As if entranced by the prayer, "Lunasia" lifts the wine glass without thinking. It emanates a tantalizing aroma... +The deep crimson liquid is smooth as silk as it glides gently, enticingly down her throat.
-()<Speaker>Lunasia (?)</Speaker>||:<color=#A9A9A9>Have I drunk... with other people somewhere else before?</color>
+()<Speaker>Луназия (?)</Speaker>||:<color=#A9A9A9>Have I drunk... with other people somewhere else before?</color>
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>9</BIN><黑屏2>:When this thought occurs to her, vague images of a bustling banquet hall and close friends flash across her mind... They feel as elusive as a puff of smoke.
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Cheers_People</SE1><CGDelay>0.6</CGDelay>:
 ()<Speaker></Speaker>||:At the center of the jubilant scene, several girls with wine glasses in hand are hovering around someone in a red uniform...
-()<Speaker>Lunasia (?)</Speaker>||<SE1>AVG_whitenoise</SE1><白屏2><震屏3>:Pzzzzt...
+()<Speaker>Луназия (?)</Speaker>||<SE1>AVG_whitenoise</SE1><白屏2><震屏3>:Pzzzzt...
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>490</BIN><黑屏2>:The high-pitched shriek is wearing on her patience.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:She gives up trying to pursue the memory and knocks back the wine in one go. +All her pain and confusion are gone immediately.
-()<Speaker>Lady Hanna</Speaker>||:We shall be together, in neither Heaven nor Hell, neither cursed nor redeemed.
+()<Speaker>Леди Ханна</Speaker>||:We shall be together, in neither Heaven nor Hell, neither cursed nor redeemed.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The prayer comes to an end. Lady Hanna squeezes "Lunasia's" hand.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BGM>BGM_Empty</BGM><BIN>463</BIN><CGDelay>0.5</CGDelay>:
 MartiniHenryTarot(0)<Speaker>Martini-Henry</Speaker><Position>0,250</Position>||:Lady Lunasia, now that you have come home, I should return something of yours that has been in my safekeeping.
-()<Speaker>Lunasia (?)</Speaker>||<BGM>BGM_DescartesInTheTheatre</BGM>:What is it?
+()<Speaker>Луназия (?)</Speaker>||<BGM>BGM_DescartesInTheTheatre</BGM>:What is it?
 ()<Speaker></Speaker>||<SE1>AVG_TurnOverCard</SE1>:Martini-Henry pulls out a tarot card and places it in her hand. +Number XXI of the Major Arcana—The World.
 MartiniHenryTarot(0)<Speaker>Martini-Henry</Speaker><Position>0,250</Position>||:Proof of your unique identity.
 ()<Speaker></Speaker>||<CGDelay>0.2</CGDelay>:
-M4A1Tarot(3)<Speaker>Lunasia (?)</Speaker><Position>0,250</Position><GradientShow>2</GradientShow>||<CGDelay>1</CGDelay>:
-M4A1Tarot(3)<Speaker>Lunasia (?)</Speaker><Position>0,250</Position>||:I am... the World?
-()<Speaker>Lady Hanna</Speaker>||:My dear Luci, you have the power to change the world, which means you are also given the responsibility to make the world a better place.
-M4A1Tarot(3)<Speaker>Lunasia (?)</Speaker><Position>0,250</Position>||:I possess such power...?
-()<Speaker>Lady Hanna</Speaker>||:It may not have come back to you yet, but the entire world is plagued by never-ending calamity. People are slaughtering each other for survival. +This is the last remaining safe haven.
-M4A1Tarot(3)<Speaker>Lunasia (?)</Speaker><Position>0,250</Position>||:...
+M4A1Tarot(3)<Speaker>Луназия (?)</Speaker><Position>0,250</Position><GradientShow>2</GradientShow>||<CGDelay>1</CGDelay>:
+M4A1Tarot(3)<Speaker>Луназия (?)</Speaker><Position>0,250</Position>||:I am... the World?
+()<Speaker>Леди Ханна</Speaker>||:My dear Luci, you have the power to change the world, which means you are also given the responsibility to make the world a better place.
+M4A1Tarot(3)<Speaker>Луназия (?)</Speaker><Position>0,250</Position>||:I possess such power...?
+()<Speaker>Леди Ханна</Speaker>||:It may not have come back to you yet, but the entire world is plagued by never-ending calamity. People are slaughtering each other for survival. +This is the last remaining safe haven.
+M4A1Tarot(3)<Speaker>Луназия (?)</Speaker><Position>0,250</Position>||:...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:"Lunasia" looks out the window at the peaceful nightscape with some disbelief.
-()<Speaker>Bill</Speaker>||:Who cares about the people out there? As long as—
-()<Speaker>Lady Hanna</Speaker>||:Bill.
-()<Speaker>Bill</Speaker>||:Sorry, Mother.
-()<Speaker>Lady Hanna</Speaker>||:We cannot sit idly by while others suffer.
-M4A1Tarot(3)<Speaker>Lunasia (?)</Speaker><Position>0,250</Position>||:Yes, Mommy... +But I still don't quite understand what is going on...
+()<Speaker>Билл</Speaker>||:Who cares about the people out there? As long as—
+()<Speaker>Леди Ханна</Speaker>||:Bill.
+()<Speaker>Билл</Speaker>||:Sorry, Mother.
+()<Speaker>Леди Ханна</Speaker>||:We cannot sit idly by while others suffer.
+M4A1Tarot(3)<Speaker>Луназия (?)</Speaker><Position>0,250</Position>||:Yes, Mommy... +But I still don't quite understand what is going on...
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Drink_Tea</SE1>:Martini-Henry pours another glass of wine for "Lunasia".
 MartiniHenryTarot(0)<Speaker>Martini-Henry</Speaker><Position>0,250</Position>||:That's alright, Lady Lunasia. You will slowly come to understand.
-()<Speaker>Lady Hanna</Speaker>||:Martini-Henry, take Luci out there and show her.
+()<Speaker>Леди Ханна</Speaker>||:Martini-Henry, take Luci out there and show her.
 MartiniHenryTarot(0)<Speaker>Martini-Henry</Speaker><Position>0,250</Position>||:Yes, ma'am. +Lady Lunasia, please keep the card safe and just come with me.
-M4A1Tarot(3)<Speaker>Lunasia (?)</Speaker><Position>0,250</Position>||:Okay.
+M4A1Tarot(3)<Speaker>Луназия (?)</Speaker><Position>0,250</Position>||:Okay.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:"Lunasia" stands up and follows Martini-Henry out with the card gripped tightly in her hand.
-()<Speaker>Bill</Speaker>||:Luci!
-M4A1Tarot(3)<Speaker>Lunasia (?)</Speaker><Position>0,250</Position>||:What is it, Bill?
-()<Speaker>Bill</Speaker>||:Don't give yourself a hard time. It really doesn't matter what's happening to the people out there...
-()<Speaker>Lady Hanna</Speaker>||:Luci, you should be off. Be careful on the road.
-M4A1Tarot(3)<Speaker>Lunasia (?)</Speaker><Position>0,250</Position>||:Okay.
+()<Speaker>Билл</Speaker>||:Luci!
+M4A1Tarot(3)<Speaker>Луназия (?)</Speaker><Position>0,250</Position>||:What is it, Bill?
+()<Speaker>Билл</Speaker>||:Don't give yourself a hard time. It really doesn't matter what's happening to the people out there...
+()<Speaker>Леди Ханна</Speaker>||:Luci, you should be off. Be careful on the road.
+M4A1Tarot(3)<Speaker>Луназия (?)</Speaker><Position>0,250</Position>||:Okay.
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Gate_Close</SE1>:After bidding her family farewell, "Lunasia" leaves the lush garden behind and sets off on a journey with her faithful maid.
 ()||<黑点1>:

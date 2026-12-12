@@ -1,8 +1,8 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1>:
 ()<Speaker></Speaker>||<bg_move>%%pivot_x=0.5%%pivot_y=0.45%%scale=1.7%%duration=0%%</bg_move><黑屏2><BIN>179</BIN><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<BGM>BGM_ev2410_MareLunaris</BGM>:...Outside an abandoned castle in the Fasanerie Conservation Area.+Laplace walks toward the handful of Nytos waiting to receive her.
-NytoWhite(0)<Speaker>White Nyto</Speaker><Position>0,50</Position>||:Lady Laplace, please come with us to the safe house. Sister Morridow said she'll be arriving shortly.
-NPC-Laplace(11)<Speaker>Laplace</Speaker>||:Right.
+NytoWhite(0)<Speaker>Белая Нито</Speaker><Position>0,50</Position>||:Lady Laplace, please come with us to the safe house. Sister Morridow said she'll be arriving shortly.
+NPC-Laplace(11)<Speaker>Лаплас</Speaker>||:Right.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>AVG_footsteps_cave</SE1>:Laplace follows them coolly, utterly oblivious to the eyes that are trailing her.
 ()||<黑点1>:
 ()<Speaker></Speaker>||<SE1>Stop_AVG_loop</SE1><BIN>9</BIN><common_effect>%%code=202410_FrontSight%%</common_effect><CGDelay>0.2</CGDelay>:
@@ -11,27 +11,27 @@ NPC-Laplace(11)<Speaker>Laplace</Speaker>||:Right.
 ()||<黑屏1><SE1>ClothingUp</SE1><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<bg_move>%%pivot_x=0.5%%pivot_y=0.5%%scale=1%%duration=0%%</bg_move><关闭蒙版><黑屏2><BIN>782</BIN>:...In the distance.+Through her scope, Amaris clearly sees the figure approaching the castle.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>Rope</SE1>:Her finger nearly gives in to the urge to pull the trigger—but she knows patience is needed now.+This performance is about to reach its climax.
-()<Speaker>Amaris</Speaker>||<CGDelay>0.5</CGDelay>:Whether 'tis nobler in the mind to suffer... the slings and arrows of outrageous fortune...+Or to take arms against a sea of troubles... and by opposing end them...
+()<Speaker>Амарис</Speaker>||<CGDelay>0.5</CGDelay>:Whether 'tis nobler in the mind to suffer... the slings and arrows of outrageous fortune...+Or to take arms against a sea of troubles... and by opposing end them...
 ()||<黑屏1>: 
 ()<Speaker></Speaker>||<BIN>9</BIN><黑屏2>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>18</BIN><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||:...Castle corridor.+A white Nyto leads Laplace to the door of the safe house.
-NytoWhite(0)<Speaker>White Nyto</Speaker><Position>0,50</Position>||:Lady Laplace, we will stand guard outside.+If you need anything, please just let us know.
-NPC-Laplace(11)<Speaker>Laplace</Speaker>||:Sure.
+NytoWhite(0)<Speaker>Белая Нито</Speaker><Position>0,50</Position>||:Lady Laplace, we will stand guard outside.+If you need anything, please just let us know.
+NPC-Laplace(11)<Speaker>Лаплас</Speaker>||:Sure.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay>:With a cold nod, Laplace steps inside the room.
 ()||<黑点1><SE1>AVG_Door_Open_Close</SE1>:
 ()<Speaker></Speaker>||<黑点2><BIN>792</BIN>:
 ()<Speaker></Speaker>||:...The moment the door opens, the stench of decay and ruin rushes to meet her—+Fitting for a castle long abandoned, and not unlike what remains of Laplace's life.
-NPC-Laplace(11)<Speaker>Laplace</Speaker>||:...
+NPC-Laplace(11)<Speaker>Лаплас</Speaker>||:...
 ()<Speaker></Speaker>||:A long-awaited respite from the dreaded overhead light.+Laplace stands by the window. If anyone else were present, they'd surely think this scientist is pondering a new project.
 ()<Speaker></Speaker>||:But in truth, she's thinking about nothing at all.+It's like the final moments of an experiment—all that remains is to wait.+Wait for the liquid in the flask to reach its final boil and cool.+The numbers and steps need no further adjustment...+For the result to come—+Laplace feels no excitement or joy. Only a quiet calm.
-NPC-Laplace(13)<Speaker>Laplace</Speaker>||:...Even the strongest will is touched by the decay of aging flesh.+To enjoy youth while young, and fame and fortune in old age—that is a worldly delight.+But those who have broken free of time itself... What drives their joy, their sorrow, their anger...?
+NPC-Laplace(13)<Speaker>Лаплас</Speaker>||:...Even the strongest will is touched by the decay of aging flesh.+To enjoy youth while young, and fame and fortune in old age—that is a worldly delight.+But those who have broken free of time itself... What drives their joy, their sorrow, their anger...?
 ()<Speaker></Speaker>||<SE1>AVG_pistol_finalshot_sup</SE1><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><震屏3><SE1>AVG_XXS_kick</SE1>:Thud—something heavy hits the floor outside the door, one after another.+Laplace frowns and glances toward the entrance.
-NPC-Laplace(11)<Speaker>Laplace</Speaker>||:Tell me what you see.
+NPC-Laplace(11)<Speaker>Лаплас</Speaker>||:Tell me what you see.
 ()<Speaker></Speaker>||:Nobody opens the door. Only a faint voice reaches her through the wooden panel.
-()<Speaker>White Nyto</Speaker>||:Lady Laplace... be careful... inside...
+()<Speaker>Белая Нито</Speaker>||:Lady Laplace... be careful... inside...
 ()<Speaker></Speaker>||<SE1>AVG_Button_Click</SE1>:Laplace snaps back into focus and walks toward the door. It has been locked from the outside.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Calmly, she reaches into the inner pocket of her coat.+She draws a Browning with only six bullets.
 ()<Speaker></Speaker>||:Then, she turns around—
@@ -45,160 +45,160 @@ NPC-Laplace(11)<Speaker>Laplace</Speaker>||:Tell me what you see.
 ()||<黑屏1><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN><common_effect>%%code=202410_Nele_1%%</common_effect><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<SE1>AVG_footsteps_woodfloor</SE1>:A young woman steps out slowly from the dark, holding a Makarov pistol.
-()<Speaker>Laplace</Speaker>||<SE1>Stop_AVG_loop</SE1>:...
+()<Speaker>Лаплас</Speaker>||<SE1>Stop_AVG_loop</SE1>:...
 ()<Speaker></Speaker>||:A stranger's face—yet Laplace is all too familiar with the way her eyes blaze...+With immense hatred and fury that consumes her whole being.
-()<Speaker>Laplace</Speaker>||:...Who are you?
+()<Speaker>Лаплас</Speaker>||:...Who are you?
 ()<Speaker></Speaker>||:Laplace can tell right away that the girl has no intent to shoot—at least not immediately. That moment of restraint piques her interest.
-()<Speaker>Nele</Speaker>||<CGDelay>0.5</CGDelay>:...Martha Maitner. Capita. Laplace.+You've ceased to be human—you've become a demon, through and through.
-()<Speaker>Laplace</Speaker>||:How curious. I'd say this transformation has made me more true to myself than ever.
-()<Speaker>Nele</Speaker>||:Those who betray others will in turn be betrayed.
-()<Speaker>Laplace</Speaker>||:I've long been prepared for that.+In fact, the moment I saw you, I knew who it was that sold me out.
-()<Speaker>Laplace</Speaker>||:But what intrigues me more is... why are you here?+After all, it's been so long since I last saw a living human.
-()<Speaker>Nele</Speaker>||<SE1>ClothingUp</SE1>:...Gray Blackwell.+Do you remember her?
-()<Speaker>Laplace</Speaker>||:Of course. She was the most outstanding of all my juniors.
-()<Speaker>Nele</Speaker>||:And how did you repay her? By leaving her soul in torment.
-()<Speaker>Laplace</Speaker>||:...Torment?+I helped her surpass the limits of human physiology at the peak of her achievements so that she would always remain in her most efficient state.
-()<Speaker>Laplace</Speaker>||:She's the only one... the only advanced Nyto untouched by any other human's DNA.+She became everything she'd ever dreamed of—an infallible surgical virtuoso.+An eternal flower captured at the height of its brilliance. Is that not a blissful existence?
-()<Speaker>Nele</Speaker>||:...Your idea of bliss... is to render her completely brain-dead, then defile her corpse with your monstrous Virtual Consciousness design?+She once respected you so deeply... looked up to you so much...
-()<Speaker>Laplace</Speaker>||:Back at Johns Hopkins, I once asked her what she wanted.+She told me, "Medicine is a battlefield of black and white. Before the bulldog clamp and Liston knife, surgery was no different from murder. I wish to become... the most complete shade of gray on this path.+"To pit the white of life against the black of death."
-()<Speaker>Laplace</Speaker>||:I made her dream a reality. Now, she is the immortal "Lady of Ashes".
-()<Speaker>Nele</Speaker>||:...And what's the cost of that so-called immortality?+Countless corpses scream beneath your feet... Can you even sleep at night?
-()<Speaker>Laplace</Speaker>||:Medicine has always been a miracle paved with dead bodies.+Since the advent of organ transplants, replacing one living heart has always meant taking another.
-()<Speaker>Nele</Speaker>||<SE1>ClothingUp</SE1>:Medical miracles are humanity's defiance against nature!+And each dead soul is a reminder to every healer, that this is not a game or not a joke—this is life, heavy and sacred.+The Black Death once wiped out a third of Europe's population. It was thanks to countless medical pioneers who gave their lives that we overcame it!+But in the eyes of a devil like you... they're all just a 'necessary price' that you are happy to pay without a second thought...
-()<Speaker>Laplace</Speaker>||:Humans are slaves to their genes.+Those who can't adapt will naturally become the price of progress.+And now, our genes enter a new era.
-()<Speaker>Nele</Speaker>||:...Then why don't you turn yourself into a Nyto?!
-()<Speaker>Laplace</Speaker>||:Because the scientist who operates on the fully immune individual must be a pure human. Otherwise, there's a risk of losing control over them.+Those beings exert a staggering level of control over non-humans.
-()<Speaker>Laplace</Speaker>||:I've always been racing against time.+Geniuses among humans need to be nurtured with time before they find truth, but once they bloom, there's barely any time left in their lives to truly make use of their insight and experience.+So I must maintain extreme focus with what limited time I have to complete this operation.+In fact... I'm close to succeeding.
-()<Speaker>Nele</Speaker>||<SE1>ClothingUp</SE1>:...No. You're about to fail.
-()<Speaker>Laplace</Speaker>||:You may be right. My choices have always been limited, after all. And my successor... is not a genius. He's singlehandedly taken the chance of success from 90%... down to nearly zero.
-()<Speaker>Nele</Speaker>||<CGDelay>0.5</CGDelay>:...You should drag him to hell with you—+Instead of continuing to plague the world.
+()<Speaker>Неле</Speaker>||<CGDelay>0.5</CGDelay>:...Martha Maitner. Capita. Laplace.+You've ceased to be human—you've become a demon, through and through.
+()<Speaker>Лаплас</Speaker>||:How curious. I'd say this transformation has made me more true to myself than ever.
+()<Speaker>Неле</Speaker>||:Those who betray others will in turn be betrayed.
+()<Speaker>Лаплас</Speaker>||:I've long been prepared for that.+In fact, the moment I saw you, I knew who it was that sold me out.
+()<Speaker>Лаплас</Speaker>||:But what intrigues me more is... why are you here?+After all, it's been so long since I last saw a living human.
+()<Speaker>Неле</Speaker>||<SE1>ClothingUp</SE1>:...Gray Blackwell.+Do you remember her?
+()<Speaker>Лаплас</Speaker>||:Of course. She was the most outstanding of all my juniors.
+()<Speaker>Неле</Speaker>||:And how did you repay her? By leaving her soul in torment.
+()<Speaker>Лаплас</Speaker>||:...Torment?+I helped her surpass the limits of human physiology at the peak of her achievements so that she would always remain in her most efficient state.
+()<Speaker>Лаплас</Speaker>||:She's the only one... the only advanced Nyto untouched by any other human's DNA.+She became everything she'd ever dreamed of—an infallible surgical virtuoso.+An eternal flower captured at the height of its brilliance. Is that not a blissful existence?
+()<Speaker>Неле</Speaker>||:...Your idea of bliss... is to render her completely brain-dead, then defile her corpse with your monstrous Virtual Consciousness design?+She once respected you so deeply... looked up to you so much...
+()<Speaker>Лаплас</Speaker>||:Back at Johns Hopkins, I once asked her what she wanted.+She told me, "Medicine is a battlefield of black and white. Before the bulldog clamp and Liston knife, surgery was no different from murder. I wish to become... the most complete shade of gray on this path.+"To pit the white of life against the black of death."
+()<Speaker>Лаплас</Speaker>||:I made her dream a reality. Now, she is the immortal "Lady of Ashes".
+()<Speaker>Неле</Speaker>||:...And what's the cost of that so-called immortality?+Countless corpses scream beneath your feet... Can you even sleep at night?
+()<Speaker>Лаплас</Speaker>||:Medicine has always been a miracle paved with dead bodies.+Since the advent of organ transplants, replacing one living heart has always meant taking another.
+()<Speaker>Неле</Speaker>||<SE1>ClothingUp</SE1>:Medical miracles are humanity's defiance against nature!+And each dead soul is a reminder to every healer, that this is not a game or not a joke—this is life, heavy and sacred.+The Black Death once wiped out a third of Europe's population. It was thanks to countless medical pioneers who gave their lives that we overcame it!+But in the eyes of a devil like you... they're all just a 'necessary price' that you are happy to pay without a second thought...
+()<Speaker>Лаплас</Speaker>||:Humans are slaves to their genes.+Those who can't adapt will naturally become the price of progress.+And now, our genes enter a new era.
+()<Speaker>Неле</Speaker>||:...Then why don't you turn yourself into a Nyto?!
+()<Speaker>Лаплас</Speaker>||:Because the scientist who operates on the fully immune individual must be a pure human. Otherwise, there's a risk of losing control over them.+Those beings exert a staggering level of control over non-humans.
+()<Speaker>Лаплас</Speaker>||:I've always been racing against time.+Geniuses among humans need to be nurtured with time before they find truth, but once they bloom, there's barely any time left in their lives to truly make use of their insight and experience.+So I must maintain extreme focus with what limited time I have to complete this operation.+In fact... I'm close to succeeding.
+()<Speaker>Неле</Speaker>||<SE1>ClothingUp</SE1>:...No. You're about to fail.
+()<Speaker>Лаплас</Speaker>||:You may be right. My choices have always been limited, after all. And my successor... is not a genius. He's singlehandedly taken the chance of success from 90%... down to nearly zero.
+()<Speaker>Неле</Speaker>||<CGDelay>0.5</CGDelay>:...You should drag him to hell with you—+Instead of continuing to plague the world.
 ()||<黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<BIN>9</BIN><关闭蒙版><黑屏2>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>778</BIN><BGM>BGM_ev2410_MareLunaris</BGM>:...In this factory, where practically nothing has been left intact, Gray stands unscathed atop the ruins.+Across from her, Bramedb is already on the verge of collapse. She is still upright only because Hebe is propping her up.
-NPC-Bramedb(4)<Speaker>Bramedb</Speaker><Shake>||:She's not Gray at all... I don't even think she's a Paradeus unit...
-NPC-Hebe(5)<Speaker>Hebe</Speaker>||:...
+NPC-Bramedb(4)<Speaker>Брамедб</Speaker><Shake>||:She's not Gray at all... I don't even think she's a Paradeus unit...
+NPC-Hebe(5)<Speaker>Геба</Speaker>||:...
 ()<Speaker></Speaker>||:Hebe casts a rather disdainful glance at Bramedb, who is about to keel over.
-NPC-Hebe(5)<Speaker>Hebe</Speaker>||:Gray died long ago. This is just an empty shell, a puppet controlled by someone else.+Everything she does now is based entirely on her controller's commands.
-NPC-Hebe(5);NPC-Bramedb(4)<Speaker>Bramedb</Speaker>||:Can't we sever their link?
-NPC-Hebe(5)<Speaker>Hebe</Speaker>;NPC-Bramedb(4)||:That's your next task.+You'd only drag me down if you stayed on the battlefield anyway.
-NPC-Bramedb(4)<Speaker>Bramedb</Speaker>||<CGDelay>0.5</CGDelay>:
-NPC-Bramedb(4)<Speaker>Bramedb</Speaker>||:...I'll try.
+NPC-Hebe(5)<Speaker>Геба</Speaker>||:Gray died long ago. This is just an empty shell, a puppet controlled by someone else.+Everything she does now is based entirely on her controller's commands.
+NPC-Hebe(5);NPC-Bramedb(4)<Speaker>Брамедб</Speaker>||:Can't we sever their link?
+NPC-Hebe(5)<Speaker>Геба</Speaker>;NPC-Bramedb(4)||:That's your next task.+You'd only drag me down if you stayed on the battlefield anyway.
+NPC-Bramedb(4)<Speaker>Брамедб</Speaker>||<CGDelay>0.5</CGDelay>:
+NPC-Bramedb(4)<Speaker>Брамедб</Speaker>||:...I'll try.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Bramedb retreats to the side and starts looking for a weakness in Gray's construct.
 ()<Speaker></Speaker>||<震屏3><SE1>AVG_20Winter_Knife_Whoosh</SE1>:Meanwhile, Gray casually flicks the blood off her blade and unleashes a new wave of attack on Hebe—
 ()<Speaker></Speaker>||<SE1>RunStep</SE1>:Hebe's movements are as swift and agile as a gale, and her strikes are like needles hidden in a storm.+Stealthy, fast, and deadly.
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Knife_Whoosh</SE1><CGDelay>0.5</CGDelay><震屏3>:Gray keeps up with her speed, blocking every attack—but it also means that she's fully caught in Hebe's rhythm.+At certain moments, something flashes in Hebe's eyes—some kind of sigil—but whether due to their shared Paradeus nature or her own timely evasions, the mark never completes its imprint.
-NPC-Bramedb(4)<Speaker>Bramedb</Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Strange. Her virtual cognition image is incomplete. It's not a neural cloud either. It's almost like... a whole new kind of AI command system.
-NPC-Hebe(5)<Speaker>Hebe</Speaker>||:Destroy it.
-NPC-MrsGray(9)<Speaker>Gray</Speaker><Shake>||<SE1>ClothingUp</SE1>:...
+NPC-Bramedb(4)<Speaker>Брамедб</Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Strange. Her virtual cognition image is incomplete. It's not a neural cloud either. It's almost like... a whole new kind of AI command system.
+NPC-Hebe(5)<Speaker>Геба</Speaker>||:Destroy it.
+NPC-MrsGray(9)<Speaker>Серый</Speaker><Shake>||<SE1>ClothingUp</SE1>:...
 ()<Speaker></Speaker>||<SE1>RunStep</SE1>:Gray breaks free from Hebe's entanglement and charges directly at Bramedb—
 ()<Speaker></Speaker>||<SE1>AVG_Punch_Hit</SE1><震屏3>:Boom—+unable to dodge, Bramedb takes the hit head-on.
 ()<Speaker></Speaker>||<SE1>Explode</SE1><controll_shake>%%type_id=2%%duration=3%%delay=0%%range=3</controll_shake>:Thud. The world spins as she's flung into a corner, slamming into the ground and unable to move for the moment.
 ()<Speaker></Speaker>||:For the first time, a grave expression crosses Hebe's face.+This is the first time she has ever had to ask for help.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>AVG_tele_connect</SE1>:
-NPC-Hebe(7)<Speaker>Hebe</Speaker>||:...This is beyond my understanding, Nemhran.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position><scan><通讯框>||:<color=#00CCFF>I see... I'll contact Lady Laplace right away and inform her of this emergency.</color> +<color=#00CCFF>We cannot possibly resolve this on our own with our current resources.</color>
+NPC-Hebe(7)<Speaker>Геба</Speaker>||:...This is beyond my understanding, Nemhran.
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position><scan><通讯框>||:<color=#00CCFF>I see... I'll contact Lady Laplace right away and inform her of this emergency.</color> +<color=#00CCFF>We cannot possibly resolve this on our own with our current resources.</color>
 ()||<黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<BIN>9</BIN><黑屏2>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>782</BIN><SE1>ClothingUp</SE1><BGM>BGM_Scar_Battle</BGM>:A wider grin spreads across Amaris' face.
-()<Speaker>Amaris</Speaker>||:Dr. Meitner, I wonder—after all these years, does your system still have the same flaws?
+()<Speaker>Амарис</Speaker>||:Dr. Meitner, I wonder—after all these years, does your system still have the same flaws?
 ()<Speaker></Speaker>||:On the live feed transmitted by DEFY, Amaris finally sees the central figure of Project Cocoon—+A young girl, sleeping inside a cocoon-like incubator.
-()<Speaker>Amaris</Speaker>||<SE1>AVG_tele_connect</SE1>:Link me in.
+()<Speaker>Амарис</Speaker>||<SE1>AVG_tele_connect</SE1>:Link me in.
 ()<Speaker>AK-12</Speaker>||:<color=#00CCFF>94 just tried. Their system is incredibly robust. It withstood all of our cyber attacks.</color>
-()<Speaker>Amaris</Speaker>||:That's exactly why I'm here.+What destroyed Aliana was her correspondence to the Lake of Cognition—a place of energy extraction.+My correspondence... must be this "Cocoon"—the impurity that gathers all energy.+"Cocoon"... is the true key that's capable of destroying everything...
+()<Speaker>Амарис</Speaker>||:That's exactly why I'm here.+What destroyed Aliana was her correspondence to the Lake of Cognition—a place of energy extraction.+My correspondence... must be this "Cocoon"—the impurity that gathers all energy.+"Cocoon"... is the true key that's capable of destroying everything...
 ()<Speaker>AK-12</Speaker>||:<color=#00CCFF>...Stevens M520 mentioned that after Erma shut down the Summer Garden, only two fountains remained—Nadia and Lunasia. She left behind two keys... I used one to permanently seal Nadia. So could this be the last one...?</color>
-()<Speaker>Amaris</Speaker>||:...Unfortunately, it's not. +But I've figured out the foundation of this design now.
-()<Speaker>Amaris</Speaker>||<CGDelay>0.5</CGDelay>:As a control, the partially immune individual named Nadia had a one-way connection to the Lake of Cognition. That's why she failed and withered.+"Cocoon" is the true vessel in Capita's design.+The successful "Lunasia" must be able to connect to both the Lake and the Cocoon.+And the "Lunasia" here has already emerged from her cocoon as a butterfly... What's left is just redundant data.
+()<Speaker>Амарис</Speaker>||:...Unfortunately, it's not. +But I've figured out the foundation of this design now.
+()<Speaker>Амарис</Speaker>||<CGDelay>0.5</CGDelay>:As a control, the partially immune individual named Nadia had a one-way connection to the Lake of Cognition. That's why she failed and withered.+"Cocoon" is the true vessel in Capita's design.+The successful "Lunasia" must be able to connect to both the Lake and the Cocoon.+And the "Lunasia" here has already emerged from her cocoon as a butterfly... What's left is just redundant data.
 ()<Speaker>AK-12</Speaker>||:<color=#00CCFF>...So the key that Erma left behind is now useless?</color>
-()<Speaker>Amaris</Speaker>||:...Not at all. We're racing against time.+The passage hasn't been fully opened yet.
-()<Speaker>Amaris</Speaker>||<CGDelay>0.5</CGDelay>:We can still use this cocoon shell for something.+After all, I am the a child of the moon—a gift of divine blessing.+Capita... I'm truly grateful... Thank you for giving me this gift...
+()<Speaker>Амарис</Speaker>||:...Not at all. We're racing against time.+The passage hasn't been fully opened yet.
+()<Speaker>Амарис</Speaker>||<CGDelay>0.5</CGDelay>:We can still use this cocoon shell for something.+After all, I am the a child of the moon—a gift of divine blessing.+Capita... I'm truly grateful... Thank you for giving me this gift...
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1><黑屏2><BIN>550</BIN><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||:...She steps into her own neural space, which is now emptied of all things.
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>||:Never thought this place would ever come in useful again.
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>||:Aliana... in those final moments within the Lake of Cognition, what were you thinking?
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>||:Did you finally figure out what you did wrong?
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>||<CGDelay>0.5</CGDelay>:
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>||:...Forget it. You'd never be able to puzzle it out
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>||:So be it. I'll never forgive you.+And you don't can save your excuses.
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||:Never thought this place would ever come in useful again.
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||:Aliana... in those final moments within the Lake of Cognition, what were you thinking?
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||:Did you finally figure out what you did wrong?
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||<CGDelay>0.5</CGDelay>:
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||:...Forget it. You'd never be able to puzzle it out
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||:So be it. I'll never forgive you.+And you don't can save your excuses.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>AVG_20Winter_Door_Open</SE1><BGM>BGM_Empty</BGM>:She gently opens a door—and reveals a floor bathed in brilliant blue moonlight...
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>778</BIN><CGDelay>0.3</CGDelay>:
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Knife_Whoosh</SE1>:Hebe's attacks increase in both speed and frequency.
 ()<Speaker></Speaker>||<BGM>BGM_ev2410_MareLunaris</BGM><SE1>AVG_Punch</SE1><震屏3>:Clang—+Gray's blade barely catches Hebe's sudden strike.
-NPC-Bramedb(4)<Speaker>Bramedb</Speaker><Shake>||:Sister Hebe...
+NPC-Bramedb(4)<Speaker>Брамедб</Speaker><Shake>||:Sister Hebe...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Bramedb struggles to her feet, only to collapse again. Hebe wants to respond—but her face contorts in horror.+Sensing opportunity, Gray charges again—
 ()<Speaker></Speaker>||<SE1>AVG_XXS_kick</SE1><白屏2>:Boom!
-NPC-MrsGray(9)<Speaker>Gray</Speaker>||:...
+NPC-MrsGray(9)<Speaker>Серый</Speaker>||:...
 ()<Speaker></Speaker>||:A black figure dashes in from Hebe's blind spot, ramming into her with full force and pushing her out of harm's way.+It's Morridow.+But she doesn't seem to be faring very well herself.
-NPC-Hebe(7)<Speaker>Hebe</Speaker>||:Why did you come back? Where's Lady Laplace?
-NPC-MorridowNew(1)<Speaker>Morridow</Speaker>||:We'll talk later.
+NPC-Hebe(7)<Speaker>Геба</Speaker>||:Why did you come back? Where's Lady Laplace?
+NPC-MorridowNew(1)<Speaker>Морридоу</Speaker>||:We'll talk later.
 ()<Speaker></Speaker>||<震屏3><SE1>AVG_Grey_Hand_Mech</SE1>:Morridow deploys her mechanical limbs and picks up both Bramedb and Hebe.
 ()||<黑点1><SE1>AVG_Cloak_Whoosh</SE1>:
 ()<Speaker></Speaker>||<黑点2><CGDelay>0.7</CGDelay>:
 ()<Speaker></Speaker>||:Then she vanishes.
-NPC-MrsGray(9)<Speaker>Gray</Speaker>||:...
-NPC-MrsGray(9)<Speaker>Gray</Speaker>||<SE1>AVG_tele_connect</SE1>:Should I pursue? Awaiting orders.
+NPC-MrsGray(9)<Speaker>Серый</Speaker>||:...
+NPC-MrsGray(9)<Speaker>Серый</Speaker>||<SE1>AVG_tele_connect</SE1>:Should I pursue? Awaiting orders.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>638</BIN><CGDelay>0.5</CGDelay>:
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>||:No need. Your mission is complete. Return to base.
-NPC-MrsGray(9)<Speaker>Gray</Speaker><scan><通讯框>||:<color=#00CCFF>Understood.</color>
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||:No need. Your mission is complete. Return to base.
+NPC-MrsGray(9)<Speaker>Серый</Speaker><scan><通讯框>||:<color=#00CCFF>Understood.</color>
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1><BGM>BGM_Empty</BGM>:After purging the redundant data in the "Cocoon", Amaris gazes into the radiant daylight.+She sighs sentimentally.
-()<Speaker>Amaris</Speaker>||:...Such beautiful weather... +and it's almost the most beautiful time of day...
+()<Speaker>Амарис</Speaker>||:...Such beautiful weather... +and it's almost the most beautiful time of day...
 ()<Speaker></Speaker>||:Dusk... +Fleeting, ephemeral dusk...
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>9</BIN><Night><黑屏2>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>638</BIN><Night>:Without a care for the Doll's hope for dusk to linger, night falls.
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>||<CGDelay>0.5</CGDelay>:Capita, I'm here.
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||<CGDelay>0.5</CGDelay>:Capita, I'm here.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>9</BIN><黑屏2>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BGM>BGM_ev2408_BeeCatcher</BGM><黑屏2><Night><BIN>792</BIN><CGDelay>0.5</CGDelay>:
-NPC-Laplace(11)<Speaker>Laplace</Speaker>||:I understand why you've come.+But as your senior, would you allow me to leave a few words for my successor on this project? +Eavesdropping on his comms shouldn't do you any harm.
-NPC-Nele(8)<Speaker>Nele</Speaker>||:...I'd be delighted to hear Satan's confession.
-NPC-Laplace(13)<Speaker>Laplace</Speaker>||:Then I'm afraid you'll be disappointed.
+NPC-Laplace(11)<Speaker>Лаплас</Speaker>||:I understand why you've come.+But as your senior, would you allow me to leave a few words for my successor on this project? +Eavesdropping on his comms shouldn't do you any harm.
+NPC-Nele(8)<Speaker>Неле</Speaker>||:...I'd be delighted to hear Satan's confession.
+NPC-Laplace(13)<Speaker>Лаплас</Speaker>||:Then I'm afraid you'll be disappointed.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Laplace sets down her Browning.+She picks up the communicator from the table.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>AVG_tele_connect</SE1>:Click.+A comms request that usually takes ages to be answered goes through almost instantly today.
 NPC-William(0)<Speaker>???</Speaker><scan><通讯框>||:<color=#00CCFF>...Professor, calling to give your last will and testament?</color>
-NPC-William(0);NPC-Laplace(11)<Speaker>Laplace</Speaker>||:Nemhran has taken over the escort mission herself. The subject should have reached the White Zone by now.+Sections 01.59 to 20.01 of "Avernus C. Hela" are largely complete. Remember to keep the temperature at around 25°C and humidity at 40%.+There are five days left in the surgical window. Make sure not to waste it.
+NPC-William(0);NPC-Laplace(11)<Speaker>Лаплас</Speaker>||:Nemhran has taken over the escort mission herself. The subject should have reached the White Zone by now.+Sections 01.59 to 20.01 of "Avernus C. Hela" are largely complete. Remember to keep the temperature at around 25°C and humidity at 40%.+There are five days left in the surgical window. Make sure not to waste it.
 NPC-William(0)<Speaker>???</Speaker><scan><通讯框>;NPC-Laplace(11)||:<color=#00CCFF>...Heh, don't worry. I understand this part far better than you think.</color>+<color=#00CCFF>In fact, there is a lot that you don't know—for example...</color> +<color=#00CCFF>Do you know who wants you dead?</color>
-NPC-William(0);NPC-Laplace(13)<Speaker>Laplace</Speaker>||:I know it's you.
+NPC-William(0);NPC-Laplace(13)<Speaker>Лаплас</Speaker>||:I know it's you.
 NPC-William(0)<Speaker>???</Speaker><scan><通讯框>;NPC-Laplace(13)||:<color=#00CCFF>Want to know why?</color>
-NPC-William(0);NPC-Laplace(11)<Speaker>Laplace</Speaker>||:It doesn't matter.+As long as you follow my instructions and finish the work.
+NPC-William(0);NPC-Laplace(11)<Speaker>Лаплас</Speaker>||:It doesn't matter.+As long as you follow my instructions and finish the work.
 NPC-William(0)<Speaker>???</Speaker><scan><通讯框>;NPC-Laplace(11)||:<color=#00CCFF>This operation will only go perfectly without you.</color>
-NPC-William(0);NPC-Laplace(11)<Speaker>Laplace</Speaker>||:...You'd better stick precisely to my logs and annotations.+William, your talent and ability aren't enough to reach a perfect outcome.
+NPC-William(0);NPC-Laplace(11)<Speaker>Лаплас</Speaker>||:...You'd better stick precisely to my logs and annotations.+William, your talent and ability aren't enough to reach a perfect outcome.
 NPC-William(0)<Speaker>???</Speaker><scan><通讯框>;NPC-Laplace(11)||:<color=#00CCFF>Is that so? Yet my fame and accomplishments will far surpass yours.</color>+<color=#00CCFF>I will surpass you, and all your so-called rivals.</color>+<color=#00CCFF>This final, most important surgery can only be completed by me and me alone.</color>
-NPC-William(0);NPC-Laplace(13)<Speaker>Laplace</Speaker>||:...+I hope you get what you want. I wish the same for myself.+Though now, I'm a little concerned...
+NPC-William(0);NPC-Laplace(13)<Speaker>Лаплас</Speaker>||:...+I hope you get what you want. I wish the same for myself.+Though now, I'm a little concerned...
 NPC-William(0)<Speaker>???</Speaker><scan><通讯框>;NPC-Laplace(13)||:<color=#00CCFF>You don't have any more time to be concerned...</color>+<color=#00CCFF>I'll let you wrap it up.</color>
-NPC-Laplace(11)<Speaker>Laplace</Speaker>||:Sure, Hume lived and died in obscurity, and you'll achieve worldwide renown.+But in the field of scientific research... you can't even hold a candle to Persica, let alone me or Shaw.+How did Lunasia end up with such a foolish brother like you?
+NPC-Laplace(11)<Speaker>Лаплас</Speaker>||:Sure, Hume lived and died in obscurity, and you'll achieve worldwide renown.+But in the field of scientific research... you can't even hold a candle to Persica, let alone me or Shaw.+How did Lunasia end up with such a foolish brother like you?
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>AVG_tele_disconnect</SE1><BGM>BGM_Empty</BGM>:Click...+William hangs up the call.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Laplace turns again to the girl pointing a gun at her.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<SE1>Select</SE1><黑屏2><关闭蒙版><BIN>783</BIN><CGDelay>0.5</CGDelay>:
-()<Speaker>Nele</Speaker>||<BGM>BGM_ev2410_RespectedGray</BGM>:Any last words?
-()<Speaker>Laplace</Speaker>||:Little girl, your hands are shaking—you've never killed before, have you?+You're nothing like my other student.
-()<Speaker>Nele</Speaker>||:...Firing at this range, I can kill you even if my hands are shaking.
+()<Speaker>Неле</Speaker>||<BGM>BGM_ev2410_RespectedGray</BGM>:Any last words?
+()<Speaker>Лаплас</Speaker>||:Little girl, your hands are shaking—you've never killed before, have you?+You're nothing like my other student.
+()<Speaker>Неле</Speaker>||:...Firing at this range, I can kill you even if my hands are shaking.
 ()<Speaker></Speaker>||:Laplace ignores the threat to her own life and holds out the comms tablet in front of her, which shows the data that Hebe has sent to her.
-()<Speaker>Laplace</Speaker>||:Did you create this Gray?
+()<Speaker>Лаплас</Speaker>||:Did you create this Gray?
 ()<Speaker></Speaker>||:Laplace looks up and takes a good, long look at the girl.+When she sees the badge on Nele's chest, she smiles knowingly.
-()<Speaker>Laplace</Speaker>||:You're her student.+That badge—she and I designed it together. She liked giving it to her protégés.
-()<Speaker>Nele</Speaker>||<SE1>Rope</SE1>:...You're not worthy to mention her name!
-()<Speaker>Laplace</Speaker>||:As a believer in science, I never took stock in religious concepts.+But your appearance now makes me believe in karma.+To think the one who will inherit my legacy... is you.
+()<Speaker>Лаплас</Speaker>||:You're her student.+That badge—she and I designed it together. She liked giving it to her protégés.
+()<Speaker>Неле</Speaker>||<SE1>Rope</SE1>:...You're not worthy to mention her name!
+()<Speaker>Лаплас</Speaker>||:As a believer in science, I never took stock in religious concepts.+But your appearance now makes me believe in karma.+To think the one who will inherit my legacy... is you.
 ()<Speaker></Speaker>||:Nele's eyes widen in disbelief.
-()<Speaker>Nele</Speaker>||:What nonsense are you talking about?
-()<Speaker>Laplace</Speaker>||:Genius is a fusion of talent and passion.+Gaining knowledge of what you seek is pleasure in itself.+Admit it—when you dissected Gray, you gained knowledge... and joy.+Well? My creation is excellent, isn't it? I'm glad—because it turns out you are my true successor...+Compared to Gray or William—you're more like me.
-()<Speaker>Nele</Speaker>||:No! I was driven only by hatred! I didn't gain anything!
-()<Speaker>Laplace</Speaker>||:What's the difference between a med student and a serial killer?+Little girl, the answer is—there's no difference.+The adrenaline and endorphins bring them the same joy.
-()<Speaker>Nele</Speaker>||:Laplace, I'm nothing like you!+Maybe I did pursue the unknown in the past.+I thought I'd be thrilled when I made a breakthrough—but when I came face-to-face with your monstrous Nytos...+All I felt was pain and disgust.+Laplace... you betrayed the Hippocratic oath.
-()<Speaker>Laplace</Speaker>||:That's the one thing I never betrayed.
+()<Speaker>Неле</Speaker>||:What nonsense are you talking about?
+()<Speaker>Лаплас</Speaker>||:Genius is a fusion of talent and passion.+Gaining knowledge of what you seek is pleasure in itself.+Admit it—when you dissected Gray, you gained knowledge... and joy.+Well? My creation is excellent, isn't it? I'm glad—because it turns out you are my true successor...+Compared to Gray or William—you're more like me.
+()<Speaker>Неле</Speaker>||:No! I was driven only by hatred! I didn't gain anything!
+()<Speaker>Лаплас</Speaker>||:What's the difference between a med student and a serial killer?+Little girl, the answer is—there's no difference.+The adrenaline and endorphins bring them the same joy.
+()<Speaker>Неле</Speaker>||:Laplace, I'm nothing like you!+Maybe I did pursue the unknown in the past.+I thought I'd be thrilled when I made a breakthrough—but when I came face-to-face with your monstrous Nytos...+All I felt was pain and disgust.+Laplace... you betrayed the Hippocratic oath.
+()<Speaker>Лаплас</Speaker>||:That's the one thing I never betrayed.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1><CGDelay>0.5</CGDelay>:Laplace tosses the tablet aside.
-()<Speaker>Laplace</Speaker>||:...Gray was right. Family legacy... resource allocation... none of it matters...+Before true talent and passion, those things are meaningless.+Whether you admit it or not... you're my best student.
+()<Speaker>Лаплас</Speaker>||:...Gray was right. Family legacy... resource allocation... none of it matters...+Before true talent and passion, those things are meaningless.+Whether you admit it or not... you're my best student.
 ()<Speaker></Speaker>||:Nele breaks down and shouts—
-()<Speaker>Nele</Speaker>||<震屏3>:<size=50>No! You're not my teacher!</size>+<size=50>You're not worthy of being my teacher!</size>+<size=50>My only teacher is Gray!</size>
-()<Speaker>Laplace</Speaker>||:...Knowledge is a curse.+...Talent is a curse.+One day, you'll admit... what you inherited from me is what you've been pursuing your whole life...+The passcode to the "Hela" project logs is...
+()<Speaker>Неле</Speaker>||<震屏3>:<size=50>No! You're not my teacher!</size>+<size=50>You're not worthy of being my teacher!</size>+<size=50>My only teacher is Gray!</size>
+()<Speaker>Лаплас</Speaker>||:...Knowledge is a curse.+...Talent is a curse.+One day, you'll admit... what you inherited from me is what you've been pursuing your whole life...+The passcode to the "Hela" project logs is...
 ()<Speaker></Speaker>||<SE1>AVG_rifle_finalshot_n</SE1><CGDelay>0.5</CGDelay><common_effect>%%code=202410_Nele_2%%</common_effect>:
 ()<Speaker></Speaker>||<BIN>783</BIN><SE1>AVG_rifle_finalshot_n</SE1><关闭蒙版>:
 ()<Speaker></Speaker>||<CGDelay>1</CGDelay><common_effect>%%code=202410_Nele_2%%</common_effect>:
@@ -216,25 +216,25 @@ NPC-Laplace(11)<Speaker>Laplace</Speaker>||:Sure, Hume lived and died in obscuri
 ()<Speaker></Speaker>||<CGDelay>0.7</CGDelay><BIN>9</BIN><关闭蒙版><SE1>AVG_rifle_finalshot_n</SE1>:<size=50>GO TO HELL!</size>
 ()||<黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN><关闭蒙版><BGM>BGM_Hume_ImFutue_Main</BGM>:
-()<Speaker>Laplace</Speaker>||<CGDelay>0.5</CGDelay>:...SFDSEGBWQE1345...
+()<Speaker>Лаплас</Speaker>||<CGDelay>0.5</CGDelay>:...SFDSEGBWQE1345...
 ()<Speaker></Speaker>||<SE1>Heartbeat</SE1><SE1>AVG_XXS_kick</SE1><CGDelay>0.5</CGDelay>:Laplace collapses in a pool of her own blood, life draining rapidly from her body, but she still struggles to speak her final words.
-()<Speaker>Laplace</Speaker>||<CGDelay>0.5</CGDelay>:...To me... legacy is immortality...+Now... I am finally... alive...
+()<Speaker>Лаплас</Speaker>||<CGDelay>0.5</CGDelay>:...To me... legacy is immortality...+Now... I am finally... alive...
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<关闭蒙版><BIN>764</BIN><黑屏2>:
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Car_Open</SE1>:Fwoosh—+Amaris pushes open the window and vaults in from the rooftop.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:She steps over Laplace's corpse, walks up to Nele, and gently pries the gun from her hand.
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>||:It's over now.
-NPC-SCAR-H(0);NPC-Nele(9)<Speaker>Nele</Speaker>||:Amaris, I'm sorry. This was your mission.+I shouldn't have pulled the trigger... I was too selfish...
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>;NPC-Nele(9)||:I was right outside.
-NPC-SCAR-H(0);NPC-Nele(10)<Speaker>Nele</Speaker>||:...Why...
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>;NPC-Nele(10)||:Nele, we're different.+You wanted an explanation—I only wanted an outcome.+Only when you expect something from someone do you want to hear their explanation.
-NPC-SCAR-H(0);NPC-Nele(9)<Speaker>Nele</Speaker>||:...
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>;NPC-Nele(9)||:Maybe in your subconscious... you thought this senior—respected so deeply by Professor Gray—would give you some noble excuse that justifies her actions.+One that would let you find closure, let you believe she was worthy of Gray's respect.
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>;NPC-Nele(9)||:That's why I never wanted to hear her explanation.+Because if I did, I might start to believe that she really was my mother—that kind of mother. And that... would put me in a great deal of pain.
-NPC-Nele(9)<Speaker>Nele</Speaker>||:...
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||:It's over now.
+NPC-SCAR-H(0);NPC-Nele(9)<Speaker>Неле</Speaker>||:Amaris, I'm sorry. This was your mission.+I shouldn't have pulled the trigger... I was too selfish...
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>;NPC-Nele(9)||:I was right outside.
+NPC-SCAR-H(0);NPC-Nele(10)<Speaker>Неле</Speaker>||:...Why...
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>;NPC-Nele(10)||:Nele, we're different.+You wanted an explanation—I only wanted an outcome.+Only when you expect something from someone do you want to hear their explanation.
+NPC-SCAR-H(0);NPC-Nele(9)<Speaker>Неле</Speaker>||:...
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>;NPC-Nele(9)||:Maybe in your subconscious... you thought this senior—respected so deeply by Professor Gray—would give you some noble excuse that justifies her actions.+One that would let you find closure, let you believe she was worthy of Gray's respect.
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>;NPC-Nele(9)||:That's why I never wanted to hear her explanation.+Because if I did, I might start to believe that she really was my mother—that kind of mother. And that... would put me in a great deal of pain.
+NPC-Nele(9)<Speaker>Неле</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1><CGDelay>0.5</CGDelay>:Nele stares blankly at the window. Heavy, dark curtains block out even the faintest light.
-NPC-Nele(9)<Speaker>Nele</Speaker>||:What time is it now?
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>||:It's night.
-NPC-Nele(9)<Speaker>Nele</Speaker>||:...+The forecast says... there's no sun tomorrow.
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>||<CGDelay>0.5</CGDelay>:But day has already broken.+With daybreak... comes a new day.
+NPC-Nele(9)<Speaker>Неле</Speaker>||:What time is it now?
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||:It's night.
+NPC-Nele(9)<Speaker>Неле</Speaker>||:...+The forecast says... there's no sun tomorrow.
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||<CGDelay>0.5</CGDelay>:But day has already broken.+With daybreak... comes a new day.
 ()||<黑点1>:

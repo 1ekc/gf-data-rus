@@ -24,41 +24,41 @@ PPKMod(0)<Speaker>PPK</Speaker>||:...
 MP443_MOD(0)<Speaker>MP-443</Speaker>||:PPK, are you okay? +You seem pretty confused, I think you should call off the mission for now...
 PPKMod(0)<Speaker>PPK</Speaker>||:... +Let me contact the Commander again.
 ()||<SE1>AVG_tele_connect</SE1>:Before PPK can make the call, there is the sound of a ringtone—
-()<Speaker>Commander</Speaker>||:<color=#00CCFF>PPK, we ran a bunch of tests here and eliminated the possibility of you being infected by the Parapluie or other viruses, but we still haven't found the source of your problems yet.</color> +<color=#00CCFF>So we asked Professor Persica to help, and she—</color>
-NPC-Persica(2)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>Let me do it!</color>
+()<Speaker>Командир</Speaker>||:<color=#00CCFF>PPK, we ran a bunch of tests here and eliminated the possibility of you being infected by the Parapluie or other viruses, but we still haven't found the source of your problems yet.</color> +<color=#00CCFF>So we asked Professor Persica to help, and she—</color>
+NPC-Persica(2)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>Let me do it!</color>
 ()||:The Commander is shoved away from in front of the comm interface, replaced by a face so excited that it's practically sparkling.
 PPKMod(0)<Speaker>PPK</Speaker>||:Hello, Professor Persica.
-PPKMod(0);NPC-Persica(0)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>I'll cut to the chase. I don't care for politeness or psychoanalysis.</color>
+PPKMod(0);NPC-Persica(0)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>I'll cut to the chase. I don't care for politeness or psychoanalysis.</color>
 PPKMod(0)<Speaker>PPK</Speaker>;NPC-Persica(0)<scan><通讯框>||:Hallelujah.
-PPKMod(0);NPC-Persica(2)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>You purchased black market memory editing services prior to this, didn't you?</color>
-PPKMod(0);NPC-Kalin(7)<Speaker>Kalina</Speaker><scan><通讯框>||:<color=#00CCFF>Miss Persica! Some discretion please!</color>
+PPKMod(0);NPC-Persica(2)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>You purchased black market memory editing services prior to this, didn't you?</color>
+PPKMod(0);NPC-Kalin(7)<Speaker>Калина</Speaker><scan><通讯框>||:<color=#00CCFF>Miss Persica! Some discretion please!</color>
 PPKMod(0)<Speaker>PPK</Speaker>||:...
 ()||:PPK glances at MP-443 beside her, who seems to be trying her best to physically crawl into the communication. After sensing the murderous intent coming from PPK, the latter gets the hint and goes far away.
 PPKMod(0)<Speaker>PPK</Speaker>||:I DID have a memory alteration done on the black market, but I'm not sure if it was at my request.
 ()||:Even through the comm window, PPK can see the dangerous glint in Persica's eyes.
-NPC-Persica(2)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>Hmph. Well, you were pretty lucky. I've heard of a lot of cases where people would pretend to offer memory editing services, and then upon obtaining access permissions to a Doll, they would wipe the Doll's memories and sell them off.</color> +<color=#00CCFF>Do you still remember the memories that were altered?</color>
+NPC-Persica(2)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>Hmph. Well, you were pretty lucky. I've heard of a lot of cases where people would pretend to offer memory editing services, and then upon obtaining access permissions to a Doll, they would wipe the Doll's memories and sell them off.</color> +<color=#00CCFF>Do you still remember the memories that were altered?</color>
 PPKMod(0)<Speaker>PPK</Speaker>;NPC-Persica(2)<scan><通讯框>||:No. My memories began after I left that black market establishment.
-PPKMod(0);NPC-Persica(0)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>As I thought, you deleted your memories before entering the black market.</color>
+PPKMod(0);NPC-Persica(0)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>As I thought, you deleted your memories before entering the black market.</color>
 PPKMod(0)<Speaker>PPK</Speaker>;NPC-Persica(0)<scan><通讯框>||:...What does that have to do with what I saw?
-NPC-Persica(2)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>Oh, my sweet summer Doll.</color>
+NPC-Persica(2)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>Oh, my sweet summer Doll.</color>
 ()||<SE1>AVG_21Winter_Click_Keyboard</SE1>:Persica's face grows even more excited and she brings up PPK's data interface.
-NPC-Persica(2)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>I noticed a saying that's popular among Dolls—</color> +<color=#00CCFF>"Humans can only endure the pain of memories they don't wish to recall, but Dolls can directly delete those memories and escape their suffering."</color>
+NPC-Persica(2)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>I noticed a saying that's popular among Dolls—</color> +<color=#00CCFF>"Humans can only endure the pain of memories they don't wish to recall, but Dolls can directly delete those memories and escape their suffering."</color>
 PPKMod(0)<Speaker>PPK</Speaker>;NPC-Persica(2)<scan><通讯框>||:Is that not true?
-PPKMod(0);NPC-Persica(2)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>Hahahaha...</color> +<color=#00CCFF>There are many unfair things in this world, but pain is one of those things that affects everyone equally.</color>
+PPKMod(0);NPC-Persica(2)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>Hahahaha...</color> +<color=#00CCFF>There are many unfair things in this world, but pain is one of those things that affects everyone equally.</color>
 PPKMod(0)<Speaker>PPK</Speaker>;NPC-Persica(2)<scan><通讯框>||:...
-PPKMod(0);NPC-Persica(0)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>Hah, sorry, I got sidetracked. What I'm trying to say is that directly deleting memories is a simple and crude method.</color> +<color=#00CCFF>It's like how after you delete an app, some program data is still left over, and other apps make use of this leftover data.</color> +<color=#00CCFF>That's where your problem lies.</color>
+PPKMod(0);NPC-Persica(0)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>Hah, sorry, I got sidetracked. What I'm trying to say is that directly deleting memories is a simple and crude method.</color> +<color=#00CCFF>It's like how after you delete an app, some program data is still left over, and other apps make use of this leftover data.</color> +<color=#00CCFF>That's where your problem lies.</color>
 PPKMod(0)<Speaker>PPK</Speaker>;NPC-Persica(0)<scan><通讯框>||:So you're saying that these deleted memories are still affecting me?
-PPKMod(0);NPC-Persica(2)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>Yup, and it should have been a long time since you underwent that illegal memory edit, because the technology they used to cover up their traces are outdated.</color> +<color=#00CCFF>The new body you changed to wasn't compatible with those changes, so those deleted memory fragments are showing up again, and they're conflicting with your other memory fragments...</color>
+PPKMod(0);NPC-Persica(2)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>Yup, and it should have been a long time since you underwent that illegal memory edit, because the technology they used to cover up their traces are outdated.</color> +<color=#00CCFF>The new body you changed to wasn't compatible with those changes, so those deleted memory fragments are showing up again, and they're conflicting with your other memory fragments...</color>
 PPKMod(0)<Speaker>PPK</Speaker>;NPC-Persica(2)<scan><通讯框>||:...
-NPC-Persica(0)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>Which is why—</color>
+NPC-Persica(0)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>Which is why—</color>
 ()||<SE1>AVG_Piano_Ambience</SE1>:Ding—Persica remotely sends her a patch program.
-NPC-Persica(2)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>You can solve the problem by installing this patch and reloading the deleted memories.</color>
+NPC-Persica(2)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>You can solve the problem by installing this patch and reloading the deleted memories.</color>
 PPKMod(0)<Speaker>PPK</Speaker>;NPC-Persica(2)<scan><通讯框>||:Got it.
-PPKMod(0);NPC-Persica(0)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>But the price for that is having to relive those memories.</color>
+PPKMod(0);NPC-Persica(0)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>But the price for that is having to relive those memories.</color>
 PPKMod(0)<Speaker>PPK</Speaker>;NPC-Persica(0)<scan><通讯框>||:I don't see the problem.
-PPKMod(0);NPC-Persica(2)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>Although you don't remember those deleted memories or why you deleted them, it was still enough for you to take such a big risk to get rid of them...</color> +<color=#00CCFF>Are you truly prepared to recover them?</color>
+PPKMod(0);NPC-Persica(2)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>Although you don't remember those deleted memories or why you deleted them, it was still enough for you to take such a big risk to get rid of them...</color> +<color=#00CCFF>Are you truly prepared to recover them?</color>
 PPKMod(0)<Speaker>PPK</Speaker>;NPC-Persica(2)<scan><通讯框>||:...
-NPC-Persica(2)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>Of course, the choice is yours. I look forward to your decision.</color>
+NPC-Persica(2)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>Of course, the choice is yours. I look forward to your decision.</color>
 ()||<SE1>AVG_tele_disconnect</SE1>:Beep—Persica's cunning smile vanishes from the comm window. +PPK looks at the patch program she received and begins thinking.
 MP443_MOD(0)<Speaker>MP-443</Speaker>||:Hey! Can I come back now?
 PPKMod(0)<Speaker>PPK</Speaker>;MP443_MOD(0)||:Yeah.
@@ -114,31 +114,31 @@ MP443_MOD(0)<Speaker>MP-443</Speaker>||:PPK, GO!!
 PPKMod(0)<Speaker>PPK</Speaker>||:God dammit, not now!
 ()||<BIN>9</BIN><黑屏1><SE1>AVG_Explo_Distance</SE1>:PPK's consciousness once again detaches from the present.
 ()||<黑屏2>:...In the unknown realm.
-()<Speaker>Sanaya</Speaker>||<BGM>GF_21winter_avg_mahaline</BGM>:<color=#F08080>Erika...</color>
+()<Speaker>Санайя</Speaker>||<BGM>GF_21winter_avg_mahaline</BGM>:<color=#F08080>Erika...</color>
 ()||:She is woken by the sound of weeping.
 ()<Speaker>PPK</Speaker>||:What... This again...
 ()||:PPK moves her fingers and feels something cold and heavy pressing down on her hand, but everything is dark and she can't make out what it is.
-()<Speaker>Sanaya</Speaker>||:<color=#F08080>Daddy said I should give this to you... And that we should flee by the back door as quickly as we can...</color>
+()<Speaker>Санайя</Speaker>||:<color=#F08080>Daddy said I should give this to you... And that we should flee by the back door as quickly as we can...</color>
 ()||<SE1>AVG_Explo_Close</SE1>:Kaboom—A mighty explosion erupts nearby, and the rolling wave of heat from the blast rattles the windows.
-()<Speaker>Sanaya</Speaker>||:<color=#F08080>Erika... Will Papa and Mama really come find me?</color>
+()<Speaker>Санайя</Speaker>||:<color=#F08080>Erika... Will Papa and Mama really come find me?</color>
 ()<Speaker>PPK</Speaker>||:...
 ()||<SE1>AVG_Explo_Close</SE1>:Kaboom—The explosion is closer now, and she can clearly make out the howls of the rioters.
 ()<Speaker>PPK</Speaker>||:Yes. They will.
 ()||:Although PPK doesn't know what's going in, she subconsciously reassures the girl.
-()<Speaker>Sanaya</Speaker>||:<color=#F08080>(Sob) I want...</color>
+()<Speaker>Санайя</Speaker>||:<color=#F08080>(Sob) I want...</color>
 ()<Speaker>PPK</Speaker>||:Shh—We need to go.
 ()||:After taking Sanaya's little hand in hers, PPK instinctively leads her toward safety.
 ()||<SE1>AVG_20Winter_Door_Close</SE1><黑屏1><BGM>BGM_Empty</BGM>:Bang—The back door closes quietly, cutting her off from that world filled with explosions...
 ()||<黑屏2><BIN>480</BIN><边框>2</边框><火花><BGM>GF_EV9_Story</BGM>:...After her mind does several circuits through the chaos, PPK opens her eyes again. +She realizes she's lying by a street that has been blasted into unrecognizability, and the girl beside her looks like she's on her last legs as she gazes at her.
-NPC-Sanaya(3)<Speaker>Sanaya</Speaker>||<边框>2</边框>:Erika...
+NPC-Sanaya(3)<Speaker>Санайя</Speaker>||<边框>2</边框>:Erika...
 NPC-Sanaya(3)<Speaker>PPK</Speaker><同时置暗>||<边框>2</边框>:...
 ()||<边框>2</边框>:PPK props herself up, and the heavy object she couldn't make out before is now visible in her hand— +It is a PPK pistol.
 ()<Speaker>PPK</Speaker>||<边框>2</边框>:I can't make head or tails of this anymore...
-NPC-Sanaya(2)<Speaker>Sanaya</Speaker>||<边框>2</边框>:Erika...
+NPC-Sanaya(2)<Speaker>Санайя</Speaker>||<边框>2</边框>:Erika...
 NPC-Sanaya(2)<Speaker>PPK</Speaker><同时置暗>||<边框>2</边框>:Are you alright?
 ()||<边框>2</边框>:PPK helps the girl up, and as her hand touches the girl's face, a wave of heat washes over it.
 ()<Speaker>PPK</Speaker>||<边框>2</边框>:You're burning up...
-NPC-Sanaya(2)<Speaker>Sanaya</Speaker>||<边框>2</边框>:(Groan) I'm fine...
+NPC-Sanaya(2)<Speaker>Санайя</Speaker>||<边框>2</边框>:(Groan) I'm fine...
 ()||<边框>2</边框>:PPK wants to stand up and cradle the girl in her arms, but it's hard enough just getting to her own feet. +It is then that she realizes that her body was engulfed in an explosion and large portions of it have been damaged.
-NPC-Sanaya(2)<Speaker>Sanaya</Speaker>||<边框>2</边框>:I can... walk on my own...
+NPC-Sanaya(2)<Speaker>Санайя</Speaker>||<边框>2</边框>:I can... walk on my own...
 ()||<边框>2</边框><黑屏1>:The girl with the miserable expression on her face seems to have realized PPK's predicament and she helps PPK to stand. +The two of them stumble into the alley. +PPK looks up— +Far in the distance, at the end of the alley, is an abandoned clinic.

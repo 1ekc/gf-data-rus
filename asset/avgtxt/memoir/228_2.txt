@@ -4,11 +4,11 @@
 Type100(0)<Speaker>100 Shiki</Speaker>||:<color=#A9A9A9>(According to Miss Afra, this is supposed to be an abandoned campsite...)</color>+<color=#A9A9A9>(Things aren't quite right here, I need to continue observing.)</color>
 ()||<SE1>AVG_Applause</SE1>:The shrine maiden walks to the center of the campsite, bows in every direction, then gently claps her hands.
 ()||:Musicians on the sidelines start playing an ancient, lively tune, and the crowd chants in unison.
-()<Speaker>Everyone in the Camp</Speaker>||:We are grateful for your gift of life...+For the ever-flowing syrup, and for the abundant grains. +In the time of harvest... +Under the blooming cherry blossom...+May you bestow us safety and shelter from the horrifying monsters.
-()<Speaker>Everyone in the Camp</Speaker>||<白屏1>:May you bless us with eternal peace and happiness.
+()<Speaker>Все в лагере</Speaker>||:We are grateful for your gift of life...+For the ever-flowing syrup, and for the abundant grains. +In the time of harvest... +Under the blooming cherry blossom...+May you bestow us safety and shelter from the horrifying monsters.
+()<Speaker>Все в лагере</Speaker>||<白屏1>:May you bless us with eternal peace and happiness.
 ()||<白屏2>:
 ()||<BIN>269</BIN>:The shrine maiden dances to the rhythm, her sleeves fluttering like falling cherry blossom petals. +As the tune draws to an end, the shrine maiden holds up the wine, raises it above her head, and prays to the withered trunk behind her.
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:Oh mighty Deity, may you bestow us a bountiful harvest in the year to come, and may you keep us safe from the monsters. +Now, your people shall offer you their gratitude, so please savor the delights of the harvest!
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:Oh mighty Deity, may you bestow us a bountiful harvest in the year to come, and may you keep us safe from the monsters. +Now, your people shall offer you their gratitude, so please savor the delights of the harvest!
 ()||<SE1>AVG_applause_indoor</SE1>:The crowd cheers and toasts in unison.
 Type100(0)<Speaker>100 Shiki</Speaker>||<SE1>Stop_AVG_loop</SE1>:<color=#A9A9A9>(The lyrics did say "under a blooming cherry blossom"...</color>+<color=#A9A9A9>(But all I see is the withered trunk of a tree in the campsite...)</color>
 ()||<黑屏1>:
@@ -16,7 +16,7 @@ Type100(0)<Speaker>100 Shiki</Speaker>||<SE1>Stop_AVG_loop</SE1>:<color=#A9A9A9>
 ()||<BGM>BGM_Empty</BGM>:"Grrrr—" Comes a vicious growl!
 ()||<BGM>BGM_Boss2</BGM>:A dark-skinned monster the size of a tiger suddenly appears on the tree trunk!
 ()||<SE1>AVG_20Winter_People_Panic</SE1>:Screams burst out in the camp.
-()<Speaker>Everyone in the Camp</Speaker>||<SE1>AVG_Crowd</SE1>:The monster came again— +Watch out, Maiden-sama—
+()<Speaker>Все в лагере</Speaker>||<SE1>AVG_Crowd</SE1>:The monster came again— +Watch out, Maiden-sama—
 ()||<SE1>Select</SE1>:100 Shiki instinctively points her gun at the monster, but just before firing, she realizes the shrine maiden is blocking her shot.
 Type100(0)<Speaker>100 Shiki</Speaker>||:No, I may hit her like this!
 ()||:100 Shiki looks around, unable to find another suitable combat position.
@@ -31,8 +31,8 @@ Type100(0)<Speaker>100 Shiki</Speaker>||<BGM>m_avg_casual</BGM>:...
 ()||:An apple slowly rolls to the feet of 100 Shiki...
 Type100(0)<Speaker>100 Shiki</Speaker>||:<color=#A9A9A9>(What do I do now?! Miss Maiden clearly could have handled it on her own. I totally messed it up...)</color>+<color=#A9A9A9>(Ahh, my core is getting so hot that it feels like melting, so embarrassing...)</color>
 ()||:The shrine maiden is the first to return to her senses, and she shouts at the top of her lungs.
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:The Deity manifested its power and drove away the monster! +The Deity shall bless his people! Long live the Deity!
-()<Speaker>Everyone in the Camp</Speaker>||:Long live the Deity! Long live Maiden-sama!
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:The Deity manifested its power and drove away the monster! +The Deity shall bless his people! Long live the Deity!
+()<Speaker>Все в лагере</Speaker>||:Long live the Deity! Long live Maiden-sama!
 ()||:100 Shiki breathes a sigh of relief then turns around to head out of the camp. +...
 ()||<黑屏1>:
 ()||<黑屏2><BIN>262</BIN><BGM>BGM_Empty</BGM>:
@@ -40,32 +40,32 @@ Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:The Deity manifested its power a
 Type100(0)<Speaker>100 Shiki</Speaker>||:<color=#A9A9A9>(Good thing that nobody noticed me...)</color>+<color=#A9A9A9>(Better hurry up and find that cherry blossom. Miss Afra is still waiting for me after all.) </color>
 ()<Speaker>？？</Speaker>||:Thank you for saving me back there.
 ()||<SE1>Select</SE1>:100 Shiki recoils in shock, she turns around with weapon in hand.
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker><GradientShow>2</GradientShow>||:I'm the shrine maiden in charge of this place. You can call me "Miss Maiden". +Are you here for the Harvest Festival?
+Type100Mod(2)<Speaker>Служительница храма</Speaker><GradientShow>2</GradientShow>||:I'm the shrine maiden in charge of this place. You can call me "Miss Maiden". +Are you here for the Harvest Festival?
 Type100(0)<Speaker>100 Shiki</Speaker>||:Well... I'm Sakura. I'm looking for...
 ()||<黑点1>:
 ()||<黑点2>:
 ()||<BIN>262</BIN>:After listening to 100 Shiki's explanation, Miss Maiden slowly nods her head.
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:If I understand correctly, you're a visitor who wandered into our campsite by accident. +It's quite a shame, that the withered trunk at the center of the campsite is in fact the very cherry blossom you're looking for. It's where generations of shrine maidens have prayed to the Deity. Unfortunately...
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:If I understand correctly, you're a visitor who wandered into our campsite by accident. +It's quite a shame, that the withered trunk at the center of the campsite is in fact the very cherry blossom you're looking for. It's where generations of shrine maidens have prayed to the Deity. Unfortunately...
 Type100Mod(2);Type100(0)<Speaker>100 Shiki</Speaker>||:...Looks like my search for a real cherry blossom has failed.
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>;Type100(0)||:...Perhaps, there is another way?
+Type100Mod(2)<Speaker>Служительница храма</Speaker>;Type100(0)||:...Perhaps, there is another way?
 Type100(0)<Speaker>100 Shiki</Speaker>||:Eh?
 ()||<SE1>RunStep</SE1>:Before 100 Shiki can ask anything, the black-haired girl suddenly emerges and rushes up to the shrine maiden.
-Type100Mod(3)<Speaker>Black-Haired GIrl</Speaker>||:Maiden-sama? You're here, wonderful!
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:Anya, don't be rude.
+Type100Mod(3)<Speaker>Черноволосая девушка</Speaker>||:Maiden-sama? You're here, wonderful!
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:Anya, don't be rude.
 ()||:Anya sticks her tongue out, then pulls out a handkerchief, revealing a green cherry blossom flower inside.
-Type100Mod(3)<Speaker>Anya</Speaker>||:Look at this, Maiden-sama! I made it myself! +Being able to receive such a beautiful cherry blossom, the Deity will surely allow me to become the second shrine maiden, right?
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:A green one? +Anya, the Deity only loves pink cherry blossoms.
-Type100Mod(3)<Speaker>Anya</Speaker>||:Maiden-sama, that's way too strict! +Who says cherry blossoms have to be pink? Maybe the Deity likes it green?
+Type100Mod(3)<Speaker>Аня</Speaker>||:Look at this, Maiden-sama! I made it myself! +Being able to receive such a beautiful cherry blossom, the Deity will surely allow me to become the second shrine maiden, right?
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:A green one? +Anya, the Deity only loves pink cherry blossoms.
+Type100Mod(3)<Speaker>Аня</Speaker>||:Maiden-sama, that's way too strict! +Who says cherry blossoms have to be pink? Maybe the Deity likes it green?
 ()||<SE1>RunStep</SE1>:Anya shoves 100 Shiki into the maiden's arms and runs off in a fit of temper.
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:Pardon me. +Anya is a shrine maiden's attendant, and she... She always disliked formalities.
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:Pardon me. +Anya is a shrine maiden's attendant, and she... She always disliked formalities.
 Type100Mod(2);Type100(0)<Speaker></Speaker>||:100 Shiki shakes her head.
 Type100Mod(2);Type100(0)<Speaker>100 Shiki</Speaker>||:Did Miss Maiden say earlier that "there is another way"?
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>;Type100(0)||:Yes, wishes are imbued with their own power. If one's will is strong enough, it can reach the Deity and make the cherry blossoms bloom again. +What a coincidence, your name is also Sakura. You will surely be blessed by the Deity. +Miss Sakura, would you like to try praying together?
+Type100Mod(2)<Speaker>Служительница храма</Speaker>;Type100(0)||:Yes, wishes are imbued with their own power. If one's will is strong enough, it can reach the Deity and make the cherry blossoms bloom again. +What a coincidence, your name is also Sakura. You will surely be blessed by the Deity. +Miss Sakura, would you like to try praying together?
 Type100(0)<Speaker>100 Shiki</Speaker>||:...
 ()||:100 Shiki feels like she's been subjugated to TAC50's attempt at a Halloween ghost story—it's nothing but hogwash! +What prayers? Did she really expect repeatedly mumbling "I want to see a cherry blossom" over and over would somehow make a dead tree come back to life, let alone bloom again?+Afra is still waiting for 100 Shiki outside, she can't afford to waste any more time.
 ()||<黑屏1>:
 ()||<黑屏2><BGM>BGM_Empty</BGM><BIN>269</BIN>:
-Type100Mod(2)<Speaker>Shrine Maiden/100 Shiki</Speaker>||<BGM>GF_20HW_Scene_BPM82_loop</BGM>:I pray upon this wish, that the cherry blossom's rebirth is at hand! May its bloom will grace us once again, and the Deity's blessing be everlasting!
+Type100Mod(2)<Speaker>Служительница храма/100 Сики</Speaker>||<BGM>GF_20HW_Scene_BPM82_loop</BGM>:I pray upon this wish, that the cherry blossom's rebirth is at hand! May its bloom will grace us once again, and the Deity's blessing be everlasting!
 ()||:Kneeling under the tree, 100 Shiki can only feel her core temperature skyrocketing. It's so embarrassing that she wishes to dig a hole and bury herself right on the spot. +The entire camp kneels behind the shrine maiden in reverence, chanting together.
 Type100(0)<Speaker>100 Shiki</Speaker>||:<color=#A9A9A9>(I'm a T-Doll modified using Griffin's advanced technologies. Sigh... From believing in technology to believing in miracles... I must have been hit by some kind of virus...)</color>+<color=#A9A9A9>(If people learn about this, they'd probably laugh so hard that they'll fall out of their chairs. So embarrassing...)</color>
 ()||:The withered trunk remains unchanged. 100 Shiki looks up, and she can still easily make out the scratches left by the dark-skinned monster on the bark.
@@ -84,9 +84,9 @@ Type100(0)<Speaker>100 Shiki</Speaker>||<BGM>10021</BGM>:...!!
 ()||<黑点1><BIN>9</BIN>:... +So... She fell into a trap right off the bat?
 ()||<黑点2>:
 ()||<BIN>8</BIN>:... +At the Griffin base.
-NPC-Persica(0)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>...So, her neural cloud has fallen into a "cyber trap"? </color>
+NPC-Persica(0)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>...So, her neural cloud has fallen into a "cyber trap"? </color>
 FP6(0)<Speaker>FP6</Speaker>||:I've tried to wake her up on our way back, but the trap is so complex that I can't decipher it. +Now, with her core temperature continuously rising, if she doesn't wake in time, tsk~
-NPC-Persica(0)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>Well, 100 Shiki's situation is a bit more complex...</color>+<color=#00CCFF>Anyway, you'll have to wake her up first.</color>+<color=#00CCFF>Only thing is, you have to link yourself up to her core and enter the "trap" to do so... Which means, it's just a LITTLE bit risky.</color>
+NPC-Persica(0)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>Well, 100 Shiki's situation is a bit more complex...</color>+<color=#00CCFF>Anyway, you'll have to wake her up first.</color>+<color=#00CCFF>Only thing is, you have to link yourself up to her core and enter the "trap" to do so... Which means, it's just a LITTLE bit risky.</color>
 ()||:FP-6 with her gun in one hand, twirls her handcuffs in the other, spinning it around her fingertip.
 ()||<SE1>AVG_20Winter_Whistle</SE1>:She suddenly catches the handcuffs in mid-air and blows a whistle.
 FP6(0)<Speaker>FP6</Speaker>||:It's my duty to punish bad guys, uphold justice, and protect my comrades.

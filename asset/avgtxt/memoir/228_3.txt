@@ -1,33 +1,33 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()||<黑屏2><BIN>269</BIN><BGM>BGM_Battle</BGM>:The campsite is engulfed by chaos.+After the appearance of the hanging cherry blossom, hordes of dark-skinned monsters suddenly emerge around the campsite.
-Type100Mod(3)<Speaker>Anya</Speaker>||:Damn it, they're innumerable? Was the Deity dozing off while we worshipped? +<size=50>Do something about it, Maiden-sama!</size>
+Type100Mod(3)<Speaker>Аня</Speaker>||:Damn it, they're innumerable? Was the Deity dozing off while we worshipped? +<size=50>Do something about it, Maiden-sama!</size>
 ()||:Anya waves around her stick, yelling through the crowd at the Maiden.
-()<Speaker>Fat Uncle</Speaker>||<controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake>:Ahhhh—
-Type100Mod(3)<Speaker>Anya</Speaker>||:Uncle Roger!
+()<Speaker>Толстый дядя</Speaker>||<controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake>:Ahhhh—
+Type100Mod(3)<Speaker>Аня</Speaker>||:Uncle Roger!
 ()||:The fat uncle is pounced on by one of the monsters, and it takes a fraction of a second for him to be torn asunder.
 ()||<SE1>AVG_flag</SE1>:The shrine maiden waves her sleeves in rapid succession, sending several monsters flying. Yet as she looks around, even more converge toward the camp...
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:The campsite has fallen! Everyone, please follow me and withdraw! +I'm the shrine maiden. I'll protect everyone!
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:The campsite has fallen! Everyone, please follow me and withdraw! +I'm the shrine maiden. I'll protect everyone!
 ()||:100 Shiki hides among the crowd, firing her weapon sparingly to conserve ammunition. +She carefully looks around, trying to find some sort of weakness in the cyber trap.
 Type100(0)<Speaker>100 Shiki</Speaker>||:<color=#A9A9A9>(That fat uncle just dissipated into a puff of black smoke. Could it be that being attacked by these monsters causes data corruption?)</color>
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:Miss Sakura, follow me. I'll protect you!
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:Miss Sakura, follow me. I'll protect you!
 Type100(0)<Speaker>100 Shiki</Speaker>||:Eh eh? Don't touch the gun, watch out for the bayonet—
 ()||<黑点1><BGM>BGM_Empty</BGM>:
 ()||<黑点2><BIN>88</BIN><BGM>BGM_Sneak</BGM> :After a few tumbles, the crowd has fled to an abandoned building for temporary shelter. +They gather around heavy objects and use them to block the door, just barely. +In the dimly lit interior, survivors huddle together; the elders on the outside protecting the children in the middle. Everyone is filled with sheer terror.
 ()||<SE1>AVG_20Winter_Chains_Break</SE1>:Bzzz—+Suddenly, sniffing emerges from the other side of the door, followed by the terrifying sound of scraping metal.
-Type100Mod(3)<Speaker>Anya</Speaker>||:The monsters are coming after us! Damn it! Why can't we get rid of them? +Maiden-sama, what should we do?
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:The Deity won't abandon us! There must be some way!
+Type100Mod(3)<Speaker>Аня</Speaker>||:The monsters are coming after us! Damn it! Why can't we get rid of them? +Maiden-sama, what should we do?
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:The Deity won't abandon us! There must be some way!
 ()||:The shrine maiden's voice remains calm and collected, soothing the anxious crowd.. +Yet as the shrine maiden turns around to face the shimmering light spilling from the cracks in the door, 100 Shiki can clearly see her lips, which have turned pale from continuous nibbling.
 Type100(0)<Speaker>100 Shiki</Speaker>||:Miss Maiden, I'm running low on ammo, and the monsters are only getting more numerous. +Staying here is too dangerous, we should take the chance and run while we can. 
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:No, the Deity will not forsake its people, I'm going to...+Pray once more.
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:No, the Deity will not forsake its people, I'm going to...+Pray once more.
 Type100(0)<Speaker>100 Shiki</Speaker>||:Miss Maiden, I know it's disrespectful to say this, but... +It's not the Deity repelling the monsters, but instead some sort of laser weapon hidden in your sleeve, isn't it? +It must be very energy-intensive, so exactly how much longer can you keep using it? +We've already lost 11 people at the campsite and 7 more on our way here... They can't afford to suffer more losses.
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:Always need to give it another try. +I'm the only shrine maiden of the camp; I must protect everyone.
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:Always need to give it another try. +I'm the only shrine maiden of the camp; I must protect everyone.
 ()||:The shrine maiden raises her head, and the shimmering light illuminates her expression, revealing a desperate determination that leaves 100 Shiki speechless.
 Type100(0)<Speaker>100 Shiki</Speaker>||:<color=#A9A9A9>(Even if it's just a trap, I can still feel Miss Maiden's sentiments...)</color>+<color=#A9A9A9>(If not for her fighting so hard to protect everyone, maybe the people at the campsite would have been—)</color>
 ()||<黑点1>:
 ()||<黑点2>:
 ()||<SE1>AVG_20Winter_Chains_Break</SE1>:Amidst waves of grinding noises, the shrine maiden dances in silence. 
 ()||:In the dimly lit room, she appears to be coated with a shimmering light, holy and distant. +As the dance draws to a close, the shrine maiden drops herself on the ground and ardently prays—
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:The shrine maiden conjures, may you keep your people out of danger...
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:The shrine maiden conjures, may you keep your people out of danger...
 ()||:The outside quickly falls silent. +The shrine maiden looks up in surprise.
 ()||<SE1>Explode</SE1><controll_shake>%%type_id=2%%duration=1%%delType100Mod(3)=0.1%%range=8</controll_shake>:Bam—The door shatters with a loud thud!
 ()||<SE1>AVG_20Winter_People_Panic</SE1>:Several dark figures immediately gush in—
@@ -36,59 +36,59 @@ Type100Mod(2)<Speaker></Speaker>||<SE1>AVG_flag</SE1>:The maiden waves her sleev
 ()||<SE2>Gunfight</SE2>:Rat-tat-tat— + The sound of automatic gunfire suddenly bursts to life!
 Type100(0)<Speaker>100 Shiki</Speaker>||<SE1>AVG_weapon_reload</SE1>:Miss Maiden, get everyone out of here! I'll cover you all!
 ()||<SE2>Gunfight</SE2>:100 Shiki points her weapon at the monster, and fire and lead spill out of it. 
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:...Everyone, please follow me. We're getting out of here!
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:...Everyone, please follow me. We're getting out of here!
 ()||<黑点1><BGM>BGM_Empty</BGM>:
 ()||<黑点2><BIN>573</BIN><BGM>BGM_Brain</BGM>:Two hours later. +Even with the protection of the submachine gun, the group continues to dwindle on their great escape. +By the end, only the Maiden and Anya are left. +The hanging cherry blossom appears as magnificent as ever, always lingering in the distance, upside down from sky's canopy no matter where they go. 
 Type100(0)<Speaker>100 Shiki</Speaker>||:<color=#A9A9A9>(Where is the exit?) </color>+<color=#A9A9A9>(Why... why can't I find an exit at all...)</color>
 ()||:Having taken multiple hits, 100 Shiki's body is badly damaged, and she's desperately trying to keep up.
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:Just hold on a little longer!
-Type100Mod(3)<Speaker>Anya</Speaker><shake>||:Ah!
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:Just hold on a little longer!
+Type100Mod(3)<Speaker>Аня</Speaker><shake>||:Ah!
 ()||:Anya suddenly stumbles and falls to her knees. The shrine maiden scrambles to hold her up.
-Type100Mod(3)<Speaker>Anya</Speaker>||:Don't help me. Let me just... take a break... Aha...
+Type100Mod(3)<Speaker>Аня</Speaker>||:Don't help me. Let me just... take a break... Aha...
 Type100(0)<Speaker>100 Shiki</Speaker>||:Miss Maiden, it's not safe here. We can't afford to stay.
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:But Anya...
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:But Anya...
 Type100(0)<Speaker>100 Shiki</Speaker>||:Watch out!
 ()||:A dark figure leaps out of the grass. The Maiden pushes Anya out of the way. +The monster's claws press against the Maiden's shoulder, its fangs spread out—
-Type100Mod(3)<Speaker>Anya</Speaker>||<controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake>:<size=50>Maiden-sama!</size>+ Damn monster, get off her!
+Type100Mod(3)<Speaker>Аня</Speaker>||<controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake>:<size=50>Maiden-sama!</size>+ Damn monster, get off her!
 ()||:Anya grabs a rock and desperately throws it at the monster, enraging it. The monster turns back, pounces on Anya, opens its jaws, and starts to tear at her!
 ()||<SE1>AVG_2022Saros_SCARL2</SE1>:Without the time to contemplate on the possibility of hitting Anya accidentally, 100 Shiki pulls the trigger.
 ()||<黑点1>:
 ()||<黑点2>:The monster dissipates into a black smoke. 100 Shiki keeps her guard as the Maiden holds Anya in her arms—+Anya's right shoulder is completely torn apart by the monster, and a large puddle of red liquid stains the ground underneath her.
-Type100Mod(3)<Speaker>Anya</Speaker>||:Cough cough. Looks like... I can no longer become the second shrine maiden...
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:Anya, you'll be fine! +Right! I'm going to pray for you! Pray!
-Type100Mod(3)<Speaker>Anya</Speaker>||:Silly... +I'm going to see Uncle Roger now...
+Type100Mod(3)<Speaker>Аня</Speaker>||:Cough cough. Looks like... I can no longer become the second shrine maiden...
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:Anya, you'll be fine! +Right! I'm going to pray for you! Pray!
+Type100Mod(3)<Speaker>Аня</Speaker>||:Silly... +I'm going to see Uncle Roger now...
 ()||<黑屏1>:The Maiden trembles as she touches Anya's face, with the dying cries of her companions once again haunting her ears.
-()<Speaker>Man Wearing a Racoon Doll Outfit</Speaker>||<黑屏2><BIN>9</BIN>:<size=50>Look at everyone! You're not worthy of the shrine maiden's title!</size>
-()<Speaker>Woman Wearing an Apron</Speaker>||:<size=50>Maiden-sama, save me—</size>
-()<Speaker>Woman Wearing an Apron</Speaker>||:<size=50>Liar! You are useless! I hate you! </size>
+()<Speaker>Мужчина в костюме куклы-енота</Speaker>||<黑屏2><BIN>9</BIN>:<size=50>Look at everyone! You're not worthy of the shrine maiden's title!</size>
+()<Speaker>Женщина в фартуке</Speaker>||:<size=50>Maiden-sama, save me—</size>
+()<Speaker>Женщина в фартуке</Speaker>||:<size=50>Liar! You are useless! I hate you! </size>
 ()||<黑屏1><BGM>BGM_Empty</BGM>:...
 ()||<黑屏2><BIN>573</BIN><BGM>m_avg_hope</BGM>:Anya's voice slowly faded.
-Type100Mod(3)<Speaker>Anya</Speaker>||:Why can't there be green cherry blossoms... +Why can't an attendant... become a maiden...
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker><Shake>0.4</Shake>||:<size=50>Anya— Anya!!!</size>
+Type100Mod(3)<Speaker>Аня</Speaker>||:Why can't there be green cherry blossoms... +Why can't an attendant... become a maiden...
+Type100Mod(2)<Speaker>Служительница храма</Speaker><Shake>0.4</Shake>||:<size=50>Anya— Anya!!!</size>
 ()||:Anya turns into a puff of black smoke and dissipates in the Maiden's arms. +100 Shiki feels as if her chest has just been hit by heavy ordnance, she recoils and drops to the ground. +A few moments later. +The Maiden wipes her tears away and gets back to her feet, a determined expression appearing on her face.
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:Miss Sakura, follow me. +I'm a shrine maiden. I'll surely protect you.
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:Miss Sakura, follow me. +I'm a shrine maiden. I'll surely protect you.
 ()||<黑点1>:...
 ()||<黑点2><BIN>573</BIN>:...
 Type100(0)<Speaker>100 Shiki</Speaker>||:Miss Maiden, though we have walked 2.1 kilometers, but it seems we've circled back to this place again. +It's the 5th time.
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:It's the path the Deity has shown me. It can't be wrong!!!
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:It's the path the Deity has shown me. It can't be wrong!!!
 Type100Mod(2);Type100(0)<Speaker>100 Shiki</Speaker>||:...
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>；Type100(0)||:I'm sorry, Miss Sakura. I just... I just...
+Type100Mod(2)<Speaker>Служительница храма</Speaker>；Type100(0)||:I'm sorry, Miss Sakura. I just... I just...
 Type100Mod(2);Type100(0)<Speaker>100 Shiki</Speaker>||:It's okay...
 Type100(0)<Speaker>100 Shiki</Speaker>||<黑点1>:Let's try again.
 ()||<黑点2><BIN>9</BIN>:The 6th... +The 7th... +The 8th time around...
 ()||<黑屏1>:...
 ()||<黑屏2><BIN>573</BIN>:Under sky's canopy, the green cherry blossom blooms magnificently. +On the ground, 100 Shiki leans against a dead trunk, her jammed submachine gun tossed carelessly to the side. +The Maiden, also covered in scars, kneels beside her, her eyes full of bewilderment.
 Type100(0)<Speaker>100 Shiki</Speaker>||:Miss Maiden, I can no longer accompany you. Please, leave me behind and run away.
-Type100(0);Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:I'm sorry. It's me who didn't protect you all... I'm sorry...
+Type100(0);Type100Mod(2)<Speaker>Служительница храма</Speaker>||:I'm sorry. It's me who didn't protect you all... I'm sorry...
 Type100(0)<Speaker>100 Shiki</Speaker>;Type100Mod(2)||:It's not your fault. You've done plenty enough.
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:It's all my fault! I failed to fulfill my duties as the shrine maiden. +Now... I'm even losing you... +The Deity... They abandoned us, right?
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:It's all my fault! I failed to fulfill my duties as the shrine maiden. +Now... I'm even losing you... +The Deity... They abandoned us, right?
 Type100(0)<Speaker>100 Shiki</Speaker>||:<color=#A9A9A9>(Are cyber traps this realistic now?)</color>+<color=#A9A9A9>(Why do I feel such intense grief... )</color>
 ()||:100 Shiki looks up, and the green cherry blossom is still blooming unbridled, covering the whole sky. + She has already seen it, but why... Why does that invisible gash in her neural cloud still ache in its emptiness...
 Type100(0)<Speaker>100 Shiki</Speaker>||:A Deity, huh... +Miss Maiden, they're nothing but people's beautiful fantasies, just like this cherry blossom. +If you put your hopes on things that don't exist...
 ()||:The Maiden smiles feebly and looks up as well, gazing at the sky.
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:"When the cherry blossom blooms, the shrine maiden offers her dances under the tree; to please the Deity and heed their will." +I suppose this is what the Deity wants. +It is time for everything to come to an end...
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:"When the cherry blossom blooms, the shrine maiden offers her dances under the tree; to please the Deity and heed their will." +I suppose this is what the Deity wants. +It is time for everything to come to an end...
 ()||:With shadowy specks in the distance approaching, the dark-skinned monsters have caught up to them. +100 Shiki realizes the Maiden's intention and nods with a smile. +The Maiden looks up, staring at the hanging cherry blossom in the sky, her eyes tender yet sorrowful.
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:Thank you for your gift of life... +Thank you...
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:Thank you for your gift of life... +Thank you...
 ()||:The Maiden hums a tune from the Harvest Festival, her voice rusty and tired. +She lifts her feet, raises her sleeves, and whirls around...
 Type100(0)<Speaker>100 Shiki</Speaker>||:FP-6... I'm sorry. I might not no longer be there when you arrive... 
 ()||:The monsters surround 100 Shiki and the Maiden.
@@ -101,5 +101,5 @@ Type100(0)<Speaker>100 Shiki</Speaker>||<黑屏1>:But even so, I really... reall
 ()||<BIN>9</BIN><common_effect>%%code=AVG_qipao%%</common_effect>:In that instant, the whole world is turned upside down—
 ()||<关闭蒙版><黑点1><BGM>BGM_Empty</BGM>:
 ()||<黑点2><BIN>22</BIN>:100 Shiki snaps up! +... +The familiar Griffin base. +The familiar Commander, smiling and waving their hand.
-()<Speaker>Commander</Speaker>||:Hey 100 Shiki, you're finally awake.
+()<Speaker>Командир</Speaker>||:Hey 100 Shiki, you're finally awake.
 ()||<黑点1><BGM>BGM_Empty</BGM>:

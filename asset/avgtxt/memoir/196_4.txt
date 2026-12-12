@@ -6,20 +6,20 @@
 ZastavaM21(0)<Position>0,100</Position><Speaker>Zas M21</Speaker>||:Hang in there, 43M. Help will be here soon. +I'll get you back... +Together... back to 1121.
 ()<Speaker></Speaker>||:Despite knowing the unconscious 43M can't possibly hear her, these words still reinforce Zas' conviction. +Turning around, she patches through to that familiar comm channel.
 ZastavaM21(0)<Position>0,100</Position><Speaker>Zas M21</Speaker>||<SE1>AVG_tele_connect</SE1>:This is Zas M21 to Command. +43M's frame has suffered critical damage. Requesting immediate repairs... Commander, please provide immediate instructions!
-ZastavaM21(0)<Position>0,100</Position><Speaker>Commander</Speaker><同时置暗>||:<color=#00CCFF>Calm down, Zas. I have been briefed on your rough situation.</color> +<color=#00CCFF>Thanks to 43M's timely response, Skorpion Squad has successfully evacuated.</color> +<color=#00CCFF>But according to the coordinates you provided, there are still sign of ELID activity nearby.</color> +<color=#00CCFF>The next support echelon... won't arrive for another two hours. </color>
+ZastavaM21(0)<Position>0,100</Position><Speaker>Командир</Speaker><同时置暗>||:<color=#00CCFF>Calm down, Zas. I have been briefed on your rough situation.</color> +<color=#00CCFF>Thanks to 43M's timely response, Skorpion Squad has successfully evacuated.</color> +<color=#00CCFF>But according to the coordinates you provided, there are still sign of ELID activity nearby.</color> +<color=#00CCFF>The next support echelon... won't arrive for another two hours. </color>
 ZastavaM21(0)<Position>0,100</Position><Speaker>Zas M21</Speaker>||:In two hours... huh?
 ZastavaM21(0)<Position>0,100</Position><Speaker></Speaker><同时置暗>||:Zas quickly tallies up the number and bearings of the ELIDs.
 ZastavaM21(0)<Position>0,100</Position><Speaker>Zas M21</Speaker>||:Only 4 in the vicinity, not hard to deal with. +What else can I do?
-ZastavaM21(0)<Position>0,100</Position><Speaker>Commander</Speaker><同时置暗>||:<color=#00CCFF>Stay low and conserve your energy, that's all.</color> +<color=#00CCFF>I'll have the support echelon reach you ASAP. </color> +<color=#00CCFF>Zas, remember, both your safety is the priority.</color>
+ZastavaM21(0)<Position>0,100</Position><Speaker>Командир</Speaker><同时置暗>||:<color=#00CCFF>Stay low and conserve your energy, that's all.</color> +<color=#00CCFF>I'll have the support echelon reach you ASAP. </color> +<color=#00CCFF>Zas, remember, both your safety is the priority.</color>
 ZastavaM21(0)<Position>0,100</Position><Speaker>Zas M21</Speaker>||:...Understood. +... +As the one who screwed up the mission, I know I'm in no position to say this... +But, Commander... +Can I ask you for one thing?
-ZastavaM21(0)<Position>0,100</Position><Speaker>Commander</Speaker><同时置暗>||:<color=#00CCFF>As long as it's within reasonable boundaries, I will do what I can to fulfill the wishes of every Doll.</color> +<color=#00CCFF>That includes you, Zas.</color>
+ZastavaM21(0)<Position>0,100</Position><Speaker>Командир</Speaker><同时置暗>||:<color=#00CCFF>As long as it's within reasonable boundaries, I will do what I can to fulfill the wishes of every Doll.</color> +<color=#00CCFF>That includes you, Zas.</color>
 ()<Speaker></Speaker>||:Zas takes a deep breath. +A gust of steam rolls over her hand at the same time. +She hears a feeble whimper from 43M, lying besides her.
 Danuvia43M(1)<Speaker>43M</Speaker>||:...Miss Zas... P-please retreat with my neural core... +Leave my body here... +I can no longer move... If anything happens now... it won't be good.
 ZastavaM21(0)<Position>0,100</Position><Speaker>Zas M21</Speaker>||:Commander.
 ZastavaM21(0)<Position>0,100</Position><Speaker></Speaker><同时置暗>||:In that moment, Zas arrives at her final decision.
 ZastavaM21(0)<Position>0,100</Position><Speaker>Zas M21</Speaker>||:Once I get back to Griffin, please schedule me for a neural upgrade. +I don't care how much it improves 
 my performance, but... +...Please make sure to adjust my perfection standards.
-ZastavaM21(0)<Position>0,100</Position><Speaker>Commander</Speaker><同时置暗>||:<color=#00CCFF>Perfection standards? </color> +<color=#00CCFF>You mean, fix your obsessive-compulsive behavior? </color>
+ZastavaM21(0)<Position>0,100</Position><Speaker>Командир</Speaker><同时置暗>||:<color=#00CCFF>Perfection standards? </color> +<color=#00CCFF>You mean, fix your obsessive-compulsive behavior? </color>
 ZastavaM21(0)<Position>0,100</Position><Speaker>Zas M21</Speaker>||:Yes, that's right. +That's all I'm asking.
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:The comm hangs up.
 ()<Speaker></Speaker>||<SE1>Select</SE1>:Zas puts 43M's hand back in place before retrieving a magazine and loads it into her gun in one swift motion.
@@ -32,14 +32,14 @@ ZastavaM21(0)<Position>0,100</Position><Speaker>Zas M21</Speaker>||:Don't talk i
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>22</BIN><黑屏2><BGM>GF_Cafe</BGM>:...Griffin Factory, maintenance room.
 NPC-ZastavaM21Mod(0)<Speaker>Zas M21</Speaker>||:Above is the detailed report of the mission. +Commander, I am done.
-NPC-ZastavaM21Mod(0)<Speaker>Commander</Speaker><同时置暗>||:You did a great job protecting 43M in the end, and your post-action reflection is adequate... even coming to me at the first instance after the remodeling was complete. +I can sense that you're well aware of your shortcomings. +Zas, don't be too hard on yourself.
+NPC-ZastavaM21Mod(0)<Speaker>Командир</Speaker><同时置暗>||:You did a great job protecting 43M in the end, and your post-action reflection is adequate... even coming to me at the first instance after the remodeling was complete. +I can sense that you're well aware of your shortcomings. +Zas, don't be too hard on yourself.
 NPC-ZastavaM21Mod(0)<Speaker>Zas M21</Speaker>||:Pfft. What's that, Commander? Are you trying to comfort me at a time like this? +Besides, I'm sure you and Miss Kalina were expecting this exact outcome, right?
-NPC-ZastavaM21Mod(0);NPC-Kalin(2)<Speaker>Kalina</Speaker>||:...!
-NPC-ZastavaM21Mod(0);NPC-Kalin(2)<Speaker>Commander</Speaker><同时置暗>||:Uh, we do, a little bit...
-NPC-ZastavaM21Mod(0);NPC-Kalin(4)<Speaker>Kalina</Speaker>||:B-but it's all just... coincidence! Hehe...
+NPC-ZastavaM21Mod(0);NPC-Kalin(2)<Speaker>Калина</Speaker>||:...!
+NPC-ZastavaM21Mod(0);NPC-Kalin(2)<Speaker>Командир</Speaker><同时置暗>||:Uh, we do, a little bit...
+NPC-ZastavaM21Mod(0);NPC-Kalin(4)<Speaker>Калина</Speaker>||:B-but it's all just... coincidence! Hehe...
 NPC-ZastavaM21Mod(0)<Speaker>Zas M21</Speaker>;NPC-Kalin(4)||:Is it? +A new roommate that happens to be obsessive as well, and it turns out she's also my teammate for the mission... I sure come across a lot of coincidences. +Let me guess, was this your idea or Miss Kalina's? +...I'd say Miss Kalina is more suspicious in this case?
-NPC-ZastavaM21Mod(0);NPC-Kalin(6)<Speaker>Kalina</Speaker>||:Huh...?! I-I mean... +Commander, quick, say something...!
-NPC-ZastavaM21Mod(0)<Speaker>Commander</Speaker><同时置暗>||:...Ahem! +It's like this, Zas. We were just trying to help you adjust to the community as quickly as possible. +Besides the fact that cooperation is an essential in combat, we also want you to enjoy your time here in Griffin. +I apologize if this plan made you uncomfortable.
+NPC-ZastavaM21Mod(0);NPC-Kalin(6)<Speaker>Калина</Speaker>||:Huh...?! I-I mean... +Commander, quick, say something...!
+NPC-ZastavaM21Mod(0)<Speaker>Командир</Speaker><同时置暗>||:...Ahem! +It's like this, Zas. We were just trying to help you adjust to the community as quickly as possible. +Besides the fact that cooperation is an essential in combat, we also want you to enjoy your time here in Griffin. +I apologize if this plan made you uncomfortable.
 NPC-ZastavaM21Mod(0)<Speaker>Zas M21</Speaker>||:...That's how it is. +Although, I do understand the Commander's plight now.
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM>:Zas turns around, and the reflection on the repair pod reveals her renewed image. +She breaks into her brightest smile at the other Doll lying in there.
 NPC-ZastavaM21Mod(0)<Speaker>Zas M21</Speaker>||<BGM>GF_Memorial</BGM>:Stop faking sleep, 43M. Done eavesdropping?
@@ -54,10 +54,10 @@ NPC-ZastavaM21Mod(0);Danuvia43M(0)<Speaker>43M</Speaker>||:Eh...?!
 NPC-ZastavaM21Mod(0)<Speaker>Zas M21</Speaker>;Danuvia43M(0)||:Looking more carefully... I feel like my new nail polish is kind of cute, isn't it? +If 43M can't accept it, then whatever.
 Danuvia43M(0)<Speaker>43M</Speaker>||:N-no...! The remodeled Miss Zas is equally perfect!
 ()<Speaker></Speaker>||:Zas extends her hand at 43M, her colorful nails glistening under the sun. +... +On the opposite side of this beautiful scene, Kalina creeps up to the Commander's ear.
-NPC-Kalin(3)<Speaker>Kalina</Speaker>||:What's this, Commander? +...How come I've never heard of our remodeling program containing such a feature as "treatment for obsessive-compulsive behavior"?
-NPC-Kalin(3)<Speaker>Commander</Speaker><同时置暗>||:Of course not... there's no way such a specific procedure exists...
-NPC-Kalin(4)<Speaker>Kalina</Speaker>||:Then what's going on? Zas really seems to have changed!
-NPC-Kalin(4)<Speaker>Commander</Speaker><同时置暗>||:Nothing's more important than the Doll's own will. +I believe... it must be Zas' own desire to change things for the better.
+NPC-Kalin(3)<Speaker>Калина</Speaker>||:What's this, Commander? +...How come I've never heard of our remodeling program containing such a feature as "treatment for obsessive-compulsive behavior"?
+NPC-Kalin(3)<Speaker>Командир</Speaker><同时置暗>||:Of course not... there's no way such a specific procedure exists...
+NPC-Kalin(4)<Speaker>Калина</Speaker>||:Then what's going on? Zas really seems to have changed!
+NPC-Kalin(4)<Speaker>Командир</Speaker><同时置暗>||:Nothing's more important than the Doll's own will. +I believe... it must be Zas' own desire to change things for the better.
 ()<Speaker></Speaker>||:Under the delighted witness of the Commander, the hands of the two Dolls are firmly intertwined with one another. +...Just then, 43M seems to have been reminded of something.
 Danuvia43M(0)<Speaker>43M</Speaker>||:Ah. Since Miss Zas has made her changes, then I can't lag behind either... +Commander, may I be scheduled for the same upgrade program as Miss Zas? The one that will fix my obsessive-compulsive behavior... +Eh, where are you going, Commander?!
 Danuvia43M(0)<Speaker>43M</Speaker><Shake>||:COMMANDER!!!

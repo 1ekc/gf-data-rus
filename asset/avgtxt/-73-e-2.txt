@@ -1,135 +1,135 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN><CGDelay>0.5</CGDelay>:
-()<Speaker>Doctor</Speaker>||:Strange. They shouldn't be in a coma. Where exactly did you find them?
-()<Speaker>Little Girl</Speaker>||:Just east of the medical outpost not far from here. My sister and I found them lying by the road.
-()<Speaker>Doctor</Speaker>||:There aren't any serious injuries. It doesn't make sense... It's almost like—
-()<Speaker>Doctor</Speaker>||:Like they're faking it...
+()<Speaker>Доктор</Speaker>||:Strange. They shouldn't be in a coma. Where exactly did you find them?
+()<Speaker>Маленькая девочка</Speaker>||:Just east of the medical outpost not far from here. My sister and I found them lying by the road.
+()<Speaker>Доктор</Speaker>||:There aren't any serious injuries. It doesn't make sense... It's almost like—
+()<Speaker>Доктор</Speaker>||:Like they're faking it...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1><CGDelay>0.5</CGDelay>:
-()<Speaker>Little Girl</Speaker>||:Look, their hand just moved.
+()<Speaker>Маленькая девочка</Speaker>||:Look, their hand just moved.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BGM>BGM_TK_face</BGM><睁眼><BIN>803</BIN><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||:This is a crude medical outpost. Part of the ceiling plaster is peeling, and a bag of glucose hangs from a metal rack nearby, slowly dripping into an IV.
-()<Speaker>Commander</Speaker>||:Where... am I?
-()<Speaker>Doctor</Speaker>||:This is the Mangrove Valley Medical Camp. Are you feeling any discomfort?
+()<Speaker>Командир</Speaker>||:Where... am I?
+()<Speaker>Доктор</Speaker>||:This is the Mangrove Valley Medical Camp. Are you feeling any discomfort?
 ()<Speaker></Speaker>||<白屏2><CGDelay>0.5</CGDelay><SE1>AVG_Button_Click</SE1>:The doctor pulls open the Commander's eyelids and shines a flashlight in to check.
-()<Speaker>Doctor</Speaker>||<CGDelay>0.5</CGDelay>:Doesn't seem like there's anything wrong. Do you remember who you are, or how you lost consciousness?
-()<Speaker>Commander</Speaker>||:I'm an operator. I was walking along the road when someone hit me from behind... After that, nothing.
-()<Speaker>Commander</Speaker>||<CGDelay>0.5</CGDelay>:<color=#A9A9A9>If I didn't wake up soon, I would've blown my cover.</color>
-()<Speaker>Doctor</Speaker>||:Could be a head injury. Better stay here for observation for a while.
-()<Speaker>Doctor</Speaker>||:Susan, take good care of them. Fetch me if there's any issue. I'm going to check on the other patients.
+()<Speaker>Доктор</Speaker>||<CGDelay>0.5</CGDelay>:Doesn't seem like there's anything wrong. Do you remember who you are, or how you lost consciousness?
+()<Speaker>Командир</Speaker>||:I'm an operator. I was walking along the road when someone hit me from behind... After that, nothing.
+()<Speaker>Командир</Speaker>||<CGDelay>0.5</CGDelay>:<color=#A9A9A9>If I didn't wake up soon, I would've blown my cover.</color>
+()<Speaker>Доктор</Speaker>||:Could be a head injury. Better stay here for observation for a while.
+()<Speaker>Доктор</Speaker>||:Susan, take good care of them. Fetch me if there's any issue. I'm going to check on the other patients.
 ()||<黑点1><SE1>AVG_Door_Open_Close</SE1>:
 ()<Speaker></Speaker>||<黑点2><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||:The doctor leaves. A young girl, about 11 or 12, remains at the bedside, expertly checking the Commander's IV line.
-NPC-Sanaya(0)<Speaker>Susan</Speaker>||:This glucose drip will take another half hour to finish. If you're tired, you can rest a bit. I'll come get you later.
-NPC-Sanaya(0)<Speaker>Commander</Speaker><同时置暗>||:No, it's fine. I think I've slept enough. Were you the one who brought me here?
-NPC-Sanaya(0)<Speaker>Susan</Speaker>||:Yes. You were unconscious by the road. My sister Tess and I found you.
-NPC-Sanaya(0)<Speaker>Commander</Speaker><同时置暗>||:Thank you.
+NPC-Sanaya(0)<Speaker>Сьюзан</Speaker>||:This glucose drip will take another half hour to finish. If you're tired, you can rest a bit. I'll come get you later.
+NPC-Sanaya(0)<Speaker>Командир</Speaker><同时置暗>||:No, it's fine. I think I've slept enough. Were you the one who brought me here?
+NPC-Sanaya(0)<Speaker>Сьюзан</Speaker>||:Yes. You were unconscious by the road. My sister Tess and I found you.
+NPC-Sanaya(0)<Speaker>Командир</Speaker><同时置暗>||:Thank you.
 ()<Speaker></Speaker>||:The girl's clothes are patched in several places. They are well worn, but very clean. The collar is frayed from repeated washing.
-()<Speaker>Commander</Speaker>||:Could you tell me more about this place? I don't know anything about the medical camp.
+()<Speaker>Командир</Speaker>||:Could you tell me more about this place? I don't know anything about the medical camp.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>803</BIN><CGDelay>0.5</CGDelay>:
-()<Speaker>Commander</Speaker>||:Thanks. I think I have a general idea of how things work around here now.
-()<Speaker>Commander</Speaker>||:Right, earlier you mentioned that a doctor was transferred from a big city hospital to help out here. Do you think he could take a look at me? I'm uneasy not knowing why I passed out.
-NPC-Sanaya(1)<Speaker>Susan</Speaker>||:Um... you must mean Doctor Lawrence... Actually, something happened to him recently. The new doctor hasn't arrived yet.
-NPC-Sanaya(1)<Speaker>Commander</Speaker><同时置暗>||:"Something happened"?
-NPC-Sanaya(1)<Speaker>Susan</Speaker>||:Yeah. Last week, he got drunk one night and accidentally fell into the pond. By the time we found him, it was too late...
-NPC-Sanaya(1)<Speaker>Commander</Speaker><同时置暗>||:Oh, that's awful... I didn't expect something like that. Doctor Lawrence must've been beloved here, giving up city life to support this place.
-NPC-Sanaya(0)<Speaker>Susan</Speaker>||:Yes, he helped us a lot over the years.
-NPC-Sanaya(0)<Speaker>Commander</Speaker><同时置暗>||:He sounds like someone truly admirable. Did he found this medical outpost?
-NPC-Sanaya(0)<Speaker>Susan</Speaker>||:Oh, no. It was Doctor Evita.
-NPC-Sanaya(0)<Speaker>Commander</Speaker><同时置暗>||:Evita?
-NPC-Sanaya(0)<Speaker>Susan</Speaker>||:Yes, Doctor Evita established this medical camp. She also saved my sister and me, and brought us here.
+()<Speaker>Командир</Speaker>||:Thanks. I think I have a general idea of how things work around here now.
+()<Speaker>Командир</Speaker>||:Right, earlier you mentioned that a doctor was transferred from a big city hospital to help out here. Do you think he could take a look at me? I'm uneasy not knowing why I passed out.
+NPC-Sanaya(1)<Speaker>Сьюзан</Speaker>||:Um... you must mean Doctor Lawrence... Actually, something happened to him recently. The new doctor hasn't arrived yet.
+NPC-Sanaya(1)<Speaker>Командир</Speaker><同时置暗>||:"Something happened"?
+NPC-Sanaya(1)<Speaker>Сьюзан</Speaker>||:Yeah. Last week, he got drunk one night and accidentally fell into the pond. By the time we found him, it was too late...
+NPC-Sanaya(1)<Speaker>Командир</Speaker><同时置暗>||:Oh, that's awful... I didn't expect something like that. Doctor Lawrence must've been beloved here, giving up city life to support this place.
+NPC-Sanaya(0)<Speaker>Сьюзан</Speaker>||:Yes, he helped us a lot over the years.
+NPC-Sanaya(0)<Speaker>Командир</Speaker><同时置暗>||:He sounds like someone truly admirable. Did he found this medical outpost?
+NPC-Sanaya(0)<Speaker>Сьюзан</Speaker>||:Oh, no. It was Doctor Evita.
+NPC-Sanaya(0)<Speaker>Командир</Speaker><同时置暗>||:Evita?
+NPC-Sanaya(0)<Speaker>Сьюзан</Speaker>||:Yes, Doctor Evita established this medical camp. She also saved my sister and me, and brought us here.
 ()<Speaker></Speaker>||:When Susan speaks of her savior, her voice quickens with emotion.
-NPC-Sanaya(0)<Speaker>Susan</Speaker>||:My sister and I are orphans. We were starving when Doctor Evita rescued us and brought us here. We usually help out with chores...
-NPC-Sanaya(0)<Speaker>Susan</Speaker>||:Ah! I almost forgot!
+NPC-Sanaya(0)<Speaker>Сьюзан</Speaker>||:My sister and I are orphans. We were starving when Doctor Evita rescued us and brought us here. We usually help out with chores...
+NPC-Sanaya(0)<Speaker>Сьюзан</Speaker>||:Ah! I almost forgot!
 ()<Speaker></Speaker>||<SE1>RunStep</SE1>:Susan grabs a messy stack of papers from a nearby desk and rushes toward the door.
-NPC-Sanaya(0)<Speaker>Susan</Speaker>||:I've got other things to do. You get some rest. I'll be back before it's time to change your bandages.
-()<Speaker>Commander</Speaker>||:Wait!
+NPC-Sanaya(0)<Speaker>Сьюзан</Speaker>||:I've got other things to do. You get some rest. I'll be back before it's time to change your bandages.
+()<Speaker>Командир</Speaker>||:Wait!
 ()<Speaker></Speaker>||:The Commander points to a red envelope that's fallen to the floor, stained with dark, brownish smudges.
-()<Speaker>Commander</Speaker>||:You dropped this.
-NPC-Sanaya(0)<Speaker>Susan</Speaker>||:Oh! Thank you!
-NPC-Sanaya(0)<Speaker>Susan</Speaker>||:I'm off now. Shout for me if you need anything.
+()<Speaker>Командир</Speaker>||:You dropped this.
+NPC-Sanaya(0)<Speaker>Сьюзан</Speaker>||:Oh! Thank you!
+NPC-Sanaya(0)<Speaker>Сьюзан</Speaker>||:I'm off now. Shout for me if you need anything.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>AVG_20Winter_Book</SE1>:Susan picks up the red envelope and tucks it into the messy pile of papers, then hurries out of the ward.
-()<Speaker>Commander</Speaker>||:Evita? Coincidence...?
+()<Speaker>Командир</Speaker>||:Evita? Coincidence...?
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BGM>BGM_Empty</BGM><BIN>9</BIN>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BGM>GF_EV9_Story</BGM><BIN>168</BIN><黑屏2><CGDelay>0.5</CGDelay>:The next day.
-()<Speaker>Doctor</Speaker>||:Don't walk for too long, and don't push yourself. If you feel unwell, come back right away.
-()<Speaker>Commander</Speaker>||:Got it. Thanks.
+()<Speaker>Доктор</Speaker>||:Don't walk for too long, and don't push yourself. If you feel unwell, come back right away.
+()<Speaker>Командир</Speaker>||:Got it. Thanks.
 ()<Speaker></Speaker>||:The Commander leaves the ward under the doctor's watchful gaze and steps outside the medical camp.
 ()<Speaker></Speaker>||:Tents have been set up around the station to house the staff and their families.
 ()<Speaker></Speaker>||:Over time, the area has grown into a rough settlement, sheltering not only workers but many homeless people like Susan.
-()<Speaker>Commander</Speaker>||:Excuse me. Could you tell me how to get to the pond?
-NPC-AH400(2)<Speaker>Woman</Speaker>||:The pond?
+()<Speaker>Командир</Speaker>||:Excuse me. Could you tell me how to get to the pond?
+NPC-AH400(2)<Speaker>Женщина</Speaker>||:The pond?
 ()<Speaker></Speaker>||:The Commander stops a woman carrying a tray stacked neatly with medical supplies. She's heading toward the medical outpost.
-NPC-AH400(2)<Speaker>Woman</Speaker>||:There's a pond to the north... but unless it's important, I'd stay away. Someone drowned there recently.
-NPC-AH400(2)<Speaker>Commander</Speaker><同时置暗>||:Someone drowned?
-NPC-AH400(2)<Speaker>Woman</Speaker>||:You must be new here. Early last week, someone found Doctor Lawrence from the medical camp drowned in that pond.
-NPC-AH400(2)<Speaker>Commander</Speaker><同时置暗>||:That's tragic.
-NPC-AH400(2)<Speaker>Woman</Speaker>||:Tragic?
+NPC-AH400(2)<Speaker>Женщина</Speaker>||:There's a pond to the north... but unless it's important, I'd stay away. Someone drowned there recently.
+NPC-AH400(2)<Speaker>Командир</Speaker><同时置暗>||:Someone drowned?
+NPC-AH400(2)<Speaker>Женщина</Speaker>||:You must be new here. Early last week, someone found Doctor Lawrence from the medical camp drowned in that pond.
+NPC-AH400(2)<Speaker>Командир</Speaker><同时置暗>||:That's tragic.
+NPC-AH400(2)<Speaker>Женщина</Speaker>||:Tragic?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The woman raises an eyebrow scornfully. She leans in and lowers her voice.
-NPC-AH400(2)<Speaker>Woman</Speaker>||:Good riddance, if you ask me. 
-NPC-AH400(2)<Speaker>Woman</Speaker>||:He might look like a kind-hearted doctor, but he was actually a selfish, greedy man.
-NPC-AH400(2)<Speaker>Commander</Speaker><同时置暗>||:Oh? What did he do?
+NPC-AH400(2)<Speaker>Женщина</Speaker>||:Good riddance, if you ask me. 
+NPC-AH400(2)<Speaker>Женщина</Speaker>||:He might look like a kind-hearted doctor, but he was actually a selfish, greedy man.
+NPC-AH400(2)<Speaker>Командир</Speaker><同时置暗>||:Oh? What did he do?
 ()<Speaker></Speaker>||:The Commander tries to press for more, but the woman shakes her head, steps back, and turns to leave.
-NPC-AH400(2)<Speaker>Woman</Speaker>||:No one believes it. No one wants to believe it.
-NPC-AH400(2)<Speaker>Woman</Speaker>||:If you insist on going, head out the north exit, then turn right when you see a pine tree split by lightning.
+NPC-AH400(2)<Speaker>Женщина</Speaker>||:No one believes it. No one wants to believe it.
+NPC-AH400(2)<Speaker>Женщина</Speaker>||:If you insist on going, head out the north exit, then turn right when you see a pine tree split by lightning.
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2><BIN>9</BIN>:
 ()||<黑点1>:
 ()<Speaker></Speaker>||<BIN>262</BIN><CGDelay>0.5</CGDelay><黑点2>:
 ()<Speaker></Speaker>||:This is a small pond, surrounded by trees. No one else is in sight.
 ()<Speaker></Speaker>||:Plunk. The Commander tosses a rock into the water to test the depth.
-()<Speaker>Commander</Speaker>||:<color=#A9A9A9>The water by the shore isn't deep enough to drown an adult. Sure, drunken disorientation is possible...</color>
+()<Speaker>Командир</Speaker>||:<color=#A9A9A9>The water by the shore isn't deep enough to drown an adult. Sure, drunken disorientation is possible...</color>
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:They glance back toward the medical outpost.
-()<Speaker>Commander</Speaker>||:<color=#A9A9A9>Lawrence was supposedly walking home alone after drinking... but if the info I gathered is right, he wouldn't even pass by this pond on the way...</color>
+()<Speaker>Командир</Speaker>||:<color=#A9A9A9>Lawrence was supposedly walking home alone after drinking... but if the info I gathered is right, he wouldn't even pass by this pond on the way...</color>
 ()<Speaker></Speaker>||<SE1>AVG_wind_grass</SE1><BGM>BGM_Empty</BGM>:A branch snaps in the woods behind them—someone's there.
-()<Speaker>Commander</Speaker>||:Who's there?
+()<Speaker>Командир</Speaker>||:Who's there?
 ()<Speaker></Speaker>||:A middle-aged man, caught spying, reluctantly steps out from behind a tree.
-()<Speaker>Man</Speaker>||:Hey! What are you doing, skulking around? I've been watching you!
-()<Speaker>Commander</Speaker>||:...
+()<Speaker>Мужчина</Speaker>||:Hey! What are you doing, skulking around? I've been watching you!
+()<Speaker>Командир</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>Rope</SE1><BGM>BGM_stage12</BGM>:The man picks up a dead branch and grips it like a weapon. He waves it at the Commander, hollering loudly
 ()<Speaker></Speaker>||:The Commander doesn't respond. They step forward. The man freezes, then swings the branch toward the Commander's head.
 ()<Speaker></Speaker>||<震屏3><SE1>AVG_Punch_Hit</SE1>:
-()<Speaker>Man</Speaker>||:Aaah!
+()<Speaker>Мужчина</Speaker>||:Aaah!
 ()<Speaker></Speaker>||:He doesn't see what happens. All he feels is a sharp pain in his right arm. The stick slips from his hand. His world spins, and by the time he realizes it, he's pinned to the ground, arms locked behind him.
-()<Speaker>Man</Speaker>||<SE1>Rope</SE1>:Ow, ow, ow! Easy—take it easy...
-()<Speaker>Commander</Speaker>||:Talk. Why were you tailing me?
-()<Speaker>Man</Speaker>||:Let go... just a little... I was just... I saw you asking around about Lawrence, and then you came here, sneaking around...
-()<Speaker>Man</Speaker>||<震屏3><SE1>Rope</SE1>:Ow, ow, okay! I'll talk! You're investigating Lawrence's death, right? I have a lead!
-()<Speaker>Man</Speaker>||:<size=50>Lawrence was murdered!</size>
-()<Speaker>Commander</Speaker>||:By whom?
-()<Speaker>Man</Speaker>||:Evita! It was Evita!
+()<Speaker>Мужчина</Speaker>||<SE1>Rope</SE1>:Ow, ow, ow! Easy—take it easy...
+()<Speaker>Командир</Speaker>||:Talk. Why were you tailing me?
+()<Speaker>Мужчина</Speaker>||:Let go... just a little... I was just... I saw you asking around about Lawrence, and then you came here, sneaking around...
+()<Speaker>Мужчина</Speaker>||<震屏3><SE1>Rope</SE1>:Ow, ow, okay! I'll talk! You're investigating Lawrence's death, right? I have a lead!
+()<Speaker>Мужчина</Speaker>||:<size=50>Lawrence was murdered!</size>
+()<Speaker>Командир</Speaker>||:By whom?
+()<Speaker>Мужчина</Speaker>||:Evita! It was Evita!
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>262</BIN><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||:Now released, the man sits across from the Commander by the lakeside.
-()<Speaker>Commander</Speaker>||:Evita? Which Evita?
-()<Speaker>Man</Speaker>||:A doctor. She's the one who built the medical camp—got the people, supplies, funding... all her doing.
-()<Speaker>Man</Speaker>||:But she hardly comes here. Lawrence handled most of the operations—treatments... and purchases.
-()<Speaker>Commander</Speaker>||:Purchases?
-()<Speaker>Man</Speaker>||:Yeah! You know how procurement works—people skim a little off the top. Nothing serious, right?
+()<Speaker>Командир</Speaker>||:Evita? Which Evita?
+()<Speaker>Мужчина</Speaker>||:A doctor. She's the one who built the medical camp—got the people, supplies, funding... all her doing.
+()<Speaker>Мужчина</Speaker>||:But she hardly comes here. Lawrence handled most of the operations—treatments... and purchases.
+()<Speaker>Командир</Speaker>||:Purchases?
+()<Speaker>Мужчина</Speaker>||:Yeah! You know how procurement works—people skim a little off the top. Nothing serious, right?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The Commander toys with the stick that the man had wielded as a weapon, tapping it in their palm without commenting.
-()<Speaker>Man</Speaker>||:Ahem. Anyway, Evita came by not long ago and found out. They had a huge falling out.
-()<Speaker>Man</Speaker>||:Soon after, Lawrence said he was going back to Marulos, and then he was found dead in the pond.
-()<Speaker>Man</Speaker>||:Drowned? Ha! The water's barely knee-deep. No way he just drowned.
-()<Speaker>Man</Speaker>||:So I'm sure he was killed. And the only one with real beef with him was Evita.
-()<Speaker>Commander</Speaker>||:And how do you know this? Did you see it happen?
-()<Speaker>Man</Speaker>||:Well... no...
-()<Speaker>Man</Speaker>||:But who else would've done it? Everyone knew Lawrence was skimming, but no one cared—didn't want to ruin someone else's cut.
-()<Speaker>Man</Speaker>||:But Evita wasn't like that. Lawrence was stealing her money! Word is she's planning to donate another batch of equipment soon.
-()<Speaker>Man</Speaker>||:Ask around the camp. Two weeks ago when Evita was here, they got into a shouting match. Loud enough for everyone to hear.
-()<Speaker>Commander</Speaker>||:I'll confirm it myself. But how do you know all this?
-()<Speaker>Man</Speaker>||:Uh...
+()<Speaker>Мужчина</Speaker>||:Ahem. Anyway, Evita came by not long ago and found out. They had a huge falling out.
+()<Speaker>Мужчина</Speaker>||:Soon after, Lawrence said he was going back to Marulos, and then he was found dead in the pond.
+()<Speaker>Мужчина</Speaker>||:Drowned? Ha! The water's barely knee-deep. No way he just drowned.
+()<Speaker>Мужчина</Speaker>||:So I'm sure he was killed. And the only one with real beef with him was Evita.
+()<Speaker>Командир</Speaker>||:And how do you know this? Did you see it happen?
+()<Speaker>Мужчина</Speaker>||:Well... no...
+()<Speaker>Мужчина</Speaker>||:But who else would've done it? Everyone knew Lawrence was skimming, but no one cared—didn't want to ruin someone else's cut.
+()<Speaker>Мужчина</Speaker>||:But Evita wasn't like that. Lawrence was stealing her money! Word is she's planning to donate another batch of equipment soon.
+()<Speaker>Мужчина</Speaker>||:Ask around the camp. Two weeks ago when Evita was here, they got into a shouting match. Loud enough for everyone to hear.
+()<Speaker>Командир</Speaker>||:I'll confirm it myself. But how do you know all this?
+()<Speaker>Мужчина</Speaker>||:Uh...
 ()<Speaker></Speaker>||<震屏3><SE1>AVG_XXS_kick</SE1>:The Commander slams the stick into the soft earth, burying it half a meter deep.
-()<Speaker>Man</Speaker>||:I'll talk, I'll talk. Please don't hit me.
-()<Speaker>Man</Speaker>||:Lawrence needed help with the skim. I... helped a little. Just a bit!
-()<Speaker>Man</Speaker>||:He got the lion's share. That's all I know, I swear. Look...
-()<Speaker>Commander</Speaker>||:Go. And keep your mouth shut.
+()<Speaker>Мужчина</Speaker>||:I'll talk, I'll talk. Please don't hit me.
+()<Speaker>Мужчина</Speaker>||:Lawrence needed help with the skim. I... helped a little. Just a bit!
+()<Speaker>Мужчина</Speaker>||:He got the lion's share. That's all I know, I swear. Look...
+()<Speaker>Командир</Speaker>||:Go. And keep your mouth shut.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>RunStep</SE1>:The man scrambles to his feet, bowing and scraping with a sheepish grin. He doesn't even bother picking up the shoe he lost earlier. He just turns and bolts.
-()<Speaker>Commander</Speaker>||<CGDelay>0.5</CGDelay>:Evita... two weeks ago, huh?
+()<Speaker>Командир</Speaker>||<CGDelay>0.5</CGDelay>:Evita... two weeks ago, huh?
 ()||<黑点1>:

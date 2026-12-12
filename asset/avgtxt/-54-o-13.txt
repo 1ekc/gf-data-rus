@@ -1,93 +1,93 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()||<黑屏2><BIN>533</BIN><Night><narrator>:Carriage F01 (VIP-class carriage), Intercontinental Railway train "Future".
 ()||<SE1>AVG_whitenoise</SE1><BGM>GF_21winter_avg_mahaline</BGM>:Hisss— +The purification system is functioning normally... +It is only by hearing that sound that Lucas can tell that he is indeed aboard the "Future". +Otherwise, he'd be asleep. +Since they don't know how much longer they'll be here, they've shut down all other sources of power consumption other than the purification system. +Even after a terrifying round of shelling, nobody has anything to say. +They aren't even wailing and bemoaning their fate. +What everyone is waiting for is the dawn.
-NPC-TD_Worker(1)<scan><通讯框><Speaker>Pavel</Speaker>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>...Excuse me, Lucas.</color> +<color=#00CCFF>Do you have any sweets?</color>
+NPC-TD_Worker(1)<scan><通讯框><Speaker>Павел</Speaker>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>...Excuse me, Lucas.</color> +<color=#00CCFF>Do you have any sweets?</color>
 NPC-TD_Worker(1)<scan><通讯框><同时置暗><Speaker></Speaker>||<SE1>ClothingUp</SE1>:Lucas' half-closed eyes immediately open. He glances at the doctor, who's sitting off to the side with his eyes closed, and replies grumpily.
-NPC-TD_Worker(1);NPC-TD_Boy(0)<Speaker>Lucas</Speaker>||:<color=#00CCFF>Mr. Pavel, there's only water and compressed biscuits in the emergency kits. If you want anything else, you should ask Miss Susanna.</color>
-NPC-TD_Worker(1)<scan><通讯框><Speaker>Pavel</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>Pardon me, I was rash.</color> +<color=#00CCFF>I'll ask somebody else.</color>
+NPC-TD_Worker(1);NPC-TD_Boy(0)<Speaker>Лукас</Speaker>||:<color=#00CCFF>Mr. Pavel, there's only water and compressed biscuits in the emergency kits. If you want anything else, you should ask Miss Susanna.</color>
+NPC-TD_Worker(1)<scan><通讯框><Speaker>Павел</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>Pardon me, I was rash.</color> +<color=#00CCFF>I'll ask somebody else.</color>
 NPC-TD_Worker(1)<scan><通讯框>;NPC-TD_Boy(0)<同时置暗><Speaker></Speaker>||:Lucas pricks up his ears. The doctor's breathing is stable and rhythmic. He's probably in deep sleep.
-NPC-TD_Worker(1)<scan><通讯框>;NPC-TD_Boy(0)<Speaker>Lucas</Speaker>||:<color=#00CCFF>...The doctor is very tired. Could you please not disturb him?</color>
-NPC-TD_Worker(1)<scan><通讯框><Speaker>Pavel</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>...I am sorry.</color>
-NPC-TD_Worker(1)<scan><通讯框>;NPC-TD_Boy(0)<Speaker>Lucas</Speaker>||:<color=#00CCFF>He's done a lot for Rosita, could you please let him rest a little?</color>
-NPC-TD_Worker(1)<scan><通讯框><Speaker>Pavel</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>I apologize.</color> +<color=#00CCFF>But I do not intend to disturb Dr. Rugosa.</color> +<color=#00CCFF>It's just that Rosita hasn't eaten for an entire day... I'm worried about her.</color>
-NPC-TD_Worker(1)<scan><通讯框>;NPC-TD_Boy(0)<Speaker>Lucas</Speaker>||:<color=#00CCFF>...Hypoglycemia isn't a high-priority condition, and he hasn't been this tired for a long time!</color>
-NPC-TD_Worker(1)<scan><通讯框><Speaker>Pavel</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>Her fever just broke, and I'm worried her body won't be able to take it.</color> +<color=#00CCFF>I don't know how much longer we must wait, so I'm feeling a little anxious.</color>
-NPC-TD_Worker(1)<scan><通讯框>;NPC-TD_Boy(0)<Speaker>Lucas</Speaker>||:<color=#00CCFF>...I'm sorry.</color> +<color=#00CCFF>But I just can't find anything that can immediately replenish her blood sugar.</color>
-NPC-TD_Worker(1)<scan><通讯框><Speaker>Pavel</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>Oh yes, there's one more thing I must trouble you with.</color>
-NPC-TD_Boy(0)<Speaker>Lucas</Speaker>||<黑点1>:<color=#00CCFF>...</color> +<color=#00CCFF>Go ahead.</color>
+NPC-TD_Worker(1)<scan><通讯框>;NPC-TD_Boy(0)<Speaker>Лукас</Speaker>||:<color=#00CCFF>...The doctor is very tired. Could you please not disturb him?</color>
+NPC-TD_Worker(1)<scan><通讯框><Speaker>Павел</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>...I am sorry.</color>
+NPC-TD_Worker(1)<scan><通讯框>;NPC-TD_Boy(0)<Speaker>Лукас</Speaker>||:<color=#00CCFF>He's done a lot for Rosita, could you please let him rest a little?</color>
+NPC-TD_Worker(1)<scan><通讯框><Speaker>Павел</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>I apologize.</color> +<color=#00CCFF>But I do not intend to disturb Dr. Rugosa.</color> +<color=#00CCFF>It's just that Rosita hasn't eaten for an entire day... I'm worried about her.</color>
+NPC-TD_Worker(1)<scan><通讯框>;NPC-TD_Boy(0)<Speaker>Лукас</Speaker>||:<color=#00CCFF>...Hypoglycemia isn't a high-priority condition, and he hasn't been this tired for a long time!</color>
+NPC-TD_Worker(1)<scan><通讯框><Speaker>Павел</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>Her fever just broke, and I'm worried her body won't be able to take it.</color> +<color=#00CCFF>I don't know how much longer we must wait, so I'm feeling a little anxious.</color>
+NPC-TD_Worker(1)<scan><通讯框>;NPC-TD_Boy(0)<Speaker>Лукас</Speaker>||:<color=#00CCFF>...I'm sorry.</color> +<color=#00CCFF>But I just can't find anything that can immediately replenish her blood sugar.</color>
+NPC-TD_Worker(1)<scan><通讯框><Speaker>Павел</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>Oh yes, there's one more thing I must trouble you with.</color>
+NPC-TD_Boy(0)<Speaker>Лукас</Speaker>||<黑点1>:<color=#00CCFF>...</color> +<color=#00CCFF>Go ahead.</color>
 ()||<黑点2><BIN>529</BIN><Night><narrator>:Carriage F02 (first-class carriage), Intercontinental Railway train "Future".
 ()||:Pavel mulls over how to phrase his words as he sits on the floor. +He keeps entering letters, then deleting them, and only after going back and forth many times does he finally hit the "enter" key.
-NPC-TD_Worker(1)<Speaker>Pavel</Speaker>||:<color=#00CCFF>I bought an ampoule of "Idunn" on the Colt Express. </color> +<color=#00CCFF>I would like to pay for the serum that the doctor used on Rosita with it.</color>
-NPC-TD_Worker(1);NPC-TD_Boy(0)<scan><通讯框><Speaker>Lucas</Speaker>||:<color=#00CCFF>Idunn???</color>
-NPC-TD_Worker(1)<Speaker>Pavel</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>I'm sorry, I know that the ampoule won't ever be enough to make up for everything the doctor has done for Rosita...</color> +<color=#00CCFF>I don't mean it as a compensation...</color> +<color=#00CCFF>No, no, no, I do have to compensate the doctor...</color> +<color=#00CCFF>...</color> +<color=#00CCFF>My apologies. I am not good with words.</color> +<color=#00CCFF>I am very grateful to the Doctor, so I would like to express my gratitude. However, I have nothing to give other than what I've obtained from the black market.</color>
-NPC-TD_Worker(1);NPC-TD_Boy(0)<scan><通讯框><Speaker>Lucas</Speaker>||:<color=#00CCFF>...Do you have any idea what you're saying?</color> +<color=#00CCFF>Galatea's stopped producing it. Idunn is now priceless.</color> +<color=#00CCFF>It's even more expensive than that serum.</color>
-NPC-TD_Worker(1)<Speaker>Pavel</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>...Then that is as it should be...</color>
-NPC-TD_Worker(1);NPC-TD_Boy(0)<scan><通讯框><Speaker>Lucas</Speaker>||:<color=#00CCFF>But I don't think the doctor will accept it. That's just how he is.</color>
-NPC-TD_Worker(1)<Speaker>Pavel</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>Then please help me hand it to the Doctor.</color> +<color=#00CCFF>I'll send you the transaction code. Please contact Quimby for collection.</color>
-NPC-TD_Worker(1);NPC-TD_Boy(0)<scan><通讯框><Speaker>Lucas</Speaker>||:<color=#00CCFF>...</color> +<color=#00CCFF>Ah, I suddenly remember something that might be of use in Carriage 2.</color> +<color=#00CCFF>You can try looking for it if you have night vision. There is a metal case under the doctor's seat that contains some lokum.</color> +<color=#00CCFF>If you find it, think of a way to get it in here. I'll help you feed it to Rosita.</color>
-NPC-TD_Worker(1)<Speaker>Pavel</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>...</color>
-NPC-TD_Worker(1);NPC-TD_Boy(0)<scan><通讯框><Speaker>Lucas</Speaker>||:<color=#00CCFF>...I'm not trying to compensate you either!</color> +<color=#00CCFF>Don't get the wrong idea!</color>
-NPC-TD_Worker(1)<Speaker>Pavel</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>Thank you.</color>
-NPC-TD_Worker(1);NPC-TD_Boy(0)<scan><通讯框><Speaker>Lucas</Speaker>||:<color=#00CCFF>Don't thank me too soon. It might have been ruined by the impact and the bombardment.</color>
-NPC-TD_Worker(1)<Speaker>Pavel</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>Is lokum the same rose-flavored candy from the Chronicles of Narnia?</color>
-NPC-TD_Worker(1);NPC-TD_Boy(0)<scan><通讯框><Speaker>Lucas</Speaker>||:<color=#00CCFF>You know about it?</color>
-NPC-TD_Worker(1)<Speaker>Pavel</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>Yeah. Rosita likes it a lot.</color>
-NPC-TD_Worker(1);NPC-TD_Boy(0)<scan><通讯框><Speaker>Lucas</Speaker>||:<color=#00CCFF>So does Dr. Rugosa.</color>
-NPC-TD_Worker(1)<Speaker>Pavel</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>I'll try to find it.</color>
-NPC-TD_Worker(1);NPC-TD_Boy(0)<scan><通讯框><Speaker>Lucas</Speaker>||:<color=#00CCFF>...You'll find it faster if you have a magnet. It's a candy box made of steel.</color>
-NPC-TD_Worker(1)<Speaker>Pavel</Speaker>||:<color=#00CCFF>Thank you...</color>
+NPC-TD_Worker(1)<Speaker>Павел</Speaker>||:<color=#00CCFF>I bought an ampoule of "Idunn" on the Colt Express. </color> +<color=#00CCFF>I would like to pay for the serum that the doctor used on Rosita with it.</color>
+NPC-TD_Worker(1);NPC-TD_Boy(0)<scan><通讯框><Speaker>Лукас</Speaker>||:<color=#00CCFF>Idunn???</color>
+NPC-TD_Worker(1)<Speaker>Павел</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>I'm sorry, I know that the ampoule won't ever be enough to make up for everything the doctor has done for Rosita...</color> +<color=#00CCFF>I don't mean it as a compensation...</color> +<color=#00CCFF>No, no, no, I do have to compensate the doctor...</color> +<color=#00CCFF>...</color> +<color=#00CCFF>My apologies. I am not good with words.</color> +<color=#00CCFF>I am very grateful to the Doctor, so I would like to express my gratitude. However, I have nothing to give other than what I've obtained from the black market.</color>
+NPC-TD_Worker(1);NPC-TD_Boy(0)<scan><通讯框><Speaker>Лукас</Speaker>||:<color=#00CCFF>...Do you have any idea what you're saying?</color> +<color=#00CCFF>Galatea's stopped producing it. Idunn is now priceless.</color> +<color=#00CCFF>It's even more expensive than that serum.</color>
+NPC-TD_Worker(1)<Speaker>Павел</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>...Then that is as it should be...</color>
+NPC-TD_Worker(1);NPC-TD_Boy(0)<scan><通讯框><Speaker>Лукас</Speaker>||:<color=#00CCFF>But I don't think the doctor will accept it. That's just how he is.</color>
+NPC-TD_Worker(1)<Speaker>Павел</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>Then please help me hand it to the Doctor.</color> +<color=#00CCFF>I'll send you the transaction code. Please contact Quimby for collection.</color>
+NPC-TD_Worker(1);NPC-TD_Boy(0)<scan><通讯框><Speaker>Лукас</Speaker>||:<color=#00CCFF>...</color> +<color=#00CCFF>Ah, I suddenly remember something that might be of use in Carriage 2.</color> +<color=#00CCFF>You can try looking for it if you have night vision. There is a metal case under the doctor's seat that contains some lokum.</color> +<color=#00CCFF>If you find it, think of a way to get it in here. I'll help you feed it to Rosita.</color>
+NPC-TD_Worker(1)<Speaker>Павел</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>...</color>
+NPC-TD_Worker(1);NPC-TD_Boy(0)<scan><通讯框><Speaker>Лукас</Speaker>||:<color=#00CCFF>...I'm not trying to compensate you either!</color> +<color=#00CCFF>Don't get the wrong idea!</color>
+NPC-TD_Worker(1)<Speaker>Павел</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>Thank you.</color>
+NPC-TD_Worker(1);NPC-TD_Boy(0)<scan><通讯框><Speaker>Лукас</Speaker>||:<color=#00CCFF>Don't thank me too soon. It might have been ruined by the impact and the bombardment.</color>
+NPC-TD_Worker(1)<Speaker>Павел</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>Is lokum the same rose-flavored candy from the Chronicles of Narnia?</color>
+NPC-TD_Worker(1);NPC-TD_Boy(0)<scan><通讯框><Speaker>Лукас</Speaker>||:<color=#00CCFF>You know about it?</color>
+NPC-TD_Worker(1)<Speaker>Павел</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>Yeah. Rosita likes it a lot.</color>
+NPC-TD_Worker(1);NPC-TD_Boy(0)<scan><通讯框><Speaker>Лукас</Speaker>||:<color=#00CCFF>So does Dr. Rugosa.</color>
+NPC-TD_Worker(1)<Speaker>Павел</Speaker>;NPC-TD_Boy(0)||:<color=#00CCFF>I'll try to find it.</color>
+NPC-TD_Worker(1);NPC-TD_Boy(0)<scan><通讯框><Speaker>Лукас</Speaker>||:<color=#00CCFF>...You'll find it faster if you have a magnet. It's a candy box made of steel.</color>
+NPC-TD_Worker(1)<Speaker>Павел</Speaker>||:<color=#00CCFF>Thank you...</color>
 ()||<SE1>AVG_tele_disconnect</SE1>:Pavel hangs up.
-NPC-TD_Worker(1)<Speaker>Pavel</Speaker>||:Miss Maggie, do you have a magnet?
-ColtWalker(1)<Speaker>Maggie</Speaker>;NPC-TD_Worker(1)||:Nope. +Why, going to play with magnets?
-ColtWalker(1);NPC-TD_Worker(1)<Speaker>Pavel</Speaker>||:I'm sorry, I'm looking for a metal box.
-ColtWalker(1)<Speaker>Maggie</Speaker>;NPC-TD_Worker(1)||:You're going to look for a metal box inside a ruined carriage? Who do you think you are, VALL-E? +Well, I guess they just fired off a few rounds of shellfire outside, so there's nothing much for us to do besides entertain ourselves. +Unfortunately, I don't have one. Maybe you could try looking inside Susanna's workroom.
-NPC-TD_Worker(1)<Speaker>Pavel</Speaker>||:Thank you. I'll try searching for it.
+NPC-TD_Worker(1)<Speaker>Павел</Speaker>||:Miss Maggie, do you have a magnet?
+ColtWalker(1)<Speaker>Мэгги</Speaker>;NPC-TD_Worker(1)||:Nope. +Why, going to play with magnets?
+ColtWalker(1);NPC-TD_Worker(1)<Speaker>Павел</Speaker>||:I'm sorry, I'm looking for a metal box.
+ColtWalker(1)<Speaker>Мэгги</Speaker>;NPC-TD_Worker(1)||:You're going to look for a metal box inside a ruined carriage? Who do you think you are, VALL-E? +Well, I guess they just fired off a few rounds of shellfire outside, so there's nothing much for us to do besides entertain ourselves. +Unfortunately, I don't have one. Maybe you could try looking inside Susanna's workroom.
+NPC-TD_Worker(1)<Speaker>Павел</Speaker>||:Thank you. I'll try searching for it.
 ()||<SE1>AVG_20Winter_Drink_Tea</SE1><BGM>BGM_Empty</BGM>:Maggie has produced two intact wine glasses out of nowhere. +She places the glasses on the floor, then picks up a somewhat dirty shaker and wipes it off with her sleeve.
 ()||<SE1>Rope</SE1><BGM>GF_2022_Summer_AVG_2</BGM>:Meanwhile, Erma is curled up into a ball opposite Maggie as she watches her in a daze. +The whole place is a mess, and only the spot where they're seated is anything close to tidy.
-Erma(6)<Speaker>Erma</Speaker>||:Aren't you sad?
-ColtWalker(1)<Speaker>Maggie</Speaker>||:Oh yes, I am. +There's only half a bottle of gin left.
-Erma(6)<Speaker>Erma</Speaker>||:I mean— +About Catherine. And Lyudmila. +Their signals are completely gone... I don't even know if we'll have a chance to recover their cores.
-ColtWalker(1)<Speaker>Maggie</Speaker>||:Rather than sitting around and waxing melancholy for no reason... +Don't you think you have something more meaningful to do?
-Erma(6)<Speaker>Erma</Speaker>||:...But what can you do now?
+Erma(6)<Speaker>Эрма</Speaker>||:Aren't you sad?
+ColtWalker(1)<Speaker>Мэгги</Speaker>||:Oh yes, I am. +There's only half a bottle of gin left.
+Erma(6)<Speaker>Эрма</Speaker>||:I mean— +About Catherine. And Lyudmila. +Their signals are completely gone... I don't even know if we'll have a chance to recover their cores.
+ColtWalker(1)<Speaker>Мэгги</Speaker>||:Rather than sitting around and waxing melancholy for no reason... +Don't you think you have something more meaningful to do?
+Erma(6)<Speaker>Эрма</Speaker>||:...But what can you do now?
 ()||<SE1>AVG_va_addingredient</SE1>:Maggie opens the shaker and pours the drink into the glasses. +Although they're a little dirty, she drops an olive into each of them. +Maggie then pushes a glass in front of Erma.
-ColtWalker(1)<Speaker>Maggie</Speaker>||:I'm doing one of the most important things in my life—mixing a drink. +This is the first time I've tried mixing something like this. Give it a try.
-Erma(6)<Speaker>Erma</Speaker>||:...
+ColtWalker(1)<Speaker>Мэгги</Speaker>||:I'm doing one of the most important things in my life—mixing a drink. +This is the first time I've tried mixing something like this. Give it a try.
+Erma(6)<Speaker>Эрма</Speaker>||:...
 ()||<SE1>Rope</SE1>:Erma wraps herself up more tightly with her cape, trying to refuse the drink with silence. +Maggie places both glasses in front of herself and takes a sip. +She licks her lips and sighs... She shouldn't have put the olives in after all. The dust ruined the taste.
-ColtWalker(1)<Speaker>Maggie</Speaker>||:...You know, we're going to Griffin together. +Would you mind not being so standoffish?
-ColtWalker(1);Erma(6)<Speaker>Erma</Speaker>||:We have nothing to talk about.
-ColtWalker(1)<Speaker>Maggie</Speaker>;Erma(6)||:How could that be? As a businesswoman, there is NOTHING in this world that I can't talk about. +Think of it as a game of 20 Questions. +Come to think of it, there's something I've been meaning to ask you for a while now.
-ColtWalker(1);Erma(4)<Speaker>Erma</Speaker>||:What is it?
-ColtWalker(1)<Speaker>Maggie</Speaker>;Erma(4)||:Why do you keep calling Doctor Hume "Mother"? +I mean, he was a male both biologically and mentally, right?
-ColtWalker(1);Erma(4)<Speaker>Erma</Speaker>||:... +So you can't call men "Mother"?
-ColtWalker(2)<Speaker>Maggie</Speaker>;Erma(4)||:...Fine, you win. +Alright, your turn. What do you want to ask?
-ColtWalker(2);Erma(7)<Speaker>Erma</Speaker>||:...Why is Catherine the King of Hearts while you're the Queen of Hearts?
-ColtWalker(1)<Speaker>Maggie</Speaker>;Erma(7)||:...Because she is the true Miss Poker.
-ColtWalker(1);Erma(7)<Speaker>Erma</Speaker>||:What does that mean?
-ColtWalker(1)<Speaker>Maggie</Speaker>;Erma(7)||:It means she's a better scammer than me.
-ColtWalker(1);Erma(6)<Speaker>Erma</Speaker>||:I couldn't tell.
-ColtWalker(1)<Speaker>Maggie</Speaker>;Erma(6)||:That's because my style is more showy.
-ColtWalker(1)<Speaker>Maggie</Speaker>;Erma(6)||:Still... Haven't you noticed a problem yet? +The help Lyudmila said would be coming is long overdue.
-ColtWalker(1);Erma(6)<Speaker>Erma</Speaker>||:...Maybe they were delayed.
-ColtWalker(1)<Speaker>Maggie</Speaker>;Erma(6)||:Nah. If she says 10 minutes, she sure as hell doesn't mean 9 minutes and 59 seconds.
-ColtWalker(1);Erma(6)<Speaker>Erma</Speaker>||:...But we can't do anything other than wait.
-ColtWalker(1)<Speaker>Maggie</Speaker>;Erma(6)||:(Sighs) If we wait too long, our luck will eventually run out. +Actually, my real stock in trade is séances.
-ColtWalker(1);Erma(7)<Speaker>Erma</Speaker>||:...You can summon Lyudmila's spirit?
-ColtWalker(3)<Speaker>Maggie</Speaker>;Erma(7)||:...That's not scientific.
-ColtWalker(3);Erma(4)<Speaker>Erma</Speaker>||:...It's very spiritual, though.
-ColtWalker(2)<Speaker>Maggie</Speaker>||:Aw, don't sweat the small stuff. Anyway, haven't you heard of beginner's luck? Newbies are always pretty decent at this sort of thing.
+ColtWalker(1)<Speaker>Мэгги</Speaker>||:...You know, we're going to Griffin together. +Would you mind not being so standoffish?
+ColtWalker(1);Erma(6)<Speaker>Эрма</Speaker>||:We have nothing to talk about.
+ColtWalker(1)<Speaker>Мэгги</Speaker>;Erma(6)||:How could that be? As a businesswoman, there is NOTHING in this world that I can't talk about. +Think of it as a game of 20 Questions. +Come to think of it, there's something I've been meaning to ask you for a while now.
+ColtWalker(1);Erma(4)<Speaker>Эрма</Speaker>||:What is it?
+ColtWalker(1)<Speaker>Мэгги</Speaker>;Erma(4)||:Why do you keep calling Doctor Hume "Mother"? +I mean, he was a male both biologically and mentally, right?
+ColtWalker(1);Erma(4)<Speaker>Эрма</Speaker>||:... +So you can't call men "Mother"?
+ColtWalker(2)<Speaker>Мэгги</Speaker>;Erma(4)||:...Fine, you win. +Alright, your turn. What do you want to ask?
+ColtWalker(2);Erma(7)<Speaker>Эрма</Speaker>||:...Why is Catherine the King of Hearts while you're the Queen of Hearts?
+ColtWalker(1)<Speaker>Мэгги</Speaker>;Erma(7)||:...Because she is the true Miss Poker.
+ColtWalker(1);Erma(7)<Speaker>Эрма</Speaker>||:What does that mean?
+ColtWalker(1)<Speaker>Мэгги</Speaker>;Erma(7)||:It means she's a better scammer than me.
+ColtWalker(1);Erma(6)<Speaker>Эрма</Speaker>||:I couldn't tell.
+ColtWalker(1)<Speaker>Мэгги</Speaker>;Erma(6)||:That's because my style is more showy.
+ColtWalker(1)<Speaker>Мэгги</Speaker>;Erma(6)||:Still... Haven't you noticed a problem yet? +The help Lyudmila said would be coming is long overdue.
+ColtWalker(1);Erma(6)<Speaker>Эрма</Speaker>||:...Maybe they were delayed.
+ColtWalker(1)<Speaker>Мэгги</Speaker>;Erma(6)||:Nah. If she says 10 minutes, she sure as hell doesn't mean 9 minutes and 59 seconds.
+ColtWalker(1);Erma(6)<Speaker>Эрма</Speaker>||:...But we can't do anything other than wait.
+ColtWalker(1)<Speaker>Мэгги</Speaker>;Erma(6)||:(Sighs) If we wait too long, our luck will eventually run out. +Actually, my real stock in trade is séances.
+ColtWalker(1);Erma(7)<Speaker>Эрма</Speaker>||:...You can summon Lyudmila's spirit?
+ColtWalker(3)<Speaker>Мэгги</Speaker>;Erma(7)||:...That's not scientific.
+ColtWalker(3);Erma(4)<Speaker>Эрма</Speaker>||:...It's very spiritual, though.
+ColtWalker(2)<Speaker>Мэгги</Speaker>||:Aw, don't sweat the small stuff. Anyway, haven't you heard of beginner's luck? Newbies are always pretty decent at this sort of thing.
 ()||<白屏1><common_effect>%%code=AVG_chuxian_yan%%</common_effect><BGM>BGM_Empty</BGM>:Whap—
 ()||<白屏2><BIN>527</BIN><SE1>ShuffleCards</SE1><BGM>m_avg_hope</BGM>:54 poker cards are neatly laid out face-down on the table in front of Erma. +Opposite her, Maggie picks up the other wineglass and takes a leisurely sip from it.
-Erma(2)<Speaker>Erma</Speaker>||:...What are you doing?
-ColtWalker(1)<Speaker>Maggie</Speaker>||:Pick a card.
+Erma(2)<Speaker>Эрма</Speaker>||:...What are you doing?
+ColtWalker(1)<Speaker>Мэгги</Speaker>||:Pick a card.
 ()||<SE1>DealCards</SE1>:Erma goes by instinct and flips over the one nearest to her— +It's the king of spades.
 ()||:Maggie's eyebrows rise.
-ColtWalker(3)<Speaker>Maggie</Speaker>||:...That is one hell of a draw.
-ColtWalker(3);Erma(2)<Speaker>Erma</Speaker>||:What does the card mean?
-ColtWalker(3)<Speaker>Maggie</Speaker>;Erma(2)||:It means somebody on the train is hindering our escape.
-Erma(0)<Speaker>Erma</Speaker>||:But it was a totally random draw... +Don't you think it's a little much to take it so seriously?
+ColtWalker(3)<Speaker>Мэгги</Speaker>||:...That is one hell of a draw.
+ColtWalker(3);Erma(2)<Speaker>Эрма</Speaker>||:What does the card mean?
+ColtWalker(3)<Speaker>Мэгги</Speaker>;Erma(2)||:It means somebody on the train is hindering our escape.
+Erma(0)<Speaker>Эрма</Speaker>||:But it was a totally random draw... +Don't you think it's a little much to take it so seriously?
 ()||<SE1>AVG_File_Put</SE1>:Maggie smiles and scoops up the deck.
-ColtWalker(1)<Speaker>Maggie</Speaker>||:I told you, beginner's luck is a thing. +Alright, the last Colt Express of the night is about to depart.
-Erma(0)<Speaker>Erma</Speaker>||:...I'll take care of your body.
-ColtWalker(1)<Speaker>Maggie</Speaker>||:Don't worry about something as trivial as my body. +I have a more important task for you.
+ColtWalker(1)<Speaker>Мэгги</Speaker>||:I told you, beginner's luck is a thing. +Alright, the last Colt Express of the night is about to depart.
+Erma(0)<Speaker>Эрма</Speaker>||:...I'll take care of your body.
+ColtWalker(1)<Speaker>Мэгги</Speaker>||:Don't worry about something as trivial as my body. +I have a more important task for you.
 ()||:...
 ()||<黑屏1>:

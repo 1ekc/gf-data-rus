@@ -27,22 +27,22 @@ KP31(0)<Speaker>Suomi</Speaker>||<边框>2</边框>:We...won! RF—
 ()||<黑屏1><边框>2</边框><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<关闭蒙版><黑屏2><BIN>81</BIN><BGM>BGM_21Christmas_Christmas</BGM>:Seeing no sign of Am RFB, Suomi sighs in disappointment and looks away from the crowd. +That's when she notices Kalina, who has sat down across the table and is now looking at her with amusement.
 KP31(2)<Speaker>Suomi</Speaker>||:...Miss Kalina?
-KP31(2);NPC-Kalin(0)<Speaker>Kalina</Speaker>||:What are you thinking about, Suomi? You look troubled.
+KP31(2);NPC-Kalin(0)<Speaker>Калина</Speaker>||:What are you thinking about, Suomi? You look troubled.
 KP31(10)<Speaker>Suomi</Speaker>;NPC-Kalin(0)||<SE1>ClothingUp</SE1>:It's nothing special.
-KP31(10);NPC-Kalin(1)<Speaker>Kalina</Speaker>||:You like to mull things over, don't you?
+KP31(10);NPC-Kalin(1)<Speaker>Калина</Speaker>||:You like to mull things over, don't you?
 KP31(2)<Speaker>Suomi</Speaker>;NPC-Kalin(1)||:Is that a bad thing?
-KP31(2);NPC-Kalin(3)<Speaker>Kalina</Speaker>||:Certainly not, but being paralyzed by thoughts IS a bad thing, because opportunities will just keep slipping away.
+KP31(2);NPC-Kalin(3)<Speaker>Калина</Speaker>||:Certainly not, but being paralyzed by thoughts IS a bad thing, because opportunities will just keep slipping away.
 KP31(10)<Speaker>Suomi</Speaker>||:I don't understand.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Kalina chuckles and pushes three glasses of alcoholic beverages towards Suomi.
-NPC-Kalin(0)<Speaker>Kalina</Speaker>||:Why not try leaping before you think?
+NPC-Kalin(0)<Speaker>Калина</Speaker>||:Why not try leaping before you think?
 KP31(2)<Speaker>Suomi</Speaker>||:It sounds like you're encouraging me to make mistakes.
-NPC-Kalin(0)<Speaker>Kalina</Speaker>||:No, no, no, I'm encouraging you to actively pursue something that you don't have the courage to admit you want. Don't you want to break free from what's holding you back?
+NPC-Kalin(0)<Speaker>Калина</Speaker>||:No, no, no, I'm encouraging you to actively pursue something that you don't have the courage to admit you want. Don't you want to break free from what's holding you back?
 ()<Speaker></Speaker>||:Am RFB's profile as she's concentrating on keeping her alive during their fight against the monsters comes to mind.
 KP31(2)<Speaker>Suomi</Speaker>||:...So what should I do?
-NPC-Kalin(0)<Speaker>Kalina</Speaker>||:First of all, drink up and switch off all rational thinking.
+NPC-Kalin(0)<Speaker>Калина</Speaker>||:First of all, drink up and switch off all rational thinking.
 ()<Speaker></Speaker>||:Suomi studies the three cocktails sitting in front of her. They are all "Tender Wood", a recipe Springfield has created just for Christmas. +But the dark maroon does not feel at all tender to Suomi, not to mention there are three glasses.
 KP31(8)<Speaker>Suomi</Speaker>||:... +You underestimate me, Miss Kalina.
-NPC-Kalin(0)<Speaker>Kalina</Speaker>||:Oh?
+NPC-Kalin(0)<Speaker>Калина</Speaker>||:Oh?
 KP31(8)<Speaker>Suomi</Speaker>||:My alcohol tolerance is legendary. I have never gotten drunk since I was rolled out from the Factory. Not even once.
 KP31(8)<Speaker></Speaker><同时置暗>||<SE1>AVG_20Winter_Cheers_People</SE1>:Suomi proceeds to knock back all three Tender Woods as Kalina smiles cryptically.
 ()||<黑屏1>:
@@ -56,30 +56,30 @@ KP31(2)<Speaker>Suomi</Speaker>||:...
 KP31(8)<Speaker>Suomi</Speaker><Shake>0.1</Shake>||<BGM>GF_EV3_Bingocard_loop</BGM><震屏3>:<size=50>Aaaaaaaah!</size> +What the heck happened?! Why is there a girl in my bed?! +Who the hell is she? Is she still alive...? +What on earth did I do last night?!
 ()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:After a few deep breaths, she calls Kalina.
 KP31(8)<Speaker>Suomi</Speaker>||:Miss Kalina, what  exactly happened last night?
-KP31(8);NPC-Kalin(0)<Speaker>Kalina</Speaker><scan><通讯框>||:<color=#00CCFF>Last night? After you got completely smashed, you climbed onto the bar table and started singing. Then I had someone carry you back to your dorm.</color>
+KP31(8);NPC-Kalin(0)<Speaker>Калина</Speaker><scan><通讯框>||:<color=#00CCFF>Last night? After you got completely smashed, you climbed onto the bar table and started singing. Then I had someone carry you back to your dorm.</color>
 KP31(8)<Speaker>Suomi</Speaker>;NPC-Kalin(0)<scan><通讯框>||:What did I sing— Doesn't matter. Who's this girl lying in my bed?
-KP31(8);NPC-Kalin(2)<Speaker>Kalina</Speaker><scan><通讯框>||:<color=#00CCFF>There's a girl in your bed?! Oh my god, you're right! Who is she?</color>
+KP31(8);NPC-Kalin(2)<Speaker>Калина</Speaker><scan><通讯框>||:<color=#00CCFF>There's a girl in your bed?! Oh my god, you're right! Who is she?</color>
 KP31(8)<Speaker>Suomi</Speaker>;NPC-Kalin(2)<scan><通讯框>||:... +Nevermind. Bye, Miss Kalina.
-NPC-Kalin(1)<Speaker>Kalina</Speaker><scan><通讯框>||:<color=#00CCFF>Please tell me when you find out who—</color>
+NPC-Kalin(1)<Speaker>Калина</Speaker><scan><通讯框>||:<color=#00CCFF>Please tell me when you find out who—</color>
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:Suomi terminates the call and stares helplessly at the stranger in her bed. +Her face is obscured by her soft long hair, and Suomi does not want to risk waking her up by sweeping her hair away.
 KP31(10)<Speaker>Suomi</Speaker>||:My memory of last night hasn't been processed probably due to the influence of alcohol. +But it should still be stored within my neural cloud...
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>82</BIN><回忆><边框>2</边框><BGM>BGM_Empty</BGM>:10pm, December 23—two more days till Christmas. In Suomi's dorm.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1><边框>2</边框>:Kalina and FP-6 hauled Suomi back to her room and tucked her into bed.
-NPC-Kalin(1)<Speaker>Kalina</Speaker>||<边框>2</边框>:Thanks, FP-6. I don't know how I'd get her here all by myself.
+NPC-Kalin(1)<Speaker>Калина</Speaker>||<边框>2</边框>:Thanks, FP-6. I don't know how I'd get her here all by myself.
 FP6(0)<Speaker>FP-6</Speaker>||<边框>2</边框>:No problem, Miss Kalina. +Still, I never thought Miss Suomi could be so wild...
-NPC-Kalin(1)<Speaker>Kalina</Speaker>||<边框>2</边框>:Haha, it doesn't hurt to let loose every now and then. Being tense all the time is not good for anyone. +Oh right, come with me for a bit. The Commander has a secret mission for you...
+NPC-Kalin(1)<Speaker>Калина</Speaker>||<边框>2</边框>:Haha, it doesn't hurt to let loose every now and then. Being tense all the time is not good for anyone. +Oh right, come with me for a bit. The Commander has a secret mission for you...
 ()<Speaker></Speaker>||<边框>2</边框><SE1>AVG_20Winter_Door_Close</SE1>:Kalina's and FP-6's voices gradually drifted into the distance, until the night was peaceful and silent once again.
 ()<Speaker></Speaker>||<边框>2</边框><SE1>ClothingUp</SE1>:In the dark, Suomi sat up with her eyes still closed and flicked the switch on her speakers with practiced ease.
 ()<Speaker></Speaker>||<边框>2</边框><SE1>AVG_tele_connect</SE1>:Click.
 ()<Speaker></Speaker>||<边框>2</边框><BGM>BGM_21Christmas_DeathMetal</BGM><controll_shake>%%type_id=2%%duration=7%%delay=0.1%%range=10</controll_shake>:Powerful music started blaring, and Suomi's eyes snapped open.
-()<Speaker>System</Speaker>||<SE1>AVG_magic_circle_start</SE1><边框>2</边框>:<color=#FFFF00>Rational mode – off. Game mode – on.</color>
+()<Speaker>Система</Speaker>||<SE1>AVG_magic_circle_start</SE1><边框>2</边框>:<color=#FFFF00>Rational mode – off. Game mode – on.</color>
 ()<Speaker>Suomi</Speaker>||<边框>2</边框>:THIS IS THE NIGHT...OF HEAVY METAL!!!
 ()<Speaker></Speaker>||<边框>2</边框><震屏3><SE1>AVG_Door_Hit</SE1><BGM>BGM_Empty</BGM>:Suomi grabbed her speakers and with a maniacal cackle, she kicked open the door and left her dorm.
 ()||<黑点1><边框>2</边框>:
 ()<Speaker></Speaker>||<边框>2</边框><BGM>GF_Cafe</BGM><黑点2><BIN>81</BIN>:10.30pm, December 23—two more days till Christmas. In the empty and quiet Café. 
 ()<Speaker></Speaker>||<边框>2</边框><震屏3><SE1>AVG_Door_Hit</SE1>:Upon learning from passers-by that Am RFB had been spotted in the Café, Suomi tore into the shop like a hurricane, startling all the patrons. Springfield walked up to her, looking rather concerned.
-()<Speaker>System</Speaker>||<边框>2</边框><SE1>AVG_magic_circle_start</SE1>:<color=#FFFF00>Event triggered – Springfield's assist.</color>
+()<Speaker>Система</Speaker>||<边框>2</边框><SE1>AVG_magic_circle_start</SE1>:<color=#FFFF00>Event triggered – Springfield's assist.</color>
 M1903bar(0)<Position>0,200</Position><Speaker>Springfield</Speaker>||<边框>2</边框>:Suomi, I thought Miss Kalina had you brought back to your dorm?
 M1903bar(0)<Position>0,200</Position><Speaker>Suomi</Speaker><同时置暗>||<边框>2</边框>:Three Tender Woods.
 M1903bar(0)<Position>0,200</Position><Speaker>Springfield</Speaker>||<边框>2</边框>:Are you sure about that?
@@ -90,21 +90,21 @@ RFB(2)<Speaker>Am RFB</Speaker>||<边框>2</边框>:What's wrong with you? I tho
 TMP(2)<Speaker>TMP</Speaker>;RFB(2)||<边框>2</边框>:...I just asked if my team leader would be able to make it back for Christmas, but K2 said it didn't seem likely. +AEK and the others are also away on missions, so I'll be spending Christmas alone this year...
 TMP(2);RFB(2)<Speaker>Am RFB</Speaker>||<边框>2</边框>:But that's perfect, isn't it? No one will disturb you while you game! +We can go on a killing spree!
 TMP(2)<Speaker>TMP</Speaker>||<边框>2</边框>:No...it's not perfect at all... I miss them a lot... +<color=#FF0000>I want to give them some kind of gift...</color>
-()<Speaker>System</Speaker>||<边框>2</边框><SE1>AVG_magic_circle_start</SE1>:<color=#FFFF00>You just received a quest from two NPCs.</color>
+()<Speaker>Система</Speaker>||<边框>2</边框><SE1>AVG_magic_circle_start</SE1>:<color=#FFFF00>You just received a quest from two NPCs.</color>
 ()<Speaker>Suomi</Speaker>||<边框>2</边框>:Requesting conversation.
 RFB(2)<Speaker>Am RFB</Speaker>||<边框>2</边框>:Hey, Suomi! Haven't seen you in a while!
 TMP(2)<Speaker>TMP</Speaker>;RFB(2)||<边框>2</边框>:Hello, Miss Suomi...
 TMP(2)<Speaker>Suomi</Speaker><同时置暗>;RFB(2)||<边框>2</边框>:Are you two happy?
 RFB(2)<Speaker>Am RFB</Speaker>||<边框>2</边框>:TMP is feeling a little down...
 TMP(2)<Speaker>TMP</Speaker>||<边框>2</边框>:Hm...
-()<Speaker>System</Speaker>||<边框>2</边框><SE1>AVG_magic_circle_start</SE1>:<color=#FFFF00>Please select your answer.</color>
+()<Speaker>Система</Speaker>||<边框>2</边框><SE1>AVG_magic_circle_start</SE1>:<color=#FFFF00>Please select your answer.</color>
 ()<Speaker>Suomi</Speaker>||<边框>2</边框>:No, I forbid you to be unhappy.
 ()<Speaker></Speaker>||<边框>2</边框><controll_shake>%%type_id=2%%duration=5%%delay=0.1%%range=10</controll_shake><BGM>BGM_21Christmas_DeathMetal</BGM>:Suomi switched on her portable speakers, which started blasting music with a strong, pulsing beat.
 RFB(2)<Speaker>Am RFB</Speaker>||<边框>2</边框>:Wow! Such powerful music...
 TMP(2)<Speaker>TMP</Speaker>;RFB(2)||<边框>2</边框>:This...this is so cool...
 TMP(2)<Speaker>Suomi</Speaker><同时置暗>;RFB(2)||<边框>2</边框><BGM>BGM_Empty</BGM><SE1>AVG_tele_disconnect</SE1>:And now?
 TMP(2)<Speaker>TMP</Speaker>||<边框>2</边框>:I-I feel much better...
-()<Speaker>System</Speaker>||<边框>2</边框><SE1>AVG_magic_circle_start</SE1>:<color=#FFFF00>Congratulations. You have improved your relationship with the NPCs.</color>
+()<Speaker>Система</Speaker>||<边框>2</边框><SE1>AVG_magic_circle_start</SE1>:<color=#FFFF00>Congratulations. You have improved your relationship with the NPCs.</color>
 ()<Speaker></Speaker>||<边框>2</边框><BGM>GF_Cafe</BGM><SE1>AVG_Knock</SE1>:Knock knock. Springfield rapped her knuckle against a nearby table to announce her approach.
 M1903bar(0)<Position>0,200</Position><Speaker>Springfield</Speaker>||<边框>2</边框>:Here are your Tender Woods.
 RFB(2)<Speaker>Am RFB</Speaker>;M1903bar(0)<Position>0,200</Position>||<边框>2</边框>:We didn't order them.
@@ -124,7 +124,7 @@ TMP(2)<Speaker>TMP</Speaker><Shake>0.1</Shake>||<边框>2</边框>:Ugh... I feel
 ()<Speaker></Speaker>||<边框>2</边框><SE1>AVG_XXS_kick</SE1><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=5</controll_shake>:TMP's face slammed right onto the table.
 RFB(2)<Speaker>Am RFB</Speaker><Shake>0.1</Shake>||<边框>2</边框>:Hahaha, you're such a lightweight.
 ()<Speaker></Speaker>||<边框>2</边框><SE1>AVG_XXS_kick</SE1><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=5</controll_shake>:Then Am RFB collapsed as well.
-()<Speaker>System</Speaker>||<边框>2</边框><SE1>AVG_magic_circle_start</SE1>:<color=#FFFF00>Congratulations! You have successfully overcome the two NPCs.</color> +<color=#FFFF00>You have unlocked a new phase of the quest.</color>
+()<Speaker>Система</Speaker>||<边框>2</边框><SE1>AVG_magic_circle_start</SE1>:<color=#FFFF00>Congratulations! You have successfully overcome the two NPCs.</color> +<color=#FFFF00>You have unlocked a new phase of the quest.</color>
 ()<Speaker></Speaker>||<边框>2</边框><SE1>AVG_Knock</SE1>:Knock knock. Springfield came over with a glass of warm water.
 M1903bar(0)<Position>0,200</Position><Speaker>Springfield</Speaker>||<边框>2</边框>:Do you need any help?
 M1903bar(0)<Position>0,200</Position><Speaker>Suomi</Speaker><同时置暗>||<边框>2</边框>:Yeah.
@@ -165,7 +165,7 @@ RFB(2)<Speaker>Am RFB</Speaker>||:You were cool as heck when you came marching i
 TMP(2)<Speaker>TMP</Speaker>||:"On this mountain on the final frontier, we curse the dark!"
 KP31(2)<Speaker>Suomi</Speaker>||:...Right, I know which song you're talking about. +First of all, let's confirm this is the one.
 ()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Suomi uploads the song to the music system of the banquet hall.
-()<Speaker>Griffin Music</Speaker>||<SE1>AVG_ElecSpace</SE1><BGM>BGM_Empty</BGM>:User recognized – Suomi. Welcome to Griffin Music. Your request has been received. Now playing...
+()<Speaker>Музыка Грифона</Speaker>||<SE1>AVG_ElecSpace</SE1><BGM>BGM_Empty</BGM>:User recognized – Suomi. Welcome to Griffin Music. Your request has been received. Now playing...
 ()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=5%%delay=0.1%%range=10</controll_shake><BGM>GF_Room_Rocktheme</BGM>:Rambunctious music comes crashing in like a wave.
 KP31(9)<Speaker>Suomi</Speaker>||:This should be the one. How do you feel?
 RFB(2)<Speaker>Am RFB</Speaker>||:Woohoo! I can feel my blood boiling!

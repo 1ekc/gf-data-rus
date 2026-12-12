@@ -1,56 +1,56 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()||<黑屏2><BIN>450</BIN>:...
 ()||<SE1>AVG_21Winter_Error</SE1><BGM>BGM_Room</BGM>:<color=#FFFF00>ERROR!</color>
-BOSS-11(0)<Speaker>Dreamer</Speaker>||:I can't hack the door? The security level here is higher than all the floors below combined. +Destroyer, what are you doing? Stop—
-BOSS-6(0)<Speaker>Destroyer</Speaker>||:Time to do what I do best!
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||:I can't hack the door? The security level here is higher than all the floors below combined. +Destroyer, what are you doing? Stop—
+BOSS-6(0)<Speaker>Разрушительница</Speaker>||:Time to do what I do best!
 ()||:...
 ()||<SE1>Explode</SE1><黑屏2><BIN>450</BIN><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake>:Boom!
 ()||:A huge hole erupts in the alloy door leading to the labs on level 76. +As the smoke clears, Destroyers dusts her hands off.
-BOSS-6(0)<Speaker>Destroyer</Speaker>||:Hehe, no door can withstand my precise demolition!
-BOSS-11(0)<Speaker>Dreamer</Speaker>||:(Coughs) Your teammates can't withstand it either.
-BOSS-6(0)<Speaker>Destroyer</Speaker>||:There... there's bound to be some margin of error!
+BOSS-6(0)<Speaker>Разрушительница</Speaker>||:Hehe, no door can withstand my precise demolition!
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||:(Coughs) Your teammates can't withstand it either.
+BOSS-6(0)<Speaker>Разрушительница</Speaker>||:There... there's bound to be some margin of error!
 ()||:Dreamer leads the way into the lab.
-BOSS-11(0)<Speaker>Dreamer</Speaker>||:Clear! +This is... Guys, come take a look at this!
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||:Clear! +This is... Guys, come take a look at this!
 ()||<黑屏1>:
 ()||<黑屏2><BIN>653</BIN>:...
-BossJustice(0)<Speaker>Judge</Speaker>||:This place is incredibly neat and tidy compared to the labs below.
-BOSS-5(0)<Speaker>Alchemist</Speaker>||:Yeah, they totally cleaned this place out. They moved everything of importance.
-BossJustice(0)<Speaker>Judge</Speaker>||:Time is tight; let's check it out quickly.
+BossJustice(0)<Speaker>Судья</Speaker>||:This place is incredibly neat and tidy compared to the labs below.
+BOSS-5(0)<Speaker>Алхимик</Speaker>||:Yeah, they totally cleaned this place out. They moved everything of importance.
+BossJustice(0)<Speaker>Судья</Speaker>||:Time is tight; let's check it out quickly.
 ()||<SE1>AVG_tele_connect</SE1>:Judge turns on her camera.
 ()||<BIN>653</BIN><hide_dialogue><branchstyle>BranchLabel</branchstyle><t></t><tips>Click the magnifying glass to perform Sensitive Intel Extraction</tips>:Click the magnifying glass to perform sensitive site exploitation.<cg>60,-255<cg>480,-190<cg>-120,-25<cg>300,10
 ()||<分支>1</分支>:This is an ice-cold operating table, polished to a shine.
 ()||<分支>1</分支>:...
 ()||<分支>1</分支><SE1>ClothingUp</SE1>:Judge bends down and carefully searches the area below the table. +There is a dried-out piece of blood-soaked tissue the size of a mung bean stuck in a crevice. Judge carefully tweezers it out and places it on an analyzer.
-BOSS-11(0)<Speaker>Dreamer</Speaker>||<分支>1</分支>:That was pretty professional. Maybe you should call yourself Coroner instead. +Heh ♪, it even fits, kind of.
-BossJustice(0)<Speaker>Judge</Speaker>||<分支>1</分支>:...I might consider that if you'd be my first cadaver.
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||<分支>1</分支>:That was pretty professional. Maybe you should call yourself Coroner instead. +Heh ♪, it even fits, kind of.
+BossJustice(0)<Speaker>Судья</Speaker>||<分支>1</分支>:...I might consider that if you'd be my first cadaver.
 ()||<分支>1</分支>:The analysis results are soon available.
-BossJustice(0)<Speaker>Judge</Speaker>||<分支>1</分支>:DNA analysis indicates that this tissue belongs to Angelia. +The makeup indicates that the tissue contains small quantities of β-type anti-inflammatory chemicals, which are primarily used in artificial limb lubricants. +Initial analysis suggests that this portion of human tissue came from her left arm.
+BossJustice(0)<Speaker>Судья</Speaker>||<分支>1</分支>:DNA analysis indicates that this tissue belongs to Angelia. +The makeup indicates that the tissue contains small quantities of β-type anti-inflammatory chemicals, which are primarily used in artificial limb lubricants. +Initial analysis suggests that this portion of human tissue came from her left arm.
 ()||<分支>2</分支>:This is a solitary operating console. There are marks on the surface where other pieces of equipment have been removed. +The connector cables are still there and apparently usable...
-()<Speaker>Data Fragment</Speaker>||<分支>2</分支>:...Cognition and perception exist before individual experience... ■■■■ can adapt to the external environment... +The existence of ■■■■ suggests the possibility of collective unconsciousness... +...Consciousness is not only generated from ■■■■... Stimulating ■■■ to reconstruct the consciousness... +But this method is still flawed, and rejection will likely lead to... +Neural calcification... Based on neurons... +Using chips... ■■■■ and radiation... produces ■■■■ on nerves...
+()<Speaker>Фрагмент данных</Speaker>||<分支>2</分支>:...Cognition and perception exist before individual experience... ■■■■ can adapt to the external environment... +The existence of ■■■■ suggests the possibility of collective unconsciousness... +...Consciousness is not only generated from ■■■■... Stimulating ■■■ to reconstruct the consciousness... +But this method is still flawed, and rejection will likely lead to... +Neural calcification... Based on neurons... +Using chips... ■■■■ and radiation... produces ■■■■ on nerves...
 ()||<分支>2</分支>:...
 ()||<分支>3</分支>:There are three cameras hanging over the operating table at different angles, most likely for recording surgical procedures.
-BOSS-11(0)<Speaker>Dreamer</Speaker>||<分支>3</分支>:The video files have been deleted. I'll try to restore them... +I've found a remaining snippet.
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||<分支>3</分支>:The video files have been deleted. I'll try to restore them... +I've found a remaining snippet.
 ()||<分支>3</分支>:LOADING...
 ()||<分支>3</分支><黑屏1><BGM>BGM_Empty</BGM>:
 ()||<分支>3</分支><黑屏2><BIN>639</BIN><回忆><BGM>m_avg_labyrinth</BGM>:... +A shadowless lamp illuminates the operating table, where a person lies under a sterile drape. +The operation proceeds smoothly in silence. +Then, at the 1m 12s mark, the patient's foot jerks.
-()<Speaker>Fearful Voice</Speaker>||<分支>3</分支><SE1>ClothingUp</SE1>:H-her leg... it just moved! +H-her BP and HR are also rising!
-()<Speaker>Calm Woman's Voice</Speaker>||<分支>3</分支>:Mm.
-()<Speaker>Fearful Voice</Speaker>||<分支>3</分支>:I gave her the full dose of the anesthetic you ordered, not one drop less!
-()<Speaker>Calm Woman's Voice</Speaker>||<分支>3</分支>:It's not your fault.
-()<Speaker>Fearful Voice</Speaker>||<分支>3</分支>:Intraoperative awareness has occurred... Should... should we increase the dosage...?
+()<Speaker>Испуганный голос</Speaker>||<分支>3</分支><SE1>ClothingUp</SE1>:H-her leg... it just moved! +H-her BP and HR are also rising!
+()<Speaker>Голос спокойной женщины</Speaker>||<分支>3</分支>:Mm.
+()<Speaker>Испуганный голос</Speaker>||<分支>3</分支>:I gave her the full dose of the anesthetic you ordered, not one drop less!
+()<Speaker>Голос спокойной женщины</Speaker>||<分支>3</分支>:It's not your fault.
+()<Speaker>Испуганный голос</Speaker>||<分支>3</分支>:Intraoperative awareness has occurred... Should... should we increase the dosage...?
 ()||<分支>3</分支>:Under the shadowless lamp, the scalpel continues moving over the patient's skin, the sharp blade leaving thin streaks of blood in its wake.
-()<Speaker>Calm Woman's Voice</Speaker>||<分支>3</分支>:No.
+()<Speaker>Голос спокойной женщины</Speaker>||<分支>3</分支>:No.
 ()||<分支>3</分支>:...I thought I'd be quite emotional at this point. +As it turns out, I'm not feeling anything at all. +Anna... Too much time has passed... and all my feelings have gone numb. +I hope you'll give me a new surprise.
 ()||<分支>3</分支>:The patient under the sterile drape makes no response. Not that she can. +...
 ()||<分支>3</分支><黑屏1><BGM>BGM_Empty</BGM>:
 ()||<分支>3</分支><黑屏2><BIN>653</BIN><关闭蒙版><BGM>BGM_Room</BGM>:
 ()||<分支>4</分支>:Someone has cracked the pass-through window open by a bit, probably just enough to stuff a thin, flat object through it.
 ()||<分支>4</分支>:The area beyond it is visible through the window. There are rows of purification equipment there, but they have all stopped working now.
-BOSS-6(0)<Speaker>Destroyer</Speaker>||:Let's go blow up... I mean, search the next lab.
+BOSS-6(0)<Speaker>Разрушительница</Speaker>||:Let's go blow up... I mean, search the next lab.
 ()||:Judge and Alchemist are about to break the connection, but then—
-BOSS-11(0)<Speaker>Dreamer</Speaker>||<SE1>AVG_whitenoise</SE1>:Signal jamming?
-BOSS-5(0)<Speaker>Alchemist</Speaker>||:Oh yes, sounds like the last words of a loser.
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||<SE1>AVG_whitenoise</SE1>:Signal jamming?
+BOSS-5(0)<Speaker>Алхимик</Speaker>||:Oh yes, sounds like the last words of a loser.
 ()||:A calm woman's voice speaks over the sound of static.
-()<Speaker>Laplace</Speaker>||:<color=#00CCFF>If everything in life is futile, then what is the point in struggling?</color>
+()<Speaker>Лаплас</Speaker>||:<color=#00CCFF>If everything in life is futile, then what is the point in struggling?</color>
 ()||:
 ()||<黑点1>:

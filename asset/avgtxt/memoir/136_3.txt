@@ -1,12 +1,12 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:...
 ()||<黑屏2><BIN>86</BIN><SE1>AVG_door_elecport</SE1>:After a brief silence, the door to the truck bed opens. +AK-Alfa stands beside the door, looking down on PP-19 and Shelley.
-NPC-Shelley(0)<Speaker>Shelley</Speaker>||<BGM>BGM_Truth</BGM>:Ah! That's the pretty big sis!
+NPC-Shelley(0)<Speaker>Шелли</Speaker>||<BGM>BGM_Truth</BGM>:Ah! That's the pretty big sis!
 pp19(0)<Speaker>PP-19</Speaker>||:I can't believe you were spotted by a little girl. Your skills are overrated, AK-Alfa.
 AKAlfa(0)<Speaker>AK-Alfa</Speaker>||:...I admit it was an oversight on my part for letting my guard down against her.
 pp19(0)<Speaker>PP-19</Speaker>||:How much longer are you going to keep looking down your nose at us? Come down and talk.
 pp19(0);AKAlfa(0)<Speaker></Speaker>||:AK-Alfa jumps down, landing in front of PP-19 and Shelley. +Shelley looks at her with curiosity and reaches a hand out to touch AK-Alfa's clothes, but the latter pulls back abruptly.
 pp19(0);AKAlfa(0)<Speaker>AK-Alfa</Speaker>||:Don't get too close. I'm carrying a weapon. You might get hurt.
-pp19(0);NPC-Shelley(0)<Speaker>Shelley</Speaker>||:But you're so pretty!
+pp19(0);NPC-Shelley(0)<Speaker>Шелли</Speaker>||:But you're so pretty!
 pp19(0)<Speaker>PP-19</Speaker>;NPC-Shelley(0)||:...There's no point praising her for that. +So, why are you here? Did the Commander send you?
 pp19(0);AKAlfa(0)<Speaker>AK-Alfa</Speaker>||:Yes, the Commander sent me as your backup, and also to evaluate the results of your neural upgrade.
 pp19(0)<Speaker>PP-19</Speaker>;AKAlfa(0)||:And what are the results?
@@ -14,11 +14,11 @@ pp19(0);AKAlfa(0)<Speaker>AK-Alfa</Speaker>||:Your conversation logic is smoothe
 pp19(0)<Speaker>PP-19</Speaker>;AKAlfa(0)||:That was a pretty professional evaluation... Forget it, I'd feel dumb if I got mad because of that. +Is the Commander still worried about me?
 pp19(0);AKAlfa(0)<Speaker>AK-Alfa</Speaker>||<BGM>BGM_Empty</BGM>:It's because of "Night Rain".
 pp19(0)<Speaker>PP-19</Speaker>;AKAlfa(0)||:...
-pp19(0);NPC-Shelley(0)<Speaker>Shelley</Speaker>||:Big Sis?
+pp19(0);NPC-Shelley(0)<Speaker>Шелли</Speaker>||:Big Sis?
 pp19(0)<Speaker>PP-19</Speaker>;NPC-Shelley(0)||:It's nothing. Shelley, why don't you go back to the shop and wait for your dad?
-pp19(0);NPC-Shelley(0)<Speaker>Shelley</Speaker>||:No...I'm scared... +I've seen this before... You two are just like Mama and Papa when they're about to have a fight...
+pp19(0);NPC-Shelley(0)<Speaker>Шелли</Speaker>||:No...I'm scared... +I've seen this before... You two are just like Mama and Papa when they're about to have a fight...
 pp19(0);AKAlfa(0)<Speaker>AK-Alfa</Speaker>||:It won't come to that. We just need to talk about some things in private.
-pp19(0);NPC-Shelley(0)<Speaker>Shelley</Speaker>||:For real?
+pp19(0);NPC-Shelley(0)<Speaker>Шелли</Speaker>||:For real?
 pp19(0)<Speaker>PP-19</Speaker>||<黑点1><BGM>BGM_Room</BGM>:For real, I promise. I'll come back for you right away.
 ()||<黑点2>:Shelley hesitates for a bit before she leaves. +PP-19 stares at AK-Alfa, a crestfallen look on her face.
 AKAlfa(0)<Speaker>AK-Alfa</Speaker>||:She's a lot like that girl from the report, the one who got hurt.
@@ -44,17 +44,17 @@ pp19(0)<Speaker>PP-19</Speaker>;AKAlfa(0)||:I think I like you better when you s
 AKAlfa(0)<Speaker>AK-Alfa</Speaker>||:...
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><SE1>RunStep</SE1>:AK-Alfa doesn't say anymore, and silence fills the space between them. +Just as PP-19 is about to go, Shelley runs up to the garage.
 pp19(0)<Speaker>PP-19</Speaker>||:Shelley? What's wrong?
-pp19(0);NPC-Shelley(0)<Speaker>Shelley</Speaker>||:Big Sis! Please save Papa! The shopping district... They say that the place where Papa is came under attack!
+pp19(0);NPC-Shelley(0)<Speaker>Шелли</Speaker>||:Big Sis! Please save Papa! The shopping district... They say that the place where Papa is came under attack!
 pp19(0)<Speaker>PP-19</Speaker>;NPC-Shelley(0)||<BGM>BGM_Danger</BGM>:...
 pp19(0);AKAlfa(0)<Speaker>AK-Alfa</Speaker>||:I'll keep an eye on Shelley and the truck. Just go.
 pp19(0)<Speaker>PP-19</Speaker>;AKAlfa(0)||<黑屏1>:...I'm counting on you.
 ()<Speaker></Speaker>||<BIN>187</BIN><SE1>RunStep</SE1><黑屏2>:After entrusting Shelley to AK-Alfa, PP-19 sprints over to the shopping district with all her might. +Shouts, clamor, cursing... All these sounds grow louder the closer she gets, and PP-19 feels more and more uneasy. +She readies her gun, and when she sees a bandit, she immediately fires a warning shot into the air—
 pp19(0)<Speaker>PP-19</Speaker>||<SE2>Gunfight</SE2>:Freeze! Don't make any sudden moves!
-pp19(0)<Speaker>Bandit</Speaker><同时置暗>||:Hah? Who the hell are you? You think we don't have guns of our own? +Guns out, bros!
+pp19(0)<Speaker>Бандит</Speaker><同时置暗>||:Hah? Who the hell are you? You think we don't have guns of our own? +Guns out, bros!
 pp19(0)<Speaker>PP-19</Speaker>||:I suggest you get a better understanding of the situation. Don't try to threaten me or take hostages! +You over there, take one more step and I'll put a bullet through your ankle.
-pp19(0)<Speaker>Bandit</Speaker><同时置暗>||<黑点1><SE1>AVG_weapon_reload</SE1>:A Doll? +That's weird, why does this Doll look so smart...? +Must be some rich guy's new toy. Eh, who cares. Since when are Dolls any match for a human? Get her, bros!
+pp19(0)<Speaker>Бандит</Speaker><同时置暗>||<黑点1><SE1>AVG_weapon_reload</SE1>:A Doll? +That's weird, why does this Doll look so smart...? +Must be some rich guy's new toy. Eh, who cares. Since when are Dolls any match for a human? Get her, bros!
 ()<Speaker></Speaker>||<BIN>187</BIN><黑点2><BGM>BGM_Empty</BGM>:...+Five minutes later, PP-19 is helping Julian limp away from the scene.
-NPC-PasserbyM(0)<Speaker>Julian</Speaker>||<BGM>BGM_Hello</BGM>:Wow, armed Dolls nowadays are amazing. +Those guys were all armed - looks like my money was well spent.
+NPC-PasserbyM(0)<Speaker>Джулиан</Speaker>||<BGM>BGM_Hello</BGM>:Wow, armed Dolls nowadays are amazing. +Those guys were all armed - looks like my money was well spent.
 pp19(0)<Speaker>PP-19</Speaker>;NPC-PasserbyM(0)||:They had guns, but they had no training. +This was much easier compared to...back then.
-pp19(0);NPC-PasserbyM(0)<Speaker>Julian</Speaker>||:Back then?
+pp19(0);NPC-PasserbyM(0)<Speaker>Джулиан</Speaker>||:Back then?
 pp19(0)<Speaker>PP-19</Speaker>;NPC-PasserbyM(0)||<黑屏1><BGM>BGM_Empty</BGM>:It's nothing, just something from the past. +Wait a minute... Something's wrong at the truck stop!

@@ -1,43 +1,43 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()||<黑屏2><BIN>313</BIN>:...Present day.
 ()||<BGM>GF_Swim_Marnie</BGM>:In a bar in the Sakharov Administrative Region. +Nikolai recounts what he has gone through in the past year with spittles flying everywhere. Baba Lyuba listens to him in silence from start to finish.
-NPC-NervousMan(0)<Speaker>Nikolai</Speaker>||:...Why don't you say something, Baba Lyuba?
+NPC-NervousMan(0)<Speaker>Николай</Speaker>||:...Why don't you say something, Baba Lyuba?
 ()||:When he is finally done, Baba Lyuba snorts contemptuously and signals for Danil to push her away to get some rest.
-NPC-Bodyguard1(0)<Speaker>Danil</Speaker>||:...
-NPC-Bodyguard1(0);NPC-NervousMan(1)<Speaker>Nikolai</Speaker>||:Hey, Danil. Long time no see.
-NPC-Bodyguard1(0)<Speaker>Danil</Speaker>;NPC-NervousMan(1)||:Mr. Nikolai, long time no see.
-NPC-Bodyguard1(0);NPC-NervousMan(1)<Speaker>Nikolai</Speaker>||:As expected of my handpicked henchman. Look at you, already climbing your way up to being Baba Lyuba's wheelchair pusher.
-NPC-Bodyguard1(0)<Speaker>Danil</Speaker>;NPC-NervousMan(1)||:I regret not being able to keep working for you. +But things have been going well for me since I started working for Baba Lyuba. At the very least, I haven't messed up any missions ever since.
-NPC-NervousMan(1)<Speaker>Nikolai</Speaker>||:... +Well, isn't that wonderful.
+NPC-Bodyguard1(0)<Speaker>Данил</Speaker>||:...
+NPC-Bodyguard1(0);NPC-NervousMan(1)<Speaker>Николай</Speaker>||:Hey, Danil. Long time no see.
+NPC-Bodyguard1(0)<Speaker>Данил</Speaker>;NPC-NervousMan(1)||:Mr. Nikolai, long time no see.
+NPC-Bodyguard1(0);NPC-NervousMan(1)<Speaker>Николай</Speaker>||:As expected of my handpicked henchman. Look at you, already climbing your way up to being Baba Lyuba's wheelchair pusher.
+NPC-Bodyguard1(0)<Speaker>Данил</Speaker>;NPC-NervousMan(1)||:I regret not being able to keep working for you. +But things have been going well for me since I started working for Baba Lyuba. At the very least, I haven't messed up any missions ever since.
+NPC-NervousMan(1)<Speaker>Николай</Speaker>||:... +Well, isn't that wonderful.
 ()||<SE1>AVG_Wheelchair</SE1><黑屏1><BGM>BGM_Empty</BGM>:Danil pushes Baba Lyuba away. +Behind them, Nikolai is still talking enthusiastically to anyone who'd listen.
 ()||<黑屏2><BIN>97</BIN><Night><BGM>BGM_stage10</BGM>:...Outside Baba Lyuba's bedroom. +Baba Lyuba, who has remained silent the whole time, finally speaks.
-NPC-OldLady(0)<Position>0,180</Position><Speaker>Baba Lyuba</Speaker>||:...Danil, what do you think?
-NPC-OldLady(0)<Position>0,180</Position>;NPC-Bodyguard1(0)<Speaker>Danil</Speaker>||:I believe Mr. Nikolai may have been caught in a scam.
-NPC-OldLady(0)<Position>0,180</Position><Speaker>Baba Lyuba</Speaker>;NPC-Bodyguard1(0)||:Humph, that is obvious.
-NPC-OldLady(0)<Position>0,180</Position>;NPC-Bodyguard1(0)<Speaker>Danil</Speaker>||:Would you like me to have a "chat" with this art collector—Miss Maggie—that he mentioned?
-NPC-OldLady(0)<Position>0,180</Position><Speaker>Baba Lyuba</Speaker>;NPC-Bodyguard1(0)||:Run a background check on her first.
-NPC-Bodyguard1(0)<Speaker>Danil</Speaker>||:I have already ordered one when Mr. Nikolai brought her up.
+NPC-OldLady(0)<Position>0,180</Position><Speaker>Баба Люба</Speaker>||:...Danil, what do you think?
+NPC-OldLady(0)<Position>0,180</Position>;NPC-Bodyguard1(0)<Speaker>Данил</Speaker>||:I believe Mr. Nikolai may have been caught in a scam.
+NPC-OldLady(0)<Position>0,180</Position><Speaker>Баба Люба</Speaker>;NPC-Bodyguard1(0)||:Humph, that is obvious.
+NPC-OldLady(0)<Position>0,180</Position>;NPC-Bodyguard1(0)<Speaker>Данил</Speaker>||:Would you like me to have a "chat" with this art collector—Miss Maggie—that he mentioned?
+NPC-OldLady(0)<Position>0,180</Position><Speaker>Баба Люба</Speaker>;NPC-Bodyguard1(0)||:Run a background check on her first.
+NPC-Bodyguard1(0)<Speaker>Данил</Speaker>||:I have already ordered one when Mr. Nikolai brought her up.
 ()||<SE1>ClothingUp</SE1>:Danil hands Baba Lyuba a tablet reverently.
-NPC-Bodyguard1(0)<Speaker>Danil</Speaker>||:She is anything but clean.
-NPC-OldLady(0)<Position>0,180</Position><Speaker>Baba Lyuba</Speaker>||:...A Doll?
+NPC-Bodyguard1(0)<Speaker>Данил</Speaker>||:She is anything but clean.
+NPC-OldLady(0)<Position>0,180</Position><Speaker>Баба Люба</Speaker>||:...A Doll?
 ()||<SE1>AVG_File_Put</SE1>:Baba Lyuba snickers and puts down the tablet.
-NPC-OldLady(0)<Position>0,180</Position><Speaker>Baba Lyuba</Speaker>||:Well, that makes things simple.
-NPC-Bodyguard1(0)<Speaker>Danil</Speaker>||<黑屏1>:Understood. I'll bring a few men over tomorrow.
+NPC-OldLady(0)<Position>0,180</Position><Speaker>Баба Люба</Speaker>||:Well, that makes things simple.
+NPC-Bodyguard1(0)<Speaker>Данил</Speaker>||<黑屏1>:Understood. I'll bring a few men over tomorrow.
 ()||<关闭蒙版><黑屏2><BIN>313</BIN>:...The next day. +At Gene's Bar. +Nikolai is standing in the messy bar in a bit of a daze.
-NPC-NervousMan(0)<Speaker>Nikolai</Speaker><Shake>0.1</Shake>||:...Maggie is a conwoman? +Impossible!
-NPC-Bodyguard1(0)<Speaker>Danil</Speaker>||:...
-NPC-Bodyguard1(0);NPC-NervousMan(0)<Speaker>Nikolai</Speaker>||:I helped build up the Tequila Gallery business. It's got all the legal paperwork!
-NPC-Bodyguard1(0)<Speaker>Danil</Speaker>;NPC-NervousMan(0)||:Then why don't you try and move the funds in your account?
-NPC-NervousMan(0)<Speaker>Nikolai</Speaker>||:...
+NPC-NervousMan(0)<Speaker>Николай</Speaker><Shake>0.1</Shake>||:...Maggie is a conwoman? +Impossible!
+NPC-Bodyguard1(0)<Speaker>Данил</Speaker>||:...
+NPC-Bodyguard1(0);NPC-NervousMan(0)<Speaker>Николай</Speaker>||:I helped build up the Tequila Gallery business. It's got all the legal paperwork!
+NPC-Bodyguard1(0)<Speaker>Данил</Speaker>;NPC-NervousMan(0)||:Then why don't you try and move the funds in your account?
+NPC-NervousMan(0)<Speaker>Николай</Speaker>||:...
 ()||<SE1>AVG_whitenoise</SE1>:Nikolai brings up his account on his tablet, only to find that he cannot access his funds at all.
-NPC-NervousMan(0)<Speaker>Nikolai</Speaker>||:It was still working this morning... +It must be past the bank's office hours. It'll be fine again tomorrow morning.
-NPC-Bodyguard1(0)<Speaker>Danil</Speaker>||:... +I'm sorry for your loss, Mr. Nikolai.
+NPC-NervousMan(0)<Speaker>Николай</Speaker>||:It was still working this morning... +It must be past the bank's office hours. It'll be fine again tomorrow morning.
+NPC-Bodyguard1(0)<Speaker>Данил</Speaker>||:... +I'm sorry for your loss, Mr. Nikolai.
 ()||<SE1>AVG_footsteps_woodfloor</SE1>:Danil gives Nikolai a small bow and leads the Vory out of the bar.
 ()||<SE1>Stop_AVG_loop</SE1><BGM>BGM_Empty</BGM>:In the vast place, only Nikolai is sitting at the bar counter. The glass that Maggie drank out of has toppled over on the counter. +He picks it up blankly. Maggie's lipstick stain is still on the glass.
-NPC-NervousMan(0)<Speaker>Nikolai</Speaker>||:That woman... Has she been conning me from the get-go...? +...
+NPC-NervousMan(0)<Speaker>Николай</Speaker>||:That woman... Has she been conning me from the get-go...? +...
 ()||:Nikolai lets out a low chuckle in the empty bar.
-NPC-NervousMan(3)<Speaker>Nikolai</Speaker>||:Well played, Maggie... +You got me good... +No one has ever managed to trick me...
+NPC-NervousMan(3)<Speaker>Николай</Speaker>||:Well played, Maggie... +You got me good... +No one has ever managed to trick me...
 ()||:He presses the glass up to his lips while quivering with laughter.
-NPC-NervousMan(3)<Speaker>Nikolai</Speaker>||<SE1>Rope</SE1>:What an interesting woman... +We'll see if you can do it again next time!
+NPC-NervousMan(3)<Speaker>Николай</Speaker>||<SE1>Rope</SE1>:What an interesting woman... +We'll see if you can do it again next time!
 ()||:Nikolai slumps over the counter. He is starting to look forward to his next encounter with Maggie.
 ()||<黑屏1>:

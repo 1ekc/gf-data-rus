@@ -1,35 +1,35 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<BIN>85</BIN><黑屏2><BGM>10220</BGM><narrator>:Statesec Advanced Training Facility, Neo-Soviet Union.
 ()<Speaker></Speaker>||:In the surveillance room. +Rectangular monitors take up an entire wall, but they are barely bright enough to illuminate the room. +Each monitor shows a different CCTV feed. Through the feeds, multiple tactical teams can be seen carrying out their respective missions.
-()<Speaker>Overseer A</Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:...Team A-12 is exchanging fire with the training target, firepower stable. +Damage at 28%, 1 casualty so far, mission has a 41% chance of failure.
+()<Speaker>Наблюдатель А</Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:...Team A-12 is exchanging fire with the training target, firepower stable. +Damage at 28%, 1 casualty so far, mission has a 41% chance of failure.
 ()<Speaker></Speaker>||<SE1>AVG_21Winter_Error</SE1>:Beep. +One of the monitors emits a blinding red light.
-()<Speaker>Overseer B</Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:Team C-07 has encountered a trap and gone unresponsive. +4 casualties. Failure in carrying out the mission objective confirmed. +Dispatching rescue team.
+()<Speaker>Наблюдатель Б</Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:Team C-07 has encountered a trap and gone unresponsive. +4 casualties. Failure in carrying out the mission objective confirmed. +Dispatching rescue team.
 ()<Speaker></Speaker>||<SE1>AVG_21Winter_Error</SE1>:Beep.
-()<Speaker>Overseer A</Speaker>||:A weak point has emerged in Team A-02's offensive. They are taking more casualties—
+()<Speaker>Наблюдатель А</Speaker>||:A weak point has emerged in Team A-02's offensive. They are taking more casualties—
 ()<Speaker></Speaker>||<SE1>AVG_21Winter_Error</SE1>:Beep.
 ()<Speaker></Speaker>||<SE1>AVG_21Winter_Error</SE1>:Beep. +The monitors on the wall start flashing red one after the other, overloading the warning system and sending the overseers into a panicked frenzy.
-NPC-Soldier(0)<Speaker>Auditor</Speaker>||:...
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:...
 ()<Speaker></Speaker>||:The auditor standing in the center of the room shakes his head as he watches the monitors flash red.
-NPC-Soldier(0)<Speaker>Auditor</Speaker>||:That's the best they can do...
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:That's the best they can do...
 ()<Speaker></Speaker>||:Behind him and off to the side, another man standing in the corner keeps his eyes fixed on a monitor, seemingly oblivious to what the auditor has just said.
 ()<Speaker>???</Speaker>||:...Monitor 03 in Zone B—which team is that?
-NPC-Soldier(0)<Speaker>Auditor</Speaker>||:...
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The auditor directs his attention to that particular monitor.
-NPC-Soldier(0)<Speaker>Auditor</Speaker>||:...It's Team Я, Chief.
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:...It's Team Я, Chief.
 ()<Speaker></Speaker>||<SE1>AVG_21Winter_Error</SE1>:Even as the men converse, the wall turns red at the speed of an avalanche.
-()<Speaker>Overseer A</Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:Team A-04 has been wiped out. Rescue party dispatched.
-()<Speaker>Overseer B</Speaker>||:Team C-01 has been wiped out. Rescue party dispatched.
-()<Speaker>Overseer C</Speaker>||:Team B-06...
-NPC-Soldier(0)<Speaker>Auditor</Speaker>||:...
+()<Speaker>Наблюдатель А</Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:Team A-04 has been wiped out. Rescue party dispatched.
+()<Speaker>Наблюдатель Б</Speaker>||:Team C-01 has been wiped out. Rescue party dispatched.
+()<Speaker>Наблюдатель В</Speaker>||:Team B-06...
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:...
 ()<Speaker></Speaker>||:As the disastrous situation unfolds, the auditor can't help but peek nervously at the man behind him, trying to discern his emotions.
 ()<Speaker></Speaker>||<SE1>AVG_footsteps_woodfloor</SE1>:But the man pays him no mind. He slowly strides out from the shadow and stops next to the auditor.
 ()<Speaker>???</Speaker>||<SE1>Stop_AVG_loop</SE1>:Maximize monitor B-03.
-NPC-Soldier(0)<Speaker>Auditor</Speaker>||:Yes, sir... +A handful of other teams are still hanging in there. Do we stop watching them?
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:Yes, sir... +A handful of other teams are still hanging in there. Do we stop watching them?
 NPC-Soldier(0)<Speaker>???</Speaker><同时置暗>||:The outcome will become clear soon enough.
-NPC-Soldier(0)<Speaker>Auditor</Speaker>||:...
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:With a sigh, the auditor nods at the overseer, who promptly operates the system. The small monitor immediately takes up the entire wall. +At that moment, the feed just so happens to capture a face.
 ()<Speaker>???</Speaker>||:Who is she?
-NPC-Soldier(0)<Speaker>Auditor</Speaker>||:That is Instructor Я.
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:That is Instructor Я.
 ()<Speaker>???</Speaker>||:...
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2><BIN>73</BIN><BGM>BGM_Empty</BGM><narrator>:Training Ground 8, Training Facility.
@@ -45,14 +45,14 @@ OC44(0)<Speaker>OTs-44</Speaker>||:Understood.
 ()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=3%%delay=0.1%%range=6</controll_shake><SE1>AVG_Team_Running</SE1>:Prompted by the cue, the team members spread out efficiently and spring into action, each of them carrying out their assigned duty. +All hidden traps are carefully neutralized, and their advance route is optimally planned; they are even avoiding unnecessary confrontations... +By anyone's standard, their performance is practically "perfect". +However...
 ()||<黑点1>:
 ()<Speaker></Speaker>||<BIN>85</BIN><黑点2>:In the surveillance room.
-()<Speaker>Overseer A</Speaker>||:...Team B-03 has reached the target location. +Test completed.
-()<Speaker>Overseer B</Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:Training results of the 35 participating teams all confirmed. +...Team B-03 is the only team to have completed the mission objective. They have taken no damage or casualties. 91.7% of traps eliminated. +Confrontation avoidance rate 57.2%. +Suppressive fire grading...
+()<Speaker>Наблюдатель А</Speaker>||:...Team B-03 has reached the target location. +Test completed.
+()<Speaker>Наблюдатель Б</Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:Training results of the 35 participating teams all confirmed. +...Team B-03 is the only team to have completed the mission objective. They have taken no damage or casualties. 91.7% of traps eliminated. +Confrontation avoidance rate 57.2%. +Suppressive fire grading...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The auditor turns slightly and looks at the man next to him. +Such results aren't exactly brilliant, but... that's not the point of the team.
 ()<Speaker>???</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>AVG_footsteps_woodfloor</SE1>:The man ignores the auditor's probing gaze and walks straight up to the console.
-NPC-Soldier(0)<Speaker>Auditor</Speaker>||<SE1>Stop_AVG_loop</SE1>:—?
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||<SE1>Stop_AVG_loop</SE1>:—?
 ()<Speaker></Speaker>||<SE1>AVG_Shield_Startup</SE1>:To the auditor's astonishment, the man reactivates the training program that has just been terminated.
-NPC-Soldier(0)<Speaker>Auditor</Speaker>||:...Chief! +The training is over!
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:...Chief! +The training is over!
 ()<Speaker>???</Speaker>||:No, it isn't.
 ()<Speaker></Speaker>||:He gazes unblinkingly at the woman surrounded by her teammates on the monitor, then trains a weapon on her wordlessly.
 ()||<黑点1>:
@@ -73,18 +73,18 @@ A545(0)<Speaker>A-545</Speaker>||:Stay calm! Have faith in the Instructor, she's
 OC44(0)<Speaker>OTs-44</Speaker>||<SE1>Select</SE1>:<size=50>Heat signatures approaching—it's an ambush! Get back into formation!</size>
 ()<Speaker></Speaker>||:...
 ()||<黑点1>:
-NPC-Soldier(0)<Speaker>Auditor</Speaker>||<BIN>85</BIN><黑点2>:Uh...
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||<BIN>85</BIN><黑点2>:Uh...
 NPC-Soldier(0)<Speaker>???</Speaker><同时置暗>||:Problem?
-NPC-Soldier(0)<Speaker>Auditor</Speaker>||:No, of course not, Chief. +It's just... there has never been a precedent of launching an attack within the safety zone.
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:No, of course not, Chief. +It's just... there has never been a precedent of launching an attack within the safety zone.
 NPC-Soldier(0)<Speaker>???</Speaker><同时置暗>||:There aren't any safety zones on the real battlefield. +I want to know what they will do when confronted with a truly unexpected emergency.
-NPC-Soldier(0)<Speaker>Auditor</Speaker>||:...But isn't this a bit too extreme?
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:...But isn't this a bit too extreme?
 NPC-Soldier(0)<Speaker>???</Speaker><同时置暗>||:I will be the judge of that.
-NPC-Soldier(0)<Speaker>Auditor</Speaker>||:Yes, sir... My apologies!
-()<Speaker>Overseer</Speaker>||<BGM>BGM_Empty</BGM>:...Look at her!
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:Yes, sir... My apologies!
+()<Speaker>Наблюдатель</Speaker>||<BGM>BGM_Empty</BGM>:...Look at her!
 ()<Speaker></Speaker>||<BGM>GF_2022_Summer_Battle_3</BGM>:The overseer's exclamation draws the men's attention back to the monitor.
 ()<Speaker>???</Speaker>||:...
 ()<Speaker></Speaker>||:The man raises an eyebrow. He seems rather surprised by what he is seeing.
-NPC-Soldier(0)<Speaker>Auditor</Speaker>||:Instructor Я...
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:Instructor Я...
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2><BIN>73</BIN><SE2>Gunfight</SE2>:Training drones rushing in from all directions quickly have Team Я cornered.
 AR18(6)<Speaker>Instructor Я?</Speaker><Position>0,70</Position>||:...

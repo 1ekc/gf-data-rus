@@ -7,15 +7,15 @@ PPSh41(0)<Speaker>PPSh-41</Speaker>||<SE1>ClothingUp</SE1>:Whew...+<color=#A9A9A
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>8</BIN><回忆><BGM>BGM_Room</BGM>:In the Griffin Ops Room.+The mission request comes up in Papasha's field of vision.
 PPSh41(0)<Speaker>PPSh-41</Speaker>||:...A rescue operation?
-PPSh41(0)<Speaker>Commander</Speaker><同时置暗>||:Pavlov is a military engineer whose services our client desperately requires. Much like the mission brief says, he is currently stuck in the belly of the beast.+After an armed rebellion broke out on the border, the rebel troops brought the fighting to the cities along the highway. Since the defense forces are busy organizing a counterattack, they gave the assignment to us.
+PPSh41(0)<Speaker>Командир</Speaker><同时置暗>||:Pavlov is a military engineer whose services our client desperately requires. Much like the mission brief says, he is currently stuck in the belly of the beast.+After an armed rebellion broke out on the border, the rebel troops brought the fighting to the cities along the highway. Since the defense forces are busy organizing a counterattack, they gave the assignment to us.
 PPSh41(0)<Speaker>PPSh-41</Speaker>||:I see.
-PPSh41(0)<Speaker>Commander</Speaker><同时置暗>||:Pavlov is aware of this operation. In other words, all you need to do is meet him at the designated apartment building and then bring him safely back to the rear.
+PPSh41(0)<Speaker>Командир</Speaker><同时置暗>||:Pavlov is aware of this operation. In other words, all you need to do is meet him at the designated apartment building and then bring him safely back to the rear.
 PPSh41(0)<Speaker>PPSh-41</Speaker>||:Da... Erm.+Commander, is that all?
-PPSh41(0)<Speaker>Commander</Speaker><同时置暗>||:That is all, but completing this mission will not be easy, Papasha.+The rebel forces are as strong as the regular army and they've instituted a strict lockdown in the area. If even a blade of grass moves in the wind, they'll know it.
+PPSh41(0)<Speaker>Командир</Speaker><同时置暗>||:That is all, but completing this mission will not be easy, Papasha.+The rebel forces are as strong as the regular army and they've instituted a strict lockdown in the area. If even a blade of grass moves in the wind, they'll know it.
 PPSh41(0)<Speaker>PPSh-41</Speaker>||:In that case...
 ()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Papasha's neural cloud kicks into high gear.
 PPSh41(0)<Speaker>PPSh-41</Speaker>||:It should be fine if I conceal my signal and operate under radio silence. +I'll do my best to avoid the enemy's eyes and ears and refrain from direct confrontations with the enemy.+If anything out of the ordinary happens, I'll improvise depending on the circumstances.
-PPSh41(0)<Speaker>Commander</Speaker><同时置暗>||:Excellent. Make sure to be careful.
+PPSh41(0)<Speaker>Командир</Speaker><同时置暗>||:Excellent. Make sure to be careful.
 PPSh41(0)<Speaker>PPSh-41</Speaker>||:Roger!
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<关闭蒙版><黑屏2><BIN>9</BIN><SE2>Gunfight</SE2><BGM>BGM_Empty</BGM>:Bangbangbang!
@@ -32,7 +32,7 @@ PPSh41(0)<Speaker>PPSh-41</Speaker>||:<color=#A9A9A9>At this rate, the militiame
 ()<Speaker></Speaker>||:Given the dire circumstances, the militiamen are forced to constantly pull their lines back, and the military automatons swiftly push forward.
 PPSh41(0)<Speaker>PPSh-41</Speaker>||:<color=#A9A9A9>Now!</color>
 ()<Speaker></Speaker>||<震屏3><SE1>AVG_The_Division_Machine_Gun_Tower_Shooting</SE1><<controll_shake>%%type_id=2%%duration=3%%delay=0.1%%range=10</controll_shake>:Papasha waits for the moment when the military automatons leave their cover, takes aim at their rear flanks, and then pulls the trigger.
-()<Speaker>Military Automaton</Speaker>||:—!
+()<Speaker>Военный автоматон</Speaker>||:—!
 ()<Speaker></Speaker>||:Upon seeing its teammate taken down by an ambush from the rear, the other military automaton immediately turns to counterattack, but Papasha has already thrown a grenade that lands neatly at its feet...
 ()<Speaker></Speaker>||<震屏3><SE1>Explode</SE1><BGM>BGM_Empty</BGM>:Boom!
 ()<Speaker></Speaker>||:After the explosion, the military automatons that originally held the advantage have been reduced to piles of scrap.
@@ -42,20 +42,20 @@ PPSh41(0)<Speaker>PPSh-41</Speaker>||:He's actually here...+Mr. Pavlov.
 ()||<黑点1>:
 PPSh41(0)<Speaker>PPSh-41</Speaker>||<黑点2><BGM>m_avg_casual</BGM>:Hello, I'm Papasha, a Griffin Tactical Doll.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:After meeting with the militiamen, Papasha extends a hand in friendship.
-()<Speaker>Militiaman</Speaker>||:Many thanks! If not for your help, we'd probably all have met our maker here.
+()<Speaker>Ополченец</Speaker>||:Many thanks! If not for your help, we'd probably all have met our maker here.
 PPSh41(0)<Speaker>PPSh-41</Speaker>||:No need to thank me, it was no trouble at all.
-()<Speaker>Militiaman</Speaker>||:Let me guess, are you reinforcements from the defense forces?
+()<Speaker>Ополченец</Speaker>||:Let me guess, are you reinforcements from the defense forces?
 PPSh41(0)<Speaker>PPSh-41</Speaker>||:I'm sorry, but I'm not your reinforcements. I'm here to look for someone.
-()<Speaker>Militiaman</Speaker>||:You're looking for someone?
+()<Speaker>Ополченец</Speaker>||:You're looking for someone?
 ()<Speaker></Speaker>||:Papasha points to Pavlov, who is bandaging the wounded.
 ()<Speaker></Speaker>||:Feeling her gaze on himself, Pavlov looks up in her direction.+He is armed, like the other militiamen.+What sets him apart is the two old medals pinned on his chest.
-()<Speaker>Militiaman</Speaker>||:Mr. Pavlov, it appears that this Doll lady is here looking for you.
+()<Speaker>Ополченец</Speaker>||:Mr. Pavlov, it appears that this Doll lady is here looking for you.
 ()<Speaker></Speaker>||:After bandaging the wounded, Pavlov walks up to Papasha.
 PPSh41(0)<Speaker>PPSh-41</Speaker>||:Hello, Mr. Pavlov.+I am the Griffin Tactical Doll Papasha, and I've been assigned to collect you.
-NPC-Arla(0)<Speaker>Pavlov</Speaker>||:Thank you for your assistance, Papasha.
+NPC-Arla(0)<Speaker>Павлов</Speaker>||:Thank you for your assistance, Papasha.
 PPSh41(0)<Speaker>PPSh-41</Speaker>||:No need to thank me... The battle just now proves how dangerous the situation is, but there's no need to worry.+My client has requested that I take you away from the battlefield and bring you to safety, while the defense forces cover the rear.
-NPC-Arla(0)<Speaker>Pavlov</Speaker>||:...
+NPC-Arla(0)<Speaker>Павлов</Speaker>||:...
 ()<Speaker></Speaker>||:Unlike normal rescue operations,  Pavlov doesn't seem too happy about it. +He glances at the militiamen around him, then turns back to Papasha.
-NPC-Arla(0)<Speaker>Pavlov</Speaker>||:I'm very sorry... but I don't want to leave right now.
+NPC-Arla(0)<Speaker>Павлов</Speaker>||:I'm very sorry... but I don't want to leave right now.
 PPSh41(0)<Speaker>PPSh-41</Speaker>||:... +Huhhhhh?!
 ()||<黑点1>:

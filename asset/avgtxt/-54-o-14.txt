@@ -7,28 +7,28 @@
 ()||<SE1>AVG_Spanner</SE1>:Creak— +The gate that once stopped her is no longer locked, and it opens with a touch.
 ()||<SE1>AVG_footsteps_cave</SE1>:Erma walks toward the goddess.
 ()||<SE1>Stop_AVG_loop</SE1>:The goddess turns, and her face is one that Erma knows very well.
-AR18(3)<Speaker>Lyudmila</Speaker><Position>0,70</Position>||:... +Erma.
-AR18(3)<Position>0,70</Position>;Erma(2)<Speaker>Erma</Speaker>||:What are you doing here?
-AR18(3)<Speaker>Lyudmila</Speaker><Position>0,70</Position>;Erma(2)||:Don't you remember? +You gave me a key, and the key's name is "Lyudmila".
-AR18(3)<Position>0,70</Position>;Erma(2)<Speaker>Erma</Speaker>||:...Didn't you say you didn't want to back yourself up...
-AR18(3)<Speaker>Lyudmila</Speaker><Position>0,70</Position>;Erma(2)||:...I left some things here.
-AR18(3)<Position>0,70</Position>;Erma(1)<Speaker>Erma</Speaker>||:Will you come back to take them?
-AR18(3)<Speaker>Lyudmila</Speaker><Position>0,70</Position>;Erma(1)||:...I'm sorry.
-AR18(3)<Position>0,70</Position>;Erma(1)<Speaker>Erma</Speaker>||:...I hate hearing that word! +I'm tired of it... +Everyone's apologizing. +Everyone's got an ego. +Everyone's moving forward. +It's only me... +I'm the only one... +I keep forgetting— +I keep getting lost— +I keep trailing behind like a fool—
-AR18(3)<Position>0,70</Position>;Erma(3)<Speaker>Erma</Speaker>||:I hate you!
-AR18(5)<Speaker>Lyudmila</Speaker><Position>0,70</Position>||:...
+AR18(3)<Speaker>Людмила</Speaker><Position>0,70</Position>||:... +Erma.
+AR18(3)<Position>0,70</Position>;Erma(2)<Speaker>Эрма</Speaker>||:What are you doing here?
+AR18(3)<Speaker>Людмила</Speaker><Position>0,70</Position>;Erma(2)||:Don't you remember? +You gave me a key, and the key's name is "Lyudmila".
+AR18(3)<Position>0,70</Position>;Erma(2)<Speaker>Эрма</Speaker>||:...Didn't you say you didn't want to back yourself up...
+AR18(3)<Speaker>Людмила</Speaker><Position>0,70</Position>;Erma(2)||:...I left some things here.
+AR18(3)<Position>0,70</Position>;Erma(1)<Speaker>Эрма</Speaker>||:Will you come back to take them?
+AR18(3)<Speaker>Людмила</Speaker><Position>0,70</Position>;Erma(1)||:...I'm sorry.
+AR18(3)<Position>0,70</Position>;Erma(1)<Speaker>Эрма</Speaker>||:...I hate hearing that word! +I'm tired of it... +Everyone's apologizing. +Everyone's got an ego. +Everyone's moving forward. +It's only me... +I'm the only one... +I keep forgetting— +I keep getting lost— +I keep trailing behind like a fool—
+AR18(3)<Position>0,70</Position>;Erma(3)<Speaker>Эрма</Speaker>||:I hate you!
+AR18(5)<Speaker>Людмила</Speaker><Position>0,70</Position>||:...
 ()||<SE1>RunStep</SE1>:Erma runs away back down the greenway...
 ()||<SE1>AVG_AMB_Wind</SE1>:Whoosh— +The wind in the Summer Garden no longer caresses her cheeks gently. +Its force builds— +Until it becomes a wild hurricane.
-AR18(5)<Speaker>Lyudmila</Speaker><Position>0,70</Position>||:Look out!
+AR18(5)<Speaker>Людмила</Speaker><Position>0,70</Position>||:Look out!
 ()||:Lyudmila tries to grab hold of Erma. +However...
 ()||<controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake><SE1>AVG_lifttable</SE1>:The Summer Garden gradually crumbles... +The original house becomes a pile of broken timbers. +Then a plaster statue slowly rises from the ruins—
-ColtWalker(4)<Speaker>Maggie</Speaker>||:... +Be careful, Erma.
-()<Speaker>Arthur Hume</Speaker>||:... +Be careful, Erma.
-AR18(5)<Speaker>Lyudmila</Speaker><Position>0,70</Position>||:...Erma! +Look out!
-Erma(3)<Speaker>Erma</Speaker>||:...
+ColtWalker(4)<Speaker>Мэгги</Speaker>||:... +Be careful, Erma.
+()<Speaker>Артур Хьюм</Speaker>||:... +Be careful, Erma.
+AR18(5)<Speaker>Людмила</Speaker><Position>0,70</Position>||:...Erma! +Look out!
+Erma(3)<Speaker>Эрма</Speaker>||:...
 ()||<SE1>ClothingUp</SE1>:She extends her arm. +She watches as the sunlight shines on her pale arm. +The arm starts to slowly vanish...
 ()||<SE1>AVG_Thunder_Dry</SE1>:In the distance, on the other end of the Summer Garden, a storm is tearing up the serene flowers that grow here. +Rumble... +Thunder roars as the grass and the trees are all steadily destroyed.
-Erma(3)<Speaker>Erma</Speaker>||:...Fine, I'm not mad anymore. +I don't hate you. +I just hate myself... +I hate how I keep forgetting you....
+Erma(3)<Speaker>Эрма</Speaker>||:...Fine, I'm not mad anymore. +I don't hate you. +I just hate myself... +I hate how I keep forgetting you....
 ()||<SE1>Explode</SE1>:Rumble—
 ()||<黑屏1>:
 ()||<黑屏2><BIN>9</BIN><SE1>Stop_AVG_loop</SE1>:The Summer Garden is closed. +No matter how many years pass... +No matter how time flies... +No matter what destiny has in store for me... +I will find this place again. +I will remember you all again.
@@ -36,22 +36,22 @@ Erma(3)<Speaker>Erma</Speaker>||:...Fine, I'm not mad anymore. +I don't hate you
 ()||<黑屏1>:
 ()||<黑屏2><BIN>529</BIN><narrator>:Carriage F02 (first-class carriage), Intercontinental Railway train "Future".
 98KMod(0)<Speaker>Kar98k</Speaker>||<BGM>m_avg_hope</BGM>:...Signal confirmed. +This is the pioneer team from the Elmo. +We've found and neutralized a Nyto of unknown model.
-()<Speaker>Commander</Speaker>||:<color=#00CCFF>The rescue party sent by the German authorities will also be there soon.</color> +<color=#00CCFF>Tally up the number of civilian survivors and prepare to hand them over.</color> +<color=#00CCFF>You can return after that.</color>
+()<Speaker>Командир</Speaker>||:<color=#00CCFF>The rescue party sent by the German authorities will also be there soon.</color> +<color=#00CCFF>Tally up the number of civilian survivors and prepare to hand them over.</color> +<color=#00CCFF>You can return after that.</color>
 98KMod(0)<Speaker>Kar98k</Speaker>||:Understood.
 ()||<SE1>AVG_tele_disconnect</SE1>:Click. +Kar98k hangs up and turns to look at her companion.
 98KMod(0)<Speaker>Kar98k</Speaker>||:Lee?
 ()||<SE1>ClothingUp</SE1>:Lee Enfield bends down, putting herself level with the girl before her.
 MLEMK1Mod(0)<Speaker>Lee Enfield</Speaker><Position>0,70</Position>||:...You are...?
-Erma(0)<Speaker>Erma</Speaker>||:I am Erma. +Please take me to Griffin.
+Erma(0)<Speaker>Эрма</Speaker>||:I am Erma. +Please take me to Griffin.
 ()||:Lee Enfield and Kar98k exchange looks.
 98KMod(0)<Speaker>Kar98k</Speaker>||:Did something happen?
-Erma(0)<Speaker>Erma</Speaker>||:...I don't remember. +Hm? What made me say that...?
+Erma(0)<Speaker>Эрма</Speaker>||:...I don't remember. +Hm? What made me say that...?
 MLEMK1Mod(0)<Speaker>Lee Enfield</Speaker><Position>0,70</Position>||:Are you willing to come to Griffin with us, then?
-Erma(0)<Speaker>Erma</Speaker>||:...Yes.
+Erma(0)<Speaker>Эрма</Speaker>||:...Yes.
 ()||<SE1>ClothingUp</SE1>:Erma takes Lee's hand.
 ()||<SE1>AVG_footsteps_cave</SE1>:She follows the two outside and emerges from the train. By now, the forest outside has stopped burning. +The sun rising in the horizon lights their way forward.
 ()||<SE1>Stop_AVG_loop</SE1>:Just then, she seems to remember something and mutters to herself.
-Erma(1)<Speaker>Erma</Speaker>||:...I feel like I've forgotten something very important.
+Erma(1)<Speaker>Эрма</Speaker>||:...I feel like I've forgotten something very important.
 ()||:...
 ()||<黑屏1><BGM>BGM_Empty</BGM>:
 ()||<黑屏2><BIN>85</BIN><narrator>:At the temporary command post in Berlin, Germany.
@@ -59,12 +59,12 @@ Erma(1)<Speaker>Erma</Speaker>||:...I feel like I've forgotten something very im
 AR15Mod(0)<Speaker>ST AR-15</Speaker>||:...How did it go?
 ()||:ST AR-15 is standing by the door. She looks surprisingly calm. +...She hasn't been so calm ever since they left that submarine base without M4A1.
 ()||<SE1>ClothingUp</SE1>:The Commander nods.
-()<Speaker>Commander</Speaker>||:The "Grand Duke" has been secured. +Operation "Igor" is in its final phase.
+()<Speaker>Командир</Speaker>||:The "Grand Duke" has been secured. +Operation "Igor" is in its final phase.
 AR15Mod(3)<Speaker>ST AR-15</Speaker>||:At last...
 ()||:STAR-15's body begins to tremble. +But it only lasts for a short while. Then she exhales heavily.
 AR15Mod(5)<Speaker>ST AR-15</Speaker>||:...I'll go prepare.
 ()||<SE1>AVG_20Winter_Door_Open</SE1>:She turns around, takes two seconds to open the door, and then hurries off.
-()<Speaker>Commander</Speaker>||<SE1>AVG_footsteps_woodfloor</SE1>:...
+()<Speaker>Командир</Speaker>||<SE1>AVG_footsteps_woodfloor</SE1>:...
 ()||<SE1>Stop_AVG_loop</SE1><SE2>AVG_File_Put</SE2>:The Commander watches her go wordlessly and takes their seat again.
 ()||<SE1>ClothingUp</SE1>:They massage the bridge of their nose and close their eyes. +...This is the last time, Paradeus. +It's time you went to hell.
 ()||<黑点1>:

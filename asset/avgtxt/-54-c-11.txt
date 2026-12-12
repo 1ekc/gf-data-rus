@@ -5,140 +5,140 @@
 ()||<SE1>AVG_alarm</SE1>:Beep-beep-beep! +Just then, the alarm on the train suddenly blares in warning.
 ()||<SE1>Explode</SE1><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake>:Encouraged by that, the Vory double down and fire with even more gusto.
 ()||<SE1>AVG_BaseDoor_Open</SE1>:Crack...
-()<Speaker>Vor A</Speaker>||:It's open!
+()<Speaker>Вор А</Speaker>||:It's open!
 ()||:With a soft splitting noise, the tightly shut door suddenly opens a crack. +Nikolai draws his pistol and charges in with three other Vory.
-NPC-Bodyguard1(0)<Speaker>Danil</Speaker>||:We're going in too.
+NPC-Bodyguard1(0)<Speaker>Данил</Speaker>||:We're going in too.
 ()||<SE1>AVG_Wheelchair</SE1><黑点1>:Danil pushes Baba Lyuba's wheelchair and follows suit with a few other subordinates. +...
 ()||<黑点2><Night><BIN>529</BIN><narrator>:Carriage F02, Intercontinental Railway train "Future".
 ()||<SE1>AVG_Team_Running</SE1>:The Vory pour into the carriage. +With all the lights off, the carriage is shrouded in darkness. +Using the dim lights coming from outside the window, Nikolai squints and peers around.
-NPC-NervousMan(0)<Speaker>Nikolai</Speaker>||:Be careful.
-()<Speaker>Vor A</Speaker>||:Right. +Mr. Nikolai... do you smell something?
-NPC-NervousMan(0)<Speaker>Nikolai</Speaker>||:Smell? I'm not noticing any smell. You?
-()<Speaker>Vor B</Speaker>||:Me neither.
+NPC-NervousMan(0)<Speaker>Николай</Speaker>||:Be careful.
+()<Speaker>Вор А</Speaker>||:Right. +Mr. Nikolai... do you smell something?
+NPC-NervousMan(0)<Speaker>Николай</Speaker>||:Smell? I'm not noticing any smell. You?
+()<Speaker>Вор Б</Speaker>||:Me neither.
 ()||:The carriage is devoid of passengers and Dolls. The open safe is also empty. +If this train is a mountain of treasure, then right now this carriage is the most barren part of the mountain. +Danil's brow furrows.
-NPC-Bodyguard1(0)<Speaker>Danil</Speaker>||:Look over there.
+NPC-Bodyguard1(0)<Speaker>Данил</Speaker>||:Look over there.
 ()||:Danil directs everyone's attention to the center of the carriage. +The Vory who have been assigned to guard the carriage are now bound and on their knees. +Blindfolded and gagged, they yammer unintelligibly. +Nikolai rushes up and tears off one of the Vory's gag, and the Vory immediately cries out.
-()<Speaker>Vor A</Speaker>||<BGM>BGM_Empty</BGM>:It's a trap!!!
-NPC-Bodyguard1(0)<Shake>0.1</Shake><Speaker>Danil</Speaker>||<BGM>GF_2022_Summer_Battle_2</BGM>:Watch out!
+()<Speaker>Вор А</Speaker>||<BGM>BGM_Empty</BGM>:It's a trap!!!
+NPC-Bodyguard1(0)<Shake>0.1</Shake><Speaker>Данил</Speaker>||<BGM>GF_2022_Summer_Battle_2</BGM>:Watch out!
 ()||<common_effect>%%code=AVG_chuxian_yan%%</common_effect>:Pssssss... +But his warning comes too late. The dark carriage is suddenly pumped full of liquefied gas.
-NPC-NervousMan(0)<Speaker>Nikolai</Speaker><Shake>0.1</Shake>||:—?! +What's that noise?
-NPC-Bodyguard1(0)<Speaker>Danil</Speaker>||:Careful! +It's purification gas!
+NPC-NervousMan(0)<Speaker>Николай</Speaker><Shake>0.1</Shake>||:—?! +What's that noise?
+NPC-Bodyguard1(0)<Speaker>Данил</Speaker>||:Careful! +It's purification gas!
 ()||<common_effect>%%code=AVG_chuxian_yan%%</common_effect>:Psssss... +East, south, west, and north. +Gas spews from nozzles in all four corners of the carriage, further obscuring the Vory's vision.
-NPC-Bodyguard1(0)<Speaker>Danil</Speaker>||:Masks on!
+NPC-Bodyguard1(0)<Speaker>Данил</Speaker>||:Masks on!
 ()||:At Danil's command, the Vory all take out their gas masks and put them on.
-NPC-NervousMan(0)<Speaker>Nikolai</Speaker>||:The alarm didn't go off...
+NPC-NervousMan(0)<Speaker>Николай</Speaker>||:The alarm didn't go off...
 ()||:In just a few seconds, the gas has already filled the entire carriage. +The space is dark to begin with, but now they can barely see past their nose.
-NPC-OldLady(1)<Speaker>Baba Lyuba</Speaker>||:...
+NPC-OldLady(1)<Speaker>Баба Люба</Speaker>||:...
 ()||<SE1>Rope</SE1>:Baba Lyuba, who has been hanging back by the door, suddenly notices something and grabs hold of Danil, who is putting a gas mask on her.
-NPC-OldLady(1)<Speaker>Baba Lyuba</Speaker>||:Watch the door!
+NPC-OldLady(1)<Speaker>Баба Люба</Speaker>||:Watch the door!
 ()||<SE1>AVG_Cloak_Whoosh</SE1>:A dark shadow brushes past Danil.
-AR18(2)<Position>0,70</Position><Speaker>Lyudmila</Speaker>||:...
+AR18(2)<Position>0,70</Position><Speaker>Людмила</Speaker>||:...
 ()||<SE1>AVG_Door_Hit</SE1><震屏3>:Thunk!
-NPC-Bodyguard1(0)<Shake>0.1</Shake><Speaker>Danil</Speaker>||:—What was that?!
-()<Speaker>Gangster</Speaker>||:...S-something's in here!
+NPC-Bodyguard1(0)<Shake>0.1</Shake><Speaker>Данил</Speaker>||:—What was that?!
+()<Speaker>Гангстер</Speaker>||:...S-something's in here!
 ()||<SE1>AVG_Door_Hit</SE1><震屏3>:Thunk!
 ()||<SE1>AVG_Cloak_Whoosh</SE1>:Under the cover of darkness and heavy mist, a gray specter weaves its way through the crowd. +In spite of Baba Lyuba's order, the Vory are too disoriented to respond in time—
 ()||<SE1>AVG_Door_Hit</SE1><震屏3>:—Thunk! +The man blocking the specter's way instantly loses consciousness and hits the floor heavily.
-NPC-NervousMan(0)<Speaker>Nikolai</Speaker>||:...?!
+NPC-NervousMan(0)<Speaker>Николай</Speaker>||:...?!
 ()||:In the center of the carriage, Nikolai suddenly feels a chill behind his back. When he swivels around, he catches sight of the specter who has made her way around Baba Lyuba. +Baba Lyuba, still busy scanning the carriage, is completely oblivious to the fact that the target she is searching for is right next to her.
-NPC-NervousMan(0)<Shake>0.1</Shake><Speaker>Nikolai</Speaker>||:Danil, behind you! Get her! Shoot!!!
+NPC-NervousMan(0)<Shake>0.1</Shake><Speaker>Николай</Speaker>||:Danil, behind you! Get her! Shoot!!!
 ()||<SE2>Gunfight</SE2>:Bang-bang-bang!!!
 ()||<黑屏1>:...
 ()||<黑屏2><BIN>530</BIN><回忆><BGM>BGM_Empty</BGM>:Five minutes earlier.
 ()||<BGM>GF_2022_Summer_AVG_3</BGM>:After listening to Lyudmila's plan, Erma stares at her in confusion.
-Erma(2)<Speaker>Erma</Speaker>||:...You're charging in on your own? +Then what are the two of us supposed to do?
-AR18(2)<Position>0,70</Position><Speaker>Lyudmila?</Speaker>||:You must have seen this contraption when you were crawling through the ventilation shafts earlier.
+Erma(2)<Speaker>Эрма</Speaker>||:...You're charging in on your own? +Then what are the two of us supposed to do?
+AR18(2)<Position>0,70</Position><Speaker>Людмила?</Speaker>||:You must have seen this contraption when you were crawling through the ventilation shafts earlier.
 ()||<SE1>ClothingUp</SE1>:Lyudmila grabs a pen and sketches out a filter.
-Erma(0)<Speaker>Erma</Speaker>||:...It does ring a bell.
-AR18(2)<Position>0,70</Position><Speaker>Lyudmila?</Speaker>||:On my signal, unplug this thing.
-ColtWalker(3)<Speaker>Maggie</Speaker>||:...You planning to die along with them? +Radiation levels in the Red Zone are high, but the Vory all carry gas masks. Not to mention, the carriage has a built-in purification system.
-AR18(2)<Position>0,70</Position><Speaker>Lyudmila?</Speaker>||:I'm aware of that.
+Erma(0)<Speaker>Эрма</Speaker>||:...It does ring a bell.
+AR18(2)<Position>0,70</Position><Speaker>Людмила?</Speaker>||:On my signal, unplug this thing.
+ColtWalker(3)<Speaker>Мэгги</Speaker>||:...You planning to die along with them? +Radiation levels in the Red Zone are high, but the Vory all carry gas masks. Not to mention, the carriage has a built-in purification system.
+AR18(2)<Position>0,70</Position><Speaker>Людмила?</Speaker>||:I'm aware of that.
 ()||<SE1>AVG_File_Put</SE1>:Lyudmila reaches up and dismantles the alarm.
-ColtWalker(1)<Speaker>Maggie</Speaker>||:...I see.
-Erma(2)<Speaker>Erma</Speaker>||:What are you getting at?
-ColtWalker(1)<Speaker>Maggie</Speaker>||:The purification gas is opaque. +For a T-Doll, it will be the perfect smokescreen.
-AR18(2)<Position>0,70</Position><Speaker>Lyudmila?</Speaker>||:Verify your clocks.
+ColtWalker(1)<Speaker>Мэгги</Speaker>||:...I see.
+Erma(2)<Speaker>Эрма</Speaker>||:What are you getting at?
+ColtWalker(1)<Speaker>Мэгги</Speaker>||:The purification gas is opaque. +For a T-Doll, it will be the perfect smokescreen.
+AR18(2)<Position>0,70</Position><Speaker>Людмила?</Speaker>||:Verify your clocks.
 ()||:Maggie and Erma take a moment to calibrate their internal clocks, then nod at Lyudmila.
-AR18(2)<Position>0,70</Position><Speaker>Lyudmila?</Speaker>||:Once you have disabled the filters in the ventilation shafts, move over to Carriage 9 right away. Wait for my signal. +You only have three minutes.
-ColtWalker(1)<Speaker>Maggie</Speaker>||:No problem. +I'll lock the door.
-AR18(2)<Position>0,70</Position><Speaker>Lyudmila?</Speaker>||:Then let's prepare to make our move.
-Erma(0)<Speaker>Erma</Speaker>||:Wait.
-AR18(2)<Position>0,70</Position><Speaker>Lyudmila?</Speaker>;Erma(0)||:What?
-AR18(2)<Position>0,70</Position>;Erma(0)<Speaker>Erma</Speaker>||:Don't we need a codename for the operation? +I've never done anything like this before, but don't operations like this always get a name in TV shows?
-AR18(2)<Position>0,70</Position><Speaker>Lyudmila?</Speaker>;Erma(0)||:...You should watch less television.
-Erma(0)<Speaker>Erma</Speaker>||:"Anchor". How's that for a codename?
-ColtWalker(1)<Speaker>Maggie</Speaker>||:Why this word?
-Erma(0)<Speaker>Erma</Speaker>||:It's my favorite word.
-AR18(2)<Position>0,70</Position><Speaker>Lyudmila?</Speaker>||:...Enough idle chit-chat. +Get ready.
+AR18(2)<Position>0,70</Position><Speaker>Людмила?</Speaker>||:Once you have disabled the filters in the ventilation shafts, move over to Carriage 9 right away. Wait for my signal. +You only have three minutes.
+ColtWalker(1)<Speaker>Мэгги</Speaker>||:No problem. +I'll lock the door.
+AR18(2)<Position>0,70</Position><Speaker>Людмила?</Speaker>||:Then let's prepare to make our move.
+Erma(0)<Speaker>Эрма</Speaker>||:Wait.
+AR18(2)<Position>0,70</Position><Speaker>Людмила?</Speaker>;Erma(0)||:What?
+AR18(2)<Position>0,70</Position>;Erma(0)<Speaker>Эрма</Speaker>||:Don't we need a codename for the operation? +I've never done anything like this before, but don't operations like this always get a name in TV shows?
+AR18(2)<Position>0,70</Position><Speaker>Людмила?</Speaker>;Erma(0)||:...You should watch less television.
+Erma(0)<Speaker>Эрма</Speaker>||:"Anchor". How's that for a codename?
+ColtWalker(1)<Speaker>Мэгги</Speaker>||:Why this word?
+Erma(0)<Speaker>Эрма</Speaker>||:It's my favorite word.
+AR18(2)<Position>0,70</Position><Speaker>Людмила?</Speaker>||:...Enough idle chit-chat. +Get ready.
 ()||<黑点1>:...
 ()||<黑点2><BIN>9</BIN><SE2>Gunfight</SE2><关闭蒙版>:Intense gunshots come through the ventilation shaft. Erma stops in her tracks out of worry.
-Erma(1)<Speaker>Erma</Speaker>||<SE1>AVG_Creep</SE1>:Can she really handle it?
-ColtWalker(1)<Speaker>Maggie</Speaker>;Erma(1)||:She originally has attack points of 530,000, but we're giving her a debuff so it's now only 430,000! +Instead of fretting, just keep crawling and go faster.
-ColtWalker(1);Erma(0)<Speaker>Erma</Speaker>||:...Say that to yourself. +I'm going really fast; you, on the other hand...
-ColtWalker(3)<Speaker>Maggie</Speaker>;Erma(0)||:...You think I want to be this slow? +Maybe you should just leave me in here...
-ColtWalker(3);Erma(0)<Speaker>Erma</Speaker>||:No way! +...Why have you stopped?
-ColtWalker(3)<Speaker>Maggie</Speaker>;Erma(0)||<SE1>Rope</SE1>:I'm stuck. Give me a shove.
-Erma(0)<Speaker>Erma</Speaker>||<SE1>AVG_Creep</SE1>:...
+Erma(1)<Speaker>Эрма</Speaker>||<SE1>AVG_Creep</SE1>:Can she really handle it?
+ColtWalker(1)<Speaker>Мэгги</Speaker>;Erma(1)||:She originally has attack points of 530,000, but we're giving her a debuff so it's now only 430,000! +Instead of fretting, just keep crawling and go faster.
+ColtWalker(1);Erma(0)<Speaker>Эрма</Speaker>||:...Say that to yourself. +I'm going really fast; you, on the other hand...
+ColtWalker(3)<Speaker>Мэгги</Speaker>;Erma(0)||:...You think I want to be this slow? +Maybe you should just leave me in here...
+ColtWalker(3);Erma(0)<Speaker>Эрма</Speaker>||:No way! +...Why have you stopped?
+ColtWalker(3)<Speaker>Мэгги</Speaker>;Erma(0)||<SE1>Rope</SE1>:I'm stuck. Give me a shove.
+Erma(0)<Speaker>Эрма</Speaker>||<SE1>AVG_Creep</SE1>:...
 ()||<黑点1>:...
 ()||<黑点2><关闭蒙版><BIN>528</BIN><BGM>BGM_Empty</BGM><narrator>:Carriage F09 (Dining Carriage), Intercontinental Railway train "Future".
 ()||<SE1>AVG_Door_Hit</SE1><震屏3><BGM>GF_2022_Summer_Battle_1</BGM>:Thunk! +The sentry droid topples over. +The oblivious human passengers are left completely flummoxed by the situation that has suddenly arisen. +They gawk at the two Dolls who have seemingly appeared out of nowhere, not knowing whether to beg for help or mercy, so instead, they just panic even more.
-Erma(0)<Speaker>Erma</Speaker>||:You're surprisingly capable. +It took you less than half a minute to take out these muscleheads.
+Erma(0)<Speaker>Эрма</Speaker>||:You're surprisingly capable. +It took you less than half a minute to take out these muscleheads.
 ()||:Still holding a fire extinguisher, Erma can't help but compliment Maggie.
-ColtWalker(1)<Speaker>Maggie</Speaker>||:Fighting isn't just about brute force. +I use my brains.
+ColtWalker(1)<Speaker>Мэгги</Speaker>||:Fighting isn't just about brute force. +I use my brains.
 ()||<SE1>AVG_whitenoise</SE1>:Maggie promptly turns off the jammer and restores communications in the entire carriage. +She then makes a beeline for Catherine to untie her.
 ()||<SE1>ClothingUp</SE1>:But before she can pull on the rope, Erma grabs at the hem of her coat and drags her off to the other end of the carriage.
-Erma(0)<Speaker>Erma</Speaker>||:We need to help Lyudmila first!
+Erma(0)<Speaker>Эрма</Speaker>||:We need to help Lyudmila first!
 ()||<SE1>RunStep</SE1>:The Dolls hurry to the bar counter in the dining carriage.
-Erma(0)<Speaker>Erma</Speaker>||:Open the door!
-ColtWalker(1)<Speaker>Maggie</Speaker>;Erma(0)||:Don't rush! We're supposed to wait for her signal!
-ColtWalker(1);Erma(0)<Speaker>Erma</Speaker>||:...I've been trying to contact her since we came out of the ventilation shafts. +But there's been no response...
-ColtWalker(3)<Speaker>Maggie</Speaker>||<BGM>BGM_Empty</BGM>:...
+Erma(0)<Speaker>Эрма</Speaker>||:Open the door!
+ColtWalker(1)<Speaker>Мэгги</Speaker>;Erma(0)||:Don't rush! We're supposed to wait for her signal!
+ColtWalker(1);Erma(0)<Speaker>Эрма</Speaker>||:...I've been trying to contact her since we came out of the ventilation shafts. +But there's been no response...
+ColtWalker(3)<Speaker>Мэгги</Speaker>||<BGM>BGM_Empty</BGM>:...
 ()||:They are only 20 seconds away from the agreed time.
 ()||<BGM>GF_21summer_avg_Reunion</BGM><SE2>Gunfight</SE2>:Bang-bang-bang!!
 ()||:As if to fuel Erma's anxiety, intense gunshots ring out once again on the other side of the door. +Erma blanches immediately.
-Erma(1)<Speaker>Erma</Speaker>||:Lyudmila... She'll be fine, right?
-ColtWalker(1)<Speaker>Maggie</Speaker>||:...Don't worry, if she can't handle them, you and I don't stand a chance either.
+Erma(1)<Speaker>Эрма</Speaker>||:Lyudmila... She'll be fine, right?
+ColtWalker(1)<Speaker>Мэгги</Speaker>||:...Don't worry, if she can't handle them, you and I don't stand a chance either.
 ()||<SE2>Gunfight</SE2>:Bang-bang-bang!!
 ()||<SE1>RunStep</SE1>:The gunshots draw ever closer, followed by chaotic footsteps. +The two Dolls can almost feel their hearts lurch—
-Erma(1)<Speaker>Erma</Speaker>||:Lyu—
-AR18(2)<Position>0,70</Position><scan><通讯框><Speaker>Lyudmila</Speaker>||:<color=#00CCFF>Weigh anchor.</color>
+Erma(1)<Speaker>Эрма</Speaker>||:Lyu—
+AR18(2)<Position>0,70</Position><scan><通讯框><Speaker>Людмила</Speaker>||:<color=#00CCFF>Weigh anchor.</color>
 ()||:Whoosh— +Maggie and Erma shoot each other a quick glance.
 ()||<SE1>AVG_BaseDoor_Open</SE1>:Without any hesitation, Maggie opens the door with her key. +Lyudmila rolls into the dining carriage in the same second.
 ()||<SE1>AVG_BaseDoor_Close</SE1>:Clang. +Wasting no time, Maggie locks the door again right away. She executes the whole sequence of maneuvers so smoothly, none of the gunshots have made it through the door.
-Erma(2)<Speaker>Erma</Speaker>||:I'm so glad, are you alright...?!
-AR18(2)<Position>0,70</Position><Speaker>Lyudmila</Speaker>||:...
+Erma(2)<Speaker>Эрма</Speaker>||:I'm so glad, are you alright...?!
+AR18(2)<Position>0,70</Position><Speaker>Людмила</Speaker>||:...
 ()||:Lyudmila face looks ashen and is covered in cuts. She doesn't exactly look alright.
-Erma(3)<Speaker>Erma</Speaker>||:Lyudmila...
-AR18(2)<Position>0,70</Position><Speaker>Lyudmila</Speaker>||:I'm fine.
+Erma(3)<Speaker>Эрма</Speaker>||:Lyudmila...
+AR18(2)<Position>0,70</Position><Speaker>Людмила</Speaker>||:I'm fine.
 ()||<SE1>AVG_Cloak_Whoosh</SE1>:She gets to her feet and turns to look at them. +Relief and exhaustion well up all at once, leaving the three Dolls a little light-headed.
-AR18(2)<Position>0,70</Position><Speaker>Lyudmila</Speaker>||:...Untie the Dolls. +The operation isn't over yet, and we need their help. +I've only immobilized some of the Vory; they will regroup and come after us again soon enough.
+AR18(2)<Position>0,70</Position><Speaker>Людмила</Speaker>||:...Untie the Dolls. +The operation isn't over yet, and we need their help. +I've only immobilized some of the Vory; they will regroup and come after us again soon enough.
 ()||<SE1>AVG_footsteps_cave</SE1>:Maggie heads over to Catherine and Pavel, releasing them from their restraints.
-Erma(0)<Speaker>Erma</Speaker>||<SE1>Stop_AVG_loop</SE1>:Phew...
+Erma(0)<Speaker>Эрма</Speaker>||<SE1>Stop_AVG_loop</SE1>:Phew...
 ()||:Erma, still buzzing with excitement, remains rooted to the spot.
-Erma(2)<Speaker>Erma</Speaker>||:Lyudmila!
-AR18(2)<Position>0,70</Position><Speaker>Lyudmila</Speaker>||:...?
+Erma(2)<Speaker>Эрма</Speaker>||:Lyudmila!
+AR18(2)<Position>0,70</Position><Speaker>Людмила</Speaker>||:...?
 ()||:Lyudmila turns to give Erma a quizzical look.
-Erma(2)<Speaker>Erma</Speaker>||:When you achieve victory in these kinds of operations... +Don't you do anything to celebrate?
-AR18(2)<Position>0,70</Position><Speaker>Lyudmila</Speaker>||:...It's not written in the rules, but sometimes we hug each other.
-Erma(2)<Speaker>Erma</Speaker>||<BGM>BGM_Empty</BGM>:Then...
+Erma(2)<Speaker>Эрма</Speaker>||:When you achieve victory in these kinds of operations... +Don't you do anything to celebrate?
+AR18(2)<Position>0,70</Position><Speaker>Людмила</Speaker>||:...It's not written in the rules, but sometimes we hug each other.
+Erma(2)<Speaker>Эрма</Speaker>||<BGM>BGM_Empty</BGM>:Then...
 ()||<SE1>ClothingUp</SE1>:Erma opens her arms. +Lyudmila freezes in shock. She doesn't quite know how to react. +Amused, Erma grins and starts striding towards her.
-Erma(0)<Speaker>Erma</Speaker>||:...Congratulations on the great success of Operation Anchor!
+Erma(0)<Speaker>Эрма</Speaker>||:...Congratulations on the great success of Operation Anchor!
 ()||<SE1>AVG_Train_Bombings</SE1><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake><BIN>183</BIN><白屏1>:BOOM!
-Erma(2)<Speaker>Erma</Speaker>||<SE1>AVG_whitenoise</SE1><白屏2>:...Huh?
+Erma(2)<Speaker>Эрма</Speaker>||<SE1>AVG_whitenoise</SE1><白屏2>:...Huh?
 ()||<SE1>AVG_tinnitus_0</SE1><BGM>10227</BGM>:Erma's exhilarated grin suddenly freezes. +She isn't walking on stairs, but her foot is suspended in mid-air, unable to find the ground. +She looks down at her suspended leg in surprise. In her befuddlement, she watches as an alarmed Lyudmila reaches out to her.
-AR18(4)<Position>0,70</Position><Speaker>Lyudmila</Speaker>||:—!
+AR18(4)<Position>0,70</Position><Speaker>Людмила</Speaker>||:—!
 ()||:Lyudmila seems to be shouting something, but her voice is drowned out by a deafening noise, and Erma cannot hear a single word.
-Erma(2)<Shake>0.1</Shake><Speaker>Erma</Speaker>||:Wha...?
+Erma(2)<Shake>0.1</Shake><Speaker>Эрма</Speaker>||:Wha...?
 ()||:By the time Erma registers the sensation of being in zero-g, her body has already been flung across the carriage.
-AR18(4)<Position>0,70</Position><Shake>0.1</Shake><Speaker>Lyudmila</Speaker>||:<size=50>—WATCH OUT!!!</size>
+AR18(4)<Position>0,70</Position><Shake>0.1</Shake><Speaker>Людмила</Speaker>||:<size=50>—WATCH OUT!!!</size>
 ()||<SE1>Explode</SE1>:BAM! +A powerful strength grabs hold of Erma. +With one hand clutching the handle of the bar door, Lyudmila catches Erma with her other arm and holds onto her for dear life.
 ()||<SE1>AVG_Cloak_Whoosh</SE1>:Whoosh!!
-ColtWalker(4)<Shake>0.1</Shake><Speaker>Maggie</Speaker>||<黑屏1>:<size=50>Whoaaaa!!!</size>
+ColtWalker(4)<Shake>0.1</Shake><Speaker>Мэгги</Speaker>||<黑屏1>:<size=50>Whoaaaa!!!</size>
 ()||<黑屏2><BIN>9</BIN><SE1>AVG_Train_Crash</SE1>:Bam!
 ()||:No one can tell which came first—the loud noise or the spinning. +As the train tears off the metal tracks, Lyudmila's vision spins and swirls into a blurry, incoherent jumble. +Having lost all sense of balance and control over her body, she tumbles around in the cramped space, colliding with other objects...
 ()||<SE1>Rope</SE1>:She has no strength to spare on anything else other than holding onto Erma with a vice-like grip.
 ()||<SE1>AVG_20Winter_Knife_Whoosh</SE1>:Thump— +While everything is in motion, a sharp metal stake pierces through her right arm. +The centrifugal force finally subsides. Her body grows heavy and she struggles to move.
 ()||:She stares at her right wrist in a daze as a message keeps flashing on her watch—
-()<Speaker>Unknown Signal</Speaker>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>...Evening Star has fallen.</color>
+()<Speaker>Неизвестный сигнал</Speaker>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>...Evening Star has fallen.</color>
 ()||:...
 ()||<黑屏1>:

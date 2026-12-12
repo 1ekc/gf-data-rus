@@ -13,48 +13,48 @@ M16A1BOSS(4)<Speaker>M16A1</Speaker>||:416, cover me.
 HK416Mod(0)<Speaker>416</Speaker>||:Got it. I'll keep an eye on what's behind you.
 ()<Speaker></Speaker>||<震屏3><SE1>AVG_Door_Hit</SE1>:Bam!
 ()<Speaker></Speaker>||<SE1>AVG_Cloak_Whoosh</SE1>:A garrison soldier is hit by the vehicle. While it brakes for a brief second, 416 snatches the communicator out of the soldier's hand and hacks into it.
-()<Speaker>Commander</Speaker>||:Can you find out their positions with this?
+()<Speaker>Командир</Speaker>||:Can you find out their positions with this?
 HK416Mod(0)<Speaker>416</Speaker>||:Yes.
 ()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:A moment later, 416 has the answer.
 HK416Mod(0)<Speaker>416</Speaker>||:Commander, they have soldiers blocking all exits in the White Zone.+More than a dozen teams are also searching along the main road...
 UMP45Mod(0)<Speaker>UMP45</Speaker>||:Then we can't go back the way we came.
-()<Speaker>Commander</Speaker>||:...
+()<Speaker>Командир</Speaker>||:...
 HK416Mod(0)<Speaker>416</Speaker>||:What should we do, Commander?
-()<Speaker>Commander</Speaker>||:Do you have a topographic map of the White Zone?+We've got to make a break for it. We're just sitting ducks here and they'll get to us sooner or later.
+()<Speaker>Командир</Speaker>||:Do you have a topographic map of the White Zone?+We've got to make a break for it. We're just sitting ducks here and they'll get to us sooner or later.
 ()<Speaker></Speaker>||<SE2>Gunfight</SE2><震屏3>:Bang-bang-bang!
 ()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=4%%delay=0%%range=5</controll_shake><SE1>AVG_brake</SE1><SE1>AVG_engine_speedup</SE1>:Another burst of bullets are fired at the vehicle. UMP45 swerves just in time to evade most of them.
 UMP45Mod(0)<Speaker>UMP45</Speaker>||:You need a very high clearance level to access any map of the White Zone, and the topographic one is pretty much top secret.+I'm afraid we can't get to it on our own.
-()<Speaker>Commander</Speaker>||:...
+()<Speaker>Командир</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Nele, who has been nervously watching the gunfight through the window, suddenly speaks up.
-NPC-Nele(3)<Speaker>Nele</Speaker>||:I have a rough understanding of the geography here. I took the effort to memorize it because the Instructor asked me to.
-NPC-Nele(3)<Speaker>Commander</Speaker><同时置暗>||:Nele...
-NPC-Nele(3)<Speaker>Nele</Speaker>||<SE1>ClothingUp</SE1>:The urban planning here is very systematic, with different areas for different functions.+The center is the administrative area, which is roughly northwest from here, and there are residential areas in both the southwest and northeast.
-NPC-Nele(3)<Speaker>Nele</Speaker>||<SE1>ClothingUp</SE1>:We are currently in the southwestern one.
-()<Speaker>Commander</Speaker>||<SE1>AVG_20Winter_Book</SE1>:...
+NPC-Nele(3)<Speaker>Неле</Speaker>||:I have a rough understanding of the geography here. I took the effort to memorize it because the Instructor asked me to.
+NPC-Nele(3)<Speaker>Командир</Speaker><同时置暗>||:Nele...
+NPC-Nele(3)<Speaker>Неле</Speaker>||<SE1>ClothingUp</SE1>:The urban planning here is very systematic, with different areas for different functions.+The center is the administrative area, which is roughly northwest from here, and there are residential areas in both the southwest and northeast.
+NPC-Nele(3)<Speaker>Неле</Speaker>||<SE1>ClothingUp</SE1>:We are currently in the southwestern one.
+()<Speaker>Командир</Speaker>||<SE1>AVG_20Winter_Book</SE1>:...
 ()<Speaker></Speaker>||:The Commander studies the diagram that Nele has quickly sketched and ponders their next move.
 M16A1BOSS(4)<Speaker>M16A1</Speaker>||:Do you know how we can get to the Main from here?
-NPC-Nele(2)<Speaker>Nele</Speaker>;M16A1BOSS(4)||:The Main... Why do you ask?
+NPC-Nele(2)<Speaker>Неле</Speaker>;M16A1BOSS(4)||:The Main... Why do you ask?
 NPC-Nele(2);M16A1BOSS(4)<Speaker>M16A1</Speaker>||:There is a circular Wiesbaden metro line that passes over the White Zone, and that's where the Main and the White Zone intersect.
 NPC-Nele(2);HK416Mod(0)<Speaker>416</Speaker>||:...You clearly did your homework.
-NPC-Nele(1)<Speaker>Nele</Speaker>||:Still, we can't get out even if we find the intersection...
-NPC-Nele(1)<Speaker>Commander</Speaker><同时置暗>||:No...+What 16 means is that the walls where the metro line passes over the White Zone are weaker.+We can blast our way through there.
+NPC-Nele(1)<Speaker>Неле</Speaker>||:Still, we can't get out even if we find the intersection...
+NPC-Nele(1)<Speaker>Командир</Speaker><同时置暗>||:No...+What 16 means is that the walls where the metro line passes over the White Zone are weaker.+We can blast our way through there.
 NPC-Nele(1);M16A1BOSS(2)<Speaker>M16A1</Speaker>||:Indeed.
 NPC-Nele(2)<Speaker></Speaker>;M16A1BOSS(2)||<CGDelay>0.5</CGDelay>:
-NPC-Nele(3)<Speaker>Nele</Speaker>||:...I understand.
+NPC-Nele(3)<Speaker>Неле</Speaker>||:...I understand.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Nele stares at her own diagram with a frown.
-NPC-Nele(3)<Speaker>Nele</Speaker>||:Based on the information I have, I can only infer that the intersection is roughly to the north of the residential area, where the garrison base and the administrative area meet.
+NPC-Nele(3)<Speaker>Неле</Speaker>||:Based on the information I have, I can only infer that the intersection is roughly to the north of the residential area, where the garrison base and the administrative area meet.
 M16A1BOSS(2)<Speaker>M16A1</Speaker>||:That is the water treatment facility, which is directly connected to the top of the White Zone.
 HK416Mod(0)<Speaker>416</Speaker>||:Are you certain that this information is correct? It will directly determine our decision of where to go from here.
-NPC-Nele(3)<Speaker>Nele</Speaker>||:I'm fairly confident, unless the building is camouflaged.
+NPC-Nele(3)<Speaker>Неле</Speaker>||:I'm fairly confident, unless the building is camouflaged.
 M16A1BOSS(2)<Speaker>M16A1</Speaker>||:That wouldn't be a problem.+We can run a soil analysis before we do it.
 HK416Mod(0)<Speaker>416</Speaker>||:...+Then I have no other questions, Commander.
-()<Speaker>Commander</Speaker>||:Thank you, Nele.
+()<Speaker>Командир</Speaker>||:Thank you, Nele.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The Commander looks at the "X" that Nele has marked on the map and frowns.
-()<Speaker>Commander</Speaker>||:We will have to get past the garrison base to get there. There's a chance that we'll be spotted.
+()<Speaker>Командир</Speaker>||:We will have to get past the garrison base to get there. There's a chance that we'll be spotted.
 M16A1BOSS(2)<Speaker>M16A1</Speaker>||:The garrison has fully mobilized to hunt us down, so only a small number of soldiers are left behind at the base.
-M16A1BOSS(2)<Speaker>Commander</Speaker><同时置暗>||:I'm more concerned about the comms network within the garrison. They respond to developing situations very quickly and their reinforcements  are very fast.+The moment they come across our tracks, they will immediately know where we're headed.
+M16A1BOSS(2)<Speaker>Командир</Speaker><同时置暗>||:I'm more concerned about the comms network within the garrison. They respond to developing situations very quickly and their reinforcements  are very fast.+The moment they come across our tracks, they will immediately know where we're headed.
 HK416Mod(0)<Speaker>416</Speaker>||:Don't worry, we will do everything we can to buy you time.+The explosion will also serve as a distraction to split the garrison's attention.
-HK416Mod(0)<Speaker>Commander</Speaker><同时置暗>||:Right, then our current objective is to reach the water treatment facility.
+HK416Mod(0)<Speaker>Командир</Speaker><同时置暗>||:Right, then our current objective is to reach the water treatment facility.
 UMP45Mod(0)<Speaker>UMP45</Speaker>||:Roger that.
 ()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=4%%delay=0%%range=5</controll_shake><SE1>AVG_brake</SE1><SE1>AVG_engine_speedup</SE1>:UMP45 changes direction and speeds toward their new destination...
 ()||<黑点1>:
@@ -152,10 +152,10 @@ HK416Mod(0)<Speaker>416</Speaker>||<CGDelay>0.5</CGDelay>:Yeah, we'll talk about
 ()<Speaker></Speaker>||:...
 ()<Speaker></Speaker>||<SE1>AVG_Creep</SE1>:The white-lipped python sheds its skin, and a woman emerges gracefully.
 ()<Speaker></Speaker>||<SE1>AVG_2023Slow_Keyboard_Correct</SE1>:She pulls up 416's real-time view.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:...What a headstrong child. So eager to prove herself.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:Do you honestly think you can leave unscathed after stealing Hydra's treasure?
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:...What a headstrong child. So eager to prove herself.
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:Do you honestly think you can leave unscathed after stealing Hydra's treasure?
 ()<Speaker></Speaker>||:Behind her, the remaining "cocoons" emit a faint glow.
-NPC-Hebe(3)<Speaker>Hebe</Speaker>||:Now let's see to whom you will offer the treasure.
+NPC-Hebe(3)<Speaker>Геба</Speaker>||:Now let's see to whom you will offer the treasure.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><BIN>9</BIN><黑屏2>:
@@ -164,7 +164,7 @@ NPC-Hebe(3)<Speaker>Hebe</Speaker>||:Now let's see to whom you will offer the tr
 ()<Speaker></Speaker>||<SE1>AVG_The_Division_Flash_Bomb_Explosion</SE1>:Rumble...+The fierce sound of battle seems to be fading into the distance.+The Commander wants to open their eyes, but their body refuses to obey.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay>:
 ()<Speaker>???</Speaker>||:Commander!
-()<Speaker>Commander</Speaker>||:...
+()<Speaker>Командир</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:They feel an intense pain on their back and the side of their thigh, caused by some kind of strong impact.+The Commander remembers running into Task Force DEFY, who came to rescue them, but their ride was knocked over by an explosion...
 ()<Speaker>???</Speaker>||:Commander, wake up!
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>ClothingUp</SE1>:A cold hand smacks them on the cheek lightly.
@@ -173,15 +173,15 @@ NPC-Hebe(3)<Speaker>Hebe</Speaker>||:Now let's see to whom you will offer the tr
 ()||<黑点1>:
 ()<Speaker></Speaker>||<BIN>761</BIN><睁眼><CGDelay>0.7</CGDelay>:
 ()<Speaker>416</Speaker>||:Finally!
-()<Speaker>Commander</Speaker>||:...416?
+()<Speaker>Командир</Speaker>||:...416?
 ()<Speaker>416</Speaker>||:It's me. Take my hand.
-()<Speaker>Commander</Speaker>||:Okay...
+()<Speaker>Командир</Speaker>||:Okay...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Still feeling numb and disoriented, the Commander reaches out toward 416 in a daze.
 ()<Speaker>416</Speaker>||:Right, I've got you.+Now try to relax. I'm going to pull you out of the car.
-()<Speaker>Commander</Speaker>||:Sure...
+()<Speaker>Командир</Speaker>||:Sure...
 ()<Speaker></Speaker>||:Although the Commander is still too confused to understand the current situation, they still implicitly and wholeheartedly trust 416.
 ()<Speaker>416</Speaker>||:Here I go.+This may hurt, but don't worry, I'll get you out of here safely!
-()<Speaker>Commander</Speaker>||:Right.
+()<Speaker>Командир</Speaker>||:Right.
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:
 ()<Speaker></Speaker>||<SE1>AVG_Cloak_Whoosh</SE1><震屏3>:Whoosh!
 ()||<黑点1>:
@@ -190,9 +190,9 @@ NPC-Hebe(3)<Speaker>Hebe</Speaker>||:Now let's see to whom you will offer the tr
 ()<Speaker></Speaker>||<黑点2><BIN>472</BIN><CGDelay>0.5</CGDelay>:
 HK416Mod(0)<Speaker>416</Speaker>||<SE1>RunStep</SE1>:This way, Commander!
 ()<Speaker></Speaker>||<SE1>AVG_Creep</SE1><CGDelay>0.5</CGDelay>:Dragging the stumbling Commander along, 416 runs toward another vehicle that UMP45 has hacked.
-()<Speaker>Commander</Speaker>||:...What about the others?
+()<Speaker>Командир</Speaker>||:...What about the others?
 HK416Mod(0)<Speaker>416</Speaker>||:...Miss Nele and the funkily-dressed Dandelion are safe.+DEFY has also made it here and is currently drawing some of the fire from us and buying us time.
-()<Speaker>Commander</Speaker>||<CGDelay>0.5</CGDelay>:It's very reassuring to have you all around...
+()<Speaker>Командир</Speaker>||<CGDelay>0.5</CGDelay>:It's very reassuring to have you all around...
 ()||<黑点1><SE1>AVG_20Winter_Door_Car_Open</SE1>:
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>ClothingUp</SE1><黑点2><BIN>9</BIN>:
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Car_Close</SE1><CGDelay>0.5</CGDelay>:
@@ -200,7 +200,7 @@ HK416Mod(0)<Speaker>416</Speaker>||:...Miss Nele and the funkily-dressed Dandeli
 ()<Speaker></Speaker>||<黑点2><BIN>762</BIN><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<SE1>Select</SE1>:After helping the Commander into the vehicle, 416 closes the door and stands guard outside.
 ()<Speaker>416</Speaker>||:Commander, I'll stand guard out here.+Stay put inside the car for now. Once M16 is done clearing up a route, she'll come and give us a hand.
-()<Speaker>Commander</Speaker>||<CGDelay>0.3</CGDelay>:Okay.
+()<Speaker>Командир</Speaker>||<CGDelay>0.3</CGDelay>:Okay.
 ()<Speaker>416</Speaker>||<SE1>ClothingUp</SE1><SE1>AVG_tele_connect</SE1>:<color=#00CCFF>45, is the Commander's escape route confirmed?</color>
 ()<Speaker>UMP45</Speaker>||:<color=#00CCFF>Basically yes. M16 is cleaning up the last obstacles.</color>+<color=#00CCFF>How are things on your end?</color>
 ()<Speaker>416</Speaker>||:<color=#00CCFF>We're safe for now.</color>
@@ -214,18 +214,18 @@ HK416Mod(0)<Speaker>416</Speaker>||:...Miss Nele and the funkily-dressed Dandeli
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>Rope</SE1>:
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:The bind constricts little by little, suffocating her more and more.
 ()<Speaker>416</Speaker>||:<color=#00CCFF>...</color>
-()<Speaker>Commander</Speaker>||:416, are you okay?
-()<Speaker>Commander</Speaker>||:What's that thing in your eye? It's glowing faintly...
+()<Speaker>Командир</Speaker>||:416, are you okay?
+()<Speaker>Командир</Speaker>||:What's that thing in your eye? It's glowing faintly...
 ()<Speaker>416</Speaker>||:...+I'm okay, Commander.
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:She feels a burning sensation in both her right eye and where she was bitten on the arm.+She grips her gun tightly and forces her mind to focus.
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2><SE1>AVG_whitenoise</SE1><BIN>763</BIN><CGDelay>0.5</CGDelay>:
 ()<Speaker>UMP45</Speaker>||:<color=#00CCFF>416, come in.</color>
 ()<Speaker>416</Speaker>||:...
-()<Speaker>Commander</Speaker>||:...416?
+()<Speaker>Командир</Speaker>||:...416?
 ()<Speaker></Speaker>||<CGDelay>0.7</CGDelay>:
 ()<Speaker>416</Speaker>||:Is this my punishment for losing the gamble?+I stole something important without paying my due...
-()<Speaker>Commander</Speaker>||:416...
+()<Speaker>Командир</Speaker>||:416...
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>AVG_keyboardtype_sci</SE1>:
 ()<Speaker>416</Speaker>||<CGDelay>0.5</CGDelay>:...This is what I extracted from the Bee Sting System...
 ()<Speaker></Speaker>||<bg_move>%%pivot_x=0.58%%pivot_y=0.55%%scale=1.4%%duration=1.5%%</bg_move><CGDelay>0.5</CGDelay>:
@@ -242,17 +242,17 @@ HK416Mod(0)<Speaker>416</Speaker>||:...Miss Nele and the funkily-dressed Dandeli
 ()<Speaker></Speaker>||<BGM>BGM_ev2408_StungtotheMorrow</BGM>:...In Paradeus' temporary plant.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>AVG_tele_connect</SE1>:
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Nemhran takes the communicator, which should not be ringing at the moment, from Ashley. It is Hebe.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:...What happened?
-NPC-Hebe(0)<Speaker>Hebe</Speaker><scan><通讯框>||:<color=#00CCFF>Remember Badbsca's cocoon that you left in my safekeeping?</color>
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:...That one was already broken...+The information contained within couldn't be cracked... That's why I left it with you.
-NPC-Hebe(0)<Speaker>Hebe</Speaker><scan><通讯框>||:<color=#00CCFF>I used it to set a trap.</color>
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:...What do you mean?
-NPC-Hebe(0)<Speaker>Hebe</Speaker><scan><通讯框>||:<color=#00CCFF>The thief is now marked...</color>
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:...What happened?
+NPC-Hebe(0)<Speaker>Геба</Speaker><scan><通讯框>||:<color=#00CCFF>Remember Badbsca's cocoon that you left in my safekeeping?</color>
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:...That one was already broken...+The information contained within couldn't be cracked... That's why I left it with you.
+NPC-Hebe(0)<Speaker>Геба</Speaker><scan><通讯框>||:<color=#00CCFF>I used it to set a trap.</color>
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:...What do you mean?
+NPC-Hebe(0)<Speaker>Геба</Speaker><scan><通讯框>||:<color=#00CCFF>The thief is now marked...</color>
 NPC-Nemhran(0)<Speaker></Speaker><Position>80,90</Position>||<CGDelay>0.5</CGDelay>:
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:Fine.+It's going to be leaked sooner or later anyway.+But don't act without authorization next time.
-NPC-Hebe(3)<Speaker>Hebe</Speaker><scan><通讯框>||:<color=#00CCFF>...How can we win if we're always so passive?</color>
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:...The game is already at a point where we can't afford to make any random moves.+Hebe, I hope you understand the difficulty of the task at hand.
-NPC-Hebe(0)<Speaker>Hebe</Speaker><scan><通讯框>||:<color=#00CCFF>Of course I understand. This is precisely why we can't just remain on the defensive.</color>+<color=#00CCFF>We may only stand a chance of winning if we actually take a chance.</color>
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:...Have you considered that our mission objective...+Isn't actually to win this current game?
-NPC-Hebe(0)<Speaker>Hebe</Speaker><scan><通讯框>||:<color=#00CCFF>...</color>
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:Fine.+It's going to be leaked sooner or later anyway.+But don't act without authorization next time.
+NPC-Hebe(3)<Speaker>Геба</Speaker><scan><通讯框>||:<color=#00CCFF>...How can we win if we're always so passive?</color>
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:...The game is already at a point where we can't afford to make any random moves.+Hebe, I hope you understand the difficulty of the task at hand.
+NPC-Hebe(0)<Speaker>Геба</Speaker><scan><通讯框>||:<color=#00CCFF>Of course I understand. This is precisely why we can't just remain on the defensive.</color>+<color=#00CCFF>We may only stand a chance of winning if we actually take a chance.</color>
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:...Have you considered that our mission objective...+Isn't actually to win this current game?
+NPC-Hebe(0)<Speaker>Геба</Speaker><scan><通讯框>||:<color=#00CCFF>...</color>
 ()||<黑屏1>:

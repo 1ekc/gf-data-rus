@@ -2,9 +2,9 @@
 ()||<黑点2><BIN>566</BIN><BGM>GF_EV9_Story</BGM>:
 ()||<SE1>AVG_BaseDoor_Open</SE1>:Clatter. +As the elevator door opens, the members of Team Fe56 find themselves on level 32. +The room before them is a mess. An intense battle has left many computers and monitors strewn all over the place, along with a huge pile of Nyto corpses.
 ()||:Among them, a dead white Nyto seems to have put up valiant resistance, but she received a bullet through her chest for her troubles. Said bullet has also penetrated the mainframe behind her.
-BossJustice(0)<Speaker>Judge</Speaker>||:This should be the monitoring room. Not everything here has been taken away. +In addition to the computers, there are some paper documents left.
-BOSS-11(0)<Speaker>Dreamer</Speaker>||:The server has been wiped clean, but I can try to restore part of the data.
-BossJustice(0)<Speaker>Judge</Speaker>||:Don't let anything go! Search the entire place thoroughly!
+BossJustice(0)<Speaker>Судья</Speaker>||:This should be the monitoring room. Not everything here has been taken away. +In addition to the computers, there are some paper documents left.
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||:The server has been wiped clean, but I can try to restore part of the data.
+BossJustice(0)<Speaker>Судья</Speaker>||:Don't let anything go! Search the entire place thoroughly!
 ()||:...<t>Search the room.<t>Restore data on Mainframe A.<t>Restore data on Mainframe B.
 ()||<分支>1</分支><BGM>BGM_Empty</BGM>:...
 ()||<分支>1</分支><BGM>GF_EV9_Story</BGM>:Apart from the computers and servers here, there are also many documents left behind. +Most of the filing boxes used to store them were destroyed in the previous skirmish, and there's no way to accurately match up the scattered documents on the ground without more time.
@@ -13,10 +13,10 @@ BossJustice(0)<Speaker>Judge</Speaker>||:Don't let anything go! Search the entir
 ()||<分支>1</分支><SE1>AVG_20Winter_Book</SE1>:Dreamer picks out a dossier that seems complete and carefully leafs through it.
 ()||<分支>1</分支>:Data File: NUSSRA12064060530/014 +Subject – "Leadership Figures of ■■■■ NUSSR and ■■■■NC". +The NUSSR's ■■■■ Committee, working alongside ■■■■ as well as ■■■ from the USA, will be providing suggestions and guidance on the formation of the ■■■■ist Union. Furthermore...
 ()||<分支>1</分支>:Although the file was not too severely damaged, its contents are still incomprehensible. +Most of the text has been redacted, and the remainder is largely unintelligible symbols.
-BossJustice(0)<Speaker>Judge</Speaker>||<分支>1</分支>:The computers are still operational. +Though some of the data are irreparably damaged.
-BOSS-11(0)<Speaker>Dreamer</Speaker>||<分支>1</分支>:The servers show signs of having been hacked. +The data are probably lost for good.
-BossJustice(0)<Speaker>Judge</Speaker>||<分支>1</分支>:Can you reconstruct the rest?
-BOSS-11(0)<Speaker>Dreamer</Speaker>||<分支>1</分支>:Of course.
+BossJustice(0)<Speaker>Судья</Speaker>||<分支>1</分支>:The computers are still operational. +Though some of the data are irreparably damaged.
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||<分支>1</分支>:The servers show signs of having been hacked. +The data are probably lost for good.
+BossJustice(0)<Speaker>Судья</Speaker>||<分支>1</分支>:Can you reconstruct the rest?
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||<分支>1</分支>:Of course.
 ()||<分支>1</分支><BGM>BGM_Empty</BGM>:...
 ()||<分支>2</分支><黑屏1>:
 ()||<分支>2</分支><黑屏2><BGM>BGM_Empty</BGM><BIN>9</BIN>:
@@ -28,20 +28,20 @@ BOSS-11(0)<Speaker>Dreamer</Speaker>||<分支>1</分支>:Of course.
 ()||<分支>2</分支>:Loading video file... +Now playing...
 ()||<分支>2</分支><黑屏1>:
 ()||<分支>2</分支><黑屏2><回忆><BIN>160</BIN><SE1>AVG_whitenoise</SE1>:Pzzt...
-()<Speaker>Nurse</Speaker>||<分支>2</分支>:Dr. Jenokov! Dr. Jenokov!
+()<Speaker>Медсестра</Speaker>||<分支>2</分支>:Dr. Jenokov! Dr. Jenokov!
 ()||<分支>2</分支>:A young nurse runs toward the camera.
-()<Speaker>Doctor</Speaker>||<分支>2</分支>:...
-()<Speaker>Nurse</Speaker>||<分支>2</分支>:I found you at last, Dr. Jenokov. The patient in 206 needs debridement, and the chief physician asked me to get you.
-()<Speaker>Doctor</Speaker>||<分支>2</分支>:...Alright. +I'm busy here, so I'll head over when I'm done.
-()<Speaker>Nurse</Speaker>||<分支>2</分支>:Please hurry.
+()<Speaker>Доктор</Speaker>||<分支>2</分支>:...
+()<Speaker>Медсестра</Speaker>||<分支>2</分支>:I found you at last, Dr. Jenokov. The patient in 206 needs debridement, and the chief physician asked me to get you.
+()<Speaker>Доктор</Speaker>||<分支>2</分支>:...Alright. +I'm busy here, so I'll head over when I'm done.
+()<Speaker>Медсестра</Speaker>||<分支>2</分支>:Please hurry.
 ()||<分支>2</分支>:The nurse in the picture nods and runs off. +Meanwhile, the expressionless doctor cracks open a tightly sealed door.
 ()||<分支>2</分支><SE1>AVG_Cut_Watermelon</SE1>:Inside, a white Nyto pulls out her scythe from where she has driven it through the doctor's heart and looks into the camera.
-NytoWhite(0)<Speaker>White Nyto</Speaker>||<分支>2</分支>:Mission report. +We have successfully infiltrated the facility. +Target is located in Room 402, Block 12, Moscow City Hospital No. 31. +Operation is scheduled to begin at 10am.
+NytoWhite(0)<Speaker>Белая Нито</Speaker>||<分支>2</分支>:Mission report. +We have successfully infiltrated the facility. +Target is located in Room 402, Block 12, Moscow City Hospital No. 31. +Operation is scheduled to begin at 10am.
 ()||<分支>2</分支><黑点1><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake>:The camera shifts up and down as if it's doing a nod. Then the door closes.
 ()||<分支>2</分支><黑点2><BIN>553</BIN><SE1>AVG_20Winter_Door_Close</SE1>:After that, it travels down the corridor and comes to a stop outside a ward.
 ()||<分支>2</分支>:There is a light knock on the door, but the hand is not captured in frame.
 ()||<分支>2</分支><SE1>AVG_doorknock_wood</SE1>:Knock, knock.
-()<Speaker>Kalina's Voice</Speaker>||<分支>2</分支><黑点1>:Please come in!
+()<Speaker>Голос Калины</Speaker>||<分支>2</分支><黑点1>:Please come in!
 ()||<分支>2</分支><黑点2><BIN>9</BIN><SE1>AVG_whitenoise</SE1><BGM>BGM_Empty</BGM><关闭蒙版>:...Pzzzzt. +The video ends.
 ()||<分支>2</分支>:...
 ()||<分支>2</分支><SE1>AVG_tele_connect</SE1>:Click.
@@ -50,18 +50,18 @@ NytoWhite(0)<Speaker>White Nyto</Speaker>||<分支>2</分支>:Mission report. +W
 ()||<分支>2</分支><黑点1>:Loading video file... +Now playing...
 ()||<分支>2</分支><黑点2><BIN>356</BIN><回忆>:Pzzt...
 ()||<分支>2</分支>:The shaky camera is blocked by a pair of hands. Then the person in front of the camera backs up and her face resolves into view. +She carefully checks the camera, and after ensuring that it's recording, she pulls up a chair and sits down in the center of the frame.
-NPC-Shadowless(8)<Speaker>Shadowless</Speaker>||<分支>2</分支>:...This is Shadowless. I will now begin my report.
+NPC-Shadowless(8)<Speaker>Шедоулесс</Speaker>||<分支>2</分支>:...This is Shadowless. I will now begin my report.
 ()||<分支>2</分支>:Shadowless seems a little nervous. She runs her hand through her hair.
-NPC-Shadowless(8)<Speaker>Shadowless</Speaker>||<分支>2</分支>:The situation in the TV station is completely under our control. +I am confident that more than half of our broadcasts will be fully vetted before going out. +All potentially disadvantageous information or selected pieces of news will not be aired. +Also, I've established a private channel, which has reached the expected viewership numbers. +All avenues for voicing opinion are under our control.
-NPC-Shadowless(8)<Speaker>Shadowless</Speaker>||<分支>2</分支>:Now, about the previous murder...
+NPC-Shadowless(8)<Speaker>Шедоулесс</Speaker>||<分支>2</分支>:The situation in the TV station is completely under our control. +I am confident that more than half of our broadcasts will be fully vetted before going out. +All potentially disadvantageous information or selected pieces of news will not be aired. +Also, I've established a private channel, which has reached the expected viewership numbers. +All avenues for voicing opinion are under our control.
+NPC-Shadowless(8)<Speaker>Шедоулесс</Speaker>||<分支>2</分支>:Now, about the previous murder...
 ()||<分支>2</分支><BIN>183</BIN><SE1>AVG_Rain_Heavy</SE1><common_effect>%%code=NoiseVideo%%wait=1%%</common_effect>:
 ()||<分支>2</分支><白屏2><SE1>Stop_AVG_loop</SE1><BIN>356</BIN>:...Pzzzt.
-NPC-Shadowless(8)<Speaker>Shadowless</Speaker>||<分支>2</分支>:...Public opinion surrounding Dr. Alecia's death is being censored... +The public will not know the role Galatea played in this incident.
+NPC-Shadowless(8)<Speaker>Шедоулесс</Speaker>||<分支>2</分支>:...Public opinion surrounding Dr. Alecia's death is being censored... +The public will not know the role Galatea played in this incident.
 ()||<分支>2</分支><BIN>183</BIN><SE1>AVG_Rain_Heavy</SE1><common_effect>%%code=NoiseVideo%%wait=1%%</common_effect>:
 ()||<分支>2</分支><白屏2><BIN>356</BIN><SE1>Stop_AVG_loop</SE1>:...Pzzzt.
-NPC-Shadowless(8)<Speaker>Shadowless</Speaker>||<分支>2</分支>:...My private radio station has achieved a solid listener base... +Information which cannot be distributed through official channels can be personally...
+NPC-Shadowless(8)<Speaker>Шедоулесс</Speaker>||<分支>2</分支>:...My private radio station has achieved a solid listener base... +Information which cannot be distributed through official channels can be personally...
 ()||<分支>2</分支><SE1>AVG_whitenoise</SE1>:...Pzzzt.
-NPC-Shadowless(8)<Speaker>Shadowless</Speaker>||<分支>2</分支><黑点1>:...Report ends.
+NPC-Shadowless(8)<Speaker>Шедоулесс</Speaker>||<分支>2</分支><黑点1>:...Report ends.
 ()||<分支>2</分支><黑点2><BIN>9</BIN><SE1>AVG_whitenoise</SE1><关闭蒙版>:...Pzzzt. +The video ends.
 ()||<分支>2</分支><黑点1>:...
 ()||<分支>2</分支><黑点2><BIN>566</BIN><BGM>BGM_Empty</BGM>:
@@ -74,16 +74,16 @@ NPC-Shadowless(8)<Speaker>Shadowless</Speaker>||<分支>2</分支><黑点1>:...R
 ()||<分支>3</分支><BIN>183</BIN><SE1>AVG_Rain_Heavy</SE1><common_effect>%%code=NoiseVideo%%wait=1%%</common_effect>:
 ()||<分支>3</分支><白屏2><BIN>85</BIN><SE1>Stop_AVG_loop</SE1><BGM>GF_21summer_avg_Demon</BGM><回忆>:...Pzzztpzzzt.
 NytoIsomer(10)<Speaker>M4A1</Speaker>||<分支>3</分支>:...Morridow, I once told you I needed a proper moment. +I believe this is it. We can have a proper talk now.
-NPC-Morridow(11)<Speaker>Morridow</Speaker>||<分支>3</分支>:...Are you for real?
+NPC-Morridow(11)<Speaker>Морридоу</Speaker>||<分支>3</分支>:...Are you for real?
 ()||<分支>3</分支><BIN>183</BIN><SE1>AVG_Rain_Heavy</SE1><common_effect>%%code=NoiseVideo%%wait=1%%</common_effect>:
 ()||<分支>3</分支><白屏2><BIN>85</BIN><SE1>Stop_AVG_loop</SE1>:...Pzzztpzzzt.
-NPC-Morridow(11)<Speaker>Morridow</Speaker>||<分支>3</分支>:No wonder you wanted to get that Doll out of the way. +I'm sure she'd be very disappointed if she knew what you had in mind, right?
+NPC-Morridow(11)<Speaker>Морридоу</Speaker>||<分支>3</分支>:No wonder you wanted to get that Doll out of the way. +I'm sure she'd be very disappointed if she knew what you had in mind, right?
 NytoIsomer(10)<Speaker>M4A1</Speaker>||<分支>3</分支>:They'll understand my intentions.
 ()||<分支>3</分支><BIN>183</BIN><SE1>AVG_Rain_Heavy</SE1><common_effect>%%code=NoiseVideo%%wait=1%%</common_effect>:
 ()||<分支>3</分支><白屏2><BIN>85</BIN><SE1>Stop_AVG_loop</SE1>:...Pzzztpzzzt.
-NPC-Morridow(11)<Speaker>Morridow</Speaker>||<分支>3</分支>:...How far are you willing to go for your ideals?
+NPC-Morridow(11)<Speaker>Морридоу</Speaker>||<分支>3</分支>:...How far are you willing to go for your ideals?
 NytoIsomer(10)<Speaker>M4A1</Speaker>||<分支>3</分支>:What do you want?
-NPC-Morridow(11)<Speaker>Morridow</Speaker>||<分支>3</分支>:I need to get back to Avernus.
+NPC-Morridow(11)<Speaker>Морридоу</Speaker>||<分支>3</分支>:I need to get back to Avernus.
 NytoIsomer(10)<Speaker>M4A1</Speaker>||<分支>3</分支>:...If that's your wish, I can fulfill it.
 ()||<分支>3</分支><BIN>183</BIN><SE1>AVG_Rain_Heavy</SE1><common_effect>%%code=NoiseVideo%%wait=1%%</common_effect>:
 ()||<分支>3</分支><白屏2><BIN>85</BIN><SE1>Stop_AVG_loop</SE1>:...Pzzztpzzzt.
@@ -91,13 +91,13 @@ NytoIsomer(10)<Speaker>M4A1</Speaker>||<分支>3</分支><黑点1>:You must help
 ()||<分支>3</分支><黑点2><BIN>9</BIN><SE1>AVG_whitenoise</SE1><关闭蒙版>:...Pzzztpzzzt. +The playback ends.
 ()||<分支>3</分支><黑点1><BGM>BGM_Empty</BGM>:
 ()||<分支>3</分支><黑点2><BIN>566</BIN>:
-BossJustice(0)<Speaker>Judge</Speaker>||<分支>3</分支><BGM>GF_EV9_Story</BGM>:This video is from when Morridow was taken captive. +I think it was Miss Dandelion talking to her.
-BOSS-11(0)<Speaker>Dreamer</Speaker>||<分支>3</分支>:...
-BossJustice(0)<Speaker>Judge</Speaker>||<分支>3</分支>:Is there anything about it that bothers you? +Restoring that video was very difficult. +It also seems like someone else tried to do it before us.
-BOSS-11(0)<Speaker>Dreamer</Speaker>||<分支>3</分支>:This was extracted from her Virtual Cognition Image.
-BOSS-11(0)<Speaker>Dreamer</Speaker>||<分支>3</分支>:It's been accessed many, many times, to a startling degree. +However, we haven't been able to identify the person who queried it.
-BossJustice(0)<Speaker>Judge</Speaker>||<分支>3</分支>:...I guess this is as much as we can find. Let's move on and check another place.
-BOSS-11(0)<Speaker>Dreamer</Speaker>||<分支>3</分支>:Alright.
+BossJustice(0)<Speaker>Судья</Speaker>||<分支>3</分支><BGM>GF_EV9_Story</BGM>:This video is from when Morridow was taken captive. +I think it was Miss Dandelion talking to her.
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||<分支>3</分支>:...
+BossJustice(0)<Speaker>Судья</Speaker>||<分支>3</分支>:Is there anything about it that bothers you? +Restoring that video was very difficult. +It also seems like someone else tried to do it before us.
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||<分支>3</分支>:This was extracted from her Virtual Cognition Image.
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||<分支>3</分支>:It's been accessed many, many times, to a startling degree. +However, we haven't been able to identify the person who queried it.
+BossJustice(0)<Speaker>Судья</Speaker>||<分支>3</分支>:...I guess this is as much as we can find. Let's move on and check another place.
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||<分支>3</分支>:Alright.
 ()||<分支>3</分支><黑点1>:...
-BOSS-11(0)<Speaker>Dreamer</Speaker>||:I don't think there's anything else here. +Let's move on.
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||:I don't think there's anything else here. +Let's move on.
 ()||<黑点1>:

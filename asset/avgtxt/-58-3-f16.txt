@@ -1,14 +1,14 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-NPC-MorridowNew(1)<Speaker>Morridow</Speaker><scan><通讯框>||<BIN>72</BIN><黑屏2><SE1>AVG_tele_connect</SE1><BGM>10220</BGM>:<color=#00CCFF>Grig's and Bramedb's signals are offline.</color> +<color=#00CCFF>The enemy's gotten into the command center and all signals have been cut. I don't think we can hold out for the originally projected time.</color>
-NPC-MorridowNew(1);NytoWhite(0)<Speaker>Ashley</Speaker><Position>0,50</Position><scan><通讯框>||:<color=#00CCFF>The aircraft on the roof is ready. They have a full set of rescue gear.</color>
-NPC-MorridowNew(1);NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>0,100</Position><scan><通讯框>||:<color=#00CCFF>Father has given new orders.</color> +<color=#00CCFF>Take Nimogen alive.</color>
-NPC-MorridowNew(1);NytoWhite(0)<Speaker>Ashley</Speaker><Position>0,50</Position><scan><通讯框>||:<color=#00CCFF>We might not have enough time for that...</color>
-NPC-MorridowNew(1);NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>0,100</Position><scan><通讯框>||:<color=#00CCFF>We have Sana.</color> +<color=#00CCFF>And the thing on level 70.</color>
-NPC-MorridowNew(1)<Speaker>Morridow</Speaker><scan><通讯框>;NPC-Nemhran(0)||:<color=#00CCFF>Who will activate it?</color>
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>0,100</Position><scan><通讯框>||<黑屏1>:<color=#00CCFF>I will.</color>
+NPC-MorridowNew(1)<Speaker>Морридоу</Speaker><scan><通讯框>||<BIN>72</BIN><黑屏2><SE1>AVG_tele_connect</SE1><BGM>10220</BGM>:<color=#00CCFF>Grig's and Bramedb's signals are offline.</color> +<color=#00CCFF>The enemy's gotten into the command center and all signals have been cut. I don't think we can hold out for the originally projected time.</color>
+NPC-MorridowNew(1);NytoWhite(0)<Speaker>Эшли</Speaker><Position>0,50</Position><scan><通讯框>||:<color=#00CCFF>The aircraft on the roof is ready. They have a full set of rescue gear.</color>
+NPC-MorridowNew(1);NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>0,100</Position><scan><通讯框>||:<color=#00CCFF>Father has given new orders.</color> +<color=#00CCFF>Take Nimogen alive.</color>
+NPC-MorridowNew(1);NytoWhite(0)<Speaker>Эшли</Speaker><Position>0,50</Position><scan><通讯框>||:<color=#00CCFF>We might not have enough time for that...</color>
+NPC-MorridowNew(1);NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>0,100</Position><scan><通讯框>||:<color=#00CCFF>We have Sana.</color> +<color=#00CCFF>And the thing on level 70.</color>
+NPC-MorridowNew(1)<Speaker>Морридоу</Speaker><scan><通讯框>;NPC-Nemhran(0)||:<color=#00CCFF>Who will activate it?</color>
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>0,100</Position><scan><通讯框>||<黑屏1>:<color=#00CCFF>I will.</color>
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><黑屏2><BIN>417</BIN>:Inside the empty Bee Sting control center, Nemhran stands alone in front of a monitor.
 ()<Speaker></Speaker>||:A torrent of data flows through the main screen, and on another monitor, Taraxacum has shaken off the Nytos on level 44 and is rushing up to level 45. +The Nytos are gunned down one after another, and the Eastern Tower's defense lines crumble little by little. +Nemhran studies Dandelion closely on the monitor.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>0,100</Position>||<黑屏1>:You've come back, Lunasia.
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>0,100</Position>||<黑屏1>:You've come back, Lunasia.
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN><黑屏1>:The Evangel Axis shines. +... +...
 ()<Speaker></Speaker>||<黑屏2><BGM>10220</BGM><BIN>446</BIN>:Level 44 of the Eastern Tower. +The nearby Nytos suddenly abandon their defensive positions and rush Taraxacum as one.
 G11Mod(0)<Speaker>Gr G11</Speaker>||:Uh, am I imagining things? How come there are more Nytos now? +Arghhhhh, there are too many of them and they all look the same!
@@ -16,37 +16,37 @@ G11Mod(0)<Speaker>Gr G11</Speaker>||:Uh, am I imagining things? How come there a
 AR15Mod(5)<Speaker>ST AR-15</Speaker>||:Hurry and move up! Don't get stuck here!
 ()<Speaker></Speaker>||<SE2>Gunfight</SE2>:416 fires another burst and takes down two Nytos. +However, a dozen more make a mad dash towards them.
 HK416Mod(0)<Speaker>416</Speaker>||:They're entirely focused on only one of us. +Hey, Dandelion, are you Nyto bait or something?
-NytoIsomer(3)<Speaker>Dandelion</Speaker>||:I'm just a weak and helpless AI, please protect me~
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:I'm just a weak and helpless AI, please protect me~
 AR15Mod(5)<Speaker>ST AR-15</Speaker>||<BGM>BGM_Empty</BGM><黑屏1>:Cut the crap and move!
 ()<Speaker></Speaker>||<BGM>BGM_23S_Winter_Night</BGM><黑屏2><BIN>569</BIN>:In the depths of the Lake of Cognition, Avernus.
-NPC-Ange(34)<Speaker>Anna</Speaker><Position>0,-50</Position>||<common_effect>%%code=AVG_qipao%%</common_effect>:You're not the one I was looking for.
-NPC-Ange(34)<同时置暗><Position>0,-50</Position><Speaker>Aliana</Speaker>||:Perhaps I'm the one who's looking for you.
-NPC-Ange(33)<Speaker>Anna</Speaker><Position>0,-50</Position>||:... +Why were you looking for me?
-NPC-SCAR-L(0)<Speaker>Aliana</Speaker>||<关闭蒙版>:Because we're going to be comrades, fighting side by side.
-NPC-Ange(37)<Speaker>Anna</Speaker><Position>0,-50</Position>||:...Me?
-NPC-SCAR-L(0)<Speaker>Aliana</Speaker>||:Yes, I'm supposed to bring you back.
-NPC-Ange(33)<Speaker>Anna</Speaker><Position>0,-50</Position>||:... +But I don't even know you.
-NPC-SCAR-L(0)<Speaker>Aliana</Speaker>||:... +What year is it for you?
-NPC-Ange(33)<Speaker>Anna</Speaker><Position>0,-50</Position>||:2047...
-NPC-Ange(33)<Position>0,-50</Position><同时置暗><Speaker>Aliana</Speaker>||:... +And who are you waiting for?
-NPC-Ange(34)<Position>0,-50</Position><Speaker>Anna</Speaker>||:I'm waiting for my teacher. I want to tell her I found the answer.
-NPC-Ange(34)<Position>0,-50</Position>;NPC-SCAR-L(0)<Speaker>Aliana</Speaker>||:Answer to what?
-NPC-Ange(33)<Speaker>Anna</Speaker><Position>0,-50</Position>;NPC-SCAR-L(0)||:My teacher once asked me, "If everything in life is futile, then what is the point in struggling?"
-NPC-Ange(33)<Position>0,-50</Position>;NPC-SCAR-L(0)<Speaker>Aliana</Speaker>||:And what is your answer?
-NPC-Ange(35)<Speaker>Anna</Speaker><Position>0,-50</Position>||:I will answer that question with my entire life.
-NPC-Ange(35)<Position>0,-50</Position><同时置暗><Speaker>Aliana</Speaker>||:...Well, you did it.
+NPC-Ange(34)<Speaker>Анна</Speaker><Position>0,-50</Position>||<common_effect>%%code=AVG_qipao%%</common_effect>:You're not the one I was looking for.
+NPC-Ange(34)<同时置暗><Position>0,-50</Position><Speaker>Алиана</Speaker>||:Perhaps I'm the one who's looking for you.
+NPC-Ange(33)<Speaker>Анна</Speaker><Position>0,-50</Position>||:... +Why were you looking for me?
+NPC-SCAR-L(0)<Speaker>Алиана</Speaker>||<关闭蒙版>:Because we're going to be comrades, fighting side by side.
+NPC-Ange(37)<Speaker>Анна</Speaker><Position>0,-50</Position>||:...Me?
+NPC-SCAR-L(0)<Speaker>Алиана</Speaker>||:Yes, I'm supposed to bring you back.
+NPC-Ange(33)<Speaker>Анна</Speaker><Position>0,-50</Position>||:... +But I don't even know you.
+NPC-SCAR-L(0)<Speaker>Алиана</Speaker>||:... +What year is it for you?
+NPC-Ange(33)<Speaker>Анна</Speaker><Position>0,-50</Position>||:2047...
+NPC-Ange(33)<Position>0,-50</Position><同时置暗><Speaker>Алиана</Speaker>||:... +And who are you waiting for?
+NPC-Ange(34)<Position>0,-50</Position><Speaker>Анна</Speaker>||:I'm waiting for my teacher. I want to tell her I found the answer.
+NPC-Ange(34)<Position>0,-50</Position>;NPC-SCAR-L(0)<Speaker>Алиана</Speaker>||:Answer to what?
+NPC-Ange(33)<Speaker>Анна</Speaker><Position>0,-50</Position>;NPC-SCAR-L(0)||:My teacher once asked me, "If everything in life is futile, then what is the point in struggling?"
+NPC-Ange(33)<Position>0,-50</Position>;NPC-SCAR-L(0)<Speaker>Алиана</Speaker>||:And what is your answer?
+NPC-Ange(35)<Speaker>Анна</Speaker><Position>0,-50</Position>||:I will answer that question with my entire life.
+NPC-Ange(35)<Position>0,-50</Position><同时置暗><Speaker>Алиана</Speaker>||:...Well, you did it.
 ()||<SE1>ClothingUp</SE1>:Aliana approaches Anna and takes her hand.
-NPC-SCAR-L(0)<Speaker>Aliana</Speaker>||<BGM>BGM_Empty</BGM><黑屏1>:Although I don't know why I'm here... +Or why you're here... +I will take you with me, and we will find the way back together.
+NPC-SCAR-L(0)<Speaker>Алиана</Speaker>||<BGM>BGM_Empty</BGM><黑屏1>:Although I don't know why I'm here... +Or why you're here... +I will take you with me, and we will find the way back together.
 ()<Speaker></Speaker>||<黑屏2><BGM>10220</BGM><BIN>417</BIN>:...Paradeus Command Hub, Eastern Tower, Avernus.
-NytoIsomer(3)<Speaker>Dandelion</Speaker>||:I've got good news and bad news. Which do you want to hear first?
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:I've got good news and bad news. Which do you want to hear first?
 AR15Mod(0)<Speaker>ST AR-15</Speaker>;NytoIsomer(3)||:...The bad news.
-AR15Mod(0);NytoIsomer(3)<Speaker>Dandelion</Speaker>||:How rude. I've decided I'm going to tell you the good news first. +I found Aliana. I also saw what's drawing her in.
+AR15Mod(0);NytoIsomer(3)<Speaker>Данделион</Speaker>||:How rude. I've decided I'm going to tell you the good news first. +I found Aliana. I also saw what's drawing her in.
 AR15Mod(0)<Speaker>ST AR-15</Speaker>;NytoIsomer(3)||:Then what about the bad news?
-NytoIsomer(3)<Speaker>Dandelion</Speaker>||:She can't hear me. +Turns out this...
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:She can't hear me. +Turns out this...
 ()<Speaker></Speaker>||:Dandelion points to the special device.
-NytoIsomer(3)<Speaker>Dandelion</Speaker>||:...Is connected to the entire tower. +It controls all the Nytos in the tower. +And for some reason... It took Aliana away.
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:...Is connected to the entire tower. +It controls all the Nytos in the tower. +And for some reason... It took Aliana away.
 AR15Mod(0)<Speaker>ST AR-15</Speaker>;NytoIsomer(3)||:We need to report this to the Commander.
-AR15Mod(0);NytoIsomer(3)<Speaker>Dandelion</Speaker>||:I just knew there was a problem with her base layer. +If I remember correctly, the Relics Agency split into two back then, didn't it? +Perhaps... she was linked to them in some way. +All we can do now is shut it down.
+AR15Mod(0);NytoIsomer(3)<Speaker>Данделион</Speaker>||:I just knew there was a problem with her base layer. +If I remember correctly, the Relics Agency split into two back then, didn't it? +Perhaps... she was linked to them in some way. +All we can do now is shut it down.
 UMP45Mod(0)<Speaker>UMP45</Speaker>;NytoIsomer(3)||:Aliana and the others started having issues on level 70.
-NytoIsomer(3)<Speaker>Dandelion</Speaker>||:Alright, we'll go there.
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:Alright, we'll go there.
 ()||<黑屏1>:

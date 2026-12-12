@@ -3,43 +3,43 @@
 ()||<黑点1>:
 ()||<黑点2><BIN>417</BIN><SE1>Stop_AVG_loop</SE1>:The Nytos that lie fallen at its entrance clearly took massive casualties to defend this place, but the attackers ultimately overcame them. +The door has been physically broken down, and the interior of the room is also a scene of devastation.
 ()||:...
-BOSS-11(0)<Speaker>Dreamer</Speaker>||:Looks like they really tore this place apart, but we still have a job to do. +Destroyer, watch the door for me. Keep an eye open for any survivors trying to ambush us.
-BOSS-6(0)<Speaker>Destroyer</Speaker>||:Okay. Will do.
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||:Looks like they really tore this place apart, but we still have a job to do. +Destroyer, watch the door for me. Keep an eye open for any survivors trying to ambush us.
+BOSS-6(0)<Speaker>Разрушительница</Speaker>||:Okay. Will do.
 ()||<BIN>417</BIN><hide_dialogue><branchstyle>BranchLabel</branchstyle><t></t><tips>Click the magnifying glass to perform Sensitive Intel Extraction</tips>:Click the magnifying glass to perform sensitive site exploitation.<cg>-480,-50<cg>820,-240<cg>300,240
 ()||<分支>1</分支>:...
 ()||<分支>1</分支>:The mess on the control terminal is much worse than in the other locations. +The blast from a demolition charge did terrible damage to this place, and the carbonized stains from the high temperatures are scattered in all directions for several meters, like an exploded flower.
 ()||<分支>1</分支>:Amidst the wreckage are the remains of an explosive round, whose original appearance can just about be made out.
 ()||<分支>1</分支>:...
-BOSS-6(0)<Speaker>Destroyer</Speaker>||<分支>1</分支>:Why did they use so much firepower on this place?
-BOSS-11(0)<Speaker>Dreamer</Speaker>||<分支>1</分支>:That's because this is where the controls for the force field on the rooftop were. +Anyone who wanted to break into the Eastern Tower would have to destroy this place.
-BOSS-6(0)<Speaker>Destroyer</Speaker>||<分支>1</分支>:So Taraxacum did it?
-BOSS-11(0)<Speaker>Dreamer</Speaker>||<分支>1</分支>:No...
+BOSS-6(0)<Speaker>Разрушительница</Speaker>||<分支>1</分支>:Why did they use so much firepower on this place?
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||<分支>1</分支>:That's because this is where the controls for the force field on the rooftop were. +Anyone who wanted to break into the Eastern Tower would have to destroy this place.
+BOSS-6(0)<Speaker>Разрушительница</Speaker>||<分支>1</分支>:So Taraxacum did it?
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||<分支>1</分支>:No...
 ()||<分支>1</分支>:Dreamer picks up the fragments of the explosive round and rubs away some of the black scorch marks on it. 
-BOSS-11(0)<Speaker>Dreamer</Speaker>||<分支>1</分支>:This was from the Stasi. +Someone was here before us.
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||<分支>1</分支>:This was from the Stasi. +Someone was here before us.
 ()||<分支>1</分支>:...
 ()||<分支>2</分支>:...
 ()||<分支>2</分支>:This is a signal tower used by Paradeus to establish comms in the Black Zone. At the moment, it is broadcasting an intermittent signal. +The signal is still working, but there is a new device mounted on it that stands out greatly. Said device is interfering with all the signals that are sent and received by the tower. +You now know why this place was in chaos.
 ()||<分支>2</分支>:...
-BOSS-11(0)<Speaker>Dreamer</Speaker>||<分支>2</分支>:This jammer is from the Neo-Soviet Union. +It's Military gear. +This smells very much of Statesec...
-BOSS-6(0)<Speaker>Destroyer</Speaker>||<分支>2</分支>:Why didn't they just blow it up?
-BOSS-11(0)<Speaker>Dreamer</Speaker>||<分支>2</分支>:This signal tower is just one part of the network. +Simply blowing it up would be pointless. All they could do was use it as an entry point to eavesdrop on and disrupt the network. +Just leave it be.
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||<分支>2</分支>:This jammer is from the Neo-Soviet Union. +It's Military gear. +This smells very much of Statesec...
+BOSS-6(0)<Speaker>Разрушительница</Speaker>||<分支>2</分支>:Why didn't they just blow it up?
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||<分支>2</分支>:This signal tower is just one part of the network. +Simply blowing it up would be pointless. All they could do was use it as an entry point to eavesdrop on and disrupt the network. +Just leave it be.
 ()||<分支>2</分支>:...
 ()||<分支>3</分支>:...
 ()||<分支>3</分支>:At the end of the control room are numerous smashed monitor screens. +Unlike the Bee Sting system, these were used to keep an eye on the interior of Avernus. After restoring the data, Dreamer discovers that their purpose was to observe and broadcast into the experimental areas. +Also, there are some video files still on the system, most of which concern the selection of low-spec Nytos and experiment records. +Among them, one particular file has obviously been accessed a lot more frequently than the others.
 ()||<分支>3</分支><黑屏1>:
 ()||<分支>3</分支><黑屏2><BIN>247</BIN>:
-()<Speaker>System Voice</Speaker>||<分支>3</分支>:<color=#FFFF00>Experimental Batch: RXT19914090, low-grade material interaction test.</color>
-()<Speaker>System Voice</Speaker>||<分支>3</分支>:<color=#FFFF00>...Test Subject No. 10876 is exhibiting abnormal behaviors.</color>
-()<Speaker>System Voice</Speaker>||<分支>3</分支>:<color=#FFFF00>No. 10876 – offensive data sampling failed, defensive data sampling failed...</color> +<color=#FFFF00>Test Subject No. 10876 has refused to attack the target.</color>
-()<Speaker>System Voice</Speaker>||<分支>3</分支>:<color=#FFFF00>...Activate Evangel broadcast.</color>
-()<Speaker>System Voice</Speaker>||<分支>3</分支>:<color=#FFFF00>...</color>
-()<Speaker>System Voice</Speaker>||<分支>3</分支>:<color=#FFFF00>Test successful.</color>
+()<Speaker>Системный голос</Speaker>||<分支>3</分支>:<color=#FFFF00>Experimental Batch: RXT19914090, low-grade material interaction test.</color>
+()<Speaker>Системный голос</Speaker>||<分支>3</分支>:<color=#FFFF00>...Test Subject No. 10876 is exhibiting abnormal behaviors.</color>
+()<Speaker>Системный голос</Speaker>||<分支>3</分支>:<color=#FFFF00>No. 10876 – offensive data sampling failed, defensive data sampling failed...</color> +<color=#FFFF00>Test Subject No. 10876 has refused to attack the target.</color>
+()<Speaker>Системный голос</Speaker>||<分支>3</分支>:<color=#FFFF00>...Activate Evangel broadcast.</color>
+()<Speaker>Системный голос</Speaker>||<分支>3</分支>:<color=#FFFF00>...</color>
+()<Speaker>Системный голос</Speaker>||<分支>3</分支>:<color=#FFFF00>Test successful.</color>
 ()||<分支>3</分支><黑屏1>:
 ()||<分支>3</分支><黑屏2><BIN>417</BIN>:
 ()||:Dreamer records the remaining data, then gives it a final once-over to make sure there are no more clues left in the area.
-BOSS-11(0)<Speaker>Dreamer</Speaker>||:Let's go, Destroyer. I don't think there's anything else left here.
-BOSS-6(0)<Speaker>Destroyer</Speaker>||:Wait, Dreamer. +The cameras are still running.
-BOSS-11(0)<Speaker>Dreamer</Speaker>||:They can only monitor the situation in this region. +We need to move to higher -
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||:Let's go, Destroyer. I don't think there's anything else left here.
+BOSS-6(0)<Speaker>Разрушительница</Speaker>||:Wait, Dreamer. +The cameras are still running.
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||:They can only monitor the situation in this region. +We need to move to higher -
 ()||:Dreamer seems singularly unconcerned with Destroyer's point as she turns to leave. +However, a scene on one of the monitor screens draws her attention.
-BOSS-11(0)<Speaker>Dreamer</Speaker>||:...Is that Alchemist? +What is she doing there?
+BOSS-11(0)<Speaker>Мечтательница</Speaker>||:...Is that Alchemist? +What is she doing there?
 ()||<黑屏1>:...

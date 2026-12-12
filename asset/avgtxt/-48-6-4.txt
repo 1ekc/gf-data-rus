@@ -1,10 +1,10 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()||<黑屏2><BIN>393</BIN><BGM>GF_21summer_battle_4</BGM>:...In a Basement 2 corridor of the Griffin base. +A rebel Spetsnaz trooper stands atop the corpses of the Dolls, reporting the situation to his commander.
-NPC-Soldier(0)<Speaker>Spetsnaz Squad Leader</Speaker>||:Sir, we're pursuing Doll squads in the Griffin base and we've found traces of human blood, but there's still no sign of Kryuger. +A Doll squad is holding the passage to Basement 2 and they ambushed us. We're working to overcome them.
-NPC-Soldier(0)<Speaker>Spetsnaz Officer</Speaker><同时置暗>||:<color=#00CCFF>Don't hold back your ammo. Break through them ASAP and continue pursuing Kryuger. </color>
-NPC-Soldier(0)<Speaker>Spetsnaz Squad Leader</Speaker>||:Copy that. Also, a solitary Doll has been sighted in Zone D7.
-NPC-Soldier(0)<Speaker>Spetsnaz Officer</Speaker><同时置暗>||:<color=#00CCFF>While she's probably just running around blindly because her neural cloud is confused... </color> +<color=#00CCFF>Send a few people over to make sure. </color>
-NPC-Soldier(0)<Speaker>Spetsnaz Squad Leader</Speaker>||:Roger!
+NPC-Soldier(0)<Speaker>Командир отделения спецназа</Speaker>||:Sir, we're pursuing Doll squads in the Griffin base and we've found traces of human blood, but there's still no sign of Kryuger. +A Doll squad is holding the passage to Basement 2 and they ambushed us. We're working to overcome them.
+NPC-Soldier(0)<Speaker>Офицер спецназа</Speaker><同时置暗>||:<color=#00CCFF>Don't hold back your ammo. Break through them ASAP and continue pursuing Kryuger. </color>
+NPC-Soldier(0)<Speaker>Командир отделения спецназа</Speaker>||:Copy that. Also, a solitary Doll has been sighted in Zone D7.
+NPC-Soldier(0)<Speaker>Офицер спецназа</Speaker><同时置暗>||:<color=#00CCFF>While she's probably just running around blindly because her neural cloud is confused... </color> +<color=#00CCFF>Send a few people over to make sure. </color>
+NPC-Soldier(0)<Speaker>Командир отделения спецназа</Speaker>||:Roger!
 ()||<SE1>AVG_tele_disconnect</SE1><黑屏1>:After hanging up, the Spetsnaz squad leader signals to the rest of his squad to follow him.
 ()||<黑屏2><BIN>419</BIN>:... 570 meters from the damaged power conduit. +Onward, onward, Tokarev runs alone through the darkness, toward the location of the damaged power conduit that Helian shared with her.
 TT33(0)<Speaker>Tokarev</Speaker>||:PPK, acknowledge!
@@ -101,24 +101,24 @@ TT33(0)<Speaker>Tokarev</Speaker>||:PPK, what happened to you?
 TT33(0)<Speaker>Tokarev</Speaker>||:PPK?!
 ()||<SE1>AVG_Explo_Distance</SE1>:Kaboom! The sound of a massive explosion assaults Tokarev's ear.
 TT33(0)<Speaker>Tokarev</Speaker>||<震屏>:...PPK!!!
-NPC-Soldier(0)<Speaker>Spetsnaz Trooper 1</Speaker>||<BGM>10082</BGM>:There she is!
+NPC-Soldier(0)<Speaker>Боец спецназа 1</Speaker>||<BGM>10082</BGM>:There she is!
 ()||<SE2>Gunfight</SE2>:Bangbangbang! +Tokarev rolls behind a corner and bullets whiz past her ear.
-NPC-Soldier(0)<Speaker>Spetsnaz Trooper 2</Speaker>||:Use the explosives! Flush it out and open fire!
+NPC-Soldier(0)<Speaker>Боец спецназа 2</Speaker>||:Use the explosives! Flush it out and open fire!
 TT33(0)<Speaker>Tokarev</Speaker>||:<color=#A9A9A9>Oh no... If they throw explosives this way, it might cut the power again... </color> +<color=#A9A9A9>There's no way Miss Helian and the others can drag all those heavy servers down the stairs... </color> +<color=#A9A9A9>I need to draw them off. </color>
 ()||<SE1>AVG_pistol_finalshot_n</SE1><SE1>RunStep</SE1>:Bang! +In one swift movement, Tokarev ducks out of cover and returns fire, running in the opposite direction from the power lines.
-NPC-Soldier(0)<Speaker>Spetsnaz Trooper 1</Speaker>||:Don't let it get away!
-NPC-Soldier(0)<Speaker>Spetsnaz Trooper 2</Speaker>||:Open fire!
+NPC-Soldier(0)<Speaker>Боец спецназа 1</Speaker>||:Don't let it get away!
+NPC-Soldier(0)<Speaker>Боец спецназа 2</Speaker>||:Open fire!
 TT33(0)<Speaker>Tokarev</Speaker>||:... 
 ()||<SE1>AVG_Gunfire</SE1>:Tokarev uses the last of her ammo to drive the enemy back, then rolls backward behind a door. +But before Tokarev can hit the ground, a grenade is there waiting for her.
 ()||<SE1>AVG_Explo_Close</SE1>:Kaboom!
 TT33(0)<Speaker>Tokarev</Speaker>||:Urgh... 
 ()||:The shockwave distorts her vision. Tokarev has no time to assess her body's condition. All she can do is make a mad dash in the opposite direction from the power conduit... 
 TT33(0)<Speaker>Tokarev</Speaker>||:<color=#A9A9A9>I need to buy as much time as I can for Miss Helian... </color> +<color=#A9A9A9>I mustn't waste their sacrifice... </color>
-NPC-Soldier(0)<Speaker>Spetsnaz Trooper 1</Speaker>||:Look out, the target's still moving!
-NPC-Soldier(0)<Speaker>Spetsnaz Trooper 2</Speaker>||:Step aside, I'll throw another!
+NPC-Soldier(0)<Speaker>Боец спецназа 1</Speaker>||:Look out, the target's still moving!
+NPC-Soldier(0)<Speaker>Боец спецназа 2</Speaker>||:Step aside, I'll throw another!
 ()||<SE1>AVG_Explo_Close</SE1>:Kaboom! +A searing explosion goes off behind Tokarev, throwing her to the ground and sending her skidding for quite some distance. +The enemy is hot on her heels, like starving wolves that have scented blood.
-NPC-Soldier(0)<Speaker>Spetsnaz Trooper 1</Speaker>||:This Doll... 
-NPC-Soldier(0)<Speaker>Spetsnaz Trooper 2</Speaker>||:Look out, she's got a gun!
+NPC-Soldier(0)<Speaker>Боец спецназа 1</Speaker>||:This Doll... 
+NPC-Soldier(0)<Speaker>Боец спецназа 2</Speaker>||:Look out, she's got a gun!
 ()||<SE2>Gunfight</SE2>:Bangbang! +Through her blurry vision, Tokarev sees something fly from her body. +She strains to focus her eyes on it and realizes that it was her gun arm.
 ()||<黑屏1>:Eternal night is about to descend, weighing down on her eyelids. It feels like it will crush her completely in the next moment.
 ()<Speaker>Tokarev</Speaker>||<黑屏2><BIN>9</BIN><BGM>BGM_Empty</BGM>:Everyone, I'm coming for you... 
@@ -128,9 +128,9 @@ TT33(0)<Speaker>Tokarev</Speaker>||:PPK...
 PPK(0)<Speaker>PPK</Speaker>||<BGM>GF_21summer_avg_Demon</BGM>:Get up, we're all watching you from behind.
 TT33(0)<Speaker>Tokarev</Speaker>||:You guys... 
 ()||:PPK vanishes into the air. +Tokarev stands up again and stumbles forward, as though in search of the light
-NPC-Soldier(0)<Speaker>Spetsnaz Trooper 1</Speaker>||:What kind of monster is this?!
+NPC-Soldier(0)<Speaker>Боец спецназа 1</Speaker>||:What kind of monster is this?!
 ()||<SE2>Gunfight</SE2>:Bangbangbang! +Her leg gives way under her. Tokarev's body goes limp, and she falls forward once again onto the hard floor. +The darkness before her eyes swirls wildly, and in the middle of it is Tokarev's giddy neural cloud.
-NPC-Soldier(0)<Speaker>Spetsnaz Trooper 2</Speaker>||:Don't get close. These Dolls are very good at close combat. Finish her off with a grenade.
+NPC-Soldier(0)<Speaker>Боец спецназа 2</Speaker>||:Don't get close. These Dolls are very good at close combat. Finish her off with a grenade.
 ()||<黑屏1>:Tokarev can feel the enemy's footprints echoing through her chest through the icy floor. +At this critical moment, Tokarev's neural cloud makes her recall something utterly unimportant. +It feels like being blindfolded in the middle of an intense standoff.
 ()||<黑屏2><回忆><BIN>9</BIN>:...Somewhat earlier this evening, while they were looking for some important supplies in the warehouse.
 mp443(0)<Speaker>MP-443</Speaker>||:Wow, I can't believe I actually put this souvenir here.
@@ -159,82 +159,82 @@ TT33(0)<Speaker>Tokarev</Speaker>||<震屏>:<size=50>HAAAAARGHHHH!</size>
 ()||<黑屏1>:Tokarev lunges at the enemy who is pulling out the pin of his grenade... 
 ()||<黑屏2><SE1>AVG_Explo_Close</SE1><BIN>9</BIN><黑屏1><BGM>BGM_Empty</BGM>:Kaboom!
 ()||<黑屏2><BIN>412</BIN><SE1>AVG_20Winter_Open_Light</SE1>:Click. The secretary turns on the light switch.
-()<Speaker>Secretary</Speaker>||<BGM>BGM_Sneak</BGM>:Director? Why were your lights off?
-NPC-Zielinski(0)<Speaker>Zelinsky</Speaker>||:I was looking at the map.
+()<Speaker>Секретарь</Speaker>||<BGM>BGM_Sneak</BGM>:Director? Why were your lights off?
+NPC-Zielinski(0)<Speaker>Зелинский</Speaker>||:I was looking at the map.
 ()||:Zelinsky turns off the holographic map he was studying and looks at the secretary who has just entered the room.
-NPC-Zielinski(0)<Speaker>Zelinsky</Speaker>||:Any news?
-NPC-Zielinski(0)<Speaker>Secretary</Speaker><同时置暗>||:Yes, we've eliminated some of our forces from suspicion of treachery. They can be transferred any time.
-NPC-Zielinski(0)<Speaker>Zelinsky</Speaker>||:Have they sorted out their mess ?
-NPC-Zielinski(0)<Speaker>Secretary</Speaker><同时置暗>||:Yes, and we've found the reason for it. +The MOD hub systems were disrupted and someone was sending many false commands from the inside. +Most of our units ended up moving out because of this misinformation. +Right now, some of our bases have successfully regained system control privileges and are starting to work off-grid.
-NPC-Zielinski(0)<Speaker>Zelinsky</Speaker>||:This is ridiculous... The Military's systems are about as hardened as papier-mache. +Still, that proves there are many problems within our ranks. +Fortunately, we still hold the initiative, for the most part.
+NPC-Zielinski(0)<Speaker>Зелинский</Speaker>||:Any news?
+NPC-Zielinski(0)<Speaker>Секретарь</Speaker><同时置暗>||:Yes, we've eliminated some of our forces from suspicion of treachery. They can be transferred any time.
+NPC-Zielinski(0)<Speaker>Зелинский</Speaker>||:Have they sorted out their mess ?
+NPC-Zielinski(0)<Speaker>Секретарь</Speaker><同时置暗>||:Yes, and we've found the reason for it. +The MOD hub systems were disrupted and someone was sending many false commands from the inside. +Most of our units ended up moving out because of this misinformation. +Right now, some of our bases have successfully regained system control privileges and are starting to work off-grid.
+NPC-Zielinski(0)<Speaker>Зелинский</Speaker>||:This is ridiculous... The Military's systems are about as hardened as papier-mache. +Still, that proves there are many problems within our ranks. +Fortunately, we still hold the initiative, for the most part.
 ()||:Zelinsky shakes his head and rises from his chair.
-NPC-Zielinski(0)<Speaker>Zelinsky</Speaker>||:Report this to the brass.
-NPC-Zielinski(0)<Speaker>Secretary</Speaker><同时置暗>||:Yes, sir.
+NPC-Zielinski(0)<Speaker>Зелинский</Speaker>||:Report this to the brass.
+NPC-Zielinski(0)<Speaker>Секретарь</Speaker><同时置暗>||:Yes, sir.
 ()||:Zelinsky sits back down and turns the map on again, staring at it with an intense look on his face.
-NPC-Zielinski(0)<Speaker>Zelinsky</Speaker>||<黑屏1>:A storm is coming... 
+NPC-Zielinski(0)<Speaker>Зелинский</Speaker>||<黑屏1>:A storm is coming... 
 ()||<黑屏2><BIN>47</BIN><SE1>AVG_Gunfire</SE1><BGM>BGM_Empty</BGM>:Bangbangbang! +Boom! +Kaboom! +The endless stream of enemy fire has Helian and the others in dire straits. They are defending the elevator landing, barely holding on as they wait for the power to come back.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:Tokarev!
-NPC-Persica(3)<Speaker>Persica</Speaker>||:Our comms are cut, we can't contact them!
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Tokarev!
+NPC-Persica(3)<Speaker>Персика</Speaker>||:Our comms are cut, we can't contact them!
 ()||<SE1>AVG_Explo_Close</SE1><火花><BGM>GF_21summer_avg_Demon</BGM>:Kaboom! +The enemy isn't making rash advances. Instead, they're planning to flush them out with their heavy guns. +The baptism of shellfire stirs the flames around the Dolls to burn hotter, and thick smoke is drifting everywhere.
-NPC-Persica(3)<Speaker>Persica</Speaker>||:Do something! At this rate, my lab instruments will be done for!
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:Thompson, assemble a defense line. Keep the enemy away.
+NPC-Persica(3)<Speaker>Персика</Speaker>||:Do something! At this rate, my lab instruments will be done for!
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Thompson, assemble a defense line. Keep the enemy away.
 M1928A1(0)<Speaker>Thompson</Speaker>||:Yes, sir!
-NPC-Helian(0)<Speaker>Helian</Speaker>||:Mr. Kryuger... 
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Mr. Kryuger... 
 ()||:A heavily-wounded Kryuger leans against the wall beside Helian, his face ashen.
-NPC-Helian(1)<Speaker>Helian</Speaker>||:Please hang on, Mr. Kryuger.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:Don't cry, Helian. Today should have been a happy one.
-NPC-Helian(1)<Speaker>Helian</Speaker>||:What do you mean happy? It's a terrible day... 
+NPC-Helian(1)<Speaker>Хелиан</Speaker>||:Please hang on, Mr. Kryuger.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Don't cry, Helian. Today should have been a happy one.
+NPC-Helian(1)<Speaker>Хелиан</Speaker>||:What do you mean happy? It's a terrible day... 
 ()||:Kryuger's hand trembles as he raises it and feels around inside his coat.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:What are you looking for? I'll help you find it.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:No. If nothing else, I must give this one thing to you in person.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:What are you looking for? I'll help you find it.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:No. If nothing else, I must give this one thing to you in person.
 ()||<SE1>AVG_20Winter_Book</SE1>:Kryuger hands a bloodstained envelope to Helian. +When she opens it, she sees a plain, ordinary notice inside.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:"Dear Miss Helian," +"We are very pleased to inform you that Griffin & Kryuger PMC has decided to officially hire you as a permanent employee." +"Your employment starts from today, until forever." +This is... 
-NPC-Helian(0);NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:As long as our base still exists, we will protect you forever. +That way, you won't have to force yourself to go to mixers or whatever. +You will always have a place you can turn to.
-NPC-Helian(0)<Speaker>Helian</Speaker>;NPC-Kyruger(0)||:... 
-NPC-Helian(1)<Speaker>Helian</Speaker>||:I thought you hated words like "always" and "forever". You even scolded me for saying "always" when I first started my job.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||<黑屏1>:Haha... 
-()<Speaker>Helian</Speaker>||<黑屏2><回忆><BIN>9</BIN>:Good morning, Mr. Kryuger. I am Helian. I will be your adjutant starting from today.
-()<Speaker>Kryuger</Speaker>||:Good. I hope you'll be worthy of my trust.
-()<Speaker>Helian</Speaker>||:You can always trust me, Mr. Kryuger.
-()<Speaker>Kryuger</Speaker>||<黑屏1>:Hey, newbie. Don't use words like "always" or "forever" so casually.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||<黑屏2><关闭蒙版><BIN>47</BIN>:You proved yourself to me through your actions. +And you taught me that "forever" isn't a measurement of time, but—
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:"Dear Miss Helian," +"We are very pleased to inform you that Griffin & Kryuger PMC has decided to officially hire you as a permanent employee." +"Your employment starts from today, until forever." +This is... 
+NPC-Helian(0);NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:As long as our base still exists, we will protect you forever. +That way, you won't have to force yourself to go to mixers or whatever. +You will always have a place you can turn to.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>;NPC-Kyruger(0)||:... 
+NPC-Helian(1)<Speaker>Хелиан</Speaker>||:I thought you hated words like "always" and "forever". You even scolded me for saying "always" when I first started my job.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||<黑屏1>:Haha... 
+()<Speaker>Хелиан</Speaker>||<黑屏2><回忆><BIN>9</BIN>:Good morning, Mr. Kryuger. I am Helian. I will be your adjutant starting from today.
+()<Speaker>Крюгер</Speaker>||:Good. I hope you'll be worthy of my trust.
+()<Speaker>Хелиан</Speaker>||:You can always trust me, Mr. Kryuger.
+()<Speaker>Крюгер</Speaker>||<黑屏1>:Hey, newbie. Don't use words like "always" or "forever" so casually.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||<黑屏2><关闭蒙版><BIN>47</BIN>:You proved yourself to me through your actions. +And you taught me that "forever" isn't a measurement of time, but—
 ()||:Kryuger points wordlessly at his heart.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:... 
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:This might be a really bad time for it, but I still want to tell you this. +Happy 10th work anniversary, Helian. +We were going to give you a surprise, but it got ruined.
-NPC-Helian(1)<Speaker>Helian</Speaker>||:Mr. Kryuger... Everyone... 
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:... 
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:This might be a really bad time for it, but I still want to tell you this. +Happy 10th work anniversary, Helian. +We were going to give you a surprise, but it got ruined.
+NPC-Helian(1)<Speaker>Хелиан</Speaker>||:Mr. Kryuger... Everyone... 
 ()||:Helian looks in surprise at the Dolls around her.
 NTW20Mod(0)<Speaker>NTW-20</Speaker>||:Sorry, Miss Helian, the cake's a mess now... 
 M1928A1(0)<Speaker>Thompson</Speaker>||:We spent all night setting things up, but the bastards blew it all to hell!
-NPC-Helian(1)<Speaker>Helian</Speaker>||:Thank you... +I'm happy to be able to spend my last moments with you... 
+NPC-Helian(1)<Speaker>Хелиан</Speaker>||:Thank you... +I'm happy to be able to spend my last moments with you... 
 ()||:As she hears the enemy clearing the passage of burning debris, Helian knows it's only a matter of time before they reach this place. Her tears roll down her soot-streaked cheeks.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:... +If today is my last day... 
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:Then we'll fight to the very end.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:Mr. Kryuger... 
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:... +If today is my last day... 
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Then we'll fight to the very end.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Mr. Kryuger... 
 ()||:Kryuger struggles to get to his feet, but the wounds on his back are too severe. Every attempt he makes to stand up only serves to open them up more.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:We haven't lost yet.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:... 
-NPC-Persica(1)<Speaker>Persica</Speaker>||:Kryuger, don't move anymore... 
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:No, we can't just give up like this.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:We haven't lost yet.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:... 
+NPC-Persica(1)<Speaker>Персика</Speaker>||:Kryuger, don't move anymore... 
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:No, we can't just give up like this.
 ()||:Helian helps support Kryuger, hoping to lay him down in a position which is better for his wounds. +Kryuger stubbornly tries to hoist himself up, and his repeated attempts to stand cause fresh blood to flow down Helian's arms.
-NPC-Helian(1)<Speaker>Helian</Speaker>||:Please... Mr. Kryuger... 
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:Up!
+NPC-Helian(1)<Speaker>Хелиан</Speaker>||:Please... Mr. Kryuger... 
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Up!
 ()||<BGM>BGM_Empty</BGM><SE1>AVG_Water_Drip</SE1>:Helian's head droops down, and her tears splash on the floor.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||<SE1>AVG_Fighter_Passby</SE1>:Helian... 
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||<SE1>AVG_Fighter_Passby</SE1>:Helian... 
 ()||:Kryuger sits back up on the ground and sighs heavily. +The Dolls gather around in a group hug. No words are said.
 ()||:Kaboom! +The ground trembles like a rocking cradle amidst the constant bombardments.
 M1928A1(0)<Speaker>Thompson</Speaker>||:Those are bombers... 
 ()||<BIN>46</BIN>:Whoosh... The emergency power comes back on and the lifts can be used.
-NPC-Helian(0)<Speaker>Helian</Speaker>||<BGM>GF_21summer_battle_4</BGM>:They...They did it... +Tokarev? MP-443? PPK? Ribeyrolles?
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||<BGM>GF_21summer_battle_4</BGM>:They...They did it... +Tokarev? MP-443? PPK? Ribeyrolles?
 ()||:On the tactical tablet, the pings which represent them are dark.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:Don't let their sacrifice go to waste. We must carry on.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:Let's fall back to Basement 3 and get you bandaged.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:No, the tables have turned for us.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:What?!
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:Didn't you hear that? Those were bomber planes! +Our surface structures have all been destroyed. The only ones who would launch bombers are our reinforcements.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:And if they're not, then we're all finished. We have no way to make a comeback from this... 
-NPC-Persica(0)<Speaker>Persica</Speaker>||:Yeah, keep fighting. I've been running all night, I can't move anymore... +If they really are reinforcements, remember to come down and get me.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:So, what's your decision?
-NPC-Helian(0)<Speaker>Helian</Speaker>||:... +I decide to trust you, Mr. Kryuger.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:Activate the AR Team Dummies, Persica. But if you don't follow us, I can't guarantee they'll still be usable after this.
-NPC-Persica(1)<Speaker>Persica</Speaker>||:What? No way! I'll control them!
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||<黑点1>:Everyone, listen up! Head upwards and fight our way out! Our reinforcements have arrived!
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Don't let their sacrifice go to waste. We must carry on.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Let's fall back to Basement 3 and get you bandaged.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:No, the tables have turned for us.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:What?!
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Didn't you hear that? Those were bomber planes! +Our surface structures have all been destroyed. The only ones who would launch bombers are our reinforcements.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:And if they're not, then we're all finished. We have no way to make a comeback from this... 
+NPC-Persica(0)<Speaker>Персика</Speaker>||:Yeah, keep fighting. I've been running all night, I can't move anymore... +If they really are reinforcements, remember to come down and get me.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:So, what's your decision?
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:... +I decide to trust you, Mr. Kryuger.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Activate the AR Team Dummies, Persica. But if you don't follow us, I can't guarantee they'll still be usable after this.
+NPC-Persica(1)<Speaker>Персика</Speaker>||:What? No way! I'll control them!
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||<黑点1>:Everyone, listen up! Head upwards and fight our way out! Our reinforcements have arrived!

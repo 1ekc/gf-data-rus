@@ -1,178 +1,178 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<BGM>10299</BGM><BIN>799</BIN><黑点2><CGDelay>0.7</CGDelay>:
-()<Speaker>Commander</Speaker>||:We won.
+()<Speaker>Командир</Speaker>||:We won.
 ()<Speaker></Speaker>||:On the ledge halfway up the mountain, the Commander, Kuro, and Mityl stand victorious over Hecate and her Blackgold squad. 
 ()<Speaker></Speaker>||<SE1>AVG_Creep</SE1>:The battle ends. The box is pulled up and set aside.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:We actually won!
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker><Shake>||:Hahahahaha... I told you... cough... told you we're strong!
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||<CGDelay>0.5</CGDelay>:
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:You may leave.
-()<Speaker>Blackgold Operative</Speaker>||:Captain—
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||<SE1>ClothingUp</SE1>:Stand down.
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:We actually won!
+NPC-MDR_AB(0)<Speaker>Куро</Speaker><Shake>||:Hahahahaha... I told you... cough... told you we're strong!
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||<CGDelay>0.5</CGDelay>:
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:You may leave.
+()<Speaker>Оперативник Блэкголда</Speaker>||:Captain—
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||<SE1>ClothingUp</SE1>:Stand down.
 ()<Speaker></Speaker>||:A Blackgold operative steps forward to speak, but Hecate shuts them down.
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:Next time we meet, you better hope you don't run out of luck.
-NPC-Hecate_AB(0)<Speaker>Commander</Speaker><同时置暗>||:Thanks.
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:Next time we meet, you better hope you don't run out of luck.
+NPC-Hecate_AB(0)<Speaker>Командир</Speaker><同时置暗>||:Thanks.
 ()<Speaker></Speaker>||:Now that the fight is over, the three gather around the box, watching as Blackgold begins to withdraw.
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:Let's go.
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:Let's go.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Hecate slings her weapon across her back and turns without another word.
 ()<Speaker></Speaker>||:The four operatives follow her lead. But then...
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:Watch out!
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:Watch out!
 ()<Speaker></Speaker>||<震屏3><SE1>AVG_rifle_finalshot_n</SE1><CGDelay>0.2</CGDelay>:
 ()<Speaker></Speaker>||<SE1>AVG_rifle_finalshot_n</SE1>:The Blackgold operative who tried to argue earlier hangs back, and just when everyone lowers their guard, he raises his weapon and fires at Kuro, who is the closest to the box.
 ()<Speaker></Speaker>||:Kuro dives and rolls aside just in time, dodging the incoming rounds. However—
-()<Speaker>Commander</Speaker>||:!
+()<Speaker>Командир</Speaker>||:!
 ()<Speaker></Speaker>||<震屏3><SE1>AVG_Cloak_Whoosh</SE1>:She's too close to the cliff's edge. The bullets force her back step by step until she slips and falls.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position><Shake>||:<size=50>AAAAH!</size>
-()<Speaker>Commander</Speaker>||:Hold on!
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position><Shake>||:<size=50>AAAAH!</size>
+()<Speaker>Командир</Speaker>||:Hold on!
 ()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=50000%%delay=0%%range=1</controll_shake><SE1>Rope</SE1>:The safety rope linking Kuro to Mityl and the Commander snaps taut, yanking them toward the cliff. 
 ()<Speaker></Speaker>||<SE1>AVG_Creep</SE1>:The Commander can't keep their footing and gets dragged forward.
 ()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=2%%delay=0%%range=3</controll_shake>:At the back, Mityl clamps her hands around the rope, straining against the pull, her body arched to the limit as she slides several meters, trying to stop the fall.
 ()<Speaker></Speaker>||<SE1>AVG_Zipper</SE1>:The Commander's hands scrape across the rock, leaving blood in their wake before they finally grab a patch of wild grass on the edge, just enough to hold.
-()<Speaker>Commander</Speaker>||:Are you okay?
+()<Speaker>Командир</Speaker>||:Are you okay?
 ()<Speaker></Speaker>||:Dangling from the cliff, with only their arms keeping them up, the Commander glances down.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker><Shake>||:<size=50>I'm okay!</size>
+NPC-MDR_AB(0)<Speaker>Куро</Speaker><Shake>||:<size=50>I'm okay!</size>
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:Suspended in mid-air five meters below the ledge, Kuro sways dangerously with nothing but the rope to support her.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position><Shake>||:What are you doing? We already won the bet!
-()<Speaker>Blackgold Operative</Speaker>||:Captain, the box is safe! They can't use it to threaten us anymore. We should grab it and go while they're distracted.
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:...
-()<Speaker>Blackgold Operative</Speaker>||:...If their box is real, we can't let them go so easily.
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position><Shake>||:What are you doing? We already won the bet!
+()<Speaker>Оперативник Блэкголда</Speaker>||:Captain, the box is safe! They can't use it to threaten us anymore. We should grab it and go while they're distracted.
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:...
+()<Speaker>Оперативник Блэкголда</Speaker>||:...If their box is real, we can't let them go so easily.
 ()<Speaker></Speaker>||:Hecate stays silent. She watches the three figures hanging by a single rope, fighting to stay alive, then looks toward the box resting quietly at the edge of the ledge.
 ()<Speaker></Speaker>||:The operative urges her again. The others hesitate, but clearly, they're tempted too.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:You promised!
-()<Speaker>Blackgold Operative</Speaker>||:Captain!
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:You promised!
+()<Speaker>Оперативник Блэкголда</Speaker>||:Captain!
 ()<Speaker></Speaker>||<SE1>AVG_footsteps_woodfloor</SE1>:Hecate walks up to the box. The operative's eyes glint in triumph. Meanwhile, Mityl clings desperately to the rope, unable to move, helpless to intervene.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position><Shake>||<SE1>Rope</SE1>:Hurry!
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position><Shake>||<SE1>Rope</SE1>:Hurry!
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Still dangling off the cliff, the Commander tries desperately to climb up, but Kuro's weight makes it impossible.
 ()<Speaker></Speaker>||<SE1>Stop_AVG_loop</SE1><BGM>BGM_Empty</BGM>:Unexpectedly, Hecate doesn't touch the box. She walks to the cliff's edge and stands in front of the Commander.
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:The scene feels all too familiar.
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:The scene feels all too familiar.
 ()<Speaker></Speaker>||<SE1>AVG_Creep</SE1>:The Commander's legs flail in the air as they struggle to find a foothold on the steep rock wall—only to send pebbles tumbling down. They glance up at Hecate and crack a tired grin.
-()<Speaker>Commander</Speaker>||:Yeah... Definitely getting a sense of déjà vu.
+()<Speaker>Командир</Speaker>||:Yeah... Definitely getting a sense of déjà vu.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BGM>10295</BGM><黑屏2><回忆><BIN>799</BIN><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||:Four years ago.
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:Don't hurt the hostage.
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:Don't hurt the hostage.
 ()<Speaker></Speaker>||:The Commander and Hecate have just cornered a group of retreating kidnappers on a cliff. Three are down, while one remains.
-()<Speaker>Kidnapper</Speaker>||<SE1>Rope</SE1>:Don't come any closer! Or I'm taking him with me!
+()<Speaker>Похититель</Speaker>||<SE1>Rope</SE1>:Don't come any closer! Or I'm taking him with me!
 ()<Speaker></Speaker>||:The last kidnapper has the unconscious hostage tied to him. In his right hand is a paratrooper knife, its blade pressed firmly against the safety rope.
-()<Speaker>Kidnapper</Speaker>||:Let me down safely.
+()<Speaker>Похититель</Speaker>||:Let me down safely.
 ()<Speaker></Speaker>||:They're still 50 meters above the ground. If they fall, the hostage won't survive.
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:Stay calm.
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:Stay calm.
 ()<Speaker></Speaker>||:Hecate gazes at the infrared laser point hovering on the kidnapper's face.
 ()<Speaker></Speaker>||<SE1>AVG_Bullet_Hit_Body</SE1><SE1>AVG_rifle_finalshot_n</SE1><震屏3>:Bang! A gunshot cracks through the air. A sniper bullet has taken him clean. His hand falls open, losing grip on the knife.
 ()<Speaker></Speaker>||<SE1>AVG_XXS_kick</SE1>:
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The Commander smiles, pulls out a flashlight, and signals downward with a series of long and short flashes.
 ()<Speaker></Speaker>||:A familiar voice responds from below.
-()<Speaker>Old Friend</Speaker>||:Heh! I'm coming up.
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:Care to explain?
-()<Speaker>Commander</Speaker>||:Old war buddy.
-()<Speaker>Commander</Speaker>||:We planned this—he slipped away from the main unit to back us up.
-()<Speaker>Commander</Speaker>||:See? I told you—you need teammates on the battlefield.
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:...You did good this time, I'll give you that.
+()<Speaker>Старый друг</Speaker>||:Heh! I'm coming up.
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:Care to explain?
+()<Speaker>Командир</Speaker>||:Old war buddy.
+()<Speaker>Командир</Speaker>||:We planned this—he slipped away from the main unit to back us up.
+()<Speaker>Командир</Speaker>||:See? I told you—you need teammates on the battlefield.
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:...You did good this time, I'll give you that.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<SE1>AVG_Creep</SE1><黑屏2><BIN>9</BIN>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>799</BIN><回忆>:
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The Commander's friend climbs up. Together, the three remove the hostage from the dead kidnapper and strap them securely to Hecate's back.
-()<Speaker>Old Friend</Speaker>||:Can you carry him? Want me to? I can take the weight
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:No need.
-()<Speaker>Commander</Speaker>||:Ha, don't mind her. She's always like that.
+()<Speaker>Старый друг</Speaker>||:Can you carry him? Want me to? I can take the weight
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:No need.
+()<Speaker>Командир</Speaker>||:Ha, don't mind her. She's always like that.
 ()<Speaker></Speaker>||:They're still on the mountainside, and climbing up with an unconscious hostage is nearly impossible. They decide to rappel down and rejoin the main force later.
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:Ready?
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:Ready?
 ()<Speaker></Speaker>||:Hecate checks the straps securing the hostage, then she adjusts her own rope and prepares to descend.
 ()<Speaker></Speaker>||:The Commander and their friend are already roped together, like old times.
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:The Commander tugs the rope tight.
-()<Speaker>Commander</Speaker>||:Let's move.
+()<Speaker>Командир</Speaker>||:Let's move.
 ()<Speaker></Speaker>||:As Hecate begins her descent, the friend calls out to her, only to stutter hesitantly.
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:Just spit it out.
-()<Speaker>Old Friend</Speaker>||:Your CO said... the first to succeed gets to join the military and leave Kamona. Is it true?
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:Just spit it out.
+()<Speaker>Старый друг</Speaker>||:Your CO said... the first to succeed gets to join the military and leave Kamona. Is it true?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Hecate shoots the Commander a meaningful look, then answers as she rappels down.
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:Ask him yourself.
-()<Speaker>Old Friend</Speaker>||:Ask him? So it's true? We can really leave Kamona?
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:Ask him yourself.
+()<Speaker>Старый друг</Speaker>||:Ask him? So it's true? We can really leave Kamona?
 ()<Speaker></Speaker>||<SE1>AVG_Zipper</SE1>:Hecate is already two meters down, and proceeds to ignore the questions.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The Commander pats their friend on the shoulder.
-()<Speaker>Commander</Speaker>||:Let's just get back down first. We'll have our chance.
-()<Speaker>Old Friend</Speaker>||:...
+()<Speaker>Командир</Speaker>||:Let's just get back down first. We'll have our chance.
+()<Speaker>Старый друг</Speaker>||:...
 ()<Speaker></Speaker>||:The operator has a long scar over his right eye—a wound from a past mission. He almost lost the eye saving the Commander.
 ()<Speaker></Speaker>||:Now, he narrows it slightly, trying to make out the Commander's face in the dark.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Then he also smacks the Commander on the shoulder—just like before.
-()<Speaker>Old Friend</Speaker>||:Go ahead. I'll follow.
+()<Speaker>Старый друг</Speaker>||:Go ahead. I'll follow.
 ()<Speaker></Speaker>||:The Commander turns and follows Hecate down the cliff, descending slowly with the rope.
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Knife_Whoosh</SE1>:The operator left behind pulls out his paratrooper knife from inside his coat.
-()<Speaker>Old Friend</Speaker>||<CGDelay>0.3</CGDelay>:I'm sorry... but I won't die in the Dark Zone.
+()<Speaker>Старый друг</Speaker>||<CGDelay>0.3</CGDelay>:I'm sorry... but I won't die in the Dark Zone.
 ()<Speaker></Speaker>||<SE1>AVG_Cut_Watermelon</SE1><BIN>9</BIN><CGDelay>0.7</CGDelay>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<SE1>AVG_flag</SE1><黑屏2><BIN>9</BIN><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||:They're falling...
 ()<Speaker></Speaker>||:The Commander feels their body plummeting through the air, but their soul seems to float free.
 ()<Speaker></Speaker>||:They see their friend's face—a twisted mix of excitement and fear. The bloodied paratrooper knife in his hand must have slipped during the cut, slicing his own hand in the process.
-()<Speaker>Commander</Speaker>||:<color=#A9A9A9>I was wrong.</color>
+()<Speaker>Командир</Speaker>||:<color=#A9A9A9>I was wrong.</color>
 ()<Speaker></Speaker>||:The Commander shuts their eyes.
 ()<Speaker></Speaker>||<SE1>Stop_AVG_loop</SE1>:Then—suddenly, they stop falling.
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:A tremendous force tugs at their right arm, halting their descent.
 ()<Speaker></Speaker>||:The Commander opens their eyes. Hecate is gripping them tightly from just below the cliff edge.
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:Next time, would you still entrust your life to someone else?
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:Next time, would you still entrust your life to someone else?
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<关闭蒙版><黑屏2><BIN>799</BIN><CGDelay>0.5</CGDelay>:
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||<BGM>BGM_Empty</BGM>:So after all that, why haven't you changed?
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||<BGM>BGM_Empty</BGM>:So after all that, why haven't you changed?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Hecate crouches at the edge, looking down at the Commander—and the safety rope that links them to Mityl and Kuro.
-()<Speaker>Blackgold Operative</Speaker>||:Captain.
+()<Speaker>Оперативник Блэкголда</Speaker>||:Captain.
 ()<Speaker></Speaker>||:The Blackgold operative who attacked earlier walks up.
-()<Speaker>Blackgold Operative</Speaker>||:The cargo is secured. What about them? Should we...
+()<Speaker>Оперативник Блэкголда</Speaker>||:The cargo is secured. What about them? Should we...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:He makes a slashing gesture.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:<size=50>Hecate! You promised you'd let us go!</size>
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:<size=50>Hecate! You promised you'd let us go!</size>
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:Mityl is still on the ledge, barely managing to support Kuro and the Commander's combined weight. She can do nothing else but yell.
-()<Speaker>Commander</Speaker>||:Whether I've changed or not... you certainly have.
-()<Speaker>Commander</Speaker>||:Looks like you haven't been having a good time at Blackgold Universal.
+()<Speaker>Командир</Speaker>||:Whether I've changed or not... you certainly have.
+()<Speaker>Командир</Speaker>||:Looks like you haven't been having a good time at Blackgold Universal.
 ()<Speaker></Speaker>||:The Commander rambles on, trying to distract Hecate. While speaking, they flick a slim blade from their boot and try to wedge it into the rock face to gain some footing.
 ()<Speaker></Speaker>||<震屏3><BIN>798</BIN><SE1>AVG_Zipper</SE1>:But the clump of wild grass they've been using as a handhold gives way, and they fall again.
-()<Speaker>Commander</Speaker>||:!
+()<Speaker>Командир</Speaker>||:!
 ()<Speaker></Speaker>||<BIN>9</BIN><SE1>AVG_Slap</SE1>:
 ()||<黑点1>:
 ()<Speaker></Speaker>||<SE1>Rope</SE1><BIN>795</BIN><黑点2><CGDelay>0.7</CGDelay>:
 ()<Speaker></Speaker>||<BGM>BGM_carmona</BGM>:Hecate catches the rope.
-()<Speaker>Commander</Speaker>||:You...
+()<Speaker>Командир</Speaker>||:You...
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:Veins bulge in her forearms. Supporting the Commander and Kuro's combined weight is clearly pushing her strength.
-()<Speaker>Hecate</Speaker>||:Shut up.
-()<Speaker>Mityl</Speaker>||:Are you two alright?!
+()<Speaker>Геката</Speaker>||:Shut up.
+()<Speaker>Митиль</Speaker>||:Are you two alright?!
 ()<Speaker></Speaker>||:With Hecate's help, Mityl grabs hold of the rope again. She's still visibly shaken from the near-disaster.
-()<Speaker>Mityl</Speaker><Position>0,-50</Position>||:Get up here already!
-()<Speaker>Blackgold Operative</Speaker>||:Captain?
+()<Speaker>Митиль</Speaker><Position>0,-50</Position>||:Get up here already!
+()<Speaker>Оперативник Блэкголда</Speaker>||:Captain?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Hecate ignores her subordinate. She extends a hand to the Commander.
-()<Speaker>Hecate</Speaker>||:Stop wasting time.
-()<Speaker>Commander</Speaker>||:...Haha... hahahaha...
+()<Speaker>Геката</Speaker>||:Stop wasting time.
+()<Speaker>Командир</Speaker>||:...Haha... hahahaha...
 ()<Speaker></Speaker>||:...The Commander lets out a breathless laugh instead of grabbing it immediately.
-()<Speaker>Commander</Speaker>||:I take back what I said—you haven't changed a bit either.
-()<Speaker>Kuro</Speaker>||:Hey, do you two mind? I'm still dangling down here!
+()<Speaker>Командир</Speaker>||:I take back what I said—you haven't changed a bit either.
+()<Speaker>Куро</Speaker>||:Hey, do you two mind? I'm still dangling down here!
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:Kuro's voice floats up from below, the safety rope swaying with her weight.
 ()<Speaker></Speaker>||<SE1>AVG_Creep</SE1>:The Commander braces their left hand against the cliff's edge and clasps Hecate's hand with their right, using it to pull upward.
-()<Speaker>Commander</Speaker>||<CGDelay>0.5</CGDelay>:Thanks.
+()<Speaker>Командир</Speaker>||<CGDelay>0.5</CGDelay>:Thanks.
 ()||<黑点1><SE1>AVG_Cloak_Whoosh</SE1>:
 ()<Speaker></Speaker>||<黑点2><BIN>799</BIN><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||:At last, they make it back up. Mityl immediately secures the safety rope to a nearby rock, ensuring there won't be another mishap.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:You scared the hell out of me.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:Sorry. My mistake.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:I'm just glad you're okay.
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:You scared the hell out of me.
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:Sorry. My mistake.
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:I'm just glad you're okay.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:She pulls Kuro into a big hug. Kuro squirms out of her arms.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:Hey, the Blackgold team is still here.
-()<Speaker>Commander</Speaker>||:So, what now?
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:That's none of your concern.
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:Hey, the Blackgold team is still here.
+()<Speaker>Командир</Speaker>||:So, what now?
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:That's none of your concern.
 ()<Speaker></Speaker>||:Hecate prepares her team for departure. The operative who tried to ambush them is silent now, head bowed and subdued.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:She looks back at the three of them one last time—the Commander and Kuro remain on alert beside the box, while Mityl double-checks everyone's safety ropes. Hecate tightens the strap on her gun holster.
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||<CGDelay>0.5</CGDelay>:Your taste in teammates has improved in the last four years.
-NPC-Hecate_AB(0)<Speaker>Hecate</Speaker>||:Next time we meet, we'll settle it for real.
-NPC-Hecate_AB(0)<Speaker>Commander</Speaker><同时置暗>||:Until then.
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||<CGDelay>0.5</CGDelay>:Your taste in teammates has improved in the last four years.
+NPC-Hecate_AB(0)<Speaker>Геката</Speaker>||:Next time we meet, we'll settle it for real.
+NPC-Hecate_AB(0)<Speaker>Командир</Speaker><同时置暗>||:Until then.
 ()<Speaker></Speaker>||:Hecate and her squad depart.
 ()<Speaker></Speaker>||:The Commander notices the raw, bloody gash on Hecate's forearm—clearly scraped when she grabbed the rope earlier. None of her subordinates dare say a word about it.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Turning back, the Commander sees Mityl tending to Kuro's injuries. Kuro swears and complains, but she still sits obediently, letting Mityl's clumsy hands work the bandages.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:Ow, ow, ow—careful!
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:I AM being careful!
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker><Shake>||:Try being on the receiving end!
-NPC-MDR_AB(0)<Speaker>Commander</Speaker><同时置暗>||:You okay?
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:It's no big deal.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:Just a scratch on my leg. What I really want to know is—how did you know Hecate would let us go?
-()<Speaker>Commander</Speaker>||:...
-()<Speaker>Commander</Speaker>||:...Because I wagered she's still the same as she was four years ago.
-()<Speaker>Commander</Speaker>||<CGDelay>0.5</CGDelay>:Gather your gear. Let's talk on the move. We don't have much time.
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:Ow, ow, ow—careful!
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:I AM being careful!
+NPC-MDR_AB(0)<Speaker>Куро</Speaker><Shake>||:Try being on the receiving end!
+NPC-MDR_AB(0)<Speaker>Командир</Speaker><同时置暗>||:You okay?
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:It's no big deal.
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:Just a scratch on my leg. What I really want to know is—how did you know Hecate would let us go?
+()<Speaker>Командир</Speaker>||:...
+()<Speaker>Командир</Speaker>||:...Because I wagered she's still the same as she was four years ago.
+()<Speaker>Командир</Speaker>||<CGDelay>0.5</CGDelay>:Gather your gear. Let's talk on the move. We don't have much time.
 ()||<黑点1>:

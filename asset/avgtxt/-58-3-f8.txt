@@ -4,30 +4,30 @@ NPC-SCR(2)<Speaker>SCR</Speaker><scan><通讯框>||<BGM>GF_EV9_Intermission</BGM
 NPC-SCR(2)<scan><通讯框>;Contender(0)<Speaker>Contender</Speaker><scan><通讯框>||:<color=#00CCFF>Clear!</color>
 NPC-SCR(2)<scan><通讯框>;M26MASS(0)<Speaker>M26MASS</Speaker><Position>-200,80</Position><scan><通讯框>||:<color=#00CCFF>No hostiles spotted!</color>
 NPC-SCR(2)<Speaker>SCR</Speaker><scan><通讯框>;M26MASS(0)<Position>-200,80</Position><scan><通讯框>||:<color=#00CCFF>Why are there fewer enemies the higher we go?</color>
-NPC-SCR(2)<scan><通讯框>;NPC-SCAR-L(0)<Speaker>Aliana</Speaker>||:Position check.
+NPC-SCR(2)<scan><通讯框>;NPC-SCAR-L(0)<Speaker>Алиана</Speaker>||:Position check.
 NPC-SCR(0)<Speaker>SCR</Speaker><scan><通讯框>;NPC-SCAR-L(0)||:<color=#00CCFF>Level 69.</color>
 NPC-SCR(0)<scan><通讯框>;Contender(0)<Speaker>Contender</Speaker><scan><通讯框>||:<color=#00CCFF>Level 68.</color>
 NPC-SCR(0)<scan><通讯框>;M26MASS(0)<Speaker>M26MASS</Speaker><Position>-200,80</Position><scan><通讯框>||:<color=#00CCFF>Level 69.</color>
 NPC-SCR(0);M82A1(0)<Speaker>M82A1</Speaker><scan><通讯框>||:<color=#00CCFF>Level 65.</color>
-NPC-SCR(0);NPC-SCAR-L(0)<Speaker>Aliana</Speaker>||:...Hold position. Find cover immediately.
+NPC-SCR(0);NPC-SCAR-L(0)<Speaker>Алиана</Speaker>||:...Hold position. Find cover immediately.
 NPC-SCR(4)<Speaker>SCR</Speaker><scan><通讯框>;NPC-SCAR-L(0)||:<color=#00CCFF>Why is there such a big difference when we're all together?</color> +<color=#00CCFF>Leader, what's your position?</color>
-NPC-SCR(0)<scan><通讯框>;NPC-SCAR-L(0)<Speaker>Aliana</Speaker>||<黑屏1>:...My locator puts me at level 70. +We need electronic support.
+NPC-SCR(0)<scan><通讯框>;NPC-SCAR-L(0)<Speaker>Алиана</Speaker>||<黑屏1>:...My locator puts me at level 70. +We need electronic support.
 ()<Speaker></Speaker>||<BIN>72</BIN><黑屏2><SE1>AVG_tele_connect</SE1>:...Inside the Muromets Conference Room.
-BossJustice(0)<Speaker>Judge</Speaker>||:Fe56-D has disarmed the Western Tower. They encountered practically no resistance. +Team C is moving up to assist Daybreak. They've also activated the sensitive site exploitation system to search for the mission objective.
-NPC-SCAR-L(0)<Speaker>Aliana</Speaker>||:Daybreak is working their way up the Eastern Tower and just made contact with Bramedb.
+BossJustice(0)<Speaker>Судья</Speaker>||:Fe56-D has disarmed the Western Tower. They encountered practically no resistance. +Team C is moving up to assist Daybreak. They've also activated the sensitive site exploitation system to search for the mission objective.
+NPC-SCAR-L(0)<Speaker>Алиана</Speaker>||:Daybreak is working their way up the Eastern Tower and just made contact with Bramedb.
 AR18(2)<Speaker>AR-18</Speaker><scan><通讯框>;NPC-SCAR-L(0)||:<color=#00CCFF>Were there any losses?</color>
-AR18(2)<Position>0,120</Position><scan><通讯框>;NPC-SCAR-L(0)<Speaker>Aliana</Speaker>||:Team B lost two people, but Daybreak can still fight.
+AR18(2)<Position>0,120</Position><scan><通讯框>;NPC-SCAR-L(0)<Speaker>Алиана</Speaker>||:Team B lost two people, but Daybreak can still fight.
 AR18(2)<Speaker>AR-18</Speaker><scan><通讯框>;NPC-SCAR-L(0)||:<color=#00CCFF>Understood.</color>
-AR18(2)<scan><通讯框>;NPC-SCAR-L(0)<Speaker>Aliana</Speaker>||:Also, we're having a problem with our positioning.
+AR18(2)<scan><通讯框>;NPC-SCAR-L(0)<Speaker>Алиана</Speaker>||:Also, we're having a problem with our positioning.
 AR18(2)<Speaker>AR-18</Speaker><scan><通讯框>;NPC-SCAR-L(0)||:<color=#00CCFF>I'm not picking up any signal issues.</color>
-AR18(2)<scan><通讯框>;NPC-SCAR-L(0)<Speaker>Aliana</Speaker>||:We can't identify the cause. Requesting Taraxacum to help provide signal stability and positioning.
+AR18(2)<scan><通讯框>;NPC-SCAR-L(0)<Speaker>Алиана</Speaker>||:We can't identify the cause. Requesting Taraxacum to help provide signal stability and positioning.
 AR18(2)<Speaker>AR-18</Speaker><scan><通讯框>||:<color=#00CCFF>Commander, Daybreak is requesting Taraxacum's assistance.</color>
-()<Speaker>Commander</Speaker>||:<color=#00CCFF>Granted, but you must guarantee Taraxacum's safety.</color>
+()<Speaker>Командир</Speaker>||:<color=#00CCFF>Granted, but you must guarantee Taraxacum's safety.</color>
 AR15Mod(0)<Speaker>ST AR-15</Speaker><scan><通讯框>||<黑屏1>:<color=#00CCFF>Understood.</color>
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><黑屏2><BIN>446</BIN>:...On the spiral staircase, Eastern Tower, Avernus.
-Nyto(1)<Speaker>Black Nyto</Speaker>||:Big Sister, we're picking up enemy signals.
-NytoWhite(0)<Speaker>White Nyto</Speaker><Position>0,50</Position>;Nyto(1)||:Find them.
-Nyto(1)<Speaker>Black Nyto</Speaker>||:They are—
+Nyto(1)<Speaker>Чёрная Нито</Speaker>||:Big Sister, we're picking up enemy signals.
+NytoWhite(0)<Speaker>Белая Нито</Speaker><Position>0,50</Position>;Nyto(1)||:Find them.
+Nyto(1)<Speaker>Чёрная Нито</Speaker>||:They are—
 ()<Speaker></Speaker>||<BGM>10106</BGM><SE1>AVG_Cut_Watermelon</SE1>:Before she can finish, the black-clad girl suddenly collapses in front of the white Nyto. +The white Nyto looks up in shock and finds a pair of eyes staring coldly back at her from the darkness...
 ()<Speaker></Speaker>||<SE1>AVG_Punch_Hit</SE1>:Thud. +The last Nyto hits the ground, and the stairs are silent again.
 HK416Mod(0)<Speaker>416</Speaker>||:All enemies eliminated.
@@ -35,32 +35,32 @@ G11Mod(0)<Speaker>Gr G11</Speaker>||:Hm... No more enemies.
 AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Copy.
 ()<Speaker></Speaker>||:Taraxacum spreads out, and ST AR-15 verifies that everyone is present.
 AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Taraxacum has arrived at the designated location.
-AR15Mod(0);NPC-SCAR-L(0)<Speaker>Aliana</Speaker><scan><通讯框>||:<color=#00CCFF>Copy that.</color>
+AR15Mod(0);NPC-SCAR-L(0)<Speaker>Алиана</Speaker><scan><通讯框>||:<color=#00CCFF>Copy that.</color>
 AR15Mod(5)<Speaker>ST AR-15</Speaker>;NPC-SCAR-L(0)||:... +Daybreak? Are your signals still being disrupted?
-AR15Mod(5);NPC-SCAR-L(0)<Speaker>Aliana</Speaker><scan><通讯框>||:<color=#00CCFF>Yes, and the disruption is getting worse.</color> +<color=#00CCFF>We're standing next to each other, but our positional readings show us as over 10 floors apart.</color>
-AR15Mod(5);Erma(13)<Position>0,50</Position><Speaker>Erma</Speaker><scan><通讯框>||:<color=#00CCFF>Mercury requests the current coordinates for Daybreak and Taraxacum.</color>
+AR15Mod(5);NPC-SCAR-L(0)<Speaker>Алиана</Speaker><scan><通讯框>||:<color=#00CCFF>Yes, and the disruption is getting worse.</color> +<color=#00CCFF>We're standing next to each other, but our positional readings show us as over 10 floors apart.</color>
+AR15Mod(5);Erma(13)<Position>0,50</Position><Speaker>Эрма</Speaker><scan><通讯框>||:<color=#00CCFF>Mercury requests the current coordinates for Daybreak and Taraxacum.</color>
 AR15Mod(0)<Speaker>ST AR-15</Speaker>;Erma(13)||:Already shared.
-AR15Mod(0);Erma(15)<Position>0,50</Position><Speaker>Erma</Speaker><scan><通讯框>||:<color=#00CCFF>I can definitely tell there's some kind of disruption going on, but the cause is unclear for the moment. All I can do is request that the field tech team provide assistance.</color>
+AR15Mod(0);Erma(15)<Position>0,50</Position><Speaker>Эрма</Speaker><scan><通讯框>||:<color=#00CCFF>I can definitely tell there's some kind of disruption going on, but the cause is unclear for the moment. All I can do is request that the field tech team provide assistance.</color>
 AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Roger that. Dandelion?
-NytoIsomer(3)<Speaker>Dandelion</Speaker>||:I can feel a massive energy fluctuation. +But we'll need to keep looking.
-Erma(13)<Position>0,50</Position><Speaker>Erma</Speaker><scan><通讯框>||:<color=#00CCFF>Understood. I'll send you the location of several regions of concentrated disruption.</color>
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:I can feel a massive energy fluctuation. +But we'll need to keep looking.
+Erma(13)<Position>0,50</Position><Speaker>Эрма</Speaker><scan><通讯框>||:<color=#00CCFF>Understood. I'll send you the location of several regions of concentrated disruption.</color>
 AR15Mod(3)<Speaker>ST AR-15</Speaker>||<黑屏1>:Alright, let's move on. +45 and 416, protect Dandelion. Gr G11, cover me as I advance.
 ()<Speaker></Speaker>||<黑屏2><BGM>BGM_Empty</BGM><SE1>AVG_Team_Running</SE1>:The squad moves swiftly and silently as they ascend the winding stairs. +They encounter practically zero enemies beyond the ones they met when they first arrived.
 G11Mod(0)<Speaker>Gr G11</Speaker>||:This place is huge... Aren't there more accurate maps of it?
 HK416Mod(0)<Speaker>416</Speaker>||:We're lucky to have even just a rough map.
 ()<Speaker></Speaker>||<BGM>GF_22W_BGM_1</BGM><闪屏><duration>1</duration><rate>10</rate><delay>1</delay><Pic></Pic><CG>569,446</CG></闪屏>:
-NytoIsomer(3)<Speaker>Dandelion</Speaker>||:Do you see that?
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:Do you see that?
 HK416Mod(0)<Speaker>416</Speaker>||:See what?
-NytoIsomer(3)<Speaker>Dandelion</Speaker>||:It's an iceberg.
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:It's an iceberg.
 G11Mod(0)<Speaker>Gr G11</Speaker>||:Nope, nothing like that. +We're still in Avernus...
-NytoIsomer(3)<Speaker>Dandelion</Speaker>||:Yes, I'm seeing an iceberg in Avernus. +Someone's calling out to me... They are calling me... Nimogen.
-NytoIsomer(4)<Speaker>Dandelion</Speaker>||:...Now that's a familiar feeling.
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:Yes, I'm seeing an iceberg in Avernus. +Someone's calling out to me... They are calling me... Nimogen.
+NytoIsomer(4)<Speaker>Данделион</Speaker>||:...Now that's a familiar feeling.
 AR15Mod(0)<Speaker>ST AR-15</Speaker>||:...
 ()<Speaker></Speaker>||:ST AR-15 immediately signals for everyone to stop.
 AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Do you see that?
 HK416Mod(0)<Speaker>416</Speaker>||:I don't even hear anything, let alone see anything.
 UMP45Mod(0)<Speaker>UMP45</Speaker>||:I think it's something only Dandelion can see.
-NytoIsomer(4)<Speaker>Dandelion</Speaker>||:I feel drawn to it... +That beautiful iceberg gleaming in the sunlight...
+NytoIsomer(4)<Speaker>Данделион</Speaker>||:I feel drawn to it... +That beautiful iceberg gleaming in the sunlight...
 ()<Speaker></Speaker>||:Dandelion's eyes grow unfocused as she stares blankly into the distance.
 AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Gr G11, 416, watch our surroundings. +45, come over to Dandelion with me.
 HK416Mod(0)<Speaker>416</Speaker>||:Time to work, Gr G11.
@@ -74,27 +74,27 @@ AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Then we've got no choice but to carry on
 AR15Mod(8)<Speaker>ST AR-15</Speaker>||:What's wrong?! 416!
 HK416Mod(0)<Speaker>416</Speaker>;AR15Mod(0)||:Gr G11, fall back! +15, we've got hostiles coming at us!
 AR15Mod(5)<Speaker>ST AR-15</Speaker>||:Break the connection now, Dandelion!
-NytoIsomer(3)<Speaker>Dandelion</Speaker>||:...
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:...
 AR15Mod(5)<Speaker>ST AR-15</Speaker>||:Dandelion!
 UMP45Mod(0)<Speaker>UMP45</Speaker>||:15!
 ()<Speaker></Speaker>||<SE1>AVG_Cloak_Whoosh</SE1><BGM>10254</BGM>:Whoosh— +A dark shadow descends out of the air and lands on the staircase. +Her movements are light, graceful, and almost soundless, but she emanates an oppressive aura that fills the air around her.
-NPC-MorridowNew(1)<Speaker>Morridow</Speaker>||:It's been a while. I see you lot haven't changed at all.
+NPC-MorridowNew(1)<Speaker>Морридоу</Speaker>||:It's been a while. I see you lot haven't changed at all.
 AR15Mod(5)<Speaker>ST AR-15</Speaker>||:416, Gr G11, get back here now! Prepare for battle!
 ()<Speaker></Speaker>||:In the blink of an eye, Morridow has already closed in on Dandelion.
-NPC-MorridowNew(1)<Speaker>Morridow</Speaker>||:Someone seems to have followed Nimogen's mind to a place they should not have gone.
+NPC-MorridowNew(1)<Speaker>Морридоу</Speaker>||:Someone seems to have followed Nimogen's mind to a place they should not have gone.
 AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Gr G11, covering fire!
 G11Mod(0)<Speaker>Gr G11</Speaker>||:Got it!
 ()<Speaker></Speaker>||<SE2>Gunfight</SE2>:A storm of bullets drives Morridow back, and she lands lightly on the ground.
-NPC-MorridowNew(1)<Speaker>Morridow</Speaker>||:You were lucky enough to beat me last time, but I won't let you off this time.
+NPC-MorridowNew(1)<Speaker>Морридоу</Speaker>||:You were lucky enough to beat me last time, but I won't let you off this time.
 AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Dandelion! Get out of there now... +45, you and Gr G11 cover her. 416 and I will—
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:Squeeze... Dandelion suddenly grabs ST AR-15's arm.
-NytoIsomer(3)<Speaker>Dandelion</Speaker>||:That wasn't an iceberg... It was a barrier preventing me from entering that lake. +As silent as the sea, yet utterly impregnable... +I wanted to enter, but could not.
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:That wasn't an iceberg... It was a barrier preventing me from entering that lake. +As silent as the sea, yet utterly impregnable... +I wanted to enter, but could not.
 HK416Mod(0)<Speaker>416</Speaker>||:Please tell me you understood that, 15.
 AR15Mod(3)<Speaker>ST AR-15</Speaker>||:... +Did you access the network of this place? Did you sense the consciousness of Paradeus or something?
-NytoIsomer(3)<Speaker>Dandelion</Speaker>||:"Only through connection did I finally understand that I could not become she who was expected." +"But her choice to accept all of us, to abandon her wish to become perfect was also what I wanted." +"The flowers of despair are about to bloom. There is little time."
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:"Only through connection did I finally understand that I could not become she who was expected." +"But her choice to accept all of us, to abandon her wish to become perfect was also what I wanted." +"The flowers of despair are about to bloom. There is little time."
 HK416Mod(0)<Speaker>416</Speaker>||:I don't care how important that's supposed to be. I need you to cover me, ST AR-15!
 AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Got it!
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:ST AR-15 shakes off Dandelion's hand and catches up with 416.
-NPC-MorridowNew(1)<Speaker>Morridow</Speaker>||:I have a suggestion— +Don't try to resist those pathetic minds. The more of them you kill, the stronger they become... +Until they devour every last one of you Dolls.
+NPC-MorridowNew(1)<Speaker>Морридоу</Speaker>||:I have a suggestion— +Don't try to resist those pathetic minds. The more of them you kill, the stronger they become... +Until they devour every last one of you Dolls.
 AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Get ready for battle! +Hailing all Muromets units! Taraxacum has engaged the enemy. It's Morridow! Requesting reinforcements!
 ()||<黑屏1>:

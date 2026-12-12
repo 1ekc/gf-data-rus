@@ -1,37 +1,37 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<BGM>BGM_TK_face</BGM><黑屏2><BIN>207</BIN><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||:The city of Marulos—an important hub in the eastern Dark Zone. Being in close proximity of both seaport and canal, its strategic transport connections draw all kinds of people chasing opportunity.
-()<Speaker>Vendor</Speaker>||<SE1>AVG_footsteps_woodfloor</SE1>:Hey, just finished a mission? Brought back anything good? I'll buy whatever you've got.
-()<Speaker>Commander</Speaker>||:Empty-handed this time. Maybe next run.
-()<Speaker>Vendor</Speaker>||:No goods? Then take a look at this fresh batch of gear. Fair prices, and it'll help you take down a few more bastards next time.
+()<Speaker>Продавец</Speaker>||<SE1>AVG_footsteps_woodfloor</SE1>:Hey, just finished a mission? Brought back anything good? I'll buy whatever you've got.
+()<Speaker>Командир</Speaker>||:Empty-handed this time. Maybe next run.
+()<Speaker>Продавец</Speaker>||:No goods? Then take a look at this fresh batch of gear. Fair prices, and it'll help you take down a few more bastards next time.
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2>:The Commander nods a polite thanks to the vendor and continues forward. On their left, two men are kicking someone pinned to the ground.
-()<Speaker>Man</Speaker>||<SE1>AVG_Combat_Hits</SE1><震屏3>:You dare steal my gun? You've got a death wish?
-()<Speaker>Downed Man</Speaker>||:N-no, please! Just lend me one, I'll take on a job! I swear I'll pay you back, double, triple!
-()<Speaker>Man</Speaker>||<SE1>AVG_Punch_Hit</SE1><震屏3>:For f*ck's sake! A loser like you's just gonna get killed and hand the reward to someone else.
+()<Speaker>Мужчина</Speaker>||<SE1>AVG_Combat_Hits</SE1><震屏3>:You dare steal my gun? You've got a death wish?
+()<Speaker>Сбитый человек</Speaker>||:N-no, please! Just lend me one, I'll take on a job! I swear I'll pay you back, double, triple!
+()<Speaker>Мужчина</Speaker>||<SE1>AVG_Punch_Hit</SE1><震屏3>:For f*ck's sake! A loser like you's just gonna get killed and hand the reward to someone else.
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2>:Turning another corner, the Commander spots two heavily armed operatives sitting on a stairwell, cracking open a can of food.
-()<Speaker>Special Operative</Speaker>||:That last client was so stingy. Promised us ten thousand Koens but gave only eight.
-()<Speaker>Special Operative</Speaker>||:Don't dwell on it. It's hard to find work these days.
+()<Speaker>Спецоперативник</Speaker>||:That last client was so stingy. Promised us ten thousand Koens but gave only eight.
+()<Speaker>Спецоперативник</Speaker>||:Don't dwell on it. It's hard to find work these days.
 ()||<黑点1><SE1>Stop_AVG_loop</SE1>:
 ()<Speaker></Speaker>||<黑点2><SE1>ClothingUp</SE1>:Two more streets. As the Commander approaches an intersection, they suddenly stop and duck behind a column.
-()<Speaker>Gangster</Speaker>||:Still no trace of whoever hit the outpost up north?
+()<Speaker>Гангстер</Speaker>||:Still no trace of whoever hit the outpost up north?
 ()<Speaker></Speaker>||:Two armed men walk past, deep in conversation, weapons bulging under their coats.
-()<Speaker>Gangster</Speaker>||:Nope. Heard it was some operative. (Spits) If that bastard dares show their face in Marulos, we'll get 'em sooner or later.
-()<Speaker>Commander</Speaker>||:...
+()<Speaker>Гангстер</Speaker>||:Nope. Heard it was some operative. (Spits) If that bastard dares show their face in Marulos, we'll get 'em sooner or later.
+()<Speaker>Командир</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:After the men disappear down the road, the Commander slips out from behind the column and heads quickly toward a nondescript building at the end of the street.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<SE1>AVG_BaseDoor_Open</SE1><黑屏2><BIN>9</BIN>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>794</BIN><Night><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||:It is an old warehouse that has been unused for some time. The lights are off, so it's impossible to see what's inside.
-()<Speaker>Commander</Speaker>||:This is the right address... Hm?
+()<Speaker>Командир</Speaker>||:This is the right address... Hm?
 ()<Speaker></Speaker>||:The Commander pauses, spotting a large cardboard box to the left.
 ()<Speaker></Speaker>||<关闭蒙版><SE1>AVG_21Winter_Open_Light</SE1><BGM>BGM_Empty</BGM>:Click. A warm light flickers on above, casting a soft glow—and a round little shadow—by the box.
 ()<Speaker>???</Speaker>||:Uh...
 ()<Speaker></Speaker>||<SE1>AVG_Creep</SE1><BGM>BGM_Sneak</BGM>:A girl with her hair in high buns stands up behind it, backpack slung over her shoulders, looking annoyed.
 NPC-P90_AB(0)<Speaker>???</Speaker><Position>0,-50</Position>||:This place is terrible for hiding!
-NPC-P90_AB(0)<Speaker>Commander</Speaker><Position>0,-50</Position><同时置暗>||:Come on out.
+NPC-P90_AB(0)<Speaker>Командир</Speaker><Position>0,-50</Position><同时置暗>||:Come on out.
 NPC-P90_AB(0)<Speaker>???</Speaker><Position>0,-50</Position>||:What?
 ()<Speaker></Speaker>||<震屏3><SE1>ClothingUp</SE1>:From the top of a nearby shelf, a black-clad girl flips down lightly, landing without a sound.
 NPC-MDR_AB(0)<Speaker>???</Speaker>||:How did you spot me?
@@ -41,57 +41,57 @@ NPC-MDR_AB(0)<Speaker>???</Speaker>||:You really thought a bag that big would be
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:She smugly waggles a camera in her hand.
 NPC-P90_AB(0)<Speaker>???</Speaker><Position>0,-50</Position>||:You! ...I was hidden just fine until they suddenly flipped on the lights... Who are you people?
 ()<Speaker></Speaker>||:The dusty warehouse falls into tense silence as the three size each other up.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:I'm Kuro. From your look, you're both operatives too?
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:I'm Kuro. From your look, you're both operatives too?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The girl with the high buns nods.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:Mityl.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:An anonymous client contacted me two days ago and told me to be here today to take a job.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:Same here.
-()<Speaker>Commander</Speaker>||:Me too. But I wasn't told there'd be others—
-()<Speaker>Female Voice</Speaker>||<BGM>BGM_Empty</BGM><SE1>AVG_tele_connect</SE1>:<color=#00CCFF>You're all here. Allow me to introduce myself—I'm the contractor for this mission.</color>
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:Mityl.
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:An anonymous client contacted me two days ago and told me to be here today to take a job.
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:Same here.
+()<Speaker>Командир</Speaker>||:Me too. But I wasn't told there'd be others—
+()<Speaker>Женский голос</Speaker>||<BGM>BGM_Empty</BGM><SE1>AVG_tele_connect</SE1>:<color=#00CCFF>You're all here. Allow me to introduce myself—I'm the contractor for this mission.</color>
 ()<Speaker></Speaker>||:A radio sitting on a cloth-draped box blinks red, active with the woman's voice.
-()<Speaker>Female Voice</Speaker>||:<color=#00CCFF>I need the three of you to work as a team. Your task is to deliver the cargo to Northridge.</color>
+()<Speaker>Женский голос</Speaker>||:<color=#00CCFF>I need the three of you to work as a team. Your task is to deliver the cargo to Northridge.</color>
 ()<Speaker></Speaker>||:Her sudden voice echoes sharply through the cramped space. The three gather around the box, eyes wary and uncertain.
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:Kuro steps up and grabs the radio.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:You didn't say there'd be other people.
-()<Speaker>Female Voice</Speaker>||:<color=#00CCFF>The cargo is... a bit unusual. Look under the cloth, just below the radio.</color>
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:You didn't say there'd be other people.
+()<Speaker>Женский голос</Speaker>||:<color=#00CCFF>The cargo is... a bit unusual. Look under the cloth, just below the radio.</color>
 ()<Speaker></Speaker>||<SE1>AVG_Cloak_Whoosh</SE1><震屏3><BGM>GF_EV9_Intermission</BGM>:Kuro pulls off the white dust cover, revealing a large rectangular container.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:This big?!
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:This big?!
 ()<Speaker></Speaker>||:The box is over a meter long, and nearly half as wide and tall. Definitely not something one person can handle alone.
-()<Speaker>Female Voice</Speaker>||:<color=#00CCFF>As you can see, transport is best done with three. This is based on our risk assessment.</color>
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:And the reward? We still split the same pay three ways?
-()<Speaker>Female Voice</Speaker>||:<color=#00CCFF>Your individual reward stays the same. As promised.</color>
+()<Speaker>Женский голос</Speaker>||:<color=#00CCFF>As you can see, transport is best done with three. This is based on our risk assessment.</color>
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:And the reward? We still split the same pay three ways?
+()<Speaker>Женский голос</Speaker>||:<color=#00CCFF>Your individual reward stays the same. As promised.</color>
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The Commander, who has been silent until now, inspects the box closely. Titanium alloy shell. Two advanced biometric fingerprint locks.
-()<Speaker>Commander</Speaker>||:What's inside?
-()<Speaker>Female Voice</Speaker>||:<color=#00CCFF>That's not information you need.</color>
+()<Speaker>Командир</Speaker>||:What's inside?
+()<Speaker>Женский голос</Speaker>||:<color=#00CCFF>That's not information you need.</color>
 ()<Speaker></Speaker>||:The woman's voice is striking—devoid of emotion, as though trained to suppress it.
 ()<Speaker></Speaker>||:It echoes coldly from the radio, with an air of superiority.
 ()<Speaker></Speaker>||:Kuro stops peeking through the air vents and grabs the radio from the Commander.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:Hey! If you want us to work for you, try showing a little sincerity.
-()<Speaker>Female Voice</Speaker>||:<color=#00CCFF>I assumed generous compensation already showed my sincerity.</color>
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:Still doesn't seem fair. We don't know who you are, or what's in the box.
-()<Speaker>Female Voice</Speaker>||:<color=#00CCFF>Do you really want to know?</color>
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:Hey! If you want us to work for you, try showing a little sincerity.
+()<Speaker>Женский голос</Speaker>||:<color=#00CCFF>I assumed generous compensation already showed my sincerity.</color>
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:Still doesn't seem fair. We don't know who you are, or what's in the box.
+()<Speaker>Женский голос</Speaker>||:<color=#00CCFF>Do you really want to know?</color>
 ()<Speaker></Speaker>||:The three lapse into silence.
 ()<Speaker></Speaker>||:Knowing more often means greater risk.
 ()<Speaker></Speaker>||:The heavy locks are there to protect not only the cargo, but also the ones carrying it.
-()<Speaker>Commander</Speaker>||:No need.
-()<Speaker>Female Voice</Speaker>||:<color=#00CCFF>Depart from this warehouse at 1900 hrs tonight. Deliver the box to the Northridge Hotel within 24 hours. Ensure the cargo remains undamaged—no gunfire, no heavy impact.</color>
-()<Speaker>Female Voice</Speaker>||:<color=#00CCFF>Think of the cargo as... a piece of fine porcelain.</color>
-()<Speaker>Female Voice</Speaker>||:<color=#00CCFF>Good luck.</color>
+()<Speaker>Командир</Speaker>||:No need.
+()<Speaker>Женский голос</Speaker>||:<color=#00CCFF>Depart from this warehouse at 1900 hrs tonight. Deliver the box to the Northridge Hotel within 24 hours. Ensure the cargo remains undamaged—no gunfire, no heavy impact.</color>
+()<Speaker>Женский голос</Speaker>||:<color=#00CCFF>Think of the cargo as... a piece of fine porcelain.</color>
+()<Speaker>Женский голос</Speaker>||:<color=#00CCFF>Good luck.</color>
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1><CGDelay>0.5</CGDelay>:
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:Why exactly do we have to wait until 1900 hrs?
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:Why exactly do we have to wait until 1900 hrs?
 ()<Speaker></Speaker>||:The radio stays silent.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:Hey! ...Hello?
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:Hey! ...Hello?
 ()<Speaker></Speaker>||<SE1>AVG_21Winter_Phone_Crash</SE1><震屏3>:Kuro, frustrated, hurls the radio to the ground.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||<SE1>Rope</SE1>:If I find out who she is, I'll stink up her name across the whole damn Dark Zone.
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||<SE1>Rope</SE1>:If I find out who she is, I'll stink up her name across the whole damn Dark Zone.
 ()<Speaker></Speaker>||:The Commander lifts the box slightly.
-()<Speaker>Commander</Speaker>||:About 60 kilos... We'll need transport.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:Not a problem. I'll grab a vehicle. Stick to the main road and we'll make it by morning. We won't even need 24 hours.
-()<Speaker>Commander</Speaker>||:I doubt it'll be that simple...
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:Do either of you know who she is?
+()<Speaker>Командир</Speaker>||:About 60 kilos... We'll need transport.
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:Not a problem. I'll grab a vehicle. Stick to the main road and we'll make it by morning. We won't even need 24 hours.
+()<Speaker>Командир</Speaker>||:I doubt it'll be that simple...
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:Do either of you know who she is?
 ()<Speaker></Speaker>||:Silence. No answer.
 ()<Speaker></Speaker>||<SE1>AVG_footsteps_woodfloor</SE1>:The Commander brushes the dust from their hands and heads for the door.
-()<Speaker>Commander</Speaker>||:We've got some time, we should go get ready. See you at sundown.
-()<Speaker>Commander</Speaker>||:Let's... try our best to work together.
+()<Speaker>Командир</Speaker>||:We've got some time, we should go get ready. See you at sundown.
+()<Speaker>Командир</Speaker>||:Let's... try our best to work together.
 ()||<黑屏1><SE1>Stop_AVG_loop</SE1>:
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><SE1>AVG_Door_Open_Close</SE1><黑屏2><BIN>9</BIN>:
 ()||<黑屏1>:
@@ -99,77 +99,77 @@ NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:Do either of y
 ()<Speaker></Speaker>||:In a shabby little clinic in Marulos.
 NPC-Evita_AB(0)<Speaker>???</Speaker>||:It's been a while.
 ()<Speaker></Speaker>||:The room isn't large, but it's stocked with various medical supplies. Behind the table, a short-haired woman props up her chin and greets the Commander.
-()<Speaker>Commander</Speaker>||:It's been a while, Evita.
+()<Speaker>Командир</Speaker>||:It's been a while, Evita.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The Commander takes off their backpack and dumps its contents onto the table—weapons, ammo, gun accessories... all strewn messily across the surface.
-()<Speaker>Commander</Speaker>||:This is all I brought back from the last job. How much can I get for it?
-NPC-Evita_AB(0)<Speaker>Evita</Speaker>||:Let me see... 23k Koens.
-NPC-Evita_AB(0)<Speaker>Commander</Speaker><同时置暗>||:That's it? ...Oh, and this.
+()<Speaker>Командир</Speaker>||:This is all I brought back from the last job. How much can I get for it?
+NPC-Evita_AB(0)<Speaker>Эвита</Speaker>||:Let me see... 23k Koens.
+NPC-Evita_AB(0)<Speaker>Командир</Speaker><同时置暗>||:That's it? ...Oh, and this.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The Commander pulls a droplet-shaped gold pendant from their pocket and hands it over.
-()<Speaker>Commander</Speaker>||:Didn't make much on this one. The client was just an ordinary woman who heard that she could hire a special operative with money, so she came to me. Pity though...
-()<Speaker>Commander</Speaker>||:Oh, and the one who told her that was a doctor. From Marulos, apparently. Do you know them?
+()<Speaker>Командир</Speaker>||:Didn't make much on this one. The client was just an ordinary woman who heard that she could hire a special operative with money, so she came to me. Pity though...
+()<Speaker>Командир</Speaker>||:Oh, and the one who told her that was a doctor. From Marulos, apparently. Do you know them?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Evita takes the pendant and gives her price without inspecting it closely.
-NPC-Evita_AB(0)<Speaker>Evita</Speaker>||:30k.
-NPC-Evita_AB(0)<Speaker>Commander</Speaker><同时置暗>||:You're not even going to check the weight?
-NPC-Evita_AB(0)<Speaker>Evita</Speaker>||:No need.
-NPC-Evita_AB(0)<Speaker>Evita</Speaker>||:I heard you got on the Sewer Rats' bad side because of this job. They're hunting you all across the city.
-()<Speaker>Commander</Speaker>||:Yep, almost ran into them.
+NPC-Evita_AB(0)<Speaker>Эвита</Speaker>||:30k.
+NPC-Evita_AB(0)<Speaker>Командир</Speaker><同时置暗>||:You're not even going to check the weight?
+NPC-Evita_AB(0)<Speaker>Эвита</Speaker>||:No need.
+NPC-Evita_AB(0)<Speaker>Эвита</Speaker>||:I heard you got on the Sewer Rats' bad side because of this job. They're hunting you all across the city.
+()<Speaker>Командир</Speaker>||:Yep, almost ran into them.
 ()<Speaker></Speaker>||<SE1>AVG_Creep</SE1>:Evita starts packing up the items on the table, then hauls out a crate from the shelf behind her.
-NPC-Evita_AB(0)<Speaker>Evita</Speaker>||:Same as always? Five E3 military medkits, three Liquid Painkillers, three standard surgical packs... That leaves you with 13,600 Koens.
+NPC-Evita_AB(0)<Speaker>Эвита</Speaker>||:Same as always? Five E3 military medkits, three Liquid Painkillers, three standard surgical packs... That leaves you with 13,600 Koens.
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Car_Open</SE1>:As she speaks, she pulls out the supplies smoothly and efficiently.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Then, after a brief moment of hesitation, she grabs a white pill bottle from the shelf.
-()<Speaker>Commander</Speaker>||:I can't afford that.
-NPC-Evita_AB(0)<Speaker>Evita</Speaker>||:It's on the house.
-NPC-Evita_AB(0)<Speaker>Evita</Speaker>||:You should skip town for a while. Best take an assignment that gets you out of here.
+()<Speaker>Командир</Speaker>||:I can't afford that.
+NPC-Evita_AB(0)<Speaker>Эвита</Speaker>||:It's on the house.
+NPC-Evita_AB(0)<Speaker>Эвита</Speaker>||:You should skip town for a while. Best take an assignment that gets you out of here.
 ()<Speaker></Speaker>||<SE1>AVG_21Winter_Medicine_Bottle</SE1>:The Commander raises an eyebrow at that, tossing the pill bottle gently and catching it again.
-()<Speaker>Commander</Speaker>||:Who's backing the Sewer Rats? What have I done to earn a free bottle of EX Painkillers?
-NPC-Evita_AB(0)<Speaker>Evita</Speaker>||:It's Doss.
+()<Speaker>Командир</Speaker>||:Who's backing the Sewer Rats? What have I done to earn a free bottle of EX Painkillers?
+NPC-Evita_AB(0)<Speaker>Эвита</Speaker>||:It's Doss.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The Commander's hand freezes mid-air. The bottle slips, rolls across the table, and is caught by Evita.
-NPC-Evita_AB(0)<Speaker>Evita</Speaker>||:Doss Anthony.
-NPC-Evita_AB(0)<Speaker>Evita</Speaker>||:You know how the Antonio family has run things for generations in the Dark Zone. They're vengeful as hell, and you've crossed them... Best to prepare for the worst.
-NPC-Evita_AB(0)<Speaker>Commander</Speaker><同时置暗>||:Take two of the medkits off the order.
-NPC-Evita_AB(0)<Speaker>Evita</Speaker>||:Hm?
-NPC-Evita_AB(0)<Speaker>Commander</Speaker><同时置暗>||:I'm running low on funds.
-NPC-Evita_AB(0)<Speaker>Commander</Speaker><同时置暗>||:And you're absolutely right. At this rate, I should be spending more on ammo instead.
+NPC-Evita_AB(0)<Speaker>Эвита</Speaker>||:Doss Anthony.
+NPC-Evita_AB(0)<Speaker>Эвита</Speaker>||:You know how the Antonio family has run things for generations in the Dark Zone. They're vengeful as hell, and you've crossed them... Best to prepare for the worst.
+NPC-Evita_AB(0)<Speaker>Командир</Speaker><同时置暗>||:Take two of the medkits off the order.
+NPC-Evita_AB(0)<Speaker>Эвита</Speaker>||:Hm?
+NPC-Evita_AB(0)<Speaker>Командир</Speaker><同时置暗>||:I'm running low on funds.
+NPC-Evita_AB(0)<Speaker>Командир</Speaker><同时置暗>||:And you're absolutely right. At this rate, I should be spending more on ammo instead.
 ()<Speaker></Speaker>||<SE1>AVG_Creep</SE1>:Evita doesn't take back the medkits. Instead, she pushes the whole pile toward the Commander.
-NPC-Evita_AB(0)<Speaker>Evita</Speaker>||:Forget it. I don't mind giving you two extra kits. Consider it a thank-you for completing all my past jobs so perfectly.
-NPC-Evita_AB(0)<Speaker>Commander</Speaker><同时置暗>||:Thanks.
-NPC-Evita_AB(0)<Speaker>Evita</Speaker>||:So what's your plan now?
-NPC-Evita_AB(0)<Speaker>Commander</Speaker><同时置暗>||:There just so happens to be a mission coming up that'll take me out of town.
-()<Speaker>Commander</Speaker>||:I was still debating it, but I guess my options are pretty limited now...
+NPC-Evita_AB(0)<Speaker>Эвита</Speaker>||:Forget it. I don't mind giving you two extra kits. Consider it a thank-you for completing all my past jobs so perfectly.
+NPC-Evita_AB(0)<Speaker>Командир</Speaker><同时置暗>||:Thanks.
+NPC-Evita_AB(0)<Speaker>Эвита</Speaker>||:So what's your plan now?
+NPC-Evita_AB(0)<Speaker>Командир</Speaker><同时置暗>||:There just so happens to be a mission coming up that'll take me out of town.
+()<Speaker>Командир</Speaker>||:I was still debating it, but I guess my options are pretty limited now...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The Commander takes the supplies and the remaining Koens, but doesn't head for the door.
-NPC-Evita_AB(0)<Speaker>Evita</Speaker>||:Hm?
-NPC-Evita_AB(0)<Speaker>Commander</Speaker><同时置暗>||:You never answered my earlier question.
-NPC-Evita_AB(0)<Speaker>Commander</Speaker><同时置暗>||:The doctor who helped that woman back in the northern town—do you know them?
+NPC-Evita_AB(0)<Speaker>Эвита</Speaker>||:Hm?
+NPC-Evita_AB(0)<Speaker>Командир</Speaker><同时置暗>||:You never answered my earlier question.
+NPC-Evita_AB(0)<Speaker>Командир</Speaker><同时置暗>||:The doctor who helped that woman back in the northern town—do you know them?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Evita freezes for just a moment. Then a smile spreads across her face. She opens a drawer, pulls out a velvet box, and places the pendant inside. A perfect fit.
-NPC-Evita_AB(0)<Speaker>Evita</Speaker>||:I knew I couldn't hide it from you.
-NPC-Evita_AB(0)<Speaker>Commander</Speaker><同时置暗>||:Next time you've got a job, just come to me directly.
-NPC-Evita_AB(0)<Speaker>Commander</Speaker><同时置暗>||:After all, I need all the money I can get to evade Doss' manhunt.
+NPC-Evita_AB(0)<Speaker>Эвита</Speaker>||:I knew I couldn't hide it from you.
+NPC-Evita_AB(0)<Speaker>Командир</Speaker><同时置暗>||:Next time you've got a job, just come to me directly.
+NPC-Evita_AB(0)<Speaker>Командир</Speaker><同时置暗>||:After all, I need all the money I can get to evade Doss' manhunt.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Waving a casual goodbye, the Commander turns and walks out.
 ()<Speaker></Speaker>||:Behind them, Evita stands silently at the table, her gaze unreadable under her long lashes.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><黑屏2><BIN>9</BIN>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<Night><SE1>AVG_amb_wilderness</SE1><黑屏2><BIN>5</BIN><CGDelay>0.5</CGDelay>:
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:So what are we doing here?
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:So what are we doing here?
 ()<Speaker></Speaker>||:1915 hrs, at the canal port in Marulos.
 ()<Speaker></Speaker>||<SE1>AVG_Creep</SE1>:The warehouse is behind them now. The trio are carrying the large box, preparing to board the boat.
-()<Speaker>Commander</Speaker>||:Departure was set for exactly 1900 hrs... It just feels so fishy.
-()<Speaker>Commander</Speaker>||:We're posing as smugglers hitching a ride north. Should be less trouble along the way.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position><Shake>||:Smart. No one would expect us to take the water route.
+()<Speaker>Командир</Speaker>||:Departure was set for exactly 1900 hrs... It just feels so fishy.
+()<Speaker>Командир</Speaker>||:We're posing as smugglers hitching a ride north. Should be less trouble along the way.
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position><Shake>||:Smart. No one would expect us to take the water route.
 ()<Speaker></Speaker>||:Mityl's eyes sparkle with barely-contained excitement. Her oversized backpack bounces with every step.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||:...You just think it sounds fun, don't you?
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:Hmm... Well, their plan does sound more reliable.
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||:...You just think it sounds fun, don't you?
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:Hmm... Well, their plan does sound more reliable.
 ()<Speaker></Speaker>||<SE1>AVG_Creep</SE1>:The three approach the freighter docked at the embankment. It is the only boat still lit at the port.
-()<Speaker>Commander</Speaker>||:Remember, we're merchants. That box is "cargo". Don't let anything slip.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||:Relax and leave it to me—I'm great at this!
-()<Speaker>Man</Speaker>||<SE1>RunStep</SE1>:There they are!
+()<Speaker>Командир</Speaker>||:Remember, we're merchants. That box is "cargo". Don't let anything slip.
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||:Relax and leave it to me—I'm great at this!
+()<Speaker>Мужчина</Speaker>||<SE1>RunStep</SE1>:There they are!
 ()<Speaker></Speaker>||<SE1>AVG_Team_Running</SE1><BGM>10345</BGM>:A shout rings out behind them, followed by the pounding of feet on pavement.
 ()<Speaker></Speaker>||<SE1>AVG_rifle_finalshot_n</SE1><SE1>AVG_Bullte_Ricochet</SE1><震屏3>:Bang! The first shot hits a shipping container nearby.
-NPC-MDR_AB(0)<Speaker>Kuro</Speaker>||<SE1>AVG_weapon_reload</SE1>:Trouble already?
+NPC-MDR_AB(0)<Speaker>Куро</Speaker>||<SE1>AVG_weapon_reload</SE1>:Trouble already?
 ()<Speaker></Speaker>||<CGDelay>0.2</CGDelay><震屏3><SE1>AVG_rifle_finalshot_n</SE1>:
 ()<Speaker></Speaker>||<SE1>AVG_rifle_finalshot_n</SE1>:Kuro drops the box and quickly loads her weapon. She fires two shots in the direction that the bullet came from.
-NPC-P90_AB(0)<Speaker>Mityl</Speaker><Position>0,-50</Position>||<SE1>Select</SE1>:We just left! Wasn't the water route supposed to be safer?
+NPC-P90_AB(0)<Speaker>Митиль</Speaker><Position>0,-50</Position>||<SE1>Select</SE1>:We just left! Wasn't the water route supposed to be safer?
 ()<Speaker></Speaker>||:The port is mostly empty, with just a few containers piled about. The freighter is a few hundred meters away—far too close for a firefight to go unnoticed.
-()<Speaker>Commander</Speaker>||:We don't know who they are yet. Don't expose your identity.
-()<Speaker>Commander</Speaker>||<CGDelay>0.5</CGDelay>:Move! Into the warehouse!
+()<Speaker>Командир</Speaker>||:We don't know who they are yet. Don't expose your identity.
+()<Speaker>Командир</Speaker>||<CGDelay>0.5</CGDelay>:Move! Into the warehouse!
 ()||<黑点1>:

@@ -1,104 +1,104 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<黑屏2><BIN>613</BIN><BGM>BGM_Hello</BGM>:After a busy afternoon, in the living room of the mansion.
 ()<Speaker></Speaker>||<SE1>AVG_Creep</SE1>:You take hasty sips from your scalding hot coffee and jot down important information with your other hand while you are on the phone.
-()<Speaker>Commander</Speaker>||:Right, outdoor variety show... Saturday... +I've noted that down. Pleasure to be working with you.
+()<Speaker>Командир</Speaker>||:Right, outdoor variety show... Saturday... +I've noted that down. Pleasure to be working with you.
 ()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:The phone rings again the moment you hang up. The entire afternoon has been like this. +You have a mounting suspicion that the telephone is a device that rings non-stop when the receiver is down.
-()<Speaker>Commander</Speaker>||<SE1>ClothingUp</SE1>:Hello, this is Franchouchou...
+()<Speaker>Командир</Speaker>||<SE1>ClothingUp</SE1>:Hello, this is Franchouchou...
 ()<Speaker></Speaker>||:You can only pick up call after call and jot down everything. +Right now, Franchouchou's charity concert is getting a lot of media coverage. Their fans have also been busy promoting it on many online forums. +Rolling your stiff and tired neck and shoulders, you seize this brief moment of respite to think about the performance tonight. +All the effort you've put in these past few days will bear fruit in this very performance. You wonder how it will go...
-NPC-Sakura(0)<Speaker>Sakura Minamoto</Speaker><Position>0,-270</Position><Scale>1.27</Scale>||:Commander, do you need a break?
-()<Speaker>Commander</Speaker>||:I'm okay.
+NPC-Sakura(0)<Speaker>Сакура Минамото</Speaker><Position>0,-270</Position><Scale>1.27</Scale>||:Commander, do you need a break?
+()<Speaker>Командир</Speaker>||:I'm okay.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:A pair of gentle hands start massaging your shoulders. Your empty coffee mug has also been refilled.
-NPC-Yugiri(4)<Speaker>Yugiri</Speaker><Position>120,-150</Position><Scale>1.85</Scale>||<SE1>AVG_20Winter_Drink_Tea</SE1>:Don't get too engrossed in your work, Commander. It's a sunny day, so you should go out and get some sun.
-NPC-Lily(6)<Speaker>Lily Hoshikawa</Speaker><Position>70,-170</Position><Scale>1.21</Scale>||:Yeah, work can wait!
-()<Speaker>Commander</Speaker>||:I'll be right there.
-NPC-Saki(3)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:<size=50>Stop dawdling! The sun will be gone before you know it!</size>
+NPC-Yugiri(4)<Speaker>Югири</Speaker><Position>120,-150</Position><Scale>1.85</Scale>||<SE1>AVG_20Winter_Drink_Tea</SE1>:Don't get too engrossed in your work, Commander. It's a sunny day, so you should go out and get some sun.
+NPC-Lily(6)<Speaker>Лили Хосикава</Speaker><Position>70,-170</Position><Scale>1.21</Scale>||:Yeah, work can wait!
+()<Speaker>Командир</Speaker>||:I'll be right there.
+NPC-Saki(3)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:<size=50>Stop dawdling! The sun will be gone before you know it!</size>
 ()<Speaker></Speaker>||<SE1>AVG_Camera_Focus</SE1>:You're just about to answer another call when Saki pulls out the power cable from the socket. +You stare at the telephone that has instantly gone quiet. It suddenly dawns on you that this is the first time someone has asked you to work less, not more.
-NPC-Junko(1)<Speaker>Junko Konno</Speaker><Position>60,-230</Position><Scale>1.27</Scale>||:Come on! It is so warm and pleasant outside~
-NPC-MizunoAi(5)<Speaker>Ai Mizuno</Speaker><Position>60,-250</Position><Scale>1.27</Scale>||:Just get up already!
+NPC-Junko(1)<Speaker>Дзюнко Конно</Speaker><Position>60,-230</Position><Scale>1.27</Scale>||:Come on! It is so warm and pleasant outside~
+NPC-MizunoAi(5)<Speaker>Ай Мидзуно</Speaker><Position>60,-250</Position><Scale>1.27</Scale>||:Just get up already!
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:At the girls' insistent urging, you stand up from the soft and comfortable sofa and head outside lethargically...
 ()||<黑点1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<BIN>576</BIN><黑点2><SE1>AVG_Door_Open_Close</SE1><SE1>AVG_AMB_waves_and_seagulls_oneshot</SE1>:The amount of sunshine is just perfect. The calm surface of the sea glistens as it reflects the light. You listen to the sound of waves lapping against the reefs and breathe in the fresh air deeply. +Now that you are finally relaxed, you notice just how exhausted you really are.
-()<Speaker>Commander</Speaker>||<SE1>ClothingUp</SE1><BGM>BGM_Saga_AVG_Day</BGM>:Phew...
-NPC-Sakura(0)<Speaker>Sakura Minamoto</Speaker><Position>0,-270</Position><Scale>1.27</Scale>||:What a beautiful day it is...
-NPC-Yugiri(4)<Speaker>Yugiri</Speaker><Position>120,-150</Position><Scale>1.85</Scale>||:If only this moment could last forever.
+()<Speaker>Командир</Speaker>||<SE1>ClothingUp</SE1><BGM>BGM_Saga_AVG_Day</BGM>:Phew...
+NPC-Sakura(0)<Speaker>Сакура Минамото</Speaker><Position>0,-270</Position><Scale>1.27</Scale>||:What a beautiful day it is...
+NPC-Yugiri(4)<Speaker>Югири</Speaker><Position>120,-150</Position><Scale>1.85</Scale>||:If only this moment could last forever.
 ()<Speaker></Speaker>||:You nod in whole-hearted agreement.
-NPC-Saki(0)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:Let's do something to preserve this memory!
-NPC-Junko(1)<Speaker>Junko Konno</Speaker><Position>60,-230</Position><Scale>1.27</Scale>||:Then we will always remember how we feel right now.
-NPC-Sakura(1)<Speaker>Sakura Minamoto</Speaker><Position>0,-270</Position><Scale>1.27</Scale>||:But what should we do?
-()<Speaker>Commander</Speaker>||:...<c>A. Take a photo together.<c>B. Create a hand painting together on the wall.
-()<Speaker>Commander</Speaker>||<分支>2</分支>:Let's create a hand painting together on the wall.
-NPC-Sakura(1)<Speaker>Sakura Minamoto</Speaker><Position>0,-270</Position><Scale>1.27</Scale>||<分支>2</分支>:Hand painting?
-NPC-Saki(0)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||<分支>2</分支>:Oh, I know! You cover your palms in paint and press them on the wall, right?
-()<Speaker>Commander</Speaker>||<分支>2</分支>:That's right.
-NPC-Junko(0)<Speaker>Junko Konno</Speaker><Position>60,-230</Position><Scale>1.27</Scale>||<分支>2</分支>:I just so happen to have bought some paint. It's in the living room...
-NPC-MizunoAi(2)<Speaker>Ai Mizuno</Speaker><Position>60,-250</Position><Scale>1.27</Scale>||<分支>2</分支>:I'm not very good at painting.
-NPC-Lily(8)<Speaker>Lily Hoshikawa</Speaker><Position>70,-170</Position><Scale>1.21</Scale>||<分支>2</分支>:Lily has never painted with her hands either.
-()<Speaker>Commander</Speaker>||<分支>2</分支>:It's okay, it doesn't have to be a masterpiece.
-NPC-Sakura(1)<Speaker>Sakura Minamoto</Speaker><Position>0,-270</Position><Scale>1.27</Scale>||<分支>2</分支>:I can't really picture it...
-()<Speaker>Commander</Speaker>||<分支>2</分支>:Basically...
-NPC-Yugiri(3)<Speaker>Yugiri</Speaker><Position>120,-150</Position><Scale>1.85</Scale>||<分支>2</分支>:I think I understand what the Commander is suggesting. Our handprints can be like flowers blooming on a tree.
+NPC-Saki(0)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||:Let's do something to preserve this memory!
+NPC-Junko(1)<Speaker>Дзюнко Конно</Speaker><Position>60,-230</Position><Scale>1.27</Scale>||:Then we will always remember how we feel right now.
+NPC-Sakura(1)<Speaker>Сакура Минамото</Speaker><Position>0,-270</Position><Scale>1.27</Scale>||:But what should we do?
+()<Speaker>Командир</Speaker>||:...<c>A. Take a photo together.<c>B. Create a hand painting together on the wall.
+()<Speaker>Командир</Speaker>||<分支>2</分支>:Let's create a hand painting together on the wall.
+NPC-Sakura(1)<Speaker>Сакура Минамото</Speaker><Position>0,-270</Position><Scale>1.27</Scale>||<分支>2</分支>:Hand painting?
+NPC-Saki(0)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||<分支>2</分支>:Oh, I know! You cover your palms in paint and press them on the wall, right?
+()<Speaker>Командир</Speaker>||<分支>2</分支>:That's right.
+NPC-Junko(0)<Speaker>Дзюнко Конно</Speaker><Position>60,-230</Position><Scale>1.27</Scale>||<分支>2</分支>:I just so happen to have bought some paint. It's in the living room...
+NPC-MizunoAi(2)<Speaker>Ай Мидзуно</Speaker><Position>60,-250</Position><Scale>1.27</Scale>||<分支>2</分支>:I'm not very good at painting.
+NPC-Lily(8)<Speaker>Лили Хосикава</Speaker><Position>70,-170</Position><Scale>1.21</Scale>||<分支>2</分支>:Lily has never painted with her hands either.
+()<Speaker>Командир</Speaker>||<分支>2</分支>:It's okay, it doesn't have to be a masterpiece.
+NPC-Sakura(1)<Speaker>Сакура Минамото</Speaker><Position>0,-270</Position><Scale>1.27</Scale>||<分支>2</分支>:I can't really picture it...
+()<Speaker>Командир</Speaker>||<分支>2</分支>:Basically...
+NPC-Yugiri(3)<Speaker>Югири</Speaker><Position>120,-150</Position><Scale>1.85</Scale>||<分支>2</分支>:I think I understand what the Commander is suggesting. Our handprints can be like flowers blooming on a tree.
 ()<Speaker></Speaker>||<分支>2</分支><SE1>ClothingUp</SE1>:Everyone focuses their attention on the blank wall in front of them. They can almost see a tall tree, its branches full of flowers made up of the Commander's and Franchouchou's handprints...
 ()||<黑点1><分支>2</分支>:
-NPC-Saki(4)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||<黑点2><分支>2</分支><SE1>AVG_Door_Open_Close</SE1>:I'm back!
-NPC-Saki(4)<Speaker>Commander</Speaker><Position>0,-190</Position><Scale>1.4</Scale><同时置暗>||<分支>2</分支>:Have you got the paint?
-NPC-Saki(0)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||<分支>2</分支>:I only found the red one!
-()<Speaker>Commander</Speaker>||<分支>2</分支>:...
+NPC-Saki(4)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||<黑点2><分支>2</分支><SE1>AVG_Door_Open_Close</SE1>:I'm back!
+NPC-Saki(4)<Speaker>Командир</Speaker><Position>0,-190</Position><Scale>1.4</Scale><同时置暗>||<分支>2</分支>:Have you got the paint?
+NPC-Saki(0)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||<分支>2</分支>:I only found the red one!
+()<Speaker>Командир</Speaker>||<分支>2</分支>:...
 ()<Speaker></Speaker>||<分支>2</分支><controll_shake>%%type_id=2%%duration=4%%delay=0.1%%range=8</controll_shake><SE1>AVG_flag</SE1>:You picture a wall covered in red handprints. You are just about to suggest a change of plans when everyone has already started fighting over the paint.
-()<Speaker>Commander</Speaker>||<分支>2</分支><SE1>Stop_AVG_loop</SE1>:<color=#A9A9A9>I'll have to try and salvage this with my artistic talent...</color>
+()<Speaker>Командир</Speaker>||<分支>2</分支><SE1>Stop_AVG_loop</SE1>:<color=#A9A9A9>I'll have to try and salvage this with my artistic talent...</color>
 ()||<黑点1><分支>2</分支>:
 ()<Speaker></Speaker>||<分支>2</分支><BIN>9</BIN><黑点2><SE1>AVG_Creep</SE1>:...
 ()||<黑屏1><分支>2</分支>:
 ()<Speaker></Speaker>||<分支>2</分支><黑屏2><BIN>576</BIN>:A few minutes later, everyone has left their handprints all over the gnarly branches you drew on the wall.
 ()<Speaker></Speaker>||<分支>2</分支><SE1>AVG_Awkward</SE1>:Then you all stare at it in silence.
-()<Speaker>Commander</Speaker>||<分支>2</分支>:...
-NPC-Saki(4)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||<分支>2</分支>:This looks so dramatic! It's all red!
-NPC-MizunoAi(3)<Speaker>Ai Mizuno</Speaker><Position>60,-250</Position><Scale>1.27</Scale>||<分支>2</分支>:Yeah...
-NPC-Lily(5)<Speaker>Lily Hoshikawa</Speaker><Position>70,-170</Position><Scale>1.21</Scale>||<分支>2</分支>:Lily finds it a bit scary...
+()<Speaker>Командир</Speaker>||<分支>2</分支>:...
+NPC-Saki(4)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||<分支>2</分支>:This looks so dramatic! It's all red!
+NPC-MizunoAi(3)<Speaker>Ай Мидзуно</Speaker><Position>60,-250</Position><Scale>1.27</Scale>||<分支>2</分支>:Yeah...
+NPC-Lily(5)<Speaker>Лили Хосикава</Speaker><Position>70,-170</Position><Scale>1.21</Scale>||<分支>2</分支>:Lily finds it a bit scary...
 ()<Speaker></Speaker>||<分支>2</分支>:You shift your gaze away from the handprints as drops of red keep dripping down the wall. +Although the effect isn't exactly what you expected, it still is a memento that belongs to you and Franchouchou. +When you think about it that way, the tree doesn't look so bad anymore.
-NPC-Junko(2)<Speaker>Junko Konno</Speaker><Position>60,-230</Position><Scale>1.27</Scale>||<分支>2</分支>:Maybe I should touch it up a little...?
-NPC-MizunoAi(5)<Speaker>Ai Mizuno</Speaker><Position>60,-250</Position><Scale>1.27</Scale>||<分支>2</分支>:It's fine. We'll leave that till tonight. We should bring our stuff and set off soon!
-NPC-Yugiri(4)<Speaker>Yugiri</Speaker><Position>120,-150</Position><Scale>1.85</Scale>||<分支>2</分支>:Yes, it's time we headed to the venue and started preparing for the performance.
-NPC-Sakura(0)<Speaker>Sakura Minamoto</Speaker><Position>0,-270</Position><Scale>1.27</Scale>||<分支>2</分支>:Yeah, let's go!
+NPC-Junko(2)<Speaker>Дзюнко Конно</Speaker><Position>60,-230</Position><Scale>1.27</Scale>||<分支>2</分支>:Maybe I should touch it up a little...?
+NPC-MizunoAi(5)<Speaker>Ай Мидзуно</Speaker><Position>60,-250</Position><Scale>1.27</Scale>||<分支>2</分支>:It's fine. We'll leave that till tonight. We should bring our stuff and set off soon!
+NPC-Yugiri(4)<Speaker>Югири</Speaker><Position>120,-150</Position><Scale>1.85</Scale>||<分支>2</分支>:Yes, it's time we headed to the venue and started preparing for the performance.
+NPC-Sakura(0)<Speaker>Сакура Минамото</Speaker><Position>0,-270</Position><Scale>1.27</Scale>||<分支>2</分支>:Yeah, let's go!
 ()<Speaker></Speaker>||<分支>2</分支>:You pull yourself together and also make your way back inside to begin the final preparations.
-NPC-Tae(6)<Speaker>Tae Yamada</Speaker><Position>0,-340</Position><Scale>1.4</Scale>||<分支>2</分支><震屏3><BGM>BGM_Empty</BGM><SE1>AVG_XXS_kick</SE1>:<size=50>Argh... ugh...! (She seems to have spotted something.)</size>
-()<Speaker>Commander</Speaker>||<分支>2</分支>:What is it?
+NPC-Tae(6)<Speaker>Тэ Ямада</Speaker><Position>0,-340</Position><Scale>1.4</Scale>||<分支>2</分支><震屏3><BGM>BGM_Empty</BGM><SE1>AVG_XXS_kick</SE1>:<size=50>Argh... ugh...! (She seems to have spotted something.)</size>
+()<Speaker>Командир</Speaker>||<分支>2</分支>:What is it?
 ()<Speaker></Speaker>||<分支>2</分支><SE1>ClothingUp</SE1>:Tae suddenly lunges at the railing and points at the riling waves near the coast. +You follow her gaze, but there is nothing in the sea.
-NPC-Tae(6)<Speaker>Tae Yamada</Speaker><Position>0,-340</Position><Scale>1.4</Scale>||<分支>2</分支>:Gah... agh... (Unintelligible gibberish.)
-NPC-Saki(3)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||<分支>2</分支>:Stop drooling over all the fish in the sea. C'mon!
+NPC-Tae(6)<Speaker>Тэ Ямада</Speaker><Position>0,-340</Position><Scale>1.4</Scale>||<分支>2</分支>:Gah... agh... (Unintelligible gibberish.)
+NPC-Saki(3)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||<分支>2</分支>:Stop drooling over all the fish in the sea. C'mon!
 ()<Speaker></Speaker>||<分支>2</分支>:Tae keeps looking back at the ocean even as she walks away. Out of curiosity, you tarry a little. +The waves splash on rhythmically, and nothing is happening.
-()<Speaker>Commander</Speaker>||<分支>2</分支>:Maybe Tae was just mistaken...
+()<Speaker>Командир</Speaker>||<分支>2</分支>:Maybe Tae was just mistaken...
 ()<Speaker></Speaker>||<分支>2</分支><SE1>AVG_Door_Open_Close</SE1>:So you carry on and return to the living room without noticing...
 ()<Speaker></Speaker>||<分支>2</分支><SE1>AVG_Creep</SE1>:The strange man wearing a black suit and sunglasses creeping silently over over the railing after everyone is gone.
 ()<Speaker></Speaker>||<分支>2</分支><SE1>Rope</SE1>:He applies the red paint you've left behind onto his own palm and leaves his own handprint on the red tree.
-()<Speaker>Commander</Speaker>||<分支>1</分支>:Let's take a group photo.
-NPC-Sakura(2)<Speaker>Sakura Minamoto</Speaker><Position>0,-270</Position><Scale>1.27</Scale>||<分支>1</分支>:Oh right! We've never taken any pictures together!
-NPC-MizunoAi(5)<Speaker>Ai Mizuno</Speaker><Position>60,-250</Position><Scale>1.27</Scale>||<分支>1</分支>:Everyone huddle close.
+()<Speaker>Командир</Speaker>||<分支>1</分支>:Let's take a group photo.
+NPC-Sakura(2)<Speaker>Сакура Минамото</Speaker><Position>0,-270</Position><Scale>1.27</Scale>||<分支>1</分支>:Oh right! We've never taken any pictures together!
+NPC-MizunoAi(5)<Speaker>Ай Мидзуно</Speaker><Position>60,-250</Position><Scale>1.27</Scale>||<分支>1</分支>:Everyone huddle close.
 ()<Speaker></Speaker>||<分支>1</分支><SE1>AVG_Creep</SE1>:Ai has already turned on the front-facing camera on her phone. Through the blurry screen, you can see everyone packing in around you anxiously.
-()<Speaker>Commander</Speaker>||<分支>1</分支><SE1>ClothingUp</SE1>:I'll take it.
-NPC-MizunoAi(5)<Speaker>Ai Mizuno</Speaker><Position>60,-250</Position><Scale>1.27</Scale>||<分支>1</分支>:Is everyone ready?
-NPC-Lily(5)<Speaker>Lily Hoshikawa</Speaker><Position>70,-170</Position><Scale>1.21</Scale><Shake>0.1</Shake>||<分支>1</分支><SE1>ClothingUp</SE1><SE1>AVG_Heart_beat</SE1>:<size=50>H-hold on! Lily's hair is messy!</size>
-NPC-Yugiri(3)<Speaker>Yugiri</Speaker><Position>120,-150</Position><Scale>1.85</Scale>||<分支>1</分支>:It's perfect the way it is~
-NPC-Sakura(2)<Speaker>Sakura Minamoto</Speaker><Position>0,-270</Position><Scale>1.27</Scale><Shake>0.1</Shake>||<分支>1</分支><SE1>Rope</SE1>:What about me? Is my face too close?
-()<Speaker>Commander</Speaker>||<分支>1</分支>:You all look lovely!
-NPC-Tae(1)<Speaker>Tae Yamada</Speaker><Position>0,-340</Position><Scale>1.4</Scale><Shake>0.1</Shake>||<分支>1</分支><SE1>AVG_Bite</SE1>:Awoo... (She noms someone's head.)
-NPC-Saki(4)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||<分支>1</分支>:Stop dawdling already! C'mon, say cheese!
+()<Speaker>Командир</Speaker>||<分支>1</分支><SE1>ClothingUp</SE1>:I'll take it.
+NPC-MizunoAi(5)<Speaker>Ай Мидзуно</Speaker><Position>60,-250</Position><Scale>1.27</Scale>||<分支>1</分支>:Is everyone ready?
+NPC-Lily(5)<Speaker>Лили Хосикава</Speaker><Position>70,-170</Position><Scale>1.21</Scale><Shake>0.1</Shake>||<分支>1</分支><SE1>ClothingUp</SE1><SE1>AVG_Heart_beat</SE1>:<size=50>H-hold on! Lily's hair is messy!</size>
+NPC-Yugiri(3)<Speaker>Югири</Speaker><Position>120,-150</Position><Scale>1.85</Scale>||<分支>1</分支>:It's perfect the way it is~
+NPC-Sakura(2)<Speaker>Сакура Минамото</Speaker><Position>0,-270</Position><Scale>1.27</Scale><Shake>0.1</Shake>||<分支>1</分支><SE1>Rope</SE1>:What about me? Is my face too close?
+()<Speaker>Командир</Speaker>||<分支>1</分支>:You all look lovely!
+NPC-Tae(1)<Speaker>Тэ Ямада</Speaker><Position>0,-340</Position><Scale>1.4</Scale><Shake>0.1</Shake>||<分支>1</分支><SE1>AVG_Bite</SE1>:Awoo... (She noms someone's head.)
+NPC-Saki(4)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||<分支>1</分支>:Stop dawdling already! C'mon, say cheese!
 ()<Speaker></Speaker>||<分支>1</分支><SE1>AVG_The_Division_Camera</SE1>:Saki snaps the photo before you're ready.
-NPC-Sakura(2)<Speaker>Sakura Minamoto</Speaker><Position>0,-270</Position><Scale>1.27</Scale><Shake>0.1</Shake>||<分支>1</分支>:<size=50>I haven't put on the right expression!</size>
-NPC-Junko(6)<Speaker>Junko Konno</Speaker><Position>60,-230</Position><Scale>1.27</Scale>||<分支>1</分支>:Same here...
-NPC-Saki(4)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||<分支>1</分支>:Don't sweat it! It's fine as long as we're all in there!
+NPC-Sakura(2)<Speaker>Сакура Минамото</Speaker><Position>0,-270</Position><Scale>1.27</Scale><Shake>0.1</Shake>||<分支>1</分支>:<size=50>I haven't put on the right expression!</size>
+NPC-Junko(6)<Speaker>Дзюнко Конно</Speaker><Position>60,-230</Position><Scale>1.27</Scale>||<分支>1</分支>:Same here...
+NPC-Saki(4)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||<分支>1</分支>:Don't sweat it! It's fine as long as we're all in there!
 ()<Speaker></Speaker>||<分支>1</分支><SE1>AVG_tele_connect</SE1>:You open the image on the phone's album. The girls' faces are all squished against yours, completely filling the small screen. +Your expressions are all a bit wonky, but the happiness of the moment is perfectly preserved. +You love this photo.
-NPC-Junko(6)<Speaker>Junko Konno</Speaker><Position>60,-230</Position><Scale>1.27</Scale>||<分支>1</分支><SE1>ClothingUp</SE1>:Let me see...
-NPC-MizunoAi(5)<Speaker>Ai Mizuno</Speaker><Position>60,-250</Position><Scale>1.27</Scale>||<分支>1</分支>:Alright, save it for later. We need to pack our things and set off!
-NPC-Yugiri(4)<Speaker>Yugiri</Speaker><Position>120,-150</Position><Scale>1.85</Scale>||<分支>1</分支>:Yes, it's time we headed to the venue and started preparing for the performance.
-NPC-Sakura(0)<Speaker>Sakura Minamoto</Speaker><Position>0,-270</Position><Scale>1.27</Scale>||<分支>1</分支>:Right-o! Let's be off!
+NPC-Junko(6)<Speaker>Дзюнко Конно</Speaker><Position>60,-230</Position><Scale>1.27</Scale>||<分支>1</分支><SE1>ClothingUp</SE1>:Let me see...
+NPC-MizunoAi(5)<Speaker>Ай Мидзуно</Speaker><Position>60,-250</Position><Scale>1.27</Scale>||<分支>1</分支>:Alright, save it for later. We need to pack our things and set off!
+NPC-Yugiri(4)<Speaker>Югири</Speaker><Position>120,-150</Position><Scale>1.85</Scale>||<分支>1</分支>:Yes, it's time we headed to the venue and started preparing for the performance.
+NPC-Sakura(0)<Speaker>Сакура Минамото</Speaker><Position>0,-270</Position><Scale>1.27</Scale>||<分支>1</分支>:Right-o! Let's be off!
 ()<Speaker></Speaker>||<分支>1</分支>:You snap yourself out of your leisurely mood and also make your way back inside to begin the final preparations.
-NPC-Tae(6)<Speaker>Tae Yamada</Speaker><Position>0,-340</Position><Scale>1.4</Scale>||<分支>1</分支><SE1>AVG_XXS_kick</SE1><震屏3><BGM>BGM_Empty</BGM>:<size=50>Argh... ugh...! (She seems to have spotted something.)</size>
-()<Speaker>Commander</Speaker>||<分支>1</分支>:What is it?
+NPC-Tae(6)<Speaker>Тэ Ямада</Speaker><Position>0,-340</Position><Scale>1.4</Scale>||<分支>1</分支><SE1>AVG_XXS_kick</SE1><震屏3><BGM>BGM_Empty</BGM>:<size=50>Argh... ugh...! (She seems to have spotted something.)</size>
+()<Speaker>Командир</Speaker>||<分支>1</分支>:What is it?
 ()<Speaker></Speaker>||<分支>1</分支><SE1>ClothingUp</SE1>:Tae suddenly lunges at the railing and points at the riling waves near the coast. +You follow her gaze, but there is nothing in the sea.
-NPC-Tae(6)<Speaker>Tae Yamada</Speaker><Position>0,-340</Position><Scale>1.4</Scale>||<分支>1</分支>:Gah... agh... (Unintelligible gibberish.)
-NPC-Saki(3)<Speaker>Saki Nikaido</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||<分支>1</分支>:Stop drooling over all the fish in the sea. C'mon!
+NPC-Tae(6)<Speaker>Тэ Ямада</Speaker><Position>0,-340</Position><Scale>1.4</Scale>||<分支>1</分支>:Gah... agh... (Unintelligible gibberish.)
+NPC-Saki(3)<Speaker>Саки Никайдо</Speaker><Position>0,-190</Position><Scale>1.4</Scale>||<分支>1</分支>:Stop drooling over all the fish in the sea. C'mon!
 ()<Speaker></Speaker>||<分支>1</分支>:Tae keeps looking back at the ocean even as she walks away. Out of curiosity, you tarry a little. +The waves splash on rhythmically, and nothing is happening.
-()<Speaker>Commander</Speaker>||<分支>1</分支>:Maybe Tae was just mistaken...
+()<Speaker>Командир</Speaker>||<分支>1</分支>:Maybe Tae was just mistaken...
 ()<Speaker></Speaker>||<分支>1</分支><SE1>AVG_Door_Open_Close</SE1>:So you carry on and return to the living room without noticing...
 NPC-Kotarou(1)<Speaker></Speaker><Position>0,-360</Position><Scale>1.5</Scale><同时置暗>||<分支>1</分支>:The strange man wearing a black suit and sunglasses in the corner of the photo. +He furtively pokes his head into the frame like a gatecrasher... as well as a silent protector.
 ()||<黑点1>:

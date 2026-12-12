@@ -16,36 +16,36 @@ TavorTS12(0)<Speaker>TS12</Speaker>;XM8(0)||:Let's see, the time now is... 3am, 
 TavorTS12(0);XM8(0)<Speaker>XM8</Speaker>||:Don't let your imagination run away with you. Maybe there's a big shopping festival going on.+Miss Kalina's been spending all day sorting out packages in the warehouse recently.
 XM8(0)<Speaker>XM8</Speaker>||:That's the company building's entrance. Let's see if we can finish investigating by daybreak.
 ()<Speaker></Speaker>||<SE1>AVG_door_elecport</SE1>:The two of them pass through the fancy automatic door before them. The opulent receiving lounge feels very out of place to them.+It is very hard to think of this as a company that doesn't usually get visitors.
-()<Speaker>Human Receptionist</Speaker>||:Welcome to Branch 77 of Federal Logistics, esteemed Doll ladies.+How may I help you?
+()<Speaker>Администратор-человек</Speaker>||:Welcome to Branch 77 of Federal Logistics, esteemed Doll ladies.+How may I help you?
 XM8(0)<Speaker>XM8</Speaker>||:I'd like to check a package ID. You sent this, right?
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Book</SE1>:XM8 slides over a piece of notepaper with package serial numbers and Belenko's ID written on it.
-()<Speaker>Human Receptionist</Speaker>||:A moment please...+There is a sender by that name, but we cannot reveal his identity to you. Our apologies.
+()<Speaker>Администратор-человек</Speaker>||:A moment please...+There is a sender by that name, but we cannot reveal his identity to you. Our apologies.
 TavorTS12(0)<Speaker>TS12</Speaker>||:Hey! Doesn't the sign on your workstation say you offer business inquiry services here?
-TavorTS12(0)<Speaker>Human Receptionist</Speaker><同时置暗>||:Indeed it does, but since such inquiries involve personal information, we normally only provide them for human beings, but the two of you...
+TavorTS12(0)<Speaker>Администратор-человек</Speaker><同时置暗>||:Indeed it does, but since such inquiries involve personal information, we normally only provide them for human beings, but the two of you...
 XM8(0)<Speaker>XM8</Speaker>||:So you're saying Dolls don't even have the right to find out who sent them mail?+How lame, you and I are both cogs in society, yet you humans always make such paranoid rules to make things difficult for us!
-XM8(0)<Speaker>Human Receptionist</Speaker><同时置暗>||:Please mind your words, Miss Doll.+Humans and Dolls are very different from each other.
+XM8(0)<Speaker>Администратор-человек</Speaker><同时置暗>||:Please mind your words, Miss Doll.+Humans and Dolls are very different from each other.
 XM8(0)<Speaker>XM8</Speaker>||:Oh, I see, this city is big and fancy but where do you stand in it?+All I see is Federal Logistics, which owns you from head to toe.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The receptionist's professional smile freezes on her face for several seconds, while TS12 quietly kicks XM8.+She's gone too far.
-()<Speaker>Logistics Manager</Speaker>||<SE1>AVG_footsteps_cave</SE1>:Oh my, what seems to be the problem?
+()<Speaker>Менеджер по логистике</Speaker>||<SE1>AVG_footsteps_cave</SE1>:Oh my, what seems to be the problem?
 ()<Speaker></Speaker>||<SE1>Stop_AVG_loop</SE1>:Though the tension in the air is fleeting, it doesn't seem to have escaped the manager's keen nose.+A man who appears to be "coincidentally passing by" glides over to the receptionist.
-()<Speaker>Human Receptionist</Speaker>||:My sincerest apologies, Mr. Manager!
-()<Speaker>Logistics Manager</Speaker>||:What are you butting heads with two Dolls about? Go take a break for a while.
+()<Speaker>Администратор-человек</Speaker>||:My sincerest apologies, Mr. Manager!
+()<Speaker>Менеджер по логистике</Speaker>||:What are you butting heads with two Dolls about? Go take a break for a while.
 ()<Speaker></Speaker>||:The receptionist makes room without uttering a word, and she is replaced by the manager, whose smile is even more rigid than hers.
-()<Speaker>Logistics Manager</Speaker>||:Please accept our sincere apologies. It is not in our company's habit to overlook the needs of our Doll customers.+We will be glad to perform the inquiry as long as you can prove that you are the true recipient. That is the case for all our customers.
+()<Speaker>Менеджер по логистике</Speaker>||:Please accept our sincere apologies. It is not in our company's habit to overlook the needs of our Doll customers.+We will be glad to perform the inquiry as long as you can prove that you are the true recipient. That is the case for all our customers.
 ()<Speaker></Speaker>||:XM8 forcefully whips out a stack of receipts stamped with Griffin PMC's seal.
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Book</SE1>:The manager takes a few seconds to silently flip through the receipts. It would seem this customer is much better prepared than he expected.
 XM8(0)<Speaker>XM8</Speaker>||:We're from Griffin PMC.+These are the receipts our logistics department issued us. The ID we're looking for is in there. Is that enough for you?
-XM8(0)<Speaker>Logistics Manager</Speaker><同时置暗>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:Of course. One moment please. We will find the ID right away.+This gentleman placed 103 items with us three years ago and arranged for them to be sent to your company at midnight this Friday.+Finally, we have confirmed that they were received yesterday, at 11:20am. Is anything out of order?
+XM8(0)<Speaker>Менеджер по логистике</Speaker><同时置暗>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:Of course. One moment please. We will find the ID right away.+This gentleman placed 103 items with us three years ago and arranged for them to be sent to your company at midnight this Friday.+Finally, we have confirmed that they were received yesterday, at 11:20am. Is anything out of order?
 TavorTS12(0)<Speaker>TS12</Speaker>||:His address! What is the sender's address?
-TavorTS12(0)<Speaker>Logistics Manager</Speaker><同时置暗>||:I am sorry, but we have no record of that information. The sender requested for his personal information to be withheld.+We simply did our duty and fulfilled this long-term arrangement.
+TavorTS12(0)<Speaker>Менеджер по логистике</Speaker><同时置暗>||:I am sorry, but we have no record of that information. The sender requested for his personal information to be withheld.+We simply did our duty and fulfilled this long-term arrangement.
 XM8(0)<Speaker>XM8</Speaker>||:What?!
-XM8(0)<Speaker>Logistics Manager</Speaker><同时置暗>||:It is the truth. Please, have a look.
+XM8(0)<Speaker>Менеджер по логистике</Speaker><同时置暗>||:It is the truth. Please, have a look.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The manager turns the computer monitor around, which includes complex shipping instructions, but only the sender's info is obscured.+Their trail of clues has gone cold...
 TavorTS12(0)<Speaker>TS12</Speaker>||:Alright. It must be pretty hard on you to be working this late at night...
-()<Speaker>Logistics Manager</Speaker>||:It is our honor to serve for the vigor of Federal Logistics.
+()<Speaker>Менеджер по логистике</Speaker>||:It is our honor to serve for the vigor of Federal Logistics.
 ()<Speaker></Speaker>||:The manager bows slightly to the two of them.
 XM8(0)<Speaker>XM8</Speaker>||:What the hell do you mean by vigor anyway?!
-XM8(0)<Speaker>Logistics Manager</Speaker><同时置暗>||:Nothing could be more appropriate.
+XM8(0)<Speaker>Менеджер по логистике</Speaker><同时置暗>||:Nothing could be more appropriate.
 XM8(0)<Speaker>XM8</Speaker>||<黑点1>:TS12... I know why there aren't any street lamps in this city...
 ()<Speaker></Speaker>||<BIN>84</BIN><Night><黑点2>:XM8 tugs at the corner of TS12's clothes and quickly drags her out of this strange-feeling company.+After that, the two of them sit aimlessly on one of the roadside benches.+TS12 gazes at the canal in the distance uneasily, while XM8 tries to gather her thoughts as she studies the chess piece in her hand.
 TavorTS12(0)<Speaker>TS12</Speaker>||:So what do we do now?+XM8?
@@ -65,6 +65,6 @@ TavorTS12(0)<Speaker>TS12</Speaker>||<震屏><黑点1>:<size=50>XM8!!! That's de
 ()<Speaker></Speaker>||<BIN>80</BIN><白屏2><BGM>GF_Memorial</BGM>:It is an empty chess gaming room, with a white-haired old man seated at the place near the window.+The calendar on the desk indicates that the date is several years ago.
 XM8(0)<Speaker>XM8</Speaker>||:Valeriy Belenko!!+You... you're still here!
 ()<Speaker></Speaker>||:At the sound of his name, Belenko lifts his head robotically and smiles in a kindly way.
-NPC-Powell(0)<Speaker>Belenko</Speaker>||:Have you come to fulfill your promise for one last game, Miss Black Madder?
+NPC-Powell(0)<Speaker>Беленко</Speaker>||:Have you come to fulfill your promise for one last game, Miss Black Madder?
 ()<Speaker></Speaker>||:With that, he pulls out the chair on the opposite side of the round table before him, revealing a pile of taken pieces.+The only pieces left are a white pawn and the black king.
 ()||<黑屏1>:

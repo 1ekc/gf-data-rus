@@ -1,86 +1,86 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<BGM>BGM_ev2410_LaNuit</BGM><黑屏2><BIN>772</BIN>:...In a conference at the Pandora Organization.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Styx casually adjusts her hair and makeup in a compact mirror.+The people seated around her are still pestering her relentlessly.
-()<Speaker>Executive A</Speaker>||:Chairwoman Styx, the alliance representatives have lodged multiple complaints regarding the speech video you released without authorization. We must issue a proper response.
-NPC-Styx(0)<Speaker>Styx</Speaker><Position>0,-50</Position>||:If they truly needed an answer, they wouldn't just be making complaints.
-()<Speaker>Executive A</Speaker>||:But Doctor Shaw was Martyr Sofya's younger sister... How could you slander her like this...?
-()<Speaker>Executive B</Speaker>||:Martyr Sofya's organization, the Moscovite Illuminati, is one of our strongest allies. Offending them over something like this is detrimental to our future cooperation.
+()<Speaker>Руководитель A</Speaker>||:Chairwoman Styx, the alliance representatives have lodged multiple complaints regarding the speech video you released without authorization. We must issue a proper response.
+NPC-Styx(0)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:If they truly needed an answer, they wouldn't just be making complaints.
+()<Speaker>Руководитель A</Speaker>||:But Doctor Shaw was Martyr Sofya's younger sister... How could you slander her like this...?
+()<Speaker>Руководитель B</Speaker>||:Martyr Sofya's organization, the Moscovite Illuminati, is one of our strongest allies. Offending them over something like this is detrimental to our future cooperation.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Styx finally puts down the mirror. She beams brightly as she looks around at the others.
-NPC-Styx(0)<Speaker>Styx</Speaker><Position>0,-50</Position>||:Please get your positions and relations straight. It's those underfunded, resource-strapped organizations that approached US seeking an alliance.+Besides, the Moscovite Illuminati was at its strongest when Martyr Sofya was still alive. Once she was gone, not a single one of them could hold things together.+You've seen it too—the anti-Relic campaign event they held last week? It was pathetic. A kindergarten sports day would've been more exciting.
+NPC-Styx(0)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:Please get your positions and relations straight. It's those underfunded, resource-strapped organizations that approached US seeking an alliance.+Besides, the Moscovite Illuminati was at its strongest when Martyr Sofya was still alive. Once she was gone, not a single one of them could hold things together.+You've seen it too—the anti-Relic campaign event they held last week? It was pathetic. A kindergarten sports day would've been more exciting.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay>:
-()<Speaker>Executive A</Speaker>||:...You're still avoiding the core issue.+Chairwoman Styx, why did you release that unapproved speech video at such a sensitive time?
-NPC-Styx(1)<Speaker>Styx</Speaker><Position>0,-50</Position>||:I'm the Executive Chairwoman of Pandora. I believe I have the right to express my views when I deem it necessary.
-()<Speaker>Executive B</Speaker>||:But your views contain serious misinformation. Doctor Shaw may not have been a member of Pandora or any of its allied organizations, but she's always been a committed anti-Relic advocate—+Just like her sister. She just chose a different path.
-NPC-Styx(0)<Speaker>Styx</Speaker><Position>0,-50</Position>||:Sisters who appear united yet pursue different goals—history is full of such examples.
-()<Speaker>Executive B</Speaker>||:So you're refusing to respond to the complaints?
+()<Speaker>Руководитель A</Speaker>||:...You're still avoiding the core issue.+Chairwoman Styx, why did you release that unapproved speech video at such a sensitive time?
+NPC-Styx(1)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:I'm the Executive Chairwoman of Pandora. I believe I have the right to express my views when I deem it necessary.
+()<Speaker>Руководитель B</Speaker>||:But your views contain serious misinformation. Doctor Shaw may not have been a member of Pandora or any of its allied organizations, but she's always been a committed anti-Relic advocate—+Just like her sister. She just chose a different path.
+NPC-Styx(0)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:Sisters who appear united yet pursue different goals—history is full of such examples.
+()<Speaker>Руководитель B</Speaker>||:So you're refusing to respond to the complaints?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Styx glances at the elegant watch on her wrist.
-NPC-Styx(1)<Speaker>Styx</Speaker><Position>0,-50</Position>||:Everyone, let's not forget our focus right now—a new world is about to dawn, and the current world order will soon be reshuffled.+We fought hard for this invitation to Frankfurt.
-NPC-Styx(0)<Speaker>Styx</Speaker><Position>0,-50</Position>||:And now, we've been occupying someone else's conference room for nearly half an hour.
-()<Speaker>Executive A</Speaker>||:...
-()<Speaker>Executive B</Speaker>||:Have they arrived?
-NPC-Styx(0)<Speaker>Styx</Speaker><Position>0,-50</Position>||:Mhm, their assistant just messaged me.+This is a rare opportunity—whether we can secure a seat in the opposition in the coming new world...
+NPC-Styx(1)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:Everyone, let's not forget our focus right now—a new world is about to dawn, and the current world order will soon be reshuffled.+We fought hard for this invitation to Frankfurt.
+NPC-Styx(0)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:And now, we've been occupying someone else's conference room for nearly half an hour.
+()<Speaker>Руководитель A</Speaker>||:...
+()<Speaker>Руководитель B</Speaker>||:Have they arrived?
+NPC-Styx(0)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:Mhm, their assistant just messaged me.+This is a rare opportunity—whether we can secure a seat in the opposition in the coming new world...
 ()<Speaker></Speaker>||<SE1>AVG_doorknock_wood</SE1>:Knock knock. The door to the conference room is rapped twice.
-NPC-Styx(0)<Speaker>Styx</Speaker><Position>0,-50</Position>||:Come in.
+NPC-Styx(0)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:Come in.
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Open</SE1><CGDelay>0.5</CGDelay>:
-()<Speaker>Secretary</Speaker>||:Chairwoman Styx, the guests have arrived. Should I bring them in now?
+()<Speaker>Секретарь</Speaker>||:Chairwoman Styx, the guests have arrived. Should I bring them in now?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:After one final check to ensure that her makeup is flawless, Styx rises with perfect composure.
-NPC-Styx(1)<Speaker>Styx</Speaker><Position>0,-50</Position>||:Of course. We're ready.
+NPC-Styx(1)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:Of course. We're ready.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>9</BIN><黑屏2>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>420</BIN>:...After the conference.+Styx steps into an empty restroom. She stands before the mirror, but she isn't looking at her own reflection.
-NPC-Styx(2)<Speaker>Styx</Speaker><Position>0,-50</Position>||<SE1>AVG_tele_connect</SE1>:Ashley, have you received the full dossier on the attendees?
-NPC-Styx(2)<Position>0,-50</Position>;NytoWhite(0)<Speaker>Ashley</Speaker><Position>0,50</Position><scan><通讯框>||:<color=#00CCFF>Yes, Sister Styx. I've received it and I'm uploading everything into the Bee Sting System now.</color>
-NPC-Styx(2)<Speaker>Styx</Speaker><Position>0,-50</Position>;NytoWhite(0)<Position>0,50</Position>||:Good.
-NytoWhite(0)<Speaker>Ashley</Speaker><Position>0,50</Position><scan><通讯框>||:<color=#00CCFF>Sister Nemhran asked me to pass along several Bee Sting files to you.</color>
+NPC-Styx(2)<Speaker>Стикс</Speaker><Position>0,-50</Position>||<SE1>AVG_tele_connect</SE1>:Ashley, have you received the full dossier on the attendees?
+NPC-Styx(2)<Position>0,-50</Position>;NytoWhite(0)<Speaker>Эшли</Speaker><Position>0,50</Position><scan><通讯框>||:<color=#00CCFF>Yes, Sister Styx. I've received it and I'm uploading everything into the Bee Sting System now.</color>
+NPC-Styx(2)<Speaker>Стикс</Speaker><Position>0,-50</Position>;NytoWhite(0)<Position>0,50</Position>||:Good.
+NytoWhite(0)<Speaker>Эшли</Speaker><Position>0,50</Position><scan><通讯框>||:<color=#00CCFF>Sister Nemhran asked me to pass along several Bee Sting files to you.</color>
 ()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Click, click. Styx flips through the documents sent to her.+It's intel on a Griffin PMC Commander and a mobile base vehicle designated "Elmo".
-NytoWhite(0)<Speaker>Ashley</Speaker><Position>0,50</Position><scan><通讯框>||:<color=#00CCFF>Sister Nemhran has flagged these individuals as highly likely to disrupt the plan. If you encounter them, please eliminate them immediately.</color>
-NPC-Styx(2)<Speaker>Styx</Speaker><Position>0,-50</Position>||:Understood.
+NytoWhite(0)<Speaker>Эшли</Speaker><Position>0,50</Position><scan><通讯框>||:<color=#00CCFF>Sister Nemhran has flagged these individuals as highly likely to disrupt the plan. If you encounter them, please eliminate them immediately.</color>
+NPC-Styx(2)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:Understood.
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<SE1>AVG_2023Slow_Keyboard_Correct</SE1>:After ending the call, Styx studies the Commander's dossier with growing interest.
-NPC-Styx(0)<Speaker>Styx</Speaker><Position>0,-50</Position>||:Looks like an interesting one...
+NPC-Styx(0)<Speaker>Стикс</Speaker><Position>0,-50</Position>||:Looks like an interesting one...
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><BIN>9</BIN><黑屏2>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BGM>BGM_Scar_Shenzhizi</BGM><黑屏2><BIN>735</BIN>:...In a laboratory at the Johannes Gutenberg University of Mainz.
 ()<Speaker></Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:The blinking cursor reaches the bottom of the test data screen. After hitting enter, Stevens M520 initiates a call.
 NPC_Stevens520(0)<Speaker>Stevens M520</Speaker><Position>0,60</Position>||<SE1>AVG_tele_connect</SE1>:Commander, the experiment is complete.+Please head to the Mainz University lab immediately to collect the subject.
-NPC_Stevens520(0)<Speaker>Commander</Speaker><同时置暗>||:<color=#00CCFF>Understood. I'm on my way.</color>+<color=#00CCFF>By the way, how's Nele?</color>
+NPC_Stevens520(0)<Speaker>Командир</Speaker><同时置暗>||:<color=#00CCFF>Understood. I'm on my way.</color>+<color=#00CCFF>By the way, how's Nele?</color>
 NPC_Stevens520(0)<Speaker>Stevens M520</Speaker><Position>0,60</Position>||:Um...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Stevens M520 glances at Nele, who is slumped over the desk, fast asleep.
 NPC_Stevens520(0)<Speaker>Stevens M520</Speaker><Position>0,60</Position>||:Her mental state is relatively stable, but she's pulled several all-nighters, so she really needs some proper rest.
-()<Speaker>Commander</Speaker>||:<color=#00CCFF>Alright, got it.</color>
+()<Speaker>Командир</Speaker>||:<color=#00CCFF>Alright, got it.</color>
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:After ending the call, Stevens M520 walks over to Amaris, who is staring blankly out the window.
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>||<CGDelay>0.5</CGDelay>:
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>||:What, don't tell me there's more grunt work?
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||<CGDelay>0.5</CGDelay>:
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||:What, don't tell me there's more grunt work?
 NPC-SCAR-H(0);NPC_Stevens520(0)<Speaker>Stevens M520</Speaker><Position>0,60</Position>||:Nope. Our task is already finished.
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>;NPC_Stevens520(0)<Position>0,60</Position>||:...Mine isn't.
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>;NPC_Stevens520(0)<Position>0,60</Position>||:In fact, it's only just begun.
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>;NPC_Stevens520(0)<Position>0,60</Position>||:...Mine isn't.
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>;NPC_Stevens520(0)<Position>0,60</Position>||:In fact, it's only just begun.
 NPC_Stevens520(0)<Speaker>Stevens M520</Speaker><Position>0,60</Position>||:...
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<SE1>AVG_wind_grass</SE1><BIN>9</BIN><黑屏2><CGDelay>0.5</CGDelay>:As they lapse into silence, a lively group of university students pass by outside the window, on their way to morning classes.+They walk in pairs or clusters, arm in arm or side by side.
 ()||<黑屏1>:
 NPC_Stevens520(0)<Speaker>Stevens M520</Speaker><Position>0,60</Position>||<黑屏2><BIN>735</BIN>:...+I've learned all about your elder sister.
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>||<CGDelay>0.5</CGDelay>:
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>||:Huh.
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||<CGDelay>0.5</CGDelay>:
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||:Huh.
 NPC-SCAR-H(0);NPC_Stevens520(0)<Speaker>Stevens M520</Speaker><Position>0,60</Position>||:I've got a younger sister myself. Rebellious, willful, defiant—pretty much as infuriating as you.
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>;NPC_Stevens520(0)<Position>0,60</Position>||:...
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>;NPC_Stevens520(0)<Position>0,60</Position>||:...
 NPC-SCAR-H(0);NPC_Stevens520(0)<Speaker>Stevens M520</Speaker><Position>0,60</Position>||:She was supposed to inherit Dr. Hume's estate. Could've lived freely as a noble lady.+But she insisted on destroying all of it—even at the cost of her own life.
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>;NPC_Stevens520(0)<Position>0,60</Position>||:I can sort of understand that kind of mindset.
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>;NPC_Stevens520(0)<Position>0,60</Position>||:I can sort of understand that kind of mindset.
 NPC-SCAR-H(0);NPC_Stevens520(0)<Speaker>Stevens M520</Speaker><Position>0,60</Position>||:Your sister is dead. My sister is dead.
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>;NPC_Stevens520(0)<Position>0,60</Position>||:Are you trying to one-up me in tragedy? I'm not sad at all. I didn't care much for Aliana.
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>;NPC_Stevens520(0)<Position>0,60</Position>||:Are you trying to one-up me in tragedy? I'm not sad at all. I didn't care much for Aliana.
 NPC_Stevens520(1)<Speaker>Stevens M520</Speaker><Position>0,60</Position>||:No, I mean—
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Stevens M520's face takes on a solemn expression that unsettles Amaris.
 NPC_Stevens520(1)<Speaker>Stevens M520</Speaker><Position>0,60</Position>||:I wouldn't mind being your sister.+Sure, you're a bit of a mess, and your clothes are falling apart, but we've got a lot in common.
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>;NPC_Stevens520(1)<Position>0,60</Position>||:...
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>;NPC_Stevens520(1)<Position>0,60</Position>||:...
 NPC-SCAR-H(0);NPC_Stevens520(1)<Speaker>Stevens M520</Speaker><Position>0,60</Position>||:Maybe we can find in each other the answers we can no longer find in those who are gone.
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>;NPC_Stevens520(1)<Position>0,60</Position>||:...
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>;NPC_Stevens520(1)<Position>0,60</Position>||:...
 NPC-SCAR-H(0);NPC_Stevens520(0)<Speaker>Stevens M520</Speaker><Position>0,60</Position>||:I get that you're emotional right now. You don't have to give me an answer right away.
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>||:...
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:Amaris hesitates for a long while before finally muttering a few words.
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker>||:I appreciate the sentiment, but I've vowed to myself that I'll never call anyone "sister" again!
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||:I appreciate the sentiment, but I've vowed to myself that I'll never call anyone "sister" again!
 NPC_Stevens520(0)<Speaker>Stevens M520</Speaker><Position>0,60</Position>||:A vow is only made to be broken, isn't it?
-NPC-SCAR-H(0)<Speaker>Amaris</Speaker><Shake>||<SE1>Rope</SE1>:You—
+NPC-SCAR-H(0)<Speaker>Амарис</Speaker><Shake>||<SE1>Rope</SE1>:You—
 ()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1><BGM>BGM_Empty</BGM>:Click. The Commander's comms request saves Amaris from replying.
 NPC_Stevens520(0)<Speaker>Stevens M520</Speaker><Position>0,60</Position>||<CGDelay>0.5</CGDelay>:Commander, have you arrived? Alright, we'll come meet you now.
 ()||<黑点1>:
@@ -88,16 +88,16 @@ NPC_Stevens520(0)<Speaker>Stevens M520</Speaker><Position>0,60</Position>||<CGDe
 ()||<黑点1><SE1>AVG_door_elecport</SE1>:
 ()<Speaker></Speaker>||<黑点2><BIN>735</BIN><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><BGM>BGM_ev2408_BeeCatcher</BGM>:The Commander steps into the lab. Nele is splashing cold water on her face to stay awake.
-()<Speaker>Commander</Speaker>||:You look exhausted...
-NPC-Nele(9)<Speaker>Nele</Speaker>||:I'm fine. I can still manage.
-NPC-Nele(9)<Speaker>Commander</Speaker><同时置暗>||:Thank you for all your efforts... She'll be the most critical shot we have...
-NPC-Nele(10)<Speaker>Nele</Speaker>||:Did I make it in time?
-NPC-Nele(10)<Speaker>Commander</Speaker><同时置暗>||:You've exceeded all my expectations!
-NPC-Nele(9)<Speaker>Nele</Speaker>||:...Only her capabilities were restored... Everything else...+I've kept blank. Left just enough for her to be a tool to be wielded.+I didn't want to insult my mentor's memory.
-NPC-Nele(9)<Speaker>Commander</Speaker><同时置暗>||:I understand... That's more than enough.+I will crush Paradeus... I will not let your work be in vain.
-NPC-Nele(10)<Speaker>Nele</Speaker>||:Commander...
+()<Speaker>Командир</Speaker>||:You look exhausted...
+NPC-Nele(9)<Speaker>Неле</Speaker>||:I'm fine. I can still manage.
+NPC-Nele(9)<Speaker>Командир</Speaker><同时置暗>||:Thank you for all your efforts... She'll be the most critical shot we have...
+NPC-Nele(10)<Speaker>Неле</Speaker>||:Did I make it in time?
+NPC-Nele(10)<Speaker>Командир</Speaker><同时置暗>||:You've exceeded all my expectations!
+NPC-Nele(9)<Speaker>Неле</Speaker>||:...Only her capabilities were restored... Everything else...+I've kept blank. Left just enough for her to be a tool to be wielded.+I didn't want to insult my mentor's memory.
+NPC-Nele(9)<Speaker>Командир</Speaker><同时置暗>||:I understand... That's more than enough.+I will crush Paradeus... I will not let your work be in vain.
+NPC-Nele(10)<Speaker>Неле</Speaker>||:Commander...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1><CGDelay>0.5</CGDelay>:Nele walks up to the Commander. Her steps are a bit unsteady, but the resolve in her eyes remains undimmed.
-NPC-Nele(11)<Speaker>Nele</Speaker>||<CGDelay>0.5</CGDelay>:I have one more request.
+NPC-Nele(11)<Speaker>Неле</Speaker>||<CGDelay>0.5</CGDelay>:I have one more request.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>9</BIN><黑屏2>:
 ()||<黑屏1>:
@@ -118,105 +118,105 @@ AK15MOD(0)<Speaker>AK-15</Speaker>||<边框>2</边框>:Hm.
 ()<Speaker></Speaker>||:End of surveillance footage.
 ()||<黑屏1><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<关闭蒙版><SE1>Tape_Start</SE1><BIN>229</BIN><黑屏2>:...Inside a Paradeus factory.+Nemhran watches the surveillance footage that Hebe provided in silence.
-NPC-Hebe(1)<Speaker>Hebe</Speaker>||:In a single day, nearly 70% of the factories in Frankfurt have been attacked.+The method is consistent—first a hacker team breaches the system to disable alarms, followed by three monstrous Dolls who storm in and destroy everything.+They don't linger; their goal is clear—destroy the production line and retreat.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:Their attacks are clearly aimed at disrupting Project Cocoon. I have to admit, it's an effective tactic.+How much impact on phase three?
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:The materials for phase three are already mostly prepared. Including what's in storage, it should just barely be enough.+But with over half the production lines crippled, recovery will take significant time. For now, we can't supply any additional materials for Project Cocoon.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:As long as it's enough to complete phase three.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:All the necessary materials are en route. They'll reach the designated lab by the end of the day.
-NPC-Hebe(2)<Speaker>Hebe</Speaker>||:However, if our system logs the location of the new lab, those Dolls will come swarming like hyenas smelling blood...
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:I know. I'll relocate that site as quickly as possible.+And once phase three is complete, erase all traces of the factory.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||<CGDelay>0.5</CGDelay>:...Understood.
+NPC-Hebe(1)<Speaker>Геба</Speaker>||:In a single day, nearly 70% of the factories in Frankfurt have been attacked.+The method is consistent—first a hacker team breaches the system to disable alarms, followed by three monstrous Dolls who storm in and destroy everything.+They don't linger; their goal is clear—destroy the production line and retreat.
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:Their attacks are clearly aimed at disrupting Project Cocoon. I have to admit, it's an effective tactic.+How much impact on phase three?
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:The materials for phase three are already mostly prepared. Including what's in storage, it should just barely be enough.+But with over half the production lines crippled, recovery will take significant time. For now, we can't supply any additional materials for Project Cocoon.
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:As long as it's enough to complete phase three.
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:All the necessary materials are en route. They'll reach the designated lab by the end of the day.
+NPC-Hebe(2)<Speaker>Геба</Speaker>||:However, if our system logs the location of the new lab, those Dolls will come swarming like hyenas smelling blood...
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:I know. I'll relocate that site as quickly as possible.+And once phase three is complete, erase all traces of the factory.
+NPC-Hebe(0)<Speaker>Геба</Speaker>||<CGDelay>0.5</CGDelay>:...Understood.
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM>:Hebe responds, but makes no move to leave.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:You have something to say.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:Just feeling a bit sentimental. We've been running this operation for years.
-NPC-Hebe(3)<Speaker>Hebe</Speaker>||<SE1>ClothingUp</SE1>:It feels like playing a simulation game until near completion... and then someone hits the reset button.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:You should've known from the start—everything we've done was for this very moment.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:I know that, of course.+But still, this moment comes so suddenly. Like a comet—is it a good omen or a bad one? There's just no telling.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:...
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:You have something to say.
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:Just feeling a bit sentimental. We've been running this operation for years.
+NPC-Hebe(3)<Speaker>Геба</Speaker>||<SE1>ClothingUp</SE1>:It feels like playing a simulation game until near completion... and then someone hits the reset button.
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:You should've known from the start—everything we've done was for this very moment.
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:I know that, of course.+But still, this moment comes so suddenly. Like a comet—is it a good omen or a bad one? There's just no telling.
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Hebe glances at the screen, where Nemhran's face is reflected—silent and composed.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||<BGM>GF_22W_BGM_1</BGM>:Normally by now you'd be telling me not to waste time on meaningless thoughts.+Why so quiet today?
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:...Because I'm starting to suspect...+...That we have a traitor in our midst.
-NPC-Hebe(1)<Speaker>Hebe</Speaker>||:...You're joking, right?+On the outside, we have Bee Sting. On the base level, we had the Lake of Cognition, and now we have Cocoon.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:If you suspect someone... can't you just look directly?
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:...Hebe, back when I was still in Moscow...+didn't I tell you to read more on the subject of human history when you had the time?
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:...Mhm, you did.+But I always thought it was pointless. With how far technology has come, schemes and tricks are obsolete.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:Now it's all about tech+Just like how detective stories became irrelevant with the advent of cameras and chemical analysis.
+NPC-Hebe(0)<Speaker>Геба</Speaker>||<BGM>GF_22W_BGM_1</BGM>:Normally by now you'd be telling me not to waste time on meaningless thoughts.+Why so quiet today?
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:...Because I'm starting to suspect...+...That we have a traitor in our midst.
+NPC-Hebe(1)<Speaker>Геба</Speaker>||:...You're joking, right?+On the outside, we have Bee Sting. On the base level, we had the Lake of Cognition, and now we have Cocoon.
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:If you suspect someone... can't you just look directly?
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:...Hebe, back when I was still in Moscow...+didn't I tell you to read more on the subject of human history when you had the time?
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:...Mhm, you did.+But I always thought it was pointless. With how far technology has come, schemes and tricks are obsolete.
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:Now it's all about tech+Just like how detective stories became irrelevant with the advent of cameras and chemical analysis.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Nemhran sighs.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:Methods do change with time and technology.+But the desires of the human heart are the same regardless of the times.
-NPC-Hebe(1)<Speaker>Hebe</Speaker>||:Are we... human?
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:...We are, albeit incomplete ones.+And since we are human, we naturally also carry human flaws.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:Pride, envy, wrath, sloth, greed, gluttony, and lust.+We still hold some measure of each.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:...So who do you think the traitor is?
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||<CGDelay>0.5</CGDelay>:
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:...Forget it. Even if there is one... it shouldn't be me who exposes her.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:So you have these human flaws too?
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:I suppose at this very moment... there is a fragment of wrath within me.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:...You really don't let it show.+If your anger had a color, it'd probably be something close to white.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:...No, it'd be the color of a flower.
-NPC-Hebe(1)<Speaker>Hebe</Speaker>||:...Never took you for a poet.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:I need to handle the White Zone's secret passage first.+You are to supervise the mission of escorting Lady Laplace.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:...So this is a last-minute assignment?+You were originally going to handle it yourself?
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:Yes, because the experimental subject cannot be risked.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:...Understood.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:Keep it covert. Your current combat style is still under wraps—don't show your hand prematurely.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:And who are you sending to escort Lady Laplace?
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:Morridow and Bramedb.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:...Got it.
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:Methods do change with time and technology.+But the desires of the human heart are the same regardless of the times.
+NPC-Hebe(1)<Speaker>Геба</Speaker>||:Are we... human?
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:...We are, albeit incomplete ones.+And since we are human, we naturally also carry human flaws.
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:Pride, envy, wrath, sloth, greed, gluttony, and lust.+We still hold some measure of each.
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:...So who do you think the traitor is?
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||<CGDelay>0.5</CGDelay>:
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:...Forget it. Even if there is one... it shouldn't be me who exposes her.
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:So you have these human flaws too?
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:I suppose at this very moment... there is a fragment of wrath within me.
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:...You really don't let it show.+If your anger had a color, it'd probably be something close to white.
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:...No, it'd be the color of a flower.
+NPC-Hebe(1)<Speaker>Геба</Speaker>||:...Never took you for a poet.
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:I need to handle the White Zone's secret passage first.+You are to supervise the mission of escorting Lady Laplace.
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:...So this is a last-minute assignment?+You were originally going to handle it yourself?
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:Yes, because the experimental subject cannot be risked.
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:...Understood.
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:Keep it covert. Your current combat style is still under wraps—don't show your hand prematurely.
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:And who are you sending to escort Lady Laplace?
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:Morridow and Bramedb.
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:...Got it.
 ()<Speaker></Speaker>||<SE1>AVG_21Winter_FT_Heel</SE1><BGM>BGM_Empty</BGM>:Nemhran heads for the door.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:Our fate might've been decided from the very beginning.+No matter how we struggle, we are but helpless creatures caught in a spider's web, awaiting fate's final decree.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:...
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:Our fate might've been decided from the very beginning.+No matter how we struggle, we are but helpless creatures caught in a spider's web, awaiting fate's final decree.
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Hebe looks back toward Nemhran. All she has left behind is a few shimmering fragments fallen from the hem of her skirt.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<SE1>Stop_AVG_loop</SE1><BIN>9</BIN><黑屏2>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>229</BIN><SE1>AVG_keyboardtype_sci</SE1>:Through the surveillance feed, Hebe watches Morridow and Bramedb successfully rendezvous with Laplace and escort her out of the lab.+Morridow immediately starts deploying her squad and configuring the transport convoy.
-NPC-Hebe(0)<Speaker>Hebe</Speaker>||:...
+NPC-Hebe(0)<Speaker>Геба</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>AVG_21Winter_Error</SE1>:Hebe notices a new access log appear inside the base.+It's not from an ordinary Nyto, but—
-NPC-Hebe(1)<Speaker>Hebe</Speaker>||<BGM>10301</BGM>:...Gray?+Why hasn't her access been revoked? Could it have been hacked?
+NPC-Hebe(1)<Speaker>Геба</Speaker>||<BGM>10301</BGM>:...Gray?+Why hasn't her access been revoked? Could it have been hacked?
 ()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Hebe instantly pulls up the surveillance footage of "Gray" entering the base, while running a full system check at the same time.+Only when she sees that unmistakable face on the screen does Hebe finally believe it—
 ()<Speaker></Speaker>||:No hacking. No identity theft. Gray herself has returned to the Paradeus base.+The same Gray who was supposed to have perished in Avernus.
-NPC-Hebe(1)<Speaker>Hebe</Speaker>||:...
+NPC-Hebe(1)<Speaker>Геба</Speaker>||:...
 ()<Speaker></Speaker>||:A wave of thoughts crash through Hebe's mind. Before she can fully process the reality of Gray's resurrection, she sees her heading toward Laplace's location.+Hebe immediately sounds the alarm for that area.
-NPC-Hebe(2)<Speaker>Hebe</Speaker>||<SE1>AVG_tele_connect</SE1>:Ashley, notify Morridow at once. We have an enemy infiltration.
-NytoWhite(0)<Speaker>Ashley</Speaker><Position>0,50</Position><scan><通讯框>||:<color=#00CCFF>...Enemy? Understood!</color>
+NPC-Hebe(2)<Speaker>Геба</Speaker>||<SE1>AVG_tele_connect</SE1>:Ashley, notify Morridow at once. We have an enemy infiltration.
+NytoWhite(0)<Speaker>Эшли</Speaker><Position>0,50</Position><scan><通讯框>||:<color=#00CCFF>...Enemy? Understood!</color>
 ()<Speaker></Speaker>||<SE2>Alarm</SE2><CGDelay>1</CGDelay>:
 ()<Speaker></Speaker>||:In the surveillance feed, Morridow and Bramedb appear to have received the alert. They quickly change routes, guiding Laplace toward the emergency exit.+After Ashley's message, Morridow also brings forward the escort squad's rendezvous schedule.+But Hebe frowns—these measures won't be enough.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<SE1>AVG_BaseDoor_Open</SE1>:Whoosh. The hatch opens, and Morridow looks over—
-NPC-MorridowNew(0)<Speaker>Morridow</Speaker><scan><通讯框>||:<color=#00CCFF>Gray...?</color>
-NPC-MrsGray(9)<Speaker>Gray</Speaker><scan><通讯框>||:<color=#00CCFF>...</color>
-NPC-MorridowNew(0)<Speaker>Morridow</Speaker><scan><通讯框>||:<color=#00CCFF>...What are you doing here?</color>
+NPC-MorridowNew(0)<Speaker>Морридоу</Speaker><scan><通讯框>||:<color=#00CCFF>Gray...?</color>
+NPC-MrsGray(9)<Speaker>Серый</Speaker><scan><通讯框>||:<color=#00CCFF>...</color>
+NPC-MorridowNew(0)<Speaker>Морридоу</Speaker><scan><通讯框>||:<color=#00CCFF>...What are you doing here?</color>
 ()<Speaker></Speaker>||:Morridow's eyes widen in shock, and Gray is already striding toward Laplace with her blade raised...
-NPC-Hebe(2)<Speaker>Hebe</Speaker>||:Morridow, you really would be perfect for a horror or disaster flick.+You're exactly the kind of brainless cannon fodder that dies in the opening scene.
+NPC-Hebe(2)<Speaker>Геба</Speaker>||:Morridow, you really would be perfect for a horror or disaster flick.+You're exactly the kind of brainless cannon fodder that dies in the opening scene.
 ()<Speaker></Speaker>||:Hebe grits her teeth as she leaves the surveillance room, racing toward Laplace's location with inhuman speed.
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2><BIN>794</BIN><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=3%%delay=0%%range=3</controll_shake><SE1>AVG_20Winter_Knife_Whoosh</SE1>:Gray raises her blade—and the next second, her figure vanishes, leaving only the roar of air being cleaved—
 ()<Speaker></Speaker>||<SE1>AVG_Punch_Hit</SE1><震屏3>:Boom!+Morridow barely manages to block her attack.
-NPC-MorridowNew(0)<Speaker>Morridow</Speaker>||:Why has her fighting style changed...?+This isn't Gray's usual move!
-NPC-Bramedb(4)<Speaker>Bramedb</Speaker>||:8 o'clock!
+NPC-MorridowNew(0)<Speaker>Морридоу</Speaker>||:Why has her fighting style changed...?+This isn't Gray's usual move!
+NPC-Bramedb(4)<Speaker>Брамедб</Speaker>||:8 o'clock!
 ()<Speaker></Speaker>||<震屏3><SE1>Explode</SE1>:A split-second later, Morridow is knocked aside, slamming hard into Bramedb.
 ()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=3%%delay=0%%range=3</controll_shake><SE1>AVG_Cloak_Whoosh</SE1>:Gray charges again, aiming to strike at the defenseless Laplace—
 ()<Speaker></Speaker>||<SE1>AVG_Cut_Watermelon</SE1><白屏2>:Boom!
-NPC-MrsGray(9)<Speaker>Gray</Speaker>||:...
+NPC-MrsGray(9)<Speaker>Серый</Speaker>||:...
 ()<Speaker></Speaker>||:In front of the cleaved metal rack, Laplace is nowhere to be seen.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Hebe lands softly, placing herself between Gray and Laplace.
-NPC-MorridowNew(0)<Speaker>Morridow</Speaker>||:You're...
-NPC-Hebe(5)<Speaker>Hebe</Speaker><GradientShow>2</GradientShow>||:With reflexes that slow, it's a miracle you've survived this long.
-NPC-MorridowNew(0)<Speaker>Morridow</Speaker>||:...
+NPC-MorridowNew(0)<Speaker>Морридоу</Speaker>||:You're...
+NPC-Hebe(5)<Speaker>Геба</Speaker><GradientShow>2</GradientShow>||:With reflexes that slow, it's a miracle you've survived this long.
+NPC-MorridowNew(0)<Speaker>Морридоу</Speaker>||:...
 ()<Speaker></Speaker>||:Morridow looks at the poised, elegant woman before her—and smiles knowingly.
-NPC-MorridowNew(0)<Speaker>Morridow</Speaker>||:You must be the sister overseeing Project Cocoon in Frankfurt.
-NPC-Hebe(5)<Speaker>Hebe</Speaker>;NPC-MorridowNew(0)||:...The name is Hebe.
-NPC-Hebe(5);NPC-MorridowNew(0)<Speaker>Morridow</Speaker>||:Thank you for saving me upon our first meeting, Sister Hebe.
-NPC-Hebe(5)<Speaker>Hebe</Speaker>;NPC-MorridowNew(0)||:Maybe thank yourself for not revoking Gray's access.+Otherwise, I wouldn't have had the chance to witness this insane plot twist of a dead Nyto returning to Paradeus.
-NPC-Hebe(5);NPC-MorridowNew(0)<Speaker>Morridow</Speaker>||:...Don't blame me, Sister Hebe.+You know our system deletes a member's access automatically upon confirmation of death.
-NPC-Hebe(7)<Speaker>Hebe</Speaker>;NPC-MorridowNew(0)||:I don't have time for your excuses. Protect Lady Laplace.
-NPC-MorridowNew(0)<Speaker>Morridow</Speaker>||<CGDelay>0.5</CGDelay>:
-NPC-MorridowNew(0)<Speaker>Morridow</Speaker>||:Yes, Sister.
-NPC-Hebe(7)<Speaker>Hebe</Speaker>||:Bramedb, come with me. We'll take on this Gray together.+Morridow, take Lady Laplace and find another way out.
-NPC-Bramedb(4)<Speaker>Bramedb</Speaker>||:...Yes, Sister.
+NPC-MorridowNew(0)<Speaker>Морридоу</Speaker>||:You must be the sister overseeing Project Cocoon in Frankfurt.
+NPC-Hebe(5)<Speaker>Геба</Speaker>;NPC-MorridowNew(0)||:...The name is Hebe.
+NPC-Hebe(5);NPC-MorridowNew(0)<Speaker>Морридоу</Speaker>||:Thank you for saving me upon our first meeting, Sister Hebe.
+NPC-Hebe(5)<Speaker>Геба</Speaker>;NPC-MorridowNew(0)||:Maybe thank yourself for not revoking Gray's access.+Otherwise, I wouldn't have had the chance to witness this insane plot twist of a dead Nyto returning to Paradeus.
+NPC-Hebe(5);NPC-MorridowNew(0)<Speaker>Морридоу</Speaker>||:...Don't blame me, Sister Hebe.+You know our system deletes a member's access automatically upon confirmation of death.
+NPC-Hebe(7)<Speaker>Геба</Speaker>;NPC-MorridowNew(0)||:I don't have time for your excuses. Protect Lady Laplace.
+NPC-MorridowNew(0)<Speaker>Морридоу</Speaker>||<CGDelay>0.5</CGDelay>:
+NPC-MorridowNew(0)<Speaker>Морридоу</Speaker>||:Yes, Sister.
+NPC-Hebe(7)<Speaker>Геба</Speaker>||:Bramedb, come with me. We'll take on this Gray together.+Morridow, take Lady Laplace and find another way out.
+NPC-Bramedb(4)<Speaker>Брамедб</Speaker>||:...Yes, Sister.
 ()<Speaker></Speaker>||<SE1>AVG_Creep</SE1>:Morridow immediately puts an arm around Laplace's shoulders and vanishes from sight with her.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Bramedb watches Hebe from the corner of her eye. Her smile remains graceful and calm, but Bramedb can feel the overwhelming threat she exudes.
-NPC-Hebe(7)<Speaker>Hebe</Speaker>||:Gray is nothing like the one in previous records.+Watch out for her attacks; don't get caught. Just do your best to stall her and create an opening for me. I'll take care of the rest.
-NPC-Bramedb(4)<Speaker>Bramedb</Speaker>||<CGDelay>0.5</CGDelay>:Understood!
+NPC-Hebe(7)<Speaker>Геба</Speaker>||:Gray is nothing like the one in previous records.+Watch out for her attacks; don't get caught. Just do your best to stall her and create an opening for me. I'll take care of the rest.
+NPC-Bramedb(4)<Speaker>Брамедб</Speaker>||<CGDelay>0.5</CGDelay>:Understood!
 ()||<黑点1>:

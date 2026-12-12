@@ -1,42 +1,42 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()||<BIN>159</BIN><黑屏2><BGM>m_avg_hope</BGM>:With the help of Zelinsky's reinforcements, the rebel troops outside the base suffer a devastating blow. +As the rebels' morale wavers, Kryuger leads the remaining Dolls in breaking out of the base.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:We did it!
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:Yeah... 
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:We did it!
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Yeah... 
 ()||:As Kryuger looks up at the long-awaited sky, he suddenly keels over backward.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:Mr. Kryuger!
-NPC-Helian(0)<Speaker>Zelinsky</Speaker><同时置暗>||:<color=#00CCFF>Miss Helian, can you hear me?</color>
-NPC-Helian(0)<Speaker>Helian</Speaker>;NPC-Zielinski(0)<scan><通讯框>||:Yes I can, Director Zelinsky!
-NPC-Helian(0)<Speaker>Zelinsky</Speaker><同时置暗>||:<color=#00CCFF>The reinforcements have arrived. </color> +<color=#00CCFF>You are safe. </color>
-NPC-Maid(0)<Speaker>Rescue Doll</Speaker>||:Miss Helian, please let us take care of Mr. Kryuger. +Please load the neural cloud servers onto the vehicle. The wounded Dolls can also come with us.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:Thank you... Thank you all... 
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Mr. Kryuger!
+NPC-Helian(0)<Speaker>Зелинский</Speaker><同时置暗>||:<color=#00CCFF>Miss Helian, can you hear me?</color>
+NPC-Helian(0)<Speaker>Хелиан</Speaker>;NPC-Zielinski(0)<scan><通讯框>||:Yes I can, Director Zelinsky!
+NPC-Helian(0)<Speaker>Зелинский</Speaker><同时置暗>||:<color=#00CCFF>The reinforcements have arrived. </color> +<color=#00CCFF>You are safe. </color>
+NPC-Maid(0)<Speaker>Спасательная кукла</Speaker>||:Miss Helian, please let us take care of Mr. Kryuger. +Please load the neural cloud servers onto the vehicle. The wounded Dolls can also come with us.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Thank you... Thank you all... 
 ()||:Kryuger forces his eyes open.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:I'm fine, Helian... 
-NPC-Helian(0)<Speaker>Helian</Speaker>||:Right... 
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||<黑屏1>:...Help me contact the Commander.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:I'm fine, Helian... 
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Right... 
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||<黑屏1>:...Help me contact the Commander.
 ()||<黑屏2><BIN>97</BIN>:...The Commander paces around restlessly in the airport waiting area. The surrounding Dolls have an unspoken understanding that they are not to disturb them.
 M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:Is it really okay to leave the Commander alone...?
 AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Let the Commander calm down by themselves.
 M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:But the Commander almost pulled out all their hair... 
-NytoIsomer(9)<Speaker>Dandelion</Speaker>||:Human hair can grow back.
+NytoIsomer(9)<Speaker>Данделион</Speaker>||:Human hair can grow back.
 RO635Mod(2)<Speaker>RO635</Speaker>||:I wonder what's happening at the base... 
-BOSS-8(0)<Speaker>Agent</Speaker>||:... 
+BOSS-8(0)<Speaker>Агент</Speaker>||:... 
 ()||<SE1>AVG_tele_connect</SE1>:Beep beep beep... +The communicator goes off.
-()<Speaker>Commander</Speaker>||:Ah!
+()<Speaker>Командир</Speaker>||:Ah!
 ()||<震屏>:When they see the name on the caller ID, the Commander almost loses their grip on the communicator.
-()<Speaker>Commander</Speaker>||:Mr. Kryuger!!! +...Is the base alright? H-how is everyone?
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker><scan><通讯框>||:<color=#00CCFF>It's fine, although it looks like a Brobdingnagian stepped on it. </color> +<color=#00CCFF>...Just kidding. The neural cloud servers are still intact. </color> +<color=#00CCFF>Helian and I have sustained some light injuries, and Persica has only lost a few lab instruments. </color>
-NPC-Persica(1)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>ONLY a few lab instruments?! Y-you haven't heard the last of this!</color>
-NPC-Persica(1)<Speaker>Commander</Speaker><scan><通讯框><同时置暗>||:What about Kalina, how is she?
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker><scan><通讯框>||:<color=#00CCFF>They sent her to a hospital to recover several days ago. Her condition is very stable. </color> +<color=#00CCFF>How about you? How are things in Germany?</color>
-NPC-Kyruger(0)<Speaker>Commander</Speaker><scan><通讯框><同时置暗>||:Things went very well here. Paradeus is running from me like Lilliputians sighting Gulliver.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker><scan><通讯框>||:<color=#00CCFF>Good, I knew you could handle it. </color> +<color=#00CCFF>Zelinsky's men are here to back us up, so no need to worry on that front. </color> +<color=#00CCFF>Havier's MCV is on its way. I'll be coming personally to Berlin after this. </color>
-NPC-Kyruger(0)<Speaker>Commander</Speaker><scan><通讯框><同时置暗>||:Take care. I'll be waiting for you in Berlin.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker><scan><通讯框>||:<color=#00CCFF>Alright. See you in Berlin. </color>
+()<Speaker>Командир</Speaker>||:Mr. Kryuger!!! +...Is the base alright? H-how is everyone?
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker><scan><通讯框>||:<color=#00CCFF>It's fine, although it looks like a Brobdingnagian stepped on it. </color> +<color=#00CCFF>...Just kidding. The neural cloud servers are still intact. </color> +<color=#00CCFF>Helian and I have sustained some light injuries, and Persica has only lost a few lab instruments. </color>
+NPC-Persica(1)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>ONLY a few lab instruments?! Y-you haven't heard the last of this!</color>
+NPC-Persica(1)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:What about Kalina, how is she?
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker><scan><通讯框>||:<color=#00CCFF>They sent her to a hospital to recover several days ago. Her condition is very stable. </color> +<color=#00CCFF>How about you? How are things in Germany?</color>
+NPC-Kyruger(0)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:Things went very well here. Paradeus is running from me like Lilliputians sighting Gulliver.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker><scan><通讯框>||:<color=#00CCFF>Good, I knew you could handle it. </color> +<color=#00CCFF>Zelinsky's men are here to back us up, so no need to worry on that front. </color> +<color=#00CCFF>Havier's MCV is on its way. I'll be coming personally to Berlin after this. </color>
+NPC-Kyruger(0)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:Take care. I'll be waiting for you in Berlin.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker><scan><通讯框>||:<color=#00CCFF>Alright. See you in Berlin. </color>
 ()||<SE1>AVG_tele_disconnect</SE1>:The call ends.
-()<Speaker>Commander</Speaker>||<黑屏1>:I'll wipe out every last trace of Paradeus in Berlin so you can have the perfect place to recover... 
+()<Speaker>Командир</Speaker>||<黑屏1>:I'll wipe out every last trace of Paradeus in Berlin so you can have the perfect place to recover... 
 ()||<黑屏2><BIN>15</BIN><BGM>BGM_Empty</BGM><SE1>Rope</SE1><火花>:The rebel Spetsnaz squad leader tightens his grip around his gun and adjusts his posture to listen to the transmission.
-()<Speaker>Spetsnaz Officer</Speaker>||<BGM>BGM_NightOPS</BGM>:<color=#00CCFF>Our mission is over. Gather everyone and withdraw. </color>
-NPC-Soldier(0)<Speaker>Spetsnaz Squad Leader</Speaker>||:But Kryuger and Helian have not been eliminated yet. Are we really going to fall back just like that?
-NPC-Soldier(0)<Speaker>Spetsnaz Officer</Speaker><同时置暗>||:<color=#00CCFF>Yes, but we still have a more important mission. </color>
-NPC-Soldier(0)<Speaker>Spetsnaz Squad Leader</Speaker>||:Understood.
-()<Speaker>Spetsnaz Officer</Speaker>||<黑屏1>:<color=#00CCFF>The first snow of Moscow awaits us. </color>
+()<Speaker>Офицер спецназа</Speaker>||<BGM>BGM_NightOPS</BGM>:<color=#00CCFF>Our mission is over. Gather everyone and withdraw. </color>
+NPC-Soldier(0)<Speaker>Командир отделения спецназа</Speaker>||:But Kryuger and Helian have not been eliminated yet. Are we really going to fall back just like that?
+NPC-Soldier(0)<Speaker>Офицер спецназа</Speaker><同时置暗>||:<color=#00CCFF>Yes, but we still have a more important mission. </color>
+NPC-Soldier(0)<Speaker>Командир отделения спецназа</Speaker>||:Understood.
+()<Speaker>Офицер спецназа</Speaker>||<黑屏1>:<color=#00CCFF>The first snow of Moscow awaits us. </color>

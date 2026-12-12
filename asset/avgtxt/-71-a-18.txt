@@ -2,36 +2,36 @@
 ()<Speaker></Speaker>||<BGM>10082</BGM><黑屏2><BIN>417</BIN><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||:Inside a Paradeus factory, Eschborn District, Frankfurt.
 ()<Speaker></Speaker>||:At the signal hub where every corner within the factory is visible on the monitors, it becomes apparent that the facility is almost completely paralyzed after the dust settles.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:...
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:...
 ()<Speaker></Speaker>||:Watching the playback of DEFY's entry and withdrawal thoughtfully, Nemhran ponders how they discovered this base and why they conducted this seemingly pointless operation.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:Ashley, report on the status of the factory.
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:Ashley, report on the status of the factory.
 ()<Speaker></Speaker>||:Ignoring the interruption from the system alert, Ashley forces the computer to compile all the data through stacks of pop-up windows.
-NytoWhite(0)<Speaker>Ashley</Speaker><Position>0,50</Position>||:Yes, Sister Nemhran.+Currently, 46% of the factory equipment is damaged, and the assembly lines and screening center are almost completely destroyed...+ As for our manpower...
+NytoWhite(0)<Speaker>Эшли</Speaker><Position>0,50</Position>||:Yes, Sister Nemhran.+Currently, 46% of the factory equipment is damaged, and the assembly lines and screening center are almost completely destroyed...+ As for our manpower...
 ()<Speaker></Speaker>||<SE1>AVG_2023Slow_Keyboard_Error</SE1>:Beep! A different alarm suddenly starts flashing in the center of the screen—+An alarm from the Bee Sting System.
-NytoWhite(0)<Speaker>Ashley</Speaker><Position>0,50</Position>||:Sister Nemhran, the Bee Sting System just intercepted some important information.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:...Open it.
-NytoWhite(0)<Speaker>Ashley</Speaker><Position>0,50</Position>||:Yes, Sister Nemhran.
+NytoWhite(0)<Speaker>Эшли</Speaker><Position>0,50</Position>||:Sister Nemhran, the Bee Sting System just intercepted some important information.
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:...Open it.
+NytoWhite(0)<Speaker>Эшли</Speaker><Position>0,50</Position>||:Yes, Sister Nemhran.
 ()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Ashley pauses her report and inputs the password...+The encrypted text appears on the large screen. The illegible gibberish is translated into concise words and sentences in Nemhran's eyes.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:...
-NytoWhite(0)<Speaker>Ashley</Speaker><Position>0,50</Position>||:Sister Nemhran, is there anything I can do?
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:Lead a team to take stock of any supplies that can be salvaged from the factory and prepare to move them.+And get someone to stay behind and clean everything up.
-NytoWhite(0)<Speaker>Ashley</Speaker><Position>0,50</Position>||:Yes, Sister.
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:...
+NytoWhite(0)<Speaker>Эшли</Speaker><Position>0,50</Position>||:Sister Nemhran, is there anything I can do?
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:Lead a team to take stock of any supplies that can be salvaged from the factory and prepare to move them.+And get someone to stay behind and clean everything up.
+NytoWhite(0)<Speaker>Эшли</Speaker><Position>0,50</Position>||:Yes, Sister.
 ()<Speaker></Speaker>||<SE1>AVG_door_elecport</SE1>:All the white Nytos present quietly file out of the room, not daring to make a peep.+Only when everyone else has gone does Nemhran starts analyzing the information intercepted by the Bee Sting System.+It is a list of newly acquired books at the Frankfurt District Library.
 ()<Speaker></Speaker>||:The book title that has triggered the alarm is... "Human Intelligence Research (18th Edition)".
 ()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Nemhran gathers all the information and sends it over to Laplace.+A few minutes later, she receives a comms request from her.
-NPC-Laplace(11)<Speaker>Laplace</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>I want the physical copy.</color>
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:All we have at the moment is the fact that it has appeared in the library; we know nothing about the date of publication, word count, or contents.+I have already located the book, and I'll send someone to extract it for you later.
-NPC-Laplace(13)<Speaker>Laplace</Speaker><scan><通讯框>||:<color=#00CCFF>Sure.</color>
+NPC-Laplace(11)<Speaker>Лаплас</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>I want the physical copy.</color>
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:All we have at the moment is the fact that it has appeared in the library; we know nothing about the date of publication, word count, or contents.+I have already located the book, and I'll send someone to extract it for you later.
+NPC-Laplace(13)<Speaker>Лаплас</Speaker><scan><通讯框>||:<color=#00CCFF>Sure.</color>
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>AVG_tele_disconnect</SE1>:Beep. The call ends.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>9</BIN><黑屏2>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><CGDelay>0.5</CGDelay><BIN>566</BIN>:
 ()<Speaker></Speaker>||<SE1>AVG_Team_Running</SE1>:The Nytos scramble around the ruins, gathering any supplies that are still usable.
-NytoWhite(0)<Speaker>Ashley</Speaker><Position>0,50</Position>||:Make it quick. Load everything that still works onto the truck. Don't miss anything.
-Nyto(0)<Speaker>Black Nyto</Speaker>||:Understood.
+NytoWhite(0)<Speaker>Эшли</Speaker><Position>0,50</Position>||:Make it quick. Load everything that still works onto the truck. Don't miss anything.
+Nyto(0)<Speaker>Чёрная Нито</Speaker>||:Understood.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Ashley takes one last look at the Nyto on duty, gives one last instruction, then hurries off to the next location that Nemhran has ordered her to attend to.
-Nyto(0)<Speaker>Black Nyto</Speaker>||:...
+Nyto(0)<Speaker>Чёрная Нито</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>AVG_Cloak_Whoosh</SE1>:When Ashley has walked off into the distance, the black Nyto dumps what she is carrying and heads deep into the base.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>9</BIN><黑屏2>:

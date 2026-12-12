@@ -7,15 +7,15 @@
 FN49(4)<Speaker>FF FN49</Speaker><Position>0,120</Position>||<黑点2><BIN>515</BIN>:Sniff... I'm sorry...
 CBJMS(4)<Speaker>C-MS</Speaker>||:What's the use of being sorry? You shouldn't have— +My subordinate, you're finally here, please come and help me!
 ()<Speaker></Speaker>||:... +Inside the stall, a table delineates an impenetrable boundary. +On the outside, FF FN49 shivers in fear. Despite her lowered head, glistening tears can be seen filling up her eyes.
-()<Speaker>Commander</Speaker>||:How could you criticize someone this harshly, C-MS?
+()<Speaker>Командир</Speaker>||:How could you criticize someone this harshly, C-MS?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The Commander hands the dismayed and distraught FF FN49 a handkerchief.
 CBJMS(4)<Speaker>C-MS</Speaker>||:Hmph. If not for FF FN49, the "Cursed Knight", then we Villagers wouldn't have lost right at the start!
-()<Speaker>Commander</Speaker>||:The "Cursed Knight"?
+()<Speaker>Командир</Speaker>||:The "Cursed Knight"?
 ()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:C-MS opens her tablet, then sticks it in front of the Commander nonchalantly.
 CBJMS(4)<Speaker>C-MS</Speaker>||:See, these are Lycan Sanctuary's player stats— +Look over here: FF FN49's overall career—As the Knight, she's played nine games, and won zero!
-CBJMS(4)<Speaker>Commander</Speaker><同时置暗>||:...And?
+CBJMS(4)<Speaker>Командир</Speaker><同时置暗>||:...And?
 CBJMS(4)<Speaker>C-MS</Speaker>||:How dull of you! How's it possible for someone to play Knight for nine games and lose all of them?! +It's basically an unspoken rule at this point—if FF FN49 gets to be the Knight, then the Villagers lose!
-CBJMS(4)<Speaker>Commander</Speaker><同时置暗>||:Maybe it's just a coincidence?
+CBJMS(4)<Speaker>Командир</Speaker><同时置暗>||:Maybe it's just a coincidence?
 CBJMS(4)<Speaker>C-MS</Speaker>||:It can't be a mere coincidence! Look at this afternoon's game where FF FN49 got to be the Knight! +We Villagers lost the Seer, the Knight, and the Cupid all on the first day... +We were definitely cursed by FF FN49 as the Knight!
 ()<Speaker>???</Speaker>||:Putting all the blame on someone innocent... Aren't you going a bit too far?
 ()<Speaker></Speaker>||:Everyone turns at the sound of those words, only to see FAL standing at the door with her arms crossed. +With a contemptuous and cold smirk, she locks her gaze on C-MS.
@@ -26,13 +26,13 @@ CBJMS(4)<Speaker>C-MS</Speaker>||:Hey, there should be a limit to how much you c
 FAL(7)<Speaker>FAL</Speaker>||:You interrogated FF FN49 in private and without consent. That's quite unruly in itself. +I'm the one in charge of FN squad. +Please go away, mind your own business, and reflect on your own poor gameplay decisions.
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:C-MS clenches her fists in anger.
 CBJMS(4)<Speaker>C-MS</Speaker>||:<size=50>Me? Poor gameplay?! You're the ones with the worst moves.</size> +Commander, FAL knew there was a White King Lycan in the game, yet she still exposed herself as the Seer without first figuring out who the White King Lycan was! +And you, FF FN49, how dare you let Gr G36 the Cupid link you up with FAL? +Did you think we weren't dying fast enough, huh?
-()<Speaker>Commander</Speaker>||:Sorry to interrupt... but what does it mean to be "linked up by the Cupid"?
+()<Speaker>Командир</Speaker>||:Sorry to interrupt... but what does it mean to be "linked up by the Cupid"?
 CBJMS(4)<Speaker>C-MS</Speaker>||:You don't even know that?! +Simply put, the Cupid makes two random players "partners" at the start of the game. +If one of them dies, the other dies as well.
 FN49(4)<Speaker>FF FN49</Speaker><Position>0,120</Position>||:H-however, if the "partners" are from different factions... +Then, they will form an alliance with the Cupid and create a so-called "third faction" apart from the Villagers and the Werewolves...
 FAL(7)<Speaker>FAL</Speaker>||:Doesn't the Cupid choose her candidates at random? +It's outrageous to blame this kind of stuff on FF FN49 and say it's her fault!
 CBJMS(4)<Speaker>C-MS</Speaker>||:Hmph! I have solid proof of it! +Gr G36 already told me everything—
 CBJMS(4)<Speaker>C-MS</Speaker>||<SE1>AVG_Scene_Transfer</SE1><BGM>BGM_Empty</BGM>:It was precisely FF FN49 who prompted it!
-()<Speaker>Commander</Speaker>||<BGM>BGM_Truth</BGM>:Eh? Really?
+()<Speaker>Командир</Speaker>||<BGM>BGM_Truth</BGM>:Eh? Really?
 ()<Speaker></Speaker>||:The tear trails on FF FN49's cheeks glisten, and she looks even paler than before. +She bites on her lips, and it appears she's engaged in an intense inner struggle.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Finally, FF FN49 steps out of the shadow and bows down to FAL.
 FN49(4)<Speaker>FF FN49</Speaker><Position>0,120</Position>||:Leader, I'm sorry! +It-it was indeed me who asked Gr G36 to link us up! +This in turn makes both of us dying at the hand of the White King Lycan also my fault... +<size=50>I'm really sorry! </size>
@@ -71,7 +71,7 @@ FN49(3)<Speaker>FF FN49</Speaker><Position>0,120</Position>;G36(8)||<边框>2</�
 FN49(3)<Position>0,120</Position>;G36(8)<Speaker>Gr G36</Speaker><scan><通讯框>||<边框>2</边框>:<color=#00CCFF>You know that I can't do that, right?</color>
 FN49(4)<Speaker>FF FN49</Speaker><Position>0,120</Position>;G36(8)||<边框>2</边框>:<color=#00CCFF>...That's true... </color> +<color=#00CCFF>Then what should I do??!!</color>
 G36(8)<Speaker>Gr G36</Speaker><scan><通讯框>||<边框>2</边框>:<color=#00CCFF>...</color>
-()<Speaker>System Alert</Speaker>||<边框>2</边框><SE1>AVG_tele_connect</SE1>:<color=#FFFF00>Anonymous User#4952 joined the chat.</color>
+()<Speaker>Системное оповещение</Speaker>||<边框>2</边框><SE1>AVG_tele_connect</SE1>:<color=#FFFF00>Anonymous User#4952 joined the chat.</color>
 FN49(4)<Speaker>FF FN49</Speaker><Position>0,120</Position>||<边框>2</边框>:<color=#00CCFF>Hey! Someone else joined...</color> +<color=#00CCFF>Hello...?</color>
 ()<Speaker>???</Speaker>||<边框>2</边框>:<color=#00CCFF>FF FN49, you there?</color>
 FN49(4)<Speaker>FF FN49</Speaker><Position>0,120</Position>||<边框>2</边框>:<color=#00CCFF>Who are you?</color>
@@ -95,7 +95,7 @@ G36(17)<Speaker>Gr G36</Speaker><scan><通讯框>||<边框>2</边框>:<color=#00
 FAL(7)<Speaker>FAL</Speaker>||<关闭蒙版><黑屏2><BGM>BGM_Room</BGM><BIN>515</BIN>:I've never connected to any chatroom, nor was I a Werewolf! +Who impersonated me?!
 FN49(4)<Speaker>FF FN49</Speaker><Position>0,120</Position>||:I-I don't know... +I didn't suspect a thing until after Miss Gr G36 linked us up and we exchanged our details... +It was only then I realized I'd been tricked... Sniff...
 ()<Speaker></Speaker>||:FAL lets out an exasperated sigh.
-()<Speaker>Commander</Speaker>||:Private chats outside the game... It's a violation of the rules. +This time, it is indeed the fault of your own carelessness, FF FN49.
+()<Speaker>Командир</Speaker>||:Private chats outside the game... It's a violation of the rules. +This time, it is indeed the fault of your own carelessness, FF FN49.
 CBJMS(6)<Speaker>C-MS</Speaker>||:Did you not consider your curse when you linked yourself to FAL? +While the both of you would've been in a third faction, you would've still been on the same side! That's a guaranteed loss no matter how you slice it!
 FN49(4)<Speaker>FF FN49</Speaker><Position>0,120</Position>;CBJMS(6)||:I... I didn't consider much other than the fact that Leader said she wasn't very good at playing as a Werewolf... +B-besides, maybe the curse only targets the Villagers, and a third faction could bring about a good ending... +A-anyway, that's what I thought... +However...
 FN49(4)<Position>0,120</Position>;CBJMS(6)<Speaker>C-MS</Speaker>||:You ended up suffering the consequences of your own actions, didn't you?
@@ -114,14 +114,14 @@ CBJMS(4)<Speaker>C-MS</Speaker>||:Alright, stop crying! We haven't lost yet! Wha
 FAL(4)<Speaker>FAL</Speaker>||:That's rich coming from you, C-MS.
 CBJMS(6)<Speaker>C-MS</Speaker>||:Hmph.
 FAL(4)<Speaker>FAL</Speaker>||:Commander, I have an ungrateful request to make. +Please help us achieve victory... I would like to give it to FF FN49 as a gift.
-()<Speaker>Commander</Speaker>||:A gift?
+()<Speaker>Командир</Speaker>||:A gift?
 FAL(4)<Speaker>FAL</Speaker>||:That "curse" of yours—remember that? +FF FN49, if we win, then it shall be no more!
 FN49(2)<Speaker>FF FN49</Speaker><Position>0,120</Position>||:Yeah!
 FAL(4)<Speaker>FAL</Speaker>||:However, FF FN49, you need to understand this: +The reason why you made these mistakes is your overwhelming fear of the "curse", and as such, you've lost your confidence. +There is no such witchery in this world, and failures aren't that scary. +What's truly scary is losing yourself, and turning to deceitful tricks only to lose yourself even further. +You cannot do that in the future, understand?
 FN49(3)<Speaker>FF FN49</Speaker><Position>0,120</Position>||:Y-yes... Leader!
 CBJMS(6)<Speaker>C-MS</Speaker>||:Humph, what you two discussed sounds great indeed! But what if the Commander doesn't agree?
 ()<Speaker></Speaker>||:The group looks back at the Commander in unison.
-()<Speaker>Commander</Speaker>||:Well... I am willing to help...
+()<Speaker>Командир</Speaker>||:Well... I am willing to help...
 FN49(2)<Speaker>FF FN49</Speaker><Position>0,120</Position>||:C-Commander... Thank you!
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:FF FN49 shakes the Commander's hand in excitement, her tearful eyes full of joy.
 FAL(8)<Speaker>FAL</Speaker>||:Thank you, Commander... The Villagers' victory now lies within your hand. +I trust your judgement.
@@ -129,6 +129,6 @@ CBJMS(4)<Speaker>C-MS</Speaker>||:Hey, hey, hey! Stop wasting time! +Come finish
 FAL(4)<Speaker>FAL</Speaker>||:It's rare for our goals to align, C-MS.
 CBJMS(6)<Speaker>C-MS</Speaker>||:You should be glad we're on the same side, otherwise I would have never bothered with these rookie squadmates of yours. +Commander, since you're voting for the Villagers, how about you just vote for me? Forget about those two! +I'm getting pissed just thinking about them.
 FAL(6)<Speaker>FAL</Speaker>||:...Are you looking for a fight?
-()<Speaker>Commander</Speaker>||:Alright, alright. Since we share the same goal, let's not argue with each other unnecessarily. +We should just get back to the game!
+()<Speaker>Командир</Speaker>||:Alright, alright. Since we share the same goal, let's not argue with each other unnecessarily. +We should just get back to the game!
 CBJMS(7)<Speaker>C-MS</Speaker>||:Hmph! As a courtesy to the Commander, C-MS's stall, Fiery Beacons, is now open to you!
 ()||<黑点1>:

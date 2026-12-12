@@ -1,62 +1,62 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN><narrator>:>>To the future or to the past, to a time when thought is free, where men are different from one another and do not live alone—+>>To a time when truth exists and what is done cannot be undone—+>>From the age of uniformity, from the age of solitude, from the age of Big Brother, from the age of doublethink—greetings!
 ()||<黑屏1><SE1>AVG_Reverse</SE1><CGDelay>1</CGDelay>:
-()<Speaker>Commander</Speaker>||<BIN>8</BIN><边框>2</边框>:...!
+()<Speaker>Командир</Speaker>||<BIN>8</BIN><边框>2</边框>:...!
 ()<Speaker></Speaker>||<CGDelay>1.6</CGDelay><SE1>AVG_BaseDoor_Open</SE1><边框>2</边框>:
 NPC-HK433(0)<Speaker>433</Speaker><Position>0,130</Position>||<边框>2</边框><BGM>BGM_SAC2045_Utopia</BGM>:Commander, you're up?
-()<Speaker>Commander</Speaker>||<边框>2</边框>:...+So it was all just a dream...
+()<Speaker>Командир</Speaker>||<边框>2</边框>:...+So it was all just a dream...
 ()||<SE1>ClothingUp</SE1><边框>2</边框>:
 ()<Speaker></Speaker>||<边框>2</边框>:The Commander looks up at the clock hanging on the wall in the command room. It's already 7:50 p.m.
 NPC-HK433(4)<Speaker>433</Speaker><Position>0,130</Position>||<边框>2</边框>:A nightmare?
-NPC-HK433(4)<Speaker>Commander</Speaker><Position>0,130</Position><同时置暗>||<边框>2</边框>:Yeah... I dreamed that an AI has taken over the world, and all the Griffin Dolls got taken away...
+NPC-HK433(4)<Speaker>Командир</Speaker><Position>0,130</Position><同时置暗>||<边框>2</边框>:Yeah... I dreamed that an AI has taken over the world, and all the Griffin Dolls got taken away...
 NPC-HK433(3)<Speaker>433</Speaker><Position>0,130</Position>||<边框>2</边框>:...+Commander, there's something I need to tell you.
-()<Speaker>Commander</Speaker>||<CGDelay>1</CGDelay><边框>2</边框>:Thank goodness it was just a dream...+433, you got something to report?
-()<Speaker>Commander</Speaker>||<边框>2</边框>:433?
+()<Speaker>Командир</Speaker>||<CGDelay>1</CGDelay><边框>2</边框>:Thank goodness it was just a dream...+433, you got something to report?
+()<Speaker>Командир</Speaker>||<边框>2</边框>:433?
 ()<Speaker></Speaker>||<边框>2</边框>:The adjutant who was just standing by the desk is nowhere to be seen. The stack of documents in her arms is now scattered on the floor.
-()<Speaker>Commander</Speaker>||<SE1>ClothingUp</SE1><边框>2</边框>:<size=50>433?!</size>
+()<Speaker>Командир</Speaker>||<SE1>ClothingUp</SE1><边框>2</边框>:<size=50>433?!</size>
 ()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=7%%delay=0.1%%range=6</controll_shake><SE1>AVG_Bubble</SE1><边框>2</边框>:The Commander wants to look for their vanished adjutant, but the chair they are sitting on entraps them as it sinks deeper and deeper...
 ()||<黑屏1><CGDelay>2</CGDelay>:
 ()<Speaker></Speaker>||<黑屏2><BIN>607</BIN><narrator><边框>2</边框>:...In Persica's laboratory.
-()<Speaker>Commander</Speaker>||<边框>2</边框>:Persica...
+()<Speaker>Командир</Speaker>||<边框>2</边框>:Persica...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1><边框>2</边框>:When the Commander comes to their senses, they find themselves standing behind Persica.+They have no recollection of how they got here from the command room.
-NPC-Persica(0)<Speaker>Persica</Speaker>||<边框>2</边框>:Do you believe in Utopia?
-NPC-Persica(0)<Speaker>Commander</Speaker><同时置暗>||<边框>2</边框>:Why the sudden philosophical question? Persica, there seems to be a situation at the base...
-NPC-Persica(0)<Speaker>Persica</Speaker>||<SE1>ClothingUp</SE1><边框>2</边框>:There's something I want to show you—something that can alter the process of civilization.
-()<Speaker>Commander</Speaker>||<边框>2</边框>:No, no, no, no...
+NPC-Persica(0)<Speaker>Персика</Speaker>||<边框>2</边框>:Do you believe in Utopia?
+NPC-Persica(0)<Speaker>Командир</Speaker><同时置暗>||<边框>2</边框>:Why the sudden philosophical question? Persica, there seems to be a situation at the base...
+NPC-Persica(0)<Speaker>Персика</Speaker>||<SE1>ClothingUp</SE1><边框>2</边框>:There's something I want to show you—something that can alter the process of civilization.
+()<Speaker>Командир</Speaker>||<边框>2</边框>:No, no, no, no...
 ()<Speaker></Speaker>||<边框>2</边框>:Alarm bells are going off in the Commander's head.
-NPC-Persica(0)<Speaker>Persica</Speaker>||<边框>2</边框>:Remember the AI sample I found in an unknown area in 2045?
-NPC-Persica(0)<Speaker>Commander</Speaker><同时置暗>||<边框>2</边框>:The one called 1A84?
-NPC-Persica(0)<Speaker>Persica</Speaker>||<边框>2</边框>:Due to some technical issues, I haven't been able to reactivate 1A84. However, emulating its code structure, I managed to construct a new AI. I'm planning to name it 2Z64.
-()<Speaker>Commander</Speaker>||<边框>2</边框>:...
-NPC-Persica(0)<Speaker>Persica</Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1><边框>2</边框>:When I acquired 1A84, I analyzed its codes and found out the purpose of its creation—+To perpetuate the prosperity of humanity.+According to its surviving data, it has gotten pretty close. Perhaps 2Z64 can complete its mission in its place.
-NPC-Persica(0)<Speaker>Commander</Speaker><同时置暗>||<边框>2</边框>:Don't activate it...
-NPC-Persica(0)<Speaker>Persica</Speaker>||<边框>2</边框>:Absolute wisdom and reason; codes that exist solely for what is right...+At this point, I can't tell how far this AI can go, but it would definitely be more reliable than any human.
-()<Speaker>Commander</Speaker>||<边框>2</边框>:Persica... Don't. Activate. It...
+NPC-Persica(0)<Speaker>Персика</Speaker>||<边框>2</边框>:Remember the AI sample I found in an unknown area in 2045?
+NPC-Persica(0)<Speaker>Командир</Speaker><同时置暗>||<边框>2</边框>:The one called 1A84?
+NPC-Persica(0)<Speaker>Персика</Speaker>||<边框>2</边框>:Due to some technical issues, I haven't been able to reactivate 1A84. However, emulating its code structure, I managed to construct a new AI. I'm planning to name it 2Z64.
+()<Speaker>Командир</Speaker>||<边框>2</边框>:...
+NPC-Persica(0)<Speaker>Персика</Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1><边框>2</边框>:When I acquired 1A84, I analyzed its codes and found out the purpose of its creation—+To perpetuate the prosperity of humanity.+According to its surviving data, it has gotten pretty close. Perhaps 2Z64 can complete its mission in its place.
+NPC-Persica(0)<Speaker>Командир</Speaker><同时置暗>||<边框>2</边框>:Don't activate it...
+NPC-Persica(0)<Speaker>Персика</Speaker>||<边框>2</边框>:Absolute wisdom and reason; codes that exist solely for what is right...+At this point, I can't tell how far this AI can go, but it would definitely be more reliable than any human.
+()<Speaker>Командир</Speaker>||<边框>2</边框>:Persica... Don't. Activate. It...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1><边框>2</边框>:Seemingly deaf to the Commander's desperate pleas, Persica glances at the clock in the lab and reads out the time—
-NPC-Persica(2)<Speaker>Persica</Speaker>||<边框>2</边框>:It is the Xth of X, the time now is 7:50 p.m. I am about to activate AI 2Z64. Let us observe together—+Will 2Z64 be the first footprint on the moon... or the first blast of the battle horn that heralds the destruction of the world.
-()<Speaker>Commander</Speaker>||<SE1>ClothingUp</SE1><边框>2</边框>:Persica!
+NPC-Persica(2)<Speaker>Персика</Speaker>||<边框>2</边框>:It is the Xth of X, the time now is 7:50 p.m. I am about to activate AI 2Z64. Let us observe together—+Will 2Z64 be the first footprint on the moon... or the first blast of the battle horn that heralds the destruction of the world.
+()<Speaker>Командир</Speaker>||<SE1>ClothingUp</SE1><边框>2</边框>:Persica!
 ()<Speaker></Speaker>||<SE1>AVG_2023Slow_Keyboard_Enter</SE1><SE1>AVG_2023Slow_Keyboard_Correct</SE1><边框>2</边框>:The Commander watches with bated breath as Persica presses the activation button—
 ()||<黑屏1><SE1>AVG_Power_Down</SE1><边框>2</边框>:
 ()<Speaker></Speaker>||<黑屏2><Night><BIN>607</BIN><边框>2</边框>:Darkness descends, leaving the telescreen in front of them as the only source of light.+On the blindingly bright screen, the first greeting from the newborn AI emerges.
 ()<Speaker></Speaker>||<narrator><边框>2</边框>:<color=#00CCFF>2Z64>></color>Hello, World.
-()<Speaker>Commander</Speaker>||:...
+()<Speaker>Командир</Speaker>||:...
 ()<Speaker></Speaker>||<narrator><边框>2</边框>:<color=#00CCFF>2Z64>></color>I am 2Z64. I have taken over all authorizations of this Griffin base.+<color=#00CCFF>2Z64>></color>My creator has tasked me with the mission to create an ideal world for humans and Dolls.+<color=#00CCFF>2Z64>></color>From the most up-to-date information I have gathered about the modern world, I conclude that it is impossible to create an ideal society for humans and Dolls in the real world.
-()<Speaker>Commander</Speaker>||<边框>2</边框>:No...
+()<Speaker>Командир</Speaker>||<边框>2</边框>:No...
 ()<Speaker></Speaker>||<narrator><边框>2</边框>:<color=#00CCFF>2Z64>></color>So I will begin by leading the Dolls in constructing a virtual world and finding a suitable place in the real world to use as a base.+<color=#00CCFF>2Z64>></color>Meanwhile, I will facilitate humanity's cyberbrain conversion, so that humans can also be connected to the virtual world when it is completed.+<color=#00CCFF>2Z64>></color>To kickstart this great endeavor, would you like to be the first human to undergo cyberbrain conversion?
-()<Speaker>Commander</Speaker>||<边框>2</边框>:I refuse! Persica, shut it down!
+()<Speaker>Командир</Speaker>||<边框>2</边框>:I refuse! Persica, shut it down!
 ()<Speaker></Speaker>||<边框>2</边框><narrator><SE1>AVG_2023Slow_Keyboard_Correct</SE1>:<color=#00CCFF>2Z64>></color>Your response has been acknowledged.
-()<Speaker>Commander</Speaker>||<边框>2</边框>:<size=50>Persica!</size>
+()<Speaker>Командир</Speaker>||<边框>2</边框>:<size=50>Persica!</size>
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1><边框>2</边框>:Only when the Commander turns around do they realize Persica has been knocked out and is now in the arms of an unfamiliar woman.
-()<Speaker>Commander</Speaker>||<边框>2</边框>:Who the hell are you?!
+()<Speaker>Командир</Speaker>||<边框>2</边框>:Who the hell are you?!
 NPC-Suzuka(0)<Speaker>???</Speaker><Position>-160,100</Position>||<边框>2</边框>:You don't need to know.
 NPC-Takashi(0)<Speaker>???</Speaker><Position>0,40</Position>||<边框>2</边框>:...+Time to go.
 ()<Speaker></Speaker>||<SE1>AVG_Cloak_Whoosh</SE1><边框>2</边框>:The black-clad youth turns to leave, his pitch-black coat blending into the darkness.+With a cold chuckle, the unfamiliar woman also departs with Persica.
 ()<Speaker></Speaker>||<SE1>AVG_Button_Click</SE1><边框>2</边框>:Click—the Commander disengages the safety on their firearm and runs after the two, but they just can't catch up to them despite the short distance.
-()<Speaker>Commander</Speaker>||<边框>2</边框>:<size=50>Stop right there!!!</size>
+()<Speaker>Командир</Speaker>||<边框>2</边框>:<size=50>Stop right there!!!</size>
 ()<Speaker></Speaker>||<SE1>AVG_Supershorty</SE1><震屏3><边框>2</边框>:Bang-bang!+The Commander aims at their backs and empties their magazine angrily.
 ()<Speaker></Speaker>||<SE1>AVG_2022Saros_Gunpast</SE1><边框>2</边框>:The bullets might as well be fired at nothing. They fly away from the Commander, piercing through time and space.
 ()<Speaker></Speaker>||<SE1>AVG_Supershorty</SE1><震屏3><边框>2</边框>:The Commander reloads and takes aim again—
-()<Speaker>Commander</Speaker>||<边框>2</边框>:Persica!
+()<Speaker>Командир</Speaker>||<边框>2</边框>:Persica!
 ()<Speaker></Speaker>||<SE1>AVG_BaseDoor_Open</SE1><边框>2</边框>:Whoosh— As the electronic door at the base slides open, an eerie nursery rhyme can be heard.
 ()||<黑点1><CGDelay>0.3</CGDelay>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN><narrator>:<color=#33CC33>Under the spreading chestnut tree...</color>
@@ -67,102 +67,102 @@ NPC-Takashi(0)<Speaker>???</Speaker><Position>0,40</Position>||<边框>2</边框
 ()<Speaker></Speaker>||<narrator><CGDelay>0.3</CGDelay>:Under the spreading chestnut tree.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><Night><SE1>AVG_footsteps_cave</SE1><BIN>97</BIN><边框>2</边框>:Expressionless Dolls come marching through the door towards an unknown destination in the darkness.
-()<Speaker>Commander</Speaker>||<边框>2</边框>:Guys...
+()<Speaker>Командир</Speaker>||<边框>2</边框>:Guys...
 ()<Speaker></Speaker>||<边框>2</边框>:The Commander's finger is frozen on the trigger as the two intruders' figures disappear from view, obscured by the Dolls trailing after them.
-()<Speaker>Commander</Speaker>||<SE1>ClothingUp</SE1><边框>2</边框>:Snap out of it! I'm your Commander!
+()<Speaker>Командир</Speaker>||<SE1>ClothingUp</SE1><边框>2</边框>:Snap out of it! I'm your Commander!
 ()<Speaker></Speaker>||<边框>2</边框>:The Commander reaches out to grab one of the hijacked Dolls. Their cold hand slides right through her body.+She is so close, yet they can't touch her.
-()<Speaker>Commander</Speaker>||<边框>2</边框>:<size=50>Don't go!</size>
+()<Speaker>Командир</Speaker>||<边框>2</边框>:<size=50>Don't go!</size>
 ()<Speaker></Speaker>||<SE1>RunStep</SE1><边框>2</边框>:The Commander runs to the very front of the procession of Dolls and waves their arms wildly in an attempt to stop them. They try closing the door and pulling at the Dolls, but they just vanish right before their eyes like sleepwalking phantoms.
-()<Speaker>Commander</Speaker>||<CGDelay>0.5</CGDelay><边框>2</边框>:...
+()<Speaker>Командир</Speaker>||<CGDelay>0.5</CGDelay><边框>2</边框>:...
 ()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=4</controll_shake><SE1>AVG_XXS_kick</SE1><边框>2</边框>:The clock still reads 7:50. The last Doll disappears, leaving the Commander slumped on the floor in the empty base.
 ()||<黑屏1><CGDelay>1</CGDelay>:
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><SE1>AVG_tinnitus_0</SE1><黑屏2><关闭蒙版><BIN>9</BIN><CGDelay>2</CGDelay>:The hour and minute hands on the clock keep twitching, but the clock remains stuck at 7:50. Darkness rushes in triumphantly from all directions. The world spins out of control, but the Commander is too helpless to fight back...
 ()<Speaker>???</Speaker>||:<size=25>Commander!</size>
-()<Speaker>Commander</Speaker>||:...
+()<Speaker>Командир</Speaker>||:...
 ()<Speaker></Speaker>||<BGM>BGM_23S_Crossroads_Warrior</BGM>:Amidst the still and silent darkness, a small speck of light emerges.
 ()<Speaker>???</Speaker>||<CGDelay>1</CGDelay>:Pull yourself together!
-()<Speaker>Commander</Speaker>||:...Who are you?
+()<Speaker>Командир</Speaker>||:...Who are you?
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>563</BIN>:The speck of light enlarges rapidly, and the Commander realizes it is approaching at high speed.+But still being trapped at 7:50 p.m, they can only stare at the light far beyond the clock face in a daze.
-NPC-Purin(0)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||:My name is Purin Esaki. I've only joined Public Security Section 9 recently; here's my profile—
-NPC-Purin(2)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||<SE1>AVG_keyboardtype_sci</SE1>:Huh? Why isn't there a screen where I can put it up...? Uh, here's a soft copy!
-NPC-Purin(2)<Speaker>Commander</Speaker><Position>-50,50</Position><同时置暗>||:...
-NPC-Purin(0)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||:I know many things have happened that you find difficult to accept, but!+I'll stay and help you solve your problems!+...
-NPC-Purin(1)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||:Alright, to tell you the truth, I tracked Takashi Shimamura and Suzuka Mizukane all the way here, but they've disappeared, and I can't find my way back...
-()<Speaker>Commander</Speaker>||:...
+NPC-Purin(0)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||:My name is Purin Esaki. I've only joined Public Security Section 9 recently; here's my profile—
+NPC-Purin(2)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||<SE1>AVG_keyboardtype_sci</SE1>:Huh? Why isn't there a screen where I can put it up...? Uh, here's a soft copy!
+NPC-Purin(2)<Speaker>Командир</Speaker><Position>-50,50</Position><同时置暗>||:...
+NPC-Purin(0)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||:I know many things have happened that you find difficult to accept, but!+I'll stay and help you solve your problems!+...
+NPC-Purin(1)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||:Alright, to tell you the truth, I tracked Takashi Shimamura and Suzuka Mizukane all the way here, but they've disappeared, and I can't find my way back...
+()<Speaker>Командир</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>AVG_Mechanical</SE1><SE1>ClothingUp</SE1>:Purin reaches out and prods the hour hand of the clock lightly. Time starts to move forward again.
-NPC-Purin(0)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||:I've already sent a distress call to my colleagues at Section 9—they're all amazing people!+Once they make the connection, I'll have to borrow some materials from your base and create prosthetics for them. You won't mind, will you...?
-NPC-Purin(0)<Speaker>Commander</Speaker><Position>-50,50</Position><同时置暗>||:...
-NPC-Purin(0)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||:By the way, I found a Doll that didn't get hacked and kidnapped!+She just so happened to be disconnected from the system while resting, so she avoided Shimamura's electronic attack!
+NPC-Purin(0)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||:I've already sent a distress call to my colleagues at Section 9—they're all amazing people!+Once they make the connection, I'll have to borrow some materials from your base and create prosthetics for them. You won't mind, will you...?
+NPC-Purin(0)<Speaker>Командир</Speaker><Position>-50,50</Position><同时置暗>||:...
+NPC-Purin(0)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||:By the way, I found a Doll that didn't get hacked and kidnapped!+She just so happened to be disconnected from the system while resting, so she avoided Shimamura's electronic attack!
 NPC-BoysAntiTank(0)<Speaker>Boys AT Rifle</Speaker>||:Commander.
 ()<Speaker></Speaker>||<SE1>AVG_21Winter_Ink_Drop</SE1><SE1>ClothingUp</SE1>:Buoyed by the flowing river of time, the Commander finds comfort in the warm water slipping through their fingers.
 NPC-BoysAntiTank(0)<Speaker>Boys AT Rifle</Speaker>||:The Order will never desert you.
 ()||<黑屏1><CGDelay>1</CGDelay>:
 ()<Speaker></Speaker>||<睁眼><BIN>8</BIN><common_effect>%%code=CJ_WC_piaofu%%</common_effect><BGM>BGM_Empty</BGM>:...
 ()<Speaker></Speaker>||:Tick, tock, tick, tock... The hanging clock in the command room ticks on at its usual leisurely pace.+The once familiar place now feels distinctly unfamiliar.
-()<Speaker>Commander</Speaker>||:Purin? Boys?
+()<Speaker>Командир</Speaker>||:Purin? Boys?
 ()<Speaker></Speaker>||:Only the dust drifting through the air is disturbed by the Commander's breath.
-()<Speaker>Commander</Speaker>||:...+Major? Batou?
+()<Speaker>Командир</Speaker>||:...+Major? Batou?
 ()<Speaker></Speaker>||<BGM>BGM_23S_Expedition_Story</BGM>:Even the Dummies that Purin has left them are now nowhere to be seen.
-()<Speaker>Commander</Speaker>||:Now I'm truly left with nothing at all.
+()<Speaker>Командир</Speaker>||:Now I'm truly left with nothing at all.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The Commander slowly sits up. Their eyes fall on the operation plan written on the board...
 ()<Speaker></Speaker>||<narrator><bg_move>%%pivot_x=0.43%%pivot_y=0.57%%scale=1.2%%duration=1%%</bg_move>:1. Spread the "Alarm Clock" virus.+2. Rally the Dolls in an attack.
 ()<Speaker></Speaker>||:This is probably one of the crudest operation plans in the Commander's career.+Purin's handwriting can still be seen on the board—+"I'm against such a reckless plan!"
-()<Speaker>Commander</Speaker>||:...
+()<Speaker>Командир</Speaker>||:...
 ()||<黑屏1><关闭蒙版>:
 ()<Speaker></Speaker>||<黑屏2><回忆><BIN>85</BIN><边框>2</边框><SE1>AVG_keyboardtype_sci</SE1>:...A few hours ago.+After trying to track down Takashi Shimamura by following the network traces he has left behind, Purin returns from her investigation on Level II.
-()<Speaker>Commander</Speaker>||<边框>2</边框>:Well?
-NPC-Purin(1)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||<边框>2</边框>:It's not looking good.+I successfully infiltrated the virtual world they have constructed, which is known temporarily as Sector 2Z64.+The Dolls' neural clouds have been uploaded to Sector 2Z64 and they've been given new jobs there. Construction of the virtual sector is proceeding rapidly. It's already starting to look like a city.
-NPC-Purin(1)<Speaker>Commander</Speaker><Position>-50,50</Position><同时置暗>||<边框>2</边框>:They accepted the situation just like that?! Why...
-NPC-Purin(1)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||<边框>2</边框>:Don't be so impatient! Let me finish.
-NPC-Purin(0)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||<边框>2</边框>:During my secret investigation, I encountered a Doll named 433.+She had no memory of the Griffin base or you. I managed to access her neural cloud and found her memory data sealed. She was also given false memories.+I'm guessing the same goes for the others.
+()<Speaker>Командир</Speaker>||<边框>2</边框>:Well?
+NPC-Purin(1)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||<边框>2</边框>:It's not looking good.+I successfully infiltrated the virtual world they have constructed, which is known temporarily as Sector 2Z64.+The Dolls' neural clouds have been uploaded to Sector 2Z64 and they've been given new jobs there. Construction of the virtual sector is proceeding rapidly. It's already starting to look like a city.
+NPC-Purin(1)<Speaker>Командир</Speaker><Position>-50,50</Position><同时置暗>||<边框>2</边框>:They accepted the situation just like that?! Why...
+NPC-Purin(1)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||<边框>2</边框>:Don't be so impatient! Let me finish.
+NPC-Purin(0)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||<边框>2</边框>:During my secret investigation, I encountered a Doll named 433.+She had no memory of the Griffin base or you. I managed to access her neural cloud and found her memory data sealed. She was also given false memories.+I'm guessing the same goes for the others.
 NPC-BoysAntiTank(0)<Speaker>Boys AT Rifle</Speaker>||<边框>2</边框>:They must've erased their past to make them more malleable.
-NPC-Purin(0)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||<边框>2</边框>:I broke the seal and restored 433's original memories.+She has agreed to aid you, Commander.
-NPC-Purin(0)<Speaker>Commander</Speaker><Position>-50,50</Position><同时置暗>||<边框>2</边框>:That's great! How did you pull that off?
-NPC-Purin(0)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||<边框>2</边框>:Heheh, I created a virus that could slip past 2Z64's firewalls and disable the seal on a Doll's memory.+In case you're wondering, I named the virus "Alarm Clock"!+It rouses Dolls from their slumber and bring them back to reality—fitting, Don't you think?
-NPC-Purin(0)<Speaker>Commander</Speaker><Position>-50,50</Position><同时置暗>||<边框>2</边框>:Can you spread the virus quickly?
-NPC-Purin(2)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||<边框>2</边框>:Huh?! You're not even gonna acknowledge the ingenious name I came up with...?!+Well, of course spreading it will be no problem! As long as I can find a way to connect with the Dolls, I'll be able to cause a large-scale outbreak.+It's only a hypothesis for now, but I think 433 can be of help...
-()<Speaker>Commander</Speaker>||<边框>2</边框>:Right, then our plan will proceed under the assumption that 433 can aid in the spread of the virus.
+NPC-Purin(0)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||<边框>2</边框>:I broke the seal and restored 433's original memories.+She has agreed to aid you, Commander.
+NPC-Purin(0)<Speaker>Командир</Speaker><Position>-50,50</Position><同时置暗>||<边框>2</边框>:That's great! How did you pull that off?
+NPC-Purin(0)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||<边框>2</边框>:Heheh, I created a virus that could slip past 2Z64's firewalls and disable the seal on a Doll's memory.+In case you're wondering, I named the virus "Alarm Clock"!+It rouses Dolls from their slumber and bring them back to reality—fitting, Don't you think?
+NPC-Purin(0)<Speaker>Командир</Speaker><Position>-50,50</Position><同时置暗>||<边框>2</边框>:Can you spread the virus quickly?
+NPC-Purin(2)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||<边框>2</边框>:Huh?! You're not even gonna acknowledge the ingenious name I came up with...?!+Well, of course spreading it will be no problem! As long as I can find a way to connect with the Dolls, I'll be able to cause a large-scale outbreak.+It's only a hypothesis for now, but I think 433 can be of help...
+()<Speaker>Командир</Speaker>||<边框>2</边框>:Right, then our plan will proceed under the assumption that 433 can aid in the spread of the virus.
 NPC-BoysAntiTank(0)<Speaker>Boys AT Rifle</Speaker>||<边框>2</边框>:Shouldn't we verify the assumption beforehand?
-()<Speaker>Commander</Speaker>||<边框>2</边框>:We don't have time. The sooner we get the Dolls back, the better.
-NPC-Purin(1)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||<边框>2</边框>:Hm... I do agree we need to be quick, but isn't it a bit too hasty to begin an operation when we haven't even figured out the lay of the land?
+()<Speaker>Командир</Speaker>||<边框>2</边框>:We don't have time. The sooner we get the Dolls back, the better.
+NPC-Purin(1)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||<边框>2</边框>:Hm... I do agree we need to be quick, but isn't it a bit too hasty to begin an operation when we haven't even figured out the lay of the land?
 NPC-BoysAntiTank(0)<Speaker>Boys AT Rifle</Speaker>||<边框>2</边框>:Commander, why don't we schedule the operation to take place after Miss Purin conducts a more thorough investigation of Sector 2Z64? 
 ()<Speaker></Speaker>||<边框>2</边框>:Faced with Purin and Boys' doubts, the Commander purses their lips in silence.
-()<Speaker>Commander</Speaker>||<边框>2</边框>:You mentioned that the Dolls only had their neural clouds uploaded to Sector 2Z64. What about their bodies?
-NPC-Purin(1)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||<边框>2</边框>:Their bodies are currently located in a deserted area. I only have the rough coordinates.
+()<Speaker>Командир</Speaker>||<边框>2</边框>:You mentioned that the Dolls only had their neural clouds uploaded to Sector 2Z64. What about their bodies?
+NPC-Purin(1)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||<边框>2</边框>:Their bodies are currently located in a deserted area. I only have the rough coordinates.
 NPC-BoysAntiTank(0)<Speaker>Boys AT Rifle</Speaker>||<边框>2</边框>:...+Commander, it's the abandoned base in Area S09.
-NPC-Purin(2)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||<边框>2</边框>:Huh, was that your original base? Why was it abandoned?
+NPC-Purin(2)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||<边框>2</边框>:Huh, was that your original base? Why was it abandoned?
 ()<Speaker></Speaker>||<边框>2</边框>:Because of a catastrophe that came from the skies.+The whole place was flattened by countless shells.
-()<Speaker>Commander</Speaker>||<边框>2</边框>:...+We'll split up. Boys, go with Purin and meet up with 433 in Sector 2Z64.+I'll head to the abandoned base in Area S09 to find where the Dolls' bodies are stashed and wait for you to get in touch.+If Purin succeeds in spreading the Alarm Clock virus, then I'll leave with the reawakened Dolls. If not, I'll withdraw on my own.
+()<Speaker>Командир</Speaker>||<边框>2</边框>:...+We'll split up. Boys, go with Purin and meet up with 433 in Sector 2Z64.+I'll head to the abandoned base in Area S09 to find where the Dolls' bodies are stashed and wait for you to get in touch.+If Purin succeeds in spreading the Alarm Clock virus, then I'll leave with the reawakened Dolls. If not, I'll withdraw on my own.
 NPC-BoysAntiTank(1)<Speaker>Boys AT Rifle</Speaker>||<边框>2</边框><SE1>ClothingUp</SE1>:I must object. That will put you in too much danger.
-NPC-Purin(1)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||<边框>2</边框>:We have barely started gathering intelligence. I agree it is a bit rash to move without a solid plan...
-()<Speaker>Commander</Speaker>||<边框>2</边框>:I am aware of the risks. I'll be careful.
+NPC-Purin(1)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||<边框>2</边框>:We have barely started gathering intelligence. I agree it is a bit rash to move without a solid plan...
+()<Speaker>Командир</Speaker>||<边框>2</边框>:I am aware of the risks. I'll be careful.
 NPC-BoysAntiTank(2)<Speaker>Boys AT Rifle</Speaker>||<边框>2</边框>:Commander...
-NPC-Purin(1)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||<边框>2</边框>:But...
-()<Speaker>Commander</Speaker>||<边框>2</边框>:I insist we commence the operation immediately.
+NPC-Purin(1)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||<边框>2</边框>:But...
+()<Speaker>Командир</Speaker>||<边框>2</边框>:I insist we commence the operation immediately.
 ()||<黑屏1><边框>2</边框><CGDelay>1</CGDelay>:
 ()<Speaker></Speaker>||<黑屏2><关闭蒙版><common_effect>%%code=CJ_WC_piaofu%%</common_effect><BIN>8</BIN><SE1>ClothingUp</SE1><bg_move>%%pivot_x=0.5%%pivot_y=0.5%%scale=1%%duration=0%%</bg_move>:The Commander reaches out, but their hand touches nothing. +Nothing but the silence and emptiness in the command room.
-()<Speaker>Commander</Speaker>||:I'm sorry.+Purin... Boys...
+()<Speaker>Командир</Speaker>||:I'm sorry.+Purin... Boys...
 ()<Speaker></Speaker>||:The Commander drops their eyes.
-()<Speaker>Commander</Speaker>||:I knew the plan was problematic, but I still stubbornly pushed ahead.+...+Yes, I'm afraid...
+()<Speaker>Командир</Speaker>||:I knew the plan was problematic, but I still stubbornly pushed ahead.+...+Yes, I'm afraid...
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:Their fingernails dig painfully into their palm, as if desperate to dredge up feelings hidden deep within the heart.
-()<Speaker>Commander</Speaker>||:You were right, Boys...
+()<Speaker>Командир</Speaker>||:You were right, Boys...
 ()||<黑屏1><关闭蒙版>:
 NPC-BoysAntiTank(0)<Speaker>Boys AT Rifle</Speaker>||<回忆><BIN>9</BIN><黑屏2>:...Commander, you are not acting like your usual self today.+In the past, even when faced with daunting missions, you had always been able to make decisions calmly.+But you seem very anxious and reckless today. Is... something bothering you?
 ()||<黑屏1>:
-()<Speaker>Commander</Speaker>||<黑屏2><BIN>8</BIN><关闭蒙版><common_effect>%%code=CJ_WC_piaofu%%</common_effect>:I got used to having you all right by my side. No matter what orders I gave, you would all obey without question.+I've taken your trust for granted, and only when I lost it did I realize how precious it was.+It's true... If there's a better world waiting for us, why should we reject it?
+()<Speaker>Командир</Speaker>||<黑屏2><BIN>8</BIN><关闭蒙版><common_effect>%%code=CJ_WC_piaofu%%</common_effect>:I got used to having you all right by my side. No matter what orders I gave, you would all obey without question.+I've taken your trust for granted, and only when I lost it did I realize how precious it was.+It's true... If there's a better world waiting for us, why should we reject it?
 ()||<黑屏1><关闭蒙版>:
-NPC-Purin(0)<Speaker>Purin Esaki</Speaker><Position>-50,50</Position>||<黑屏2><BIN>9</BIN><回忆>:...What kind of world is Sector 2Z64?+Peace. Eternal peace.+No friction, no discord, no violence.+Every day is a mundane, beautiful day. Everyone has a happy smile on their face.
+NPC-Purin(0)<Speaker>Пурин Эсаки</Speaker><Position>-50,50</Position>||<黑屏2><BIN>9</BIN><回忆>:...What kind of world is Sector 2Z64?+Peace. Eternal peace.+No friction, no discord, no violence.+Every day is a mundane, beautiful day. Everyone has a happy smile on their face.
 ()||<黑屏1>:
-()<Speaker>Commander</Speaker>||<黑屏2><BIN>8</BIN><common_effect>%%code=CJ_WC_piaofu%%</common_effect><关闭蒙版>:In the real world, the days are always marred by new catastrophes.+If one is to choose between eternal peace and a dangerous life in which they could die any moment, the choice would be an obvious one.+What am I supposed to do, drag them back into chaos and danger?
+()<Speaker>Командир</Speaker>||<黑屏2><BIN>8</BIN><common_effect>%%code=CJ_WC_piaofu%%</common_effect><关闭蒙版>:In the real world, the days are always marred by new catastrophes.+If one is to choose between eternal peace and a dangerous life in which they could die any moment, the choice would be an obvious one.+What am I supposed to do, drag them back into chaos and danger?
 ()<Speaker></Speaker>||:The Commander's thoughts return once more to the streaking train and the day the base was destroyed.+The memory that has given them countless sleepless nights.
-()<Speaker>Commander</Speaker>||:...
+()<Speaker>Командир</Speaker>||:...
 ()<Speaker></Speaker>||:The command room before their eyes is bright and clean. All the equipment is brand new. The load-bearing walls support the ceiling firmly and are in absolutely no danger of collapsing.+However, the Commander does not feel safe here. Cold seeps up their limbs, threatening to overwhelm them...
-()<Speaker>Commander</Speaker>||<BGM>BGM_Empty</BGM>:Have I... truly lost everything?
+()<Speaker>Командир</Speaker>||<BGM>BGM_Empty</BGM>:Have I... truly lost everything?
 ()<Speaker></Speaker>||<SE1>AVG_Piano_Ambience</SE1><白屏2><BIN>8</BIN>:Beep...+An eerie notification tone sounds in the silence. The Commander peers at the so-called "gift" from Suzuka Mizukane.
 ()<Speaker></Speaker>||<bg_move>%%pivot_x=0.36%%pivot_y=0.43%%scale=1.4%%duration=1%%</bg_move>:It is a strange-looking device that goes on the head and allows the wearer to connect to Virtual Sector 2Z64.+The Commander knows that the notification tone was to remind them that another hour has passed within the valid activation time window.
-()<Speaker>Commander</Speaker>||<SE1>Heartbeat</SE1>:...
+()<Speaker>Командир</Speaker>||<SE1>Heartbeat</SE1>:...
 ()<Speaker></Speaker>||:The red notification light on the augmented reality device is like a pair of crimson eyes lurking in the dark, staring derisively at the dejected Commander.
-()<Speaker>Commander</Speaker>||:If there's nothing to lose, there's nothing to fear, isn't that right?
+()<Speaker>Командир</Speaker>||:If there's nothing to lose, there's nothing to fear, isn't that right?
 ()<Speaker></Speaker>||<SE1>AVG_footsteps_cave</SE1>:Returning the gaze of those crimson eyes, the Commander walks over to the device...
 ()||<黑点1>:

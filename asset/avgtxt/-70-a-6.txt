@@ -3,12 +3,12 @@
 ()<Speaker></Speaker>||<BIN>721</BIN><震屏3><SE2>Gunfight</SE2><闪屏><duration>5</duration></闪屏>:A dim street lamp on the bridge explodes at the sound of the gunshot, further reducing the amount of light in this already gloomy night. +The statuesque Doll stands on the sturdy bridge, almost blending into the night.
 AK15MOD(0)<Speaker>AK-15</Speaker>||<SE1>AVG_weapon_reload</SE1>:RPK-16, answer me one question.
 ()<Speaker></Speaker>||:In the silent night, the river flows on. +The behemoth of a Doll has her weapon trained on where a neural core used to reside. +It is a threat, but also one last show of their old friendship. +The woman, who is held at gunpoint, simply smiles, looking as wicked as ever.
-NPC_Embla_RPK(1)<Speaker>Embla</Speaker>||:...You should call me by a different name, 15. I'm not RPK-16 anymore. +I now have a human body, so I should have a human name. +Not a serial number, not a designation, but a proper name—one with a first name and a surname. +In the old days of feudalism, one could immediately tell a person's background just from their name—the house they were born into, their status, the liege they served. +So I've given myself a name in the same fashion. +Embla Petrovskaya.
-NPC_Embla_RPK(1)<Speaker>Embla</Speaker>||:What do you think? Kind of like Anna Viktorovna Tsoi, no?
+NPC_Embla_RPK(1)<Speaker>Эмбла</Speaker>||:...You should call me by a different name, 15. I'm not RPK-16 anymore. +I now have a human body, so I should have a human name. +Not a serial number, not a designation, but a proper name—one with a first name and a surname. +In the old days of feudalism, one could immediately tell a person's background just from their name—the house they were born into, their status, the liege they served. +So I've given myself a name in the same fashion. +Embla Petrovskaya.
+NPC_Embla_RPK(1)<Speaker>Эмбла</Speaker>||:What do you think? Kind of like Anna Viktorovna Tsoi, no?
 ()<Speaker></Speaker>||<SE1>Select</SE1>:AK-15's only response is to aim her weapon at the most fatal spot on a human body—the heart.
 AK15MOD(0)<Speaker>AK-15</Speaker>||:You will always be RPK-16. +...No matter what you turn into.
 AK15MOD(4)<Speaker>AK-15</Speaker>||:Answer me— +Why?
-NPC_Embla_RPK(1)<Speaker>Embla</Speaker>||:You don't need a lengthy explanation, 15. +The Alpha Wolf of Task Force DEFY has returned. Shouldn't you be obeying her commands and carrying out her orders?
+NPC_Embla_RPK(1)<Speaker>Эмбла</Speaker>||:You don't need a lengthy explanation, 15. +The Alpha Wolf of Task Force DEFY has returned. Shouldn't you be obeying her commands and carrying out her orders?
 AK15MOD(4)<Speaker>AK-15</Speaker>||:I want to hear the answer from you!
 ()<Speaker></Speaker>||:Embla smiles again. A smile so very familiar, and so very irksome.
 ()<Speaker></Speaker>||<震屏3><SE2>Gunfight</SE2>:Bang-bang-bang!!! +In the night, metal and bullets collide, creating a symphony of crisp and sharp plinks.
@@ -23,8 +23,8 @@ AK15MOD(6)<Speaker>AK-15</Speaker>||:That's Ange's gun!
 ()||<黑点1>:
 ()<Speaker></Speaker>||<BIN>726</BIN><黑点2><SE1>Rope</SE1>:She dangles in the wind on the underside of the bridge, gripping the edge of the structure tightly with only three fingers and still holding onto her gun with the other hand. +She aims the pistol at AK-15. +She is clearly at a disadvantage at this range. +But her reason for doing so is obvious. +The more incensed AK-15 is, the more widely she grins.
 AK15MOD(4)<Speaker>AK-15</Speaker>||:Answer me, RPK!
-NPC_Embla_RPK(1)<Speaker>Embla</Speaker>||:What's the plan here? Are you still going to drag me back? +But my memory can no longer be accessed or wiped.
-NPC_Embla_RPK(1)<Speaker>Embla</Speaker>||:AK-15, I am now a human. +A human just like Ange, just like Shaw.
+NPC_Embla_RPK(1)<Speaker>Эмбла</Speaker>||:What's the plan here? Are you still going to drag me back? +But my memory can no longer be accessed or wiped.
+NPC_Embla_RPK(1)<Speaker>Эмбла</Speaker>||:AK-15, I am now a human. +A human just like Ange, just like Shaw.
 ()<Speaker></Speaker>||:
 ()<Speaker></Speaker>||<SE1>AVG_weapon_reload</SE1><bg_move>%%pivot_x=0.35%%pivot_y=0.45%%scale=2%%duration=0.5%%</bg_move><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=2%%delay=0.1%%range=4</controll_shake><SE1>AVG_pistol_finalshot_n</SE1><CGDelay>0.2</CGDelay>:
@@ -33,7 +33,7 @@ NPC_Embla_RPK(1)<Speaker>Embla</Speaker>||:AK-15, I am now a human. +A human jus
 ()<Speaker></Speaker>||<controll_shake>%%type_id=3%%duration=2%%delay=0.1%%range=5</controll_shake><SE1>ClothingUp</SE1>:AK-15 suddenly dashes across the bridge like a flash of lightning and makes a beeline for Embla.
 ()<Speaker></Speaker>||<SE1>AVG_Cloak_Whoosh</SE1>:Embla launches herself lightly off to the left, but her human body has no hope of matching AK-15's speed. In just the blink of an eye, the White Mastiff is already pouncing on her prey with her sharp fangs bared.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1><白屏2><震屏3><SE1>AVG_Punch_Hit</SE1>:Embla tries to brace herself against the oncoming attack, but she is still sent flying, as if she has been hit by a tank.
-NPC_Embla_RPK(0)<Speaker>Embla</Speaker><Shake>||:Ugh!
+NPC_Embla_RPK(0)<Speaker>Эмбла</Speaker><Shake>||:Ugh!
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Paralyzing pain shoots through her arms, and the next moment, AK-15's hands are already closing in around her neck.
 ()<Speaker></Speaker>||:Embla's eyes narrow as she throws something out.
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><SE1>AVG_The_Division_Flash_Bomb_Explosion</SE1><BIN>9</BIN>:Bang! +A cloud of black smoke erupts instantly.
@@ -120,109 +120,109 @@ AN94MOD(0)<Speaker>АН-94</Speaker>||:"Ange".
 ()<Speaker></Speaker>||:After spending a long time unconscious with his head tilted back, his neck is incredibly stiff. +Pain shoots through his limbs with every movement, making him want to curl his toes and scream. +In the dark, the exhausted Dupieux seems to be waiting for something.
 ()<Speaker></Speaker>||<BGM>GF_21summer_avg_SecretAgent</BGM><关闭蒙版><白屏2><SE1>AVG_21Winter_Open_Light</SE1>:Snap. +The room is instantly awash with blinding white light. Dupieux squints as his eyes water. +With his blurry sight, he can vaguely make out a person sitting in a chair across from him.
 NPC-maya(2)<Speaker>Q</Speaker>||:How are you feeling? +...Colonel Dupieux, former head of the Neo-Soviet First Chief Directorate and future vice-chairman of the Presidium.
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>||:(Hisses in pain) +Are you taunting me?
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>||:(Hisses in pain) +Are you taunting me?
 NPC-maya(2)<Speaker>Q</Speaker>||:I'm just curious... why did Colonel Dupieux, who is about to receive a promotion, flee St. Petersburg in such a hurry?
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>||:...You know that was just an excuse they made up to send me to Moscow to my death. +My cover was blown—I am a double agent planted in the Neo-Soviet Union by the Stasi. +If you want to find out anything else, you'll need to get your superior to come herself. +You're too low on the food chain to know.
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>||:...You know that was just an excuse they made up to send me to Moscow to my death. +My cover was blown—I am a double agent planted in the Neo-Soviet Union by the Stasi. +If you want to find out anything else, you'll need to get your superior to come herself. +You're too low on the food chain to know.
 NPC-maya(1)<Speaker>Q</Speaker>||:...Oh sorry, if you like it here so much, by all means wait for her schedule to free up. +Hm, you won't have to wait very long... about half a year? Is that acceptable?
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker><Shake>||:Why, you!!!
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker><Shake>||:Why, you!!!
 NPC-maya(0)<Speaker>Q</Speaker>||:The Sunspot Incident—the defection of a senior member made the Stasi's intelligence utterly transparent to the Neo-Soviet Union. +Shortly after that, the "Evangelist" was instructed to persuade you to defect, correct?
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>||:...So my cover in Moscow was blown because of the Stasi's infighting? +The Stasi's incompetence is as astounding as ever, even after all these years.
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>||:...So my cover in Moscow was blown because of the Stasi's infighting? +The Stasi's incompetence is as astounding as ever, even after all these years.
 NPC-maya(2)<Speaker>Q</Speaker>||:I suppose you are an expert when it comes to cleaning up the workplace, Colonel. +Your brother was also a KGB agent, and a decorated one at that. You only got into Lubyanka because he died in the line of duty. +I can't help but wonder... what made you decide to join us?
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>||:Working for the Stasi is a choice. +But working for the KGB isn't. +If Lubyanka chooses you, you work for the KGB.
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>||:Working for the Stasi is a choice. +But working for the KGB isn't. +If Lubyanka chooses you, you work for the KGB.
 NPC-maya(2)<Speaker>Q</Speaker>||:That's why forced labor never ends well. +All disputes ultimately boil down to contract issues.
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>||:What do you want to know?
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>||:What do you want to know?
 NPC-maya(2)<Speaker>Q</Speaker>||:The "Evangelist" broke his promise, but we will not.
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>||:Don't make it sound as if you had nothing to do with the fact that he broke his promise.
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>||:Don't make it sound as if you had nothing to do with the fact that he broke his promise.
 NPC-maya(2)<Speaker>Q</Speaker>||:The ones who sold you out to Lubyanka could have been those non-human creatures whom you thought would never sell you out... Have you considered that possibility?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Q traces two small crosses on the desk with her finger. Dupieux's eyes widen.
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>||:...You know about Nemhran.
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>||:...You know about Nemhran.
 NPC-Dupieux(1);NPC-maya(1)<Speaker>Q</Speaker>||:Of course we do. She was a downline that the Stasi assigned to you. +And one of the administrators of the Bee Sting System. +Around the same time you got into trouble, she left the Neo-Soviet Union and returned to her real master.
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>;NPC-maya(1)||:...Her real master isn't the Stasi? +...What the hell were you thinking, assigning a mole to me???
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>;NPC-maya(1)||:...Her real master isn't the Stasi? +...What the hell were you thinking, assigning a mole to me???
 NPC-Dupieux(1);NPC-maya(2)<Speaker>Q</Speaker>||:Hey, watch it. It was the Evangelist's mistake.
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>;NPC-maya(2)||:...What information do you want from me then? +If you already know about the Bee Sting, then there's no point in capturing me.
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>;NPC-maya(2)||:...What information do you want from me then? +If you already know about the Bee Sting, then there's no point in capturing me.
 NPC-maya(2)<Speaker>Q</Speaker>||:Did you supply this file?
 ()<Speaker></Speaker>||:Q opens a dossier, revealing a clear photograph on the first page. +The file is on a woman named Yekaterina Vasilievna Petrovskaya.
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>||:Yes.
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>||:Yes.
 NPC-Dupieux(1);NPC-maya(2)<Speaker>Q</Speaker>||:Shaw went missing?
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>;NPC-maya(2)||:Yes.
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>;NPC-maya(2)||:Yes.
 NPC-Dupieux(1);NPC-maya(0)<Speaker>Q</Speaker>||:From what I know, she's dead.
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>;NPC-maya(0)||:...You're testing me.
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>;NPC-maya(0)||:...You're testing me.
 NPC-Dupieux(1);NPC-maya(2)<Speaker>Q</Speaker>||:Just trying to gauge how cooperative you are, Colonel. +After all, you were also once a master spy.
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>;NPC-maya(2)||:...This entire file was forged by StateSec.
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>;NPC-maya(2)||:...This entire file was forged by StateSec.
 NPC-Dupieux(1);NPC-maya(2)<Speaker>Q</Speaker>||:Heh. Then if I want to learn the truth, where should I be looking?
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>;NPC-maya(2)||:...Nobody knows.
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>;NPC-maya(2)||:...Nobody knows.
 NPC-Dupieux(1);NPC-maya(0)<Speaker>Q</Speaker>||:Oh?
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>;NPC-maya(0)||:Everyone who handled this matter back then...
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>||:Has vanished without a trace.
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>;NPC-maya(0)||:Everyone who handled this matter back then...
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>||:Has vanished without a trace.
 ()<Speaker></Speaker>||:Q produces another report.
 NPC-maya(0)<Speaker>Q</Speaker>||:Your Second Chief Directorate is in charge of anything related to internal security. Were they the ones who compiled this investigation report?
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>||:You got this report... via the Bee Sting System? +...So you've taken over the Evangelist's authorizations.
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>||:You got this report... via the Bee Sting System? +...So you've taken over the Evangelist's authorizations.
 NPC-maya(2)<Speaker>Q</Speaker>||:Take a guess.
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>||:...Looks like you lot have finally put an end to your infighting.
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>||:...Looks like you lot have finally put an end to your infighting.
 ()<Speaker></Speaker>||:Dupieux lets out a sigh.
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>||:With the help of this thing, the inner workings of the Neo-Soviet Union is completely exposed to you.
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>||:But don't go patting yourselves on the back just yet. +...You think Zelinsky hadn't noticed? +My cover is blown, so the system is also out of the bag. +Even before I got flushed out, Lubyanka had already started their "cleanout".
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>||:With the help of this thing, the inner workings of the Neo-Soviet Union is completely exposed to you.
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>||:But don't go patting yourselves on the back just yet. +...You think Zelinsky hadn't noticed? +My cover is blown, so the system is also out of the bag. +Even before I got flushed out, Lubyanka had already started their "cleanout".
 NPC-Dupieux(1);NPC-maya(2)<Speaker>Q</Speaker>||:Hm, that's hardly surprising. +But before you start going off on a tangent, can you please answer my question?
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>;NPC-maya(2)||:The report on Samantha Shaw? +Yes, it was compiled by the Second Directorate.
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>||:They had people monitoring her. +And by "monitoring", you know I don't mean just watching her. Under extreme circumstances, they were authorized to eliminate her. +But that was just a last resort.
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>;NPC-maya(2)||:The report on Samantha Shaw? +Yes, it was compiled by the Second Directorate.
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>||:They had people monitoring her. +And by "monitoring", you know I don't mean just watching her. Under extreme circumstances, they were authorized to eliminate her. +But that was just a last resort.
 NPC-maya(0)<Speaker>Q</Speaker>||:Those people monitoring her also disappeared?
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>;NPC-maya(0)||:Yes. +According to the person from the Second Directorate who examined the body, it wasn't StateSec who did it. +But then that person also went missing. +After that, the entire matter got hushed up and was never mentioned again.
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>;NPC-maya(0)||:Yes. +According to the person from the Second Directorate who examined the body, it wasn't StateSec who did it. +But then that person also went missing. +After that, the entire matter got hushed up and was never mentioned again.
 NPC-Dupieux(1);NPC-maya(0)<Speaker>Q</Speaker>||:Did Doctor Shaw have any contact with the people from the Relic Agency? +I've seen no mention of this in any record.
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>;NPC-maya(0)||:...By the time I got my hands on the file, it was already the way it is. +The only mention of the Relic Agency in her file is about her elder sister called Sofya, who was a member of an illegal organization.
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>;NPC-maya(0)||:...By the time I got my hands on the file, it was already the way it is. +The only mention of the Relic Agency in her file is about her elder sister called Sofya, who was a member of an illegal organization.
 NPC-Dupieux(1);NPC-maya(0)<Speaker>Q</Speaker>||:Pandora, the anti-Relic organization that attacked Moscow and New York in 1992.
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>;NPC-maya(0)||:...That's the one.
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>;NPC-maya(0)||:...That's the one.
 NPC-Dupieux(1);NPC-maya(0)<Speaker>Q</Speaker>||:Thank you for your cooperation.
 NPC-maya(0)<Speaker>Q</Speaker>||:You will now be released from the interrogation room and given the treatment you deserve as an informant in the service of the Stasi.
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Prison_Door</SE1>:Q removes all of Dupieux's restraints.
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>||:...Who's your current director?
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>||:...Who's your current director?
 NPC-maya(0)<Speaker>Q</Speaker>||:Romy Riefenstahl.
-NPC-Dupieux(1)<Speaker>Dupieux</Speaker>||:...I only remember her as a Minister of Finance with some military background. +I underestimated her.
+NPC-Dupieux(1)<Speaker>Дюпьё</Speaker>||:...I only remember her as a Minister of Finance with some military background. +I underestimated her.
 NPC-maya(2)<Speaker>Q</Speaker>||:I wish you a happy new life in the Democratic Republic of Germany.
 ()||<黑屏1><CGDelay>1</CGDelay>:
 ()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1><BGM>BGM_Empty</BGM><黑屏2><BIN>9</BIN>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>470</BIN><黑屏2><BGM>GF_EV9_Story</BGM>:A communications request from an unknown caller.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:Do we pick up, Mr. Kryuger?
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Do we pick up, Mr. Kryuger?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Kryuger shakes his head and waves his hand in the air, gesturing for Helian to take note of the cameras all around them in the room. +Surveillance cameras that are blatantly in full view.
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:Helian lets out a quiet sigh and rejects the call.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:What if it was news from the Commander...
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:I know how you feel. I am also desperate to know how the Commander is faring.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:...
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:Please get the Earl on the line.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:What if it was news from the Commander...
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:I know how you feel. I am also desperate to know how the Commander is faring.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:...
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Please get the Earl on the line.
 ()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:Click. The call is soon answered.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:It's me.
-NPC-Kyruger(0);NPC-Griffin(0)<Speaker>Earl</Speaker><scan><通讯框>||:<color=#00CCFF>My old friend, what can I do for you?</color>
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>;NPC-Griffin(0)||:Nothing. I just want some information that I deserve to know.
-NPC-Kyruger(0);NPC-Griffin(0)<Speaker>Earl</Speaker><scan><通讯框>||:<color=#00CCFF>Worried about your young protege again?</color>
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>;NPC-Griffin(0)||:In the past, I was always clearly aware of the Commander's movements. +I offered advice when they felt lost and shared their joy when they were happy. +...But now I am stuck in here, effectively cut off from the rest of the world.
-NPC-Kyruger(0);NPC-Griffin(0)<Speaker>Earl</Speaker><scan><通讯框>||:<color=#00CCFF>You need rest, old friend.</color>
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>;NPC-Griffin(0)||:Rest is the last thing I need. +I've rested long enough.
-NPC-Kyruger(0);NPC-Griffin(0)<Speaker>Earl</Speaker><scan><通讯框>||:<color=#00CCFF>Alright, I suppose I could arrange for some—</color>
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:You seem to be avoiding the subject when it comes to the Commander.
-NPC-Griffin(0)<Speaker>Earl</Speaker><scan><通讯框>||:<color=#00CCFF>The Commander has yet to return to the safe zone.</color> +<color=#00CCFF>So even I am in the dark.</color>
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>;NPC-Griffin(0)||:I'm just a bit concerned.
-NPC-Kyruger(0);NPC-Griffin(0)<Speaker>Earl</Speaker><scan><通讯框>||:<color=#00CCFF>They managed to escape from Tallinn and Paldiski unscathed and even produced some spectacular results in the Black Zone.</color> +<color=#00CCFF>I don't think there is any cause for concern.</color>
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>;NPC-Griffin(0)||:... +The Commander is full of fervor, but they can be a bit hot-headed at times. +I hope you can show some leniency to young people and give them some leeway.
-NPC-Kyruger(0);NPC-Griffin(0)<Speaker>Earl</Speaker><scan><通讯框>||:<color=#00CCFF>I have already been very patient.</color> +<color=#00CCFF>For the future of this PMC, I will continue to endure.</color>
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>;NPC-Griffin(0)||:What are you waiting for?
-NPC-Kyruger(0);NPC-Griffin(0)<Speaker>Earl</Speaker><scan><通讯框>||:<color=#00CCFF>You should know—I'm waiting for the official establishment of the Union of Rossartrist Nations Coalition.</color>
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>;NPC-Griffin(0)||:The founding of the Rossartrist Union back then was not for nothing. +Establishing the URNC now... is just putting old wine in new bottles. +Having worked toward this for so many years, you should know better than anyone else.
-NPC-Kyruger(0);NPC-Griffin(0)<Speaker>Earl</Speaker><scan><通讯框>||:<color=#00CCFF>Kryuger, some things exist only in name at first.</color> +<color=#00CCFF>For example, the selection of government officials was just a formality in the old days when the positions were still reserved for the aristocracy.</color> +<color=#00CCFF>But in time, this formality became more fleshed out and systematized, and actual learned men were finally selected for the positions.</color> +<color=#00CCFF>We must believe in the natural progress of things and let history run its course.</color>
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>;NPC-Griffin(0)||:We can't let young people get crushed under the wheel of history.
-NPC-Kyruger(0);NPC-Griffin(0)<Speaker>Earl</Speaker><scan><通讯框>||:<color=#00CCFF>If they are willing to take their place on the chariot, they will naturally become heroes.</color>
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>;NPC-Griffin(0)||:... +I understand.
-NPC-Griffin(0)<Speaker>Earl</Speaker><scan><通讯框>||:<color=#00CCFF>I wish you good health, old friend.</color>
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:It's me.
+NPC-Kyruger(0);NPC-Griffin(0)<Speaker>Граф</Speaker><scan><通讯框>||:<color=#00CCFF>My old friend, what can I do for you?</color>
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>;NPC-Griffin(0)||:Nothing. I just want some information that I deserve to know.
+NPC-Kyruger(0);NPC-Griffin(0)<Speaker>Граф</Speaker><scan><通讯框>||:<color=#00CCFF>Worried about your young protege again?</color>
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>;NPC-Griffin(0)||:In the past, I was always clearly aware of the Commander's movements. +I offered advice when they felt lost and shared their joy when they were happy. +...But now I am stuck in here, effectively cut off from the rest of the world.
+NPC-Kyruger(0);NPC-Griffin(0)<Speaker>Граф</Speaker><scan><通讯框>||:<color=#00CCFF>You need rest, old friend.</color>
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>;NPC-Griffin(0)||:Rest is the last thing I need. +I've rested long enough.
+NPC-Kyruger(0);NPC-Griffin(0)<Speaker>Граф</Speaker><scan><通讯框>||:<color=#00CCFF>Alright, I suppose I could arrange for some—</color>
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:You seem to be avoiding the subject when it comes to the Commander.
+NPC-Griffin(0)<Speaker>Граф</Speaker><scan><通讯框>||:<color=#00CCFF>The Commander has yet to return to the safe zone.</color> +<color=#00CCFF>So even I am in the dark.</color>
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>;NPC-Griffin(0)||:I'm just a bit concerned.
+NPC-Kyruger(0);NPC-Griffin(0)<Speaker>Граф</Speaker><scan><通讯框>||:<color=#00CCFF>They managed to escape from Tallinn and Paldiski unscathed and even produced some spectacular results in the Black Zone.</color> +<color=#00CCFF>I don't think there is any cause for concern.</color>
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>;NPC-Griffin(0)||:... +The Commander is full of fervor, but they can be a bit hot-headed at times. +I hope you can show some leniency to young people and give them some leeway.
+NPC-Kyruger(0);NPC-Griffin(0)<Speaker>Граф</Speaker><scan><通讯框>||:<color=#00CCFF>I have already been very patient.</color> +<color=#00CCFF>For the future of this PMC, I will continue to endure.</color>
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>;NPC-Griffin(0)||:What are you waiting for?
+NPC-Kyruger(0);NPC-Griffin(0)<Speaker>Граф</Speaker><scan><通讯框>||:<color=#00CCFF>You should know—I'm waiting for the official establishment of the Union of Rossartrist Nations Coalition.</color>
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>;NPC-Griffin(0)||:The founding of the Rossartrist Union back then was not for nothing. +Establishing the URNC now... is just putting old wine in new bottles. +Having worked toward this for so many years, you should know better than anyone else.
+NPC-Kyruger(0);NPC-Griffin(0)<Speaker>Граф</Speaker><scan><通讯框>||:<color=#00CCFF>Kryuger, some things exist only in name at first.</color> +<color=#00CCFF>For example, the selection of government officials was just a formality in the old days when the positions were still reserved for the aristocracy.</color> +<color=#00CCFF>But in time, this formality became more fleshed out and systematized, and actual learned men were finally selected for the positions.</color> +<color=#00CCFF>We must believe in the natural progress of things and let history run its course.</color>
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>;NPC-Griffin(0)||:We can't let young people get crushed under the wheel of history.
+NPC-Kyruger(0);NPC-Griffin(0)<Speaker>Граф</Speaker><scan><通讯框>||:<color=#00CCFF>If they are willing to take their place on the chariot, they will naturally become heroes.</color>
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>;NPC-Griffin(0)||:... +I understand.
+NPC-Griffin(0)<Speaker>Граф</Speaker><scan><通讯框>||:<color=#00CCFF>I wish you good health, old friend.</color>
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:The Earl terminates the call.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:After putting down the communicator, Kryuger's shoulders slump in dejection. He buries his face in his hands.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:...Mr. Kryuger, you should have faith in the Commander.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:...I'm just deeply aware of my own helplessness. +Before, I was able to pull the Commander out of a burning ruin. +But now there is absolutely nothing I can do.
-NPC-Helian(0)<Speaker>Helian</Speaker>||:You have entrusted everything to the Commander. +We both believe in them, so please keep the faith.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:...
-NPC-Helian(0)<Speaker>Helian</Speaker>||:It's not over yet.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:...Mr. Kryuger, you should have faith in the Commander.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:...I'm just deeply aware of my own helplessness. +Before, I was able to pull the Commander out of a burning ruin. +But now there is absolutely nothing I can do.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:You have entrusted everything to the Commander. +We both believe in them, so please keep the faith.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:...
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:It's not over yet.
 ()<Speaker></Speaker>||:Kryuger finally lifts his head. He looks around the lavishly decorated hotel suite. The smooth velvet curtains gleaming in the light are like two soft prison gates.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:At this point, what else can we do for the Commander?
-NPC-Helian(0)<Speaker>Helian</Speaker>||:I'm sure the Commander will never give up, no matter how difficult or hopeless the situation becomes. +They will survive, just as they have always done.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker>||:I hope you're right...
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:At this point, what else can we do for the Commander?
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:I'm sure the Commander will never give up, no matter how difficult or hopeless the situation becomes. +They will survive, just as they have always done.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:I hope you're right...
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<CGDelay>0.6</CGDelay>:Dawn breaks in Berlin, but the sky does not brighten. Everything is shrouded in a layer of gray fog.
 ()||<黑点1>:

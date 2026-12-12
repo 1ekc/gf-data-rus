@@ -4,10 +4,10 @@
 ()<Speaker></Speaker>||<SE1>AVG_engine_speedup</SE1><震屏3>:Whoosh... whoosh...+On the desolate streets, several news vans speed past, all heading in the same direction.
 ()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=4%%delay=0%%range=2</controll_shake><SE1>AVG_brake</SE1>:Screech.
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Car_Open</SE1>:After bringing their vans to a crisp halt, the reporters quickly disembark to secure the best filming spots. Almost simultaneously, over a dozen uniformed Stasi agents begin moving in and out of a factory, carrying out sealed crates and placing them right within the cameras' line of sight.+Everything is perfectly timed—like the opening scene of a meticulously staged play.
-()<Speaker>Reporter</Speaker>||<SE1>Stop_AVG_loop</SE1>:I am now standing inside the Offenbach Industrial Park. Behind me is a factory that has been closed for several months due to poor management. Before its shutdown, this factory mainly produced electric wheelchairs and other rehabilitation equipment.+According to sources, the production line was reactivated a few days ago—but this time, what's coming off the belts isn't medical gear, but devastating weapons...
+()<Speaker>Репортёр</Speaker>||<SE1>Stop_AVG_loop</SE1>:I am now standing inside the Offenbach Industrial Park. Behind me is a factory that has been closed for several months due to poor management. Before its shutdown, this factory mainly produced electric wheelchairs and other rehabilitation equipment.+According to sources, the production line was reactivated a few days ago—but this time, what's coming off the belts isn't medical gear, but devastating weapons...
 ()||<黑点1><SE1>ClothingUp</SE1>:
 ()<Speaker></Speaker>||<黑点2>:The camera shifts to where the reporter is pointing—sealed crates being hauled out by the agents.
-()<Speaker>Reporter</Speaker>||:The Stasi has now shut down this factory, along with seven others in the Offenbach Industrial Park, on charges of illegal manufacture of explosives, endangering public safety, and treason.+All these factories were secretly producing a weapon known as "Iaso's Box".+There is concrete evidence linking this weapon to the Berlin bombing months ago, as well as the recent series of explosions in Frankfurt.+According to a Stasi spokesperson, the factory manager is already in custody. Interrogation is underway. We will continue to follow the story closely.
+()<Speaker>Репортёр</Speaker>||:The Stasi has now shut down this factory, along with seven others in the Offenbach Industrial Park, on charges of illegal manufacture of explosives, endangering public safety, and treason.+All these factories were secretly producing a weapon known as "Iaso's Box".+There is concrete evidence linking this weapon to the Berlin bombing months ago, as well as the recent series of explosions in Frankfurt.+According to a Stasi spokesperson, the factory manager is already in custody. Interrogation is underway. We will continue to follow the story closely.
 ()<Speaker></Speaker>||<SE1>AVG_Crowd_Run</SE1>:All of a sudden, a commotion erupts behind the reporter—an uproar from the gathered crowd.+The camera immediately follows—
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2><CGDelay>0.5</CGDelay><SE1>AVG_Team_Running</SE1>:Inside the distant factory, several medics emerge carrying a stretcher. A man lies on it, his face covered.+From the blood dripping from his limp arm, it is clear that he has suffered horrific abuse.
@@ -19,19 +19,19 @@ NPC-maya(0)<Speaker>Q</Speaker>||:...
 ()<Speaker></Speaker>||:Q casts a cold glance at the motionless man on the stretcher. As the vehicle starts, the stretcher begins to jolt slightly.
 NPC-maya(0)<Speaker>Q</Speaker>||:How long are you planning to keep up the act?
 ()<Speaker></Speaker>||<震屏3><SE1>ClothingUp</SE1>:Swish. The man on the stretcher sits up, yanking off the cover from his face and disgustedly wiping away the fake blood on his arm.
-NPC-Keven(9)<Speaker>J</Speaker><Shake>||:Verdammt noch mal! What took you so long to get me out?
+NPC-Keven(9)<Speaker>Джей</Speaker><Shake>||:Verdammt noch mal! What took you so long to get me out?
 NPC-maya(0)<Speaker>Q</Speaker>||:...
-NPC-Keven(12)<Speaker>J</Speaker>||:Do you have any idea what I've been through these past days?!
+NPC-Keven(12)<Speaker>Джей</Speaker>||:Do you have any idea what I've been through these past days?!
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1><CGDelay>0.5</CGDelay>:Q takes a sip from the now-cold coffee in hand with a frown.
 NPC-maya(0)<Speaker>Q</Speaker>||:Just be grateful. Nobody had any plans to rescue you. If the Commander hadn't come up with a perfect plan, the next agent codenamed J would've already started the job.
-NPC-Keven(14)<Speaker>J</Speaker>;NPC-maya(0)||:...
+NPC-Keven(14)<Speaker>Джей</Speaker>;NPC-maya(0)||:...
 NPC-Keven(14);NPC-maya(0)<Speaker>Q</Speaker>||:Right, don't forget to send one last message to Frau <color=#00CCFF>Nele</color>, who's been looking after you.
-NPC-Keven(11)<Speaker>J</Speaker>;NPC-maya(0)||<CGDelay>0.5</CGDelay>:
-NPC-Keven(11)<Speaker>J</Speaker>||:...Frau Nele who?
+NPC-Keven(11)<Speaker>Джей</Speaker>;NPC-maya(0)||<CGDelay>0.5</CGDelay>:
+NPC-Keven(11)<Speaker>Джей</Speaker>||:...Frau Nele who?
 NPC-Keven(11);NPC-maya(0)<Speaker>Q</Speaker>||:Maybe try polishing up your terrible acting.+Once we're back at HQ, all your personal contact channels are getting deleted.
-NPC-Keven(9)<Speaker>J</Speaker>;NPC-maya(0)||:Wasn't I getting a commendation?
+NPC-Keven(9)<Speaker>Джей</Speaker>;NPC-maya(0)||:Wasn't I getting a commendation?
 NPC-Keven(9);NPC-maya(1)<Speaker>Q</Speaker>||:That was all for show. You really bought into it, "Hero Agent J"?
-NPC-Keven(7)<Speaker>J</Speaker>||:...
+NPC-Keven(7)<Speaker>Джей</Speaker>||:...
 ()<Speaker></Speaker>||<震屏3><SE1>ClothingUp</SE1>:J snatches the new communicator from Q with a scowl.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><BIN>9</BIN><黑屏2>:
@@ -40,36 +40,36 @@ NPC-Keven(7)<Speaker>J</Speaker>||:...
 ()<Speaker></Speaker>||:The Commander receives intelligence transmitted back from Task Force DEFY.
 NPC-AK12Mod(11)<Speaker>AK-12</Speaker><scan><通讯框>||:<color=#00CCFF>We've acquired complete intel on the new Nyto. Her codename is "Hebe".</color>
 NPC-AK12Mod(11)<Speaker>AK-12</Speaker><scan><通讯框>||:<color=#00CCFF>Also, bad news—aside from this Hebe, there's another high-level Nyto lurking in Frankfurt. No specifics yet.</color>
-NPC-AK12Mod(11)<Speaker>Commander</Speaker><scan><通讯框><同时置暗>||:Almost there... Once we have intel on her, we can prepare for the final sweep.
+NPC-AK12Mod(11)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:Almost there... Once we have intel on her, we can prepare for the final sweep.
 ()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:Just as the communicator is put down, it rings again.
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Drink_Tea</SE1>:AR-18 brings over another cup of coffee.
 AR18(3)<Speaker>AR-18</Speaker><Position>0,100</Position>||:Commander, it's a call from Mr. Kryuger.
-()<Speaker>Commander</Speaker>||:...Kryuger?!
+()<Speaker>Командир</Speaker>||:...Kryuger?!
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The Commander picks up at once.
-()<Speaker>Commander</Speaker>||:Mr. Kryuger?
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker><scan><通讯框>||:<color=#00CCFF>Yes, it's me.</color>
-NPC-Kyruger(0)<Speaker>Commander</Speaker><scan><通讯框><同时置暗>||:Finally, a call from you...+Does this mean you and Helian are safe?
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker><scan><通讯框>||:<color=#00CCFF>Yes, we've been released.</color>
-NPC-Kyruger(0)<Speaker>Commander</Speaker><scan><通讯框><同时置暗>||:That's great news!
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker><scan><通讯框>||:<color=#00CCFF>The Earl told me you and the Stasi took down Paradeus' Project Cocoon...</color>
-NPC-Kyruger(0)<Speaker>Commander</Speaker><scan><通讯框><同时置暗>||:Yes, their leader Laplace has been eliminated. Only William remains...
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker><scan><通讯框>||:<color=#00CCFF>...Commander, we're so proud of you.</color>
-NPC-Kyruger(0)<Speaker>Commander</Speaker><scan><通讯框><同时置暗>||:Once we finish off William and the remnants of Paradeus, I'll come get you both home.
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker><scan><通讯框>||<CGDelay>0.5</CGDelay>:<color=#00CCFF>Home...</color>
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker><scan><通讯框>||:<color=#00CCFF>Let's rebuild Griffin together, Commander.</color>
-NPC-Kyruger(0)<Speaker>Commander</Speaker><scan><通讯框><同时置暗>||:...
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker><scan><通讯框>||:<color=#00CCFF>Even though the fire at the base burned for days, leaving almost nothing of the surface buildings...</color>+<color=#00CCFF>The good news is that it's finally burned out.</color>+<color=#00CCFF>It's the perfect time to rebuild. Now we can construct the new Griffin base exactly how we envision it.</color>
-NPC-Kyruger(0)<Speaker>Kryuger</Speaker><scan><通讯框>||:<color=#00CCFF>Commander, I want to invite you to join us—not as an employee, but as family.</color>
+()<Speaker>Командир</Speaker>||:Mr. Kryuger?
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker><scan><通讯框>||:<color=#00CCFF>Yes, it's me.</color>
+NPC-Kyruger(0)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:Finally, a call from you...+Does this mean you and Helian are safe?
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker><scan><通讯框>||:<color=#00CCFF>Yes, we've been released.</color>
+NPC-Kyruger(0)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:That's great news!
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker><scan><通讯框>||:<color=#00CCFF>The Earl told me you and the Stasi took down Paradeus' Project Cocoon...</color>
+NPC-Kyruger(0)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:Yes, their leader Laplace has been eliminated. Only William remains...
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker><scan><通讯框>||:<color=#00CCFF>...Commander, we're so proud of you.</color>
+NPC-Kyruger(0)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:Once we finish off William and the remnants of Paradeus, I'll come get you both home.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker><scan><通讯框>||<CGDelay>0.5</CGDelay>:<color=#00CCFF>Home...</color>
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker><scan><通讯框>||:<color=#00CCFF>Let's rebuild Griffin together, Commander.</color>
+NPC-Kyruger(0)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:...
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker><scan><通讯框>||:<color=#00CCFF>Even though the fire at the base burned for days, leaving almost nothing of the surface buildings...</color>+<color=#00CCFF>The good news is that it's finally burned out.</color>+<color=#00CCFF>It's the perfect time to rebuild. Now we can construct the new Griffin base exactly how we envision it.</color>
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker><scan><通讯框>||:<color=#00CCFF>Commander, I want to invite you to join us—not as an employee, but as family.</color>
 ()<Speaker></Speaker>||<CGDelay>0.7</CGDelay><SE1>ClothingUp</SE1>:Looking out at the silent night, the Commander feels a calm unlike anything before.
-()<Speaker>Commander</Speaker>||<CGDelay>0.5</CGDelay>:Nothing would make me happier, Mr. Kryuger.
+()<Speaker>Командир</Speaker>||<CGDelay>0.5</CGDelay>:Nothing would make me happier, Mr. Kryuger.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>9</BIN><黑屏2>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Open</SE1><黑屏2><BIN>412</BIN>:Click. Q walks into Romy's office.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The moment she enters, a cup of coffee is shoved into her hand.
-NPC-Hoffmann(1)<Speaker>Finn Hoffmann</Speaker>||:Congratulations, Agent Q. Another impressive achievement.+This cup's on the Director.
+NPC-Hoffmann(1)<Speaker>Финн Хоффманн</Speaker>||:Congratulations, Agent Q. Another impressive achievement.+This cup's on the Director.
 NPC-maya(2)<Speaker>Q</Speaker>||:Thanks, ma'am. Finally got you to buy me a coffee.
-NPC-Romy(0)<Speaker>Romy</Speaker>||:Help yourself to as much as you like. But about that vacation—I'm afraid you'll have to wait.
+NPC-Romy(0)<Speaker>Роми</Speaker>||:Help yourself to as much as you like. But about that vacation—I'm afraid you'll have to wait.
 NPC-maya(2)<Speaker>Q</Speaker>||:Don't worry. I know the drill.
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Book</SE1>:Q hands over a neatly prepared report to Romy.
 NPC-maya(0)<Speaker>Q</Speaker>||:This operation seized a large batch of Paradeus products, including components, weapons, and Iaso' Boxes... A detailed inventory is attached.+We've also secured all production lines of the Iaso's Box. Some were damaged. The condition of each line is listed in detail.
@@ -77,21 +77,21 @@ NPC-maya(0)<Speaker>Q</Speaker>||:And—
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Book</SE1>:Before Q can finish, Romy removes the paperclip and pulls out a few pages, laying them on the desk.+Q glances at them—it's the report on Paradeus' top-secret lab codenamed Cherry Orchard.
 ()<Speaker></Speaker>||<SE1>AVG_PPT_Switch</SE1>:Hoffmann, who has been standing off to the side, casually takes the pages and feeds them into the shredder.
 NPC-maya(0)<Speaker>Q</Speaker>||:Ma'am, do these need editing or—?
-NPC-Romy(0)<Speaker>Romy</Speaker>||:Make no mention of them.
+NPC-Romy(0)<Speaker>Роми</Speaker>||:Make no mention of them.
 NPC-maya(0)<Speaker>Q</Speaker>||:I see.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Romy hands the rest of the report back to Q.
-NPC-Romy(0)<Speaker>Romy</Speaker>||:Someone else will take over from here.
+NPC-Romy(0)<Speaker>Роми</Speaker>||:Someone else will take over from here.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>9</BIN><黑屏2>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Open</SE1><黑屏2><BIN>772</BIN><BGM>BGM_Empty</BGM>:...
 ()<Speaker></Speaker>||:Nemhran pushes open the office door.
-()<Speaker>Friedrich</Speaker>||:Welcome to the office of the Chairman of the Socialist Unity Party. How—
+()<Speaker>Фридрих</Speaker>||:Welcome to the office of the Chairman of the Socialist Unity Party. How—
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The secretary's eyes widen.
-()<Speaker>Friedrich</Speaker>||:Why are you here...? The Chairman...
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:Relax. I came through the secret passage and didn't come across anyone.+I've already overridden all surveillance on the way up. No time for explanations now. I need to see the Chairman immediately.
-()<Speaker>Friedrich</Speaker>||:...Chairman Oberstein isn't in at the moment.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||:...
+()<Speaker>Фридрих</Speaker>||:Why are you here...? The Chairman...
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:Relax. I came through the secret passage and didn't come across anyone.+I've already overridden all surveillance on the way up. No time for explanations now. I need to see the Chairman immediately.
+()<Speaker>Фридрих</Speaker>||:...Chairman Oberstein isn't in at the moment.
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||:...
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>ClothingUp</SE1>:After a brief moment of silence, Nemhran slowly sits down on the couch in the guest area.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><Position>80,90</Position>||<CGDelay>0.5</CGDelay>:Tell him—Laplace is dead.
+NPC-Nemhran(0)<Speaker>Немран</Speaker><Position>80,90</Position>||<CGDelay>0.5</CGDelay>:Tell him—Laplace is dead.
 ()||<黑点1>:

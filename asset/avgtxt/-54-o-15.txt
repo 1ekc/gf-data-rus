@@ -1,9 +1,9 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker>Moskva 24</Speaker>||<黑屏2><BIN>343</BIN><BGM>BGM_Room</BGM>:<color=#00CCFF>...Breaking news.</color> +<color=#00CCFF>The EN440-13M train that went missing in the Red Zone earlier has been confirmed to have crashed on German territory near the Soviet-German border. The authorities have immediately dispatched a rescue party to the scene to provide disaster relief.</color> +<color=#00CCFF>Sources say that a gangland firefight which broke out in the second-class carriages of the train while it was in transit could be the cause of the derailment. </color> +<color=#00CCFF>Traffic restrictions will be lifted in two hours' time. Please stay apprised of the latest updates.</color>
-()<Speaker>Moskva 24</Speaker>||:<color=#00CCFF>According to analysis of the site footage, this is the most serious accident in the 20 years that the Siberian Lifeline has been operating, involving over 300 people.</color> +<color=#00CCFF>Our reporters will provide coverage live from the scene shortly afterwards.</color>
+()<Speaker>Москва 24</Speaker>||<黑屏2><BIN>343</BIN><BGM>BGM_Room</BGM>:<color=#00CCFF>...Breaking news.</color> +<color=#00CCFF>The EN440-13M train that went missing in the Red Zone earlier has been confirmed to have crashed on German territory near the Soviet-German border. The authorities have immediately dispatched a rescue party to the scene to provide disaster relief.</color> +<color=#00CCFF>Sources say that a gangland firefight which broke out in the second-class carriages of the train while it was in transit could be the cause of the derailment. </color> +<color=#00CCFF>Traffic restrictions will be lifted in two hours' time. Please stay apprised of the latest updates.</color>
+()<Speaker>Москва 24</Speaker>||:<color=#00CCFF>According to analysis of the site footage, this is the most serious accident in the 20 years that the Siberian Lifeline has been operating, involving over 300 people.</color> +<color=#00CCFF>Our reporters will provide coverage live from the scene shortly afterwards.</color>
 ()||<黑屏1>:
-NPC-Shadowless(3)<Speaker>Shadowless</Speaker>||<BIN>336</BIN><黑屏2>:<color=#00CCFF>...Welcome to the Voice of Berlin.</color> +<color=#00CCFF>I'm your host Shadowless, bringing you urgent news.</color>
-NPC-Shadowless(3)<Speaker>Shadowless</Speaker>||:<color=#00CCFF>The EN440-13M intercontinental train "Future" that met with an accident last night is now out of danger thanks to help from the local police.</color> +<color=#00CCFF>Rescuers state that a large quantity of Soviet military equipment was left behind at the scene, which has fueled suspicion for the Soviets' involvement in the incident.</color> +<color=#00CCFF>Additionally, according to the Railway Authority, the damage to the rails is severe, and it is unclear as to when the Moscow-Paris line will be restored.</color>
+NPC-Shadowless(3)<Speaker>Шедоулесс</Speaker>||<BIN>336</BIN><黑屏2>:<color=#00CCFF>...Welcome to the Voice of Berlin.</color> +<color=#00CCFF>I'm your host Shadowless, bringing you urgent news.</color>
+NPC-Shadowless(3)<Speaker>Шедоулесс</Speaker>||:<color=#00CCFF>The EN440-13M intercontinental train "Future" that met with an accident last night is now out of danger thanks to help from the local police.</color> +<color=#00CCFF>Rescuers state that a large quantity of Soviet military equipment was left behind at the scene, which has fueled suspicion for the Soviets' involvement in the incident.</color> +<color=#00CCFF>Additionally, according to the Railway Authority, the damage to the rails is severe, and it is unclear as to when the Moscow-Paris line will be restored.</color>
 ()||<黑屏1>:
 ()<Speaker>BBC</Speaker>||<黑屏2><BIN>350</BIN>:<color=#00CCFF>This just in—the explosion on the Warsaw-Poznań stretch of the Siberian Lifeline has been verified by local police as a terrorist attack. Severe damage has been done to the section of railway in question and no organizations have stepped forward to claim responsibility for this event.</color> +<color=#00CCFF>The rescue teams dispatched by the Germans and the Soviets have yet to return with any survivors. We will continue to monitor the situation and provide updates.</color>
 ()||<黑屏1>:
@@ -18,14 +18,14 @@ MLEMK1Mod(0)<Speaker>Lee Enfield</Speaker><Position>0,70</Position>||:I'll go co
 ()<Speaker></Speaker>||<黑屏2>:...
 56-1typeMod(0)<Speaker>Type 56-1</Speaker><Position>0,150</Position>||:Right, one blanket, one bottle of water, two pieces of milk chocolate, and half a pound of bread for everyone. +Please collect your supplies before boarding.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Pavel helps Rosita up and gives her his two pieces of chocolate.
-NPC-SickGirl(0)<Speaker>Rosita</Speaker>||:...I'm fine. +Lucas spent all night taking care of me... +You can give the extra to people who need it more.
+NPC-SickGirl(0)<Speaker>Розита</Speaker>||:...I'm fine. +Lucas spent all night taking care of me... +You can give the extra to people who need it more.
 ()<Speaker></Speaker>||:Pavel nods and turns to see if anyone else might need it. +However, nobody but the Griffin Dolls would come within a meter of them.
-NPC-TD_Worker(0)<Speaker>Pavel</Speaker>||:...
+NPC-TD_Worker(0)<Speaker>Павел</Speaker>||:...
 ()<Speaker></Speaker>||:Pavel quietly brings the food that he and Rosita can't finish back to the supply crate where Type 56-1 is handing out supplies.
 56-1typeMod(0)<Speaker>Type 56-1</Speaker><Position>0,150</Position>||:...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Type 56-1 sighs and pats Pavel on the shoulder.
 56-1typeMod(0)<Speaker>Type 56-1</Speaker><Position>0,150</Position>||:The long night is over. Everything will be okay once you get to Berlin.
-NPC-TD_Worker(0)<Speaker>Pavel</Speaker>||:...Thank you.
+NPC-TD_Worker(0)<Speaker>Павел</Speaker>||:...Thank you.
 ()<Speaker></Speaker>||<SE1>AVG_footsteps_woodfloor</SE1>:After that, he helps Rosita onto the Elmo. +On the other side, Kar98k leads her team over, followed by Stewardess Susanna.
 98KMod(0)<Speaker>Kar98k</Speaker>||<SE1>Stop_AVG_loop</SE1>:We've completed the recovery mission. +I've also checked the list of belongings with Susanna, the passengers can collect them at their own pace. +If there are any items whose owners cannot be identified, you can go check with Susanna.
 56-1typeMod(0)<Speaker>Type 56-1</Speaker><Position>0,150</Position>||:Got it!
@@ -35,22 +35,22 @@ NPC-TD_Worker(0)<Speaker>Pavel</Speaker>||:...Thank you.
 56-1typeMod(0)<Speaker>Type 56-1</Speaker><Position>0,150</Position>||:Go search the carriage one last time. +Then prepare to head back.
 DesertEagle(0)<Speaker>Desert Eagle</Speaker>||:Understood.
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:Lucas has been watching from a distance. He tugs on Dr. Rugosa, who's bent over looking for something.
-NPC-TD_Boy(1)<Speaker>Lucas</Speaker>||:Doctor... It's time to go.
+NPC-TD_Boy(1)<Speaker>Лукас</Speaker>||:Doctor... It's time to go.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Dr. Rugosa adjusts his glasses.
-NPC-Doctor(0)<Speaker>Doctor Rugosa</Speaker>||:... +Nevermind.
+NPC-Doctor(0)<Speaker>Доктор Ругоза</Speaker>||:... +Nevermind.
 ()<Speaker></Speaker>||:Dr. Rugosa and Lucas walk hand-in-hand toward the Elmo.
 ()||<黑点1><SE1>AVG_door_elecport</SE1>:
 ()<Speaker></Speaker>||<黑点2><BIN>85</BIN><BGM>BGM_Empty</BGM><narrator>:Inside the "Elmo".
 MLEMK1Mod(0)<Speaker>Lee Enfield</Speaker><Position>0,70</Position>||<SE1>AVG_20Winter_Book</SE1>:Doctor, this is the message log.
-NPC-Doctor(0)<Speaker>Doctor Rugosa</Speaker>||:Thank you.
+NPC-Doctor(0)<Speaker>Доктор Ругоза</Speaker>||:Thank you.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:After writing his name on the book, Dr. Rugosa's keen eyes quickly sweep over the open crates nearby.
 ()<Speaker></Speaker>||:A smudged wristwatch is buried amidst the pile of guns, tank wreckage, and dented suitcases. +It's like a chunk of gold hidden in sand.
 MLEMK1Mod(0)<Speaker>Lee Enfield</Speaker><Position>0,70</Position>||:Doctor?
-NPC-Doctor(0)<Speaker>Doctor Rugosa</Speaker>||:...That belonged to a former friend of mine. Could I see it?
+NPC-Doctor(0)<Speaker>Доктор Ругоза</Speaker>||:...That belonged to a former friend of mine. Could I see it?
 MLEMK1Mod(0)<Speaker>Lee Enfield</Speaker><Position>0,70</Position>||:Of course. If you're certain that it belonged to the deceased, then you can write down how you'd like to dispose of it.
-NPC-Doctor(0)<Speaker>Doctor Rugosa</Speaker>||:...Thank you all.
+NPC-Doctor(0)<Speaker>Доктор Ругоза</Speaker>||:...Thank you all.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:After thanking them again, Dr. Rugosa slowly picks up the wristwatch. +He can't bear to see it so dirty and wipes it carefully with the cloth he uses for his glasses.
-NPC-Doctor(0)<Speaker>Doctor Rugosa</Speaker>||<BGM>GF_2022_Summer_ED</BGM>:Pain always lasts so long, like a snail diligently crawling forward. +Yet joy is so fleeting, like a rabbit's tail bounding across the autumn plains.
+NPC-Doctor(0)<Speaker>Доктор Ругоза</Speaker>||<BGM>GF_2022_Summer_ED</BGM>:Pain always lasts so long, like a snail diligently crawling forward. +Yet joy is so fleeting, like a rabbit's tail bounding across the autumn plains.
 ()<Speaker></Speaker>||:...
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:[Longitudinal Strain - END]
@@ -61,9 +61,9 @@ NPC-Doctor(0)<Speaker>Doctor Rugosa</Speaker>||<BGM>GF_2022_Summer_ED</BGM>:Pain
 ()||<黑屏1><SE1>AVG_21Winter_Subway</SE1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>167</BIN><BGM>BGM_Empty</BGM>:In the small hours. Berlin Central Train Station, Germany.
 ()<Speaker></Speaker>||<SE1>AVG_AMB_Street</SE1><SE1>AVG_20Winter_Doorbell</SE1><SE1>AVG_BaseDoor_Open</SE1>:A train has just pulled into the station. As the train doors open, the busy passengers boil out in a clamorous tide that gushes out of the station like a flood. +Another Tareus walks among the crowd, gently touching her earlobe.
-NPC-Tareus(0)<Speaker>Tareus</Speaker>||<SE1>AVG_tele_connect</SE1>:Mission complete. +The objective "Grand Duke" has been intercepted.
-NPC-Nemhran(0)<Speaker>Nemhran</Speaker><scan><通讯框>||:<color=#00CCFF>Very good. You may return.</color>
-NPC-Tareus(0)<Speaker>Tareus</Speaker>||:Understood.
+NPC-Tareus(0)<Speaker>Тареус</Speaker>||<SE1>AVG_tele_connect</SE1>:Mission complete. +The objective "Grand Duke" has been intercepted.
+NPC-Nemhran(0)<Speaker>Немран</Speaker><scan><通讯框>||:<color=#00CCFF>Very good. You may return.</color>
+NPC-Tareus(0)<Speaker>Тареус</Speaker>||:Understood.
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:Click. +The transmission ends.
 ()<Speaker></Speaker>||:Tareus looks up at the starry sky. A shooting star is streaking across the heavens. +She looks away and follows the crowd out of the station.
 ()<Speaker></Speaker>||:...

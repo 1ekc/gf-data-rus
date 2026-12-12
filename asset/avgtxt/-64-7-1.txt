@@ -1,213 +1,213 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()||<黑屏2><BIN>8</BIN>:
 ()||<BGM>BGM_23S_Crossroads_Warrior</BGM>:...In the command room of the Griffin base.+The Major and Batou observe the Commander, who is lying on the augmented reality equipment, seemingly fast asleep.
-NPC-Batou(0)<Speaker>Batou</Speaker>||:These simulations must be a lot for the human brain to handle. The Commander is still stuck in the process of logging out.
-NPC-Motoko(0)<Position>-40,130</Position><Speaker>Motoko Kusanagi</Speaker>||:The Commander is a human without any prosthetics, let alone a cyberbrain. Just imagine how much strain this puts on them.
+NPC-Batou(0)<Speaker>Бато</Speaker>||:These simulations must be a lot for the human brain to handle. The Commander is still stuck in the process of logging out.
+NPC-Motoko(0)<Position>-40,130</Position><Speaker>Мотоко Кусанаги</Speaker>||:The Commander is a human without any prosthetics, let alone a cyberbrain. Just imagine how much strain this puts on them.
 ()||<SE1>AVG_lifttable</SE1>:Thunk!+The side table in the corner suddenly topples over.
 ()<Speaker>???</Speaker>||:Oops...
-NPC-Batou(0)<Speaker>Batou</Speaker>||:Tachikoma?
-NPC-Motoko(1)<Position>-40,130</Position><Speaker>Motoko Kusanagi</Speaker>||:You're finally here.
+NPC-Batou(0)<Speaker>Бато</Speaker>||:Tachikoma?
+NPC-Motoko(1)<Position>-40,130</Position><Speaker>Мотоко Кусанаги</Speaker>||:You're finally here.
 ()||<SE1>AVG_Power_Down</SE1>:The blue combat vehicle turns off its optical camouflage, revealing its large frame. 
-NPC-Tachikoma(0)<Position>0,150</Position><Speaker>Tachikoma</Speaker>||:Major! Batou!+I started tracing the connection the moment I received your order, but it was really difficult to get here...
-NPC-Motoko(0)<Position>-40,130</Position><Speaker>Motoko Kusanagi</Speaker>||:How did the investigation go?
-NPC-Tachikoma(0)<Position>0,150</Position><Speaker>Tachikoma</Speaker>||:Oh, I've finished compiling the Commander's profile!+I've even figured out their type!
+NPC-Tachikoma(0)<Position>0,150</Position><Speaker>Тачиkoma</Speaker>||:Major! Batou!+I started tracing the connection the moment I received your order, but it was really difficult to get here...
+NPC-Motoko(0)<Position>-40,130</Position><Speaker>Мотоко Кусанаги</Speaker>||:How did the investigation go?
+NPC-Tachikoma(0)<Position>0,150</Position><Speaker>Тачиkoma</Speaker>||:Oh, I've finished compiling the Commander's profile!+I've even figured out their type!
 ()||<SE1>AVG_2023Slow_Keyboard_Correct</SE1>:The Major and Batou read through the data shared by the Tachikoma.
-NPC-Batou(0)<Speaker>Batou</Speaker>||:...Major, what's the plan now?
-NPC-Batou(0);NPC-Motoko(0)<Position>-40,130</Position><Speaker>Motoko Kusanagi</Speaker>||:We're only here to support Esaki. Griffin's business has nothing to do with us.+It's entirely up to the Commander.
-NPC-Batou(0)<Speaker>Batou</Speaker>;NPC-Motoko(0)<Position>-40,130</Position>||:Sure, of course.
-NPC-Batou(0);NPC-Motoko(0)<Position>-40,130</Position><Speaker>Motoko Kusanagi</Speaker>||:If you have something to say, out with it.
-NPC-Batou(0)<Speaker>Batou</Speaker>;NPC-Motoko(0)<Position>-40,130</Position>||:The Commander is still conflicted... Under these circumstances, they may end up making bad decisions out of frustration and self-pity.+I think the Commander could use some help.
-NPC-Batou(0);NPC-Motoko(0)<Position>-40,130</Position><Speaker>Motoko Kusanagi</Speaker>||:No matter what decision they make, it is up to them and Griffin to bear the consequences. It's not our place to interfere.+Whether the Commander eventually chooses to give up their Dolls or take them back, we just have to do our part.
-NPC-Batou(0)<Speaker>Batou</Speaker>||:...
+NPC-Batou(0)<Speaker>Бато</Speaker>||:...Major, what's the plan now?
+NPC-Batou(0);NPC-Motoko(0)<Position>-40,130</Position><Speaker>Мотоко Кусанаги</Speaker>||:We're only here to support Esaki. Griffin's business has nothing to do with us.+It's entirely up to the Commander.
+NPC-Batou(0)<Speaker>Бато</Speaker>;NPC-Motoko(0)<Position>-40,130</Position>||:Sure, of course.
+NPC-Batou(0);NPC-Motoko(0)<Position>-40,130</Position><Speaker>Мотоко Кусанаги</Speaker>||:If you have something to say, out with it.
+NPC-Batou(0)<Speaker>Бато</Speaker>;NPC-Motoko(0)<Position>-40,130</Position>||:The Commander is still conflicted... Under these circumstances, they may end up making bad decisions out of frustration and self-pity.+I think the Commander could use some help.
+NPC-Batou(0);NPC-Motoko(0)<Position>-40,130</Position><Speaker>Мотоко Кусанаги</Speaker>||:No matter what decision they make, it is up to them and Griffin to bear the consequences. It's not our place to interfere.+Whether the Commander eventually chooses to give up their Dolls or take them back, we just have to do our part.
+NPC-Batou(0)<Speaker>Бато</Speaker>||:...
 ()||<SE1>AVG_Walk</SE1>:The Major makes for the door of the command room.
-NPC-Motoko(0)<Position>-40,130</Position><Speaker>Motoko Kusanagi</Speaker>||<SE1>Stop_AVG_loop</SE1>:Tachikoma, send me a copy of the supply inventory of this base.
-NPC-Tachikoma(0)<Position>0,150</Position><Speaker>Tachikoma</Speaker>||:Okie!
+NPC-Motoko(0)<Position>-40,130</Position><Speaker>Мотоко Кусанаги</Speaker>||<SE1>Stop_AVG_loop</SE1>:Tachikoma, send me a copy of the supply inventory of this base.
+NPC-Tachikoma(0)<Position>0,150</Position><Speaker>Тачиkoma</Speaker>||:Okie!
 ()||<SE1>AVG_BaseDoor_Close</SE1>:The Major's footsteps fade beyond the command room.
-NPC-Tachikoma(0)<Position>0,150</Position><Speaker>Tachikoma</Speaker>||:Batou, are we really just gonna leave the Commander?
-NPC-Batou(0)<Speaker>Batou</Speaker>||:You've known the Major for a pretty long time, and you still don't understand what she's getting at?
-NPC-Tachikoma(0)<Position>0,150</Position><Speaker>Tachikoma</Speaker>||:...Huh?
-NPC-Batou(0)<Speaker>Batou</Speaker>||:Her point is we can give the Commander a hand, but it is ultimately the Commander's call.
-NPC-Tachikoma(0)<Position>0,150</Position><Speaker>Tachikoma</Speaker>||:Oh, I see!
+NPC-Tachikoma(0)<Position>0,150</Position><Speaker>Тачиkoma</Speaker>||:Batou, are we really just gonna leave the Commander?
+NPC-Batou(0)<Speaker>Бато</Speaker>||:You've known the Major for a pretty long time, and you still don't understand what she's getting at?
+NPC-Tachikoma(0)<Position>0,150</Position><Speaker>Тачиkoma</Speaker>||:...Huh?
+NPC-Batou(0)<Speaker>Бато</Speaker>||:Her point is we can give the Commander a hand, but it is ultimately the Commander's call.
+NPC-Tachikoma(0)<Position>0,150</Position><Speaker>Тачиkoma</Speaker>||:Oh, I see!
 ()||<SE1>AVG_File_Put</SE1>:Batou slaps the Tachikoma on the back.
-NPC-Batou(2)<Speaker>Batou</Speaker>||:Now activate your optical camouflage and stand by outside. The Commander's gonna wake up soon.+Stay hidden. Don't let the post-humans spot you.
-NPC-Tachikoma(0)<Position>0,150</Position><Speaker>Tachikoma</Speaker>||:Alright, alright!
+NPC-Batou(2)<Speaker>Бато</Speaker>||:Now activate your optical camouflage and stand by outside. The Commander's gonna wake up soon.+Stay hidden. Don't let the post-humans spot you.
+NPC-Tachikoma(0)<Position>0,150</Position><Speaker>Тачиkoma</Speaker>||:Alright, alright!
 ()||<黑点1><BGM>BGM_Empty</BGM>:
 ()||<睁眼>:
 ()||:A few minutes later.
 ()||<SE1>AVG_BaseDoor_Open</SE1><BGM>BGM_23S_Expedition_Story</BGM>:At last, the Commander sits up on the AR chair. They rub their forehead groggily.
-()<Speaker>Commander</Speaker>||:Where... am I?
-NPC-Motoko(0)<Position>-40,130</Position><Speaker>Motoko Kusanagi</Speaker>||:The Griffin base. Your home turf.
-NPC-Batou(0)<Speaker>Batou</Speaker>||:Here.
+()<Speaker>Командир</Speaker>||:Where... am I?
+NPC-Motoko(0)<Position>-40,130</Position><Speaker>Мотоко Кусанаги</Speaker>||:The Griffin base. Your home turf.
+NPC-Batou(0)<Speaker>Бато</Speaker>||:Here.
 ()||:Batou hands the Commander a bottle.
-NPC-Batou(2)<Speaker>Batou</Speaker>||<SE1>AVG_va_addingredient</SE1>:This base looks pretty empty, but you've got quite a stash.
-NPC-Batou(2)<同时置暗><Speaker>Commander</Speaker>||:...
-NPC-Batou(2)<Speaker>Batou</Speaker>||:Now don't be stingy. We did you a huge favor, ya know?
-()<Speaker>Commander</Speaker>||:Oh, you misunderstand.+I just suddenly remembered these drinks were originally procured for tomorrow evening.
-NPC-Motoko(0)<Position>-40,130</Position><Speaker>Motoko Kusanagi</Speaker>||:What's the occasion?
-()<Speaker>Commander</Speaker>||:It's the foundation day of the base in Area S09—the abandoned one...
-NPC-Batou(0)<Speaker>Batou</Speaker>||:Oh, I get it now. That's where you went with our prosthetics before, no?+I checked the operation logs on this prosthetic. That base looked like it got nuked to high heaven!
-NPC-Motoko(0)<Position>-40,130</Position><Speaker>Motoko Kusanagi</Speaker>||:Batou.
-NPC-Batou(2)<Speaker>Batou</Speaker>||:Sorry for running my mouth.+Commander, cheers.
+NPC-Batou(2)<Speaker>Бато</Speaker>||<SE1>AVG_va_addingredient</SE1>:This base looks pretty empty, but you've got quite a stash.
+NPC-Batou(2)<同时置暗><Speaker>Командир</Speaker>||:...
+NPC-Batou(2)<Speaker>Бато</Speaker>||:Now don't be stingy. We did you a huge favor, ya know?
+()<Speaker>Командир</Speaker>||:Oh, you misunderstand.+I just suddenly remembered these drinks were originally procured for tomorrow evening.
+NPC-Motoko(0)<Position>-40,130</Position><Speaker>Мотоко Кусанаги</Speaker>||:What's the occasion?
+()<Speaker>Командир</Speaker>||:It's the foundation day of the base in Area S09—the abandoned one...
+NPC-Batou(0)<Speaker>Бато</Speaker>||:Oh, I get it now. That's where you went with our prosthetics before, no?+I checked the operation logs on this prosthetic. That base looked like it got nuked to high heaven!
+NPC-Motoko(0)<Position>-40,130</Position><Speaker>Мотоко Кусанаги</Speaker>||:Batou.
+NPC-Batou(2)<Speaker>Бато</Speaker>||:Sorry for running my mouth.+Commander, cheers.
 ()||<SE1>AVG_20Winter_Cheers</SE1>:Clink!+The crisp sound of clinking glasses cuts through the silence at the base.
-NPC-Batou(2)<Speaker>Batou</Speaker>||:Hm... Pretty decent booze.
-()<Speaker>Commander</Speaker>||<SE1>Rope</SE1>:If only the girls were here...
-NPC-Motoko(0)<Position>-40,130</Position><Speaker>Motoko Kusanagi</Speaker>||:...
+NPC-Batou(2)<Speaker>Бато</Speaker>||:Hm... Pretty decent booze.
+()<Speaker>Командир</Speaker>||<SE1>Rope</SE1>:If only the girls were here...
+NPC-Motoko(0)<Position>-40,130</Position><Speaker>Мотоко Кусанаги</Speaker>||:...
 ()||:The Major stares pensively into the night from her lonely perch by the window.+In the quiet room, Batou and Commander sit down across each other.
-NPC-Batou(2)<Speaker>Batou</Speaker>||:What are you planning to do?
-NPC-Batou(2)<同时置暗><Speaker>Commander</Speaker>||:We must go back and get Boys out of there..
-NPC-Batou(0)<Speaker>Batou</Speaker>||:What about the other Dolls?
-()<Speaker>Commander</Speaker>||:...
+NPC-Batou(2)<Speaker>Бато</Speaker>||:What are you planning to do?
+NPC-Batou(2)<同时置暗><Speaker>Командир</Speaker>||:We must go back and get Boys out of there..
+NPC-Batou(0)<Speaker>Бато</Speaker>||:What about the other Dolls?
+()<Speaker>Командир</Speaker>||:...
 ()||<SE1>ClothingUp</SE1>:The Commander runs their fingers over the bottle label. The Dolls' faces in the group photo on the table look distorted through the glass and the clear liquid it contains.
-()<Speaker>Commander</Speaker>||:I don't know what they want.+If you ask me, I want them to come home immediately.+But if—
-NPC-Batou(0)<Speaker>Batou</Speaker>||:Don't tell me you're gonna say...+If they are happy in Sector 2Z64, you'll just let them go?
-()<Speaker>Commander</Speaker>||:Why not? If happiness is right there in front of you...
-NPC-Motoko(2)<Position>-40,130</Position><Speaker>Motoko Kusanagi</Speaker>||:...
+()<Speaker>Командир</Speaker>||:I don't know what they want.+If you ask me, I want them to come home immediately.+But if—
+NPC-Batou(0)<Speaker>Бато</Speaker>||:Don't tell me you're gonna say...+If they are happy in Sector 2Z64, you'll just let them go?
+()<Speaker>Командир</Speaker>||:Why not? If happiness is right there in front of you...
+NPC-Motoko(2)<Position>-40,130</Position><Speaker>Мотоко Кусанаги</Speaker>||:...
 ()||<SE1>AVG_tableware</SE1>:Batou puts down his glass silently.
-NPC-Motoko(0)<Position>-40,130</Position><Speaker>Motoko Kusanagi</Speaker>||:Batou, this is the Commander's business. We have no right to interfere.
-NPC-Batou(0)<Speaker>Batou</Speaker>||:I know that, of course...+But letting go just like that is way too selfish.
-NPC-Batou(0)<同时置暗><Speaker>Commander</Speaker>||:Selfish?
-NPC-Batou(0)<Speaker>Batou</Speaker>||:You're making the decision for your subordinates without even bothering to find out what they want.
-NPC-Batou(1)<Speaker>Batou</Speaker>||:Do you actually know what it is that they want?
-()<Speaker>Commander</Speaker>||:If there's a chance for them to have a happy life, why shouldn't I...
-NPC-Motoko(2)<Position>-40,130</Position><Speaker>Motoko Kusanagi</Speaker>||:It is self-indulgent of you to think you have the right to define what happiness means to someone else.
-()<Speaker>Commander</Speaker>||:...
-NPC-Batou(0)<Speaker>Batou</Speaker>||:I've looked you up. In just two years after joining this PMC, your resume has already become far more compelling than what most old veterans can ever hope to achieve.+You know better than anyone else what you've gone through, so my question is—+Have you stayed in your job all this time just because it makes you happy?
-NPC-Batou(0)<同时置暗><Speaker>Commander</Speaker>||:...No.
-NPC-Batou(0)<Speaker>Batou</Speaker>||:Then why are you still here?
-()<Speaker>Commander</Speaker>||:I have unfinished business and unfulfilled promises...+Things are immensely difficult, but I like it here.
-NPC-Batou(0)<Speaker>Batou</Speaker>||:You know full well...
-NPC-Batou(0)<Speaker>Batou</Speaker>||:The Dolls can also feel the same way, but you're just ignoring that possibility and making the decision for them?
-()<Speaker>Commander</Speaker>||:...I don't want them to suffer so much.
-NPC-Batou(0)<Speaker>Batou</Speaker>||:I get that.+I know a kid who had it really rough. Luckily she's really smart, and she got a PhD at MIT when she was just 19.+She could have done anything with her life, but she gave it all up and chose to go down the darkest, hardest path...
-NPC-Batou(0)<同时置暗><Speaker>Commander</Speaker>||:...
-NPC-Batou(0)<Speaker>Batou</Speaker>||:I also wanted her to live a happy and carefree life, but that's not what she wanted.
+NPC-Motoko(0)<Position>-40,130</Position><Speaker>Мотоко Кусанаги</Speaker>||:Batou, this is the Commander's business. We have no right to interfere.
+NPC-Batou(0)<Speaker>Бато</Speaker>||:I know that, of course...+But letting go just like that is way too selfish.
+NPC-Batou(0)<同时置暗><Speaker>Командир</Speaker>||:Selfish?
+NPC-Batou(0)<Speaker>Бато</Speaker>||:You're making the decision for your subordinates without even bothering to find out what they want.
+NPC-Batou(1)<Speaker>Бато</Speaker>||:Do you actually know what it is that they want?
+()<Speaker>Командир</Speaker>||:If there's a chance for them to have a happy life, why shouldn't I...
+NPC-Motoko(2)<Position>-40,130</Position><Speaker>Мотоко Кусанаги</Speaker>||:It is self-indulgent of you to think you have the right to define what happiness means to someone else.
+()<Speaker>Командир</Speaker>||:...
+NPC-Batou(0)<Speaker>Бато</Speaker>||:I've looked you up. In just two years after joining this PMC, your resume has already become far more compelling than what most old veterans can ever hope to achieve.+You know better than anyone else what you've gone through, so my question is—+Have you stayed in your job all this time just because it makes you happy?
+NPC-Batou(0)<同时置暗><Speaker>Командир</Speaker>||:...No.
+NPC-Batou(0)<Speaker>Бато</Speaker>||:Then why are you still here?
+()<Speaker>Командир</Speaker>||:I have unfinished business and unfulfilled promises...+Things are immensely difficult, but I like it here.
+NPC-Batou(0)<Speaker>Бато</Speaker>||:You know full well...
+NPC-Batou(0)<Speaker>Бато</Speaker>||:The Dolls can also feel the same way, but you're just ignoring that possibility and making the decision for them?
+()<Speaker>Командир</Speaker>||:...I don't want them to suffer so much.
+NPC-Batou(0)<Speaker>Бато</Speaker>||:I get that.+I know a kid who had it really rough. Luckily she's really smart, and she got a PhD at MIT when she was just 19.+She could have done anything with her life, but she gave it all up and chose to go down the darkest, hardest path...
+NPC-Batou(0)<同时置暗><Speaker>Командир</Speaker>||:...
+NPC-Batou(0)<Speaker>Бато</Speaker>||:I also wanted her to live a happy and carefree life, but that's not what she wanted.
 ()||:Batou shakes his head and chuckles helplessly as he recalls the girl's stubbornness.
 ()||<SE1>AVG_20Winter_Drink_Tea</SE1>:The Commander downs the remaining contents in their glass and feels the burn in their throat.
-()<Speaker>Commander</Speaker>||:I understand... how that feels...
-NPC-Batou(2)<Speaker>Batou</Speaker>||:It's natural to want happiness for those you care about.
-NPC-Batou(0)<Speaker>Batou</Speaker>||:But sometimes, we make decisions not necessarily because they will lead us to happiness but simply because that's what we genuinely want.+Even if it means causing pain and suffering to ourselves.
-()<Speaker>Commander</Speaker>||:You're right...
+()<Speaker>Командир</Speaker>||:I understand... how that feels...
+NPC-Batou(2)<Speaker>Бато</Speaker>||:It's natural to want happiness for those you care about.
+NPC-Batou(0)<Speaker>Бато</Speaker>||:But sometimes, we make decisions not necessarily because they will lead us to happiness but simply because that's what we genuinely want.+Even if it means causing pain and suffering to ourselves.
+()<Speaker>Командир</Speaker>||:You're right...
 ()||:The two share another drink in silence. The silence once again fills the room.
 ()||:Kusanagi walks over from the window, picks up the bottle on the table and drains its contents.
-NPC-Motoko(0)<Position>-40,130</Position><Speaker>Motoko Kusanagi</Speaker>||:So, Commander, what are you planning to do?
-()<Speaker>Commander</Speaker>||:...+I'm going to rescue Boys...+Then I'll proceed with the original plan and restore the Dolls' memories.+...I'll let them tell me what they want.
+NPC-Motoko(0)<Position>-40,130</Position><Speaker>Мотоко Кусанаги</Speaker>||:So, Commander, what are you planning to do?
+()<Speaker>Командир</Speaker>||:...+I'm going to rescue Boys...+Then I'll proceed with the original plan and restore the Dolls' memories.+...I'll let them tell me what they want.
 ()||<黑屏1><BGM>BGM_Empty</BGM>:
 ()||<黑屏2><BIN>418</BIN>:
 ()||:...The next day.+In an unknown area in Sector 2Z64.
 ()||<SE1>AVG_whitenoise</SE1><BGM>GF_EV9_Story</BGM>:At the agreed time, the Commander logs into the virtual world to meet up with the Major.
 NPC-HK433(0)<scan><通讯框><Speaker>No. 390</Speaker>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Good morning, Commander.</color>+<color=#00CCFF>Please instruct on the operational plans for today.</color>
-NPC-HK433(0)<scan><通讯框><同时置暗><Speaker>Commander</Speaker>||:Let's close the shop for the day.
+NPC-HK433(0)<scan><通讯框><同时置暗><Speaker>Командир</Speaker>||:Let's close the shop for the day.
 NPC-HK433(4)<scan><通讯框><Speaker>No. 390</Speaker>||:<color=#00CCFF>Resting on the day after your grand opening... Are you sure about this?</color>
-NPC-HK433(4)<scan><通讯框><同时置暗><Speaker>Commander</Speaker>||:That'll give you some time to do some market research and study how the other shops are run.+I'm also a bit tired. I want to take it easy today and have a stroll in the neighborhood.
+NPC-HK433(4)<scan><通讯框><同时置暗><Speaker>Командир</Speaker>||:That'll give you some time to do some market research and study how the other shops are run.+I'm also a bit tired. I want to take it easy today and have a stroll in the neighborhood.
 NPC-HK433(0)<Position>0,130</Position><Speaker>No. 390</Speaker>||:<color=#00CCFF>Understood. I will submit a comprehensive report.</color>
 ()||<SE1>AVG_tele_disconnect</SE1>:After ending the call, the Commander heads toward their destination.
-NPC-Purin(0)<Position>-50,50</Position><Speaker>Purin Esaki</Speaker>||<SE1>AVG_Cloak_Whoosh</SE1>:Morning, Commander!
-()<Speaker>Commander</Speaker>||:...
+NPC-Purin(0)<Position>-50,50</Position><Speaker>Пурин Эсаки</Speaker>||<SE1>AVG_Cloak_Whoosh</SE1>:Morning, Commander!
+()<Speaker>Командир</Speaker>||:...
 ()||:Purin's sudden appearance behind the Commander makes them gasp.
-()<Speaker>Commander</Speaker>||:Purin, what are you doing here?
-NPC-Purin(0)<Position>-50,50</Position><Speaker>Purin Esaki</Speaker>||:I was just passing by, so I thought I'd drop by and see how your new shop is doing.+I overheard your conversation with No. 390. Looks like you're planning on take a break today.
-()<Speaker>Commander</Speaker>||:Yeah. Purin, I've decided to—
-NPC-Motoko(0)<scan><通讯框><Speaker>Motoko Kusanagi</Speaker>||:<color=#00CCFF>Commander, if your intention is to let Esaki into the plan, you might want to reconsider.</color>
-()<Speaker>Commander</Speaker>||:...
-NPC-Purin(0)<Position>-50,50</Position><Speaker>Purin Esaki</Speaker>||:What have you decided?
-NPC-Purin(0)<Position>-50,50</Position><同时置暗><Speaker>Commander</Speaker>||:I've decided... to do my job properly.
-NPC-Purin(2)<Position>-50,50</Position><Speaker>Purin Esaki</Speaker>||:You mean... you've made up your mind to run your shop in earnest?!
-NPC-Purin(2)<Position>-50,50</Position><同时置暗><Speaker>Commander</Speaker>||:Yeah...
-NPC-Purin(0)<Position>-50,50</Position><Speaker>Purin Esaki</Speaker>||:That's wonderful!
+()<Speaker>Командир</Speaker>||:Purin, what are you doing here?
+NPC-Purin(0)<Position>-50,50</Position><Speaker>Пурин Эсаки</Speaker>||:I was just passing by, so I thought I'd drop by and see how your new shop is doing.+I overheard your conversation with No. 390. Looks like you're planning on take a break today.
+()<Speaker>Командир</Speaker>||:Yeah. Purin, I've decided to—
+NPC-Motoko(0)<scan><通讯框><Speaker>Мотоко Кусанаги</Speaker>||:<color=#00CCFF>Commander, if your intention is to let Esaki into the plan, you might want to reconsider.</color>
+()<Speaker>Командир</Speaker>||:...
+NPC-Purin(0)<Position>-50,50</Position><Speaker>Пурин Эсаки</Speaker>||:What have you decided?
+NPC-Purin(0)<Position>-50,50</Position><同时置暗><Speaker>Командир</Speaker>||:I've decided... to do my job properly.
+NPC-Purin(2)<Position>-50,50</Position><Speaker>Пурин Эсаки</Speaker>||:You mean... you've made up your mind to run your shop in earnest?!
+NPC-Purin(2)<Position>-50,50</Position><同时置暗><Speaker>Командир</Speaker>||:Yeah...
+NPC-Purin(0)<Position>-50,50</Position><Speaker>Пурин Эсаки</Speaker>||:That's wonderful!
 ()||<SE1>Rope</SE1>:Purin grasps the Commander's hands in excitement.
-NPC-Purin(0)<Position>-50,50</Position><Speaker>Purin Esaki</Speaker>||:You've finally decided to stay in Sector 2Z64 and be with us forever and ever!
-()<Speaker>Commander</Speaker>||:How about some pudding to celebrate this?
-NPC-Purin(1)<Position>-50,50</Position><Speaker>Purin Esaki</Speaker>||:Pudding? Why pudding?
-NPC-Purin(0)<Position>-50,50</Position><Speaker>Purin Esaki</Speaker>||:Let's have some shredded potato stir-fry at the canteen instead!
-NPC-Purin(0)<Position>-50,50</Position><同时置暗><Speaker>Commander</Speaker>||:...
-NPC-Purin(0)<Position>-50,50</Position><Speaker>Purin Esaki</Speaker>||:I've still got some urgent work to do today. We'll celebrate later!
-()<Speaker>Commander</Speaker>||:Okay.
+NPC-Purin(0)<Position>-50,50</Position><Speaker>Пурин Эсаки</Speaker>||:You've finally decided to stay in Sector 2Z64 and be with us forever and ever!
+()<Speaker>Командир</Speaker>||:How about some pudding to celebrate this?
+NPC-Purin(1)<Position>-50,50</Position><Speaker>Пурин Эсаки</Speaker>||:Pudding? Why pudding?
+NPC-Purin(0)<Position>-50,50</Position><Speaker>Пурин Эсаки</Speaker>||:Let's have some shredded potato stir-fry at the canteen instead!
+NPC-Purin(0)<Position>-50,50</Position><同时置暗><Speaker>Командир</Speaker>||:...
+NPC-Purin(0)<Position>-50,50</Position><Speaker>Пурин Эсаки</Speaker>||:I've still got some urgent work to do today. We'll celebrate later!
+()<Speaker>Командир</Speaker>||:Okay.
 ()||:Purin skips along, but then she suddenly turns around.
-NPC-Purin(1)<Position>-50,50</Position><Speaker>Purin Esaki</Speaker>||:Oh right, Commander. Have Batou and the Major still not connected to their prosthetics?
-NPC-Purin(1)<Position>-50,50</Position><同时置暗><Speaker>Commander</Speaker>||:Hm?
-NPC-Purin(1)<Position>-50,50</Position><Speaker>Purin Esaki</Speaker>||:Well, apparently someone spotted a big, muscular man and a nimble woman sneaking into the Ministry of Love last night.+I was just wondering if it was them...
-()<Speaker>Commander</Speaker>||:...
+NPC-Purin(1)<Position>-50,50</Position><Speaker>Пурин Эсаки</Speaker>||:Oh right, Commander. Have Batou and the Major still not connected to their prosthetics?
+NPC-Purin(1)<Position>-50,50</Position><同时置暗><Speaker>Командир</Speaker>||:Hm?
+NPC-Purin(1)<Position>-50,50</Position><Speaker>Пурин Эсаки</Speaker>||:Well, apparently someone spotted a big, muscular man and a nimble woman sneaking into the Ministry of Love last night.+I was just wondering if it was them...
+()<Speaker>Командир</Speaker>||:...
 ()||:The Commander hesitates for a moment.
-()<Speaker>Commander</Speaker>||:They still haven't made the connection.+But even if they could, I wouldn't know where their prosthetics have gone...
-NPC-Purin(1)<Position>-50,50</Position><Speaker>Purin Esaki</Speaker>||:I see... My job today is to investigate the two suspicious intruders.+I don't know what they're after; I just hope they're not here to disturb the peace.
-NPC-Purin(0)<Position>-50,50</Position><Speaker>Purin Esaki</Speaker>||:After all, the residents here have finally found a quiet sanctuary where they can live simple and ordinary lives.+Anyone who tries to destroy such a world will surely be loathed.
-()<Speaker>Commander</Speaker>||:...+Purin, do you still remember your life before coming here?
-NPC-Purin(1)<Position>-50,50</Position><Speaker>Purin Esaki</Speaker>||:Hm... It wasn't actually that long ago, but somehow it felt like another lifetime...
-NPC-Purin(1)<Position>-50,50</Position><同时置暗><Speaker>Commander</Speaker>||:What about the first time we met?
-NPC-Purin(0)<Position>-50,50</Position><Speaker>Purin Esaki</Speaker>||:Of course I remember! I came running out of the Persica's lab after Shimamura and Mizukane. It must've been really scary for you!
-()<Speaker>Commander</Speaker>||:No, I mean that time when we really got to know each other and had a chat about the future.+Back then, you came with your "key to victory"—
-NPC-Purin(0)<Position>-50,50</Position><Speaker>Purin Esaki</Speaker>||:You won't get anywhere if you keep clinging to the past, Commander.
-()<Speaker>Commander</Speaker>||:...+<color=#A9A9A9>Purin, what really happened...</color>
-NPC-Purin(0)<Position>-50,50</Position><Speaker>Purin Esaki</Speaker>||:Anyhow, just be careful, alright? If you come across anything suspicious...
+()<Speaker>Командир</Speaker>||:They still haven't made the connection.+But even if they could, I wouldn't know where their prosthetics have gone...
+NPC-Purin(1)<Position>-50,50</Position><Speaker>Пурин Эсаки</Speaker>||:I see... My job today is to investigate the two suspicious intruders.+I don't know what they're after; I just hope they're not here to disturb the peace.
+NPC-Purin(0)<Position>-50,50</Position><Speaker>Пурин Эсаки</Speaker>||:After all, the residents here have finally found a quiet sanctuary where they can live simple and ordinary lives.+Anyone who tries to destroy such a world will surely be loathed.
+()<Speaker>Командир</Speaker>||:...+Purin, do you still remember your life before coming here?
+NPC-Purin(1)<Position>-50,50</Position><Speaker>Пурин Эсаки</Speaker>||:Hm... It wasn't actually that long ago, but somehow it felt like another lifetime...
+NPC-Purin(1)<Position>-50,50</Position><同时置暗><Speaker>Командир</Speaker>||:What about the first time we met?
+NPC-Purin(0)<Position>-50,50</Position><Speaker>Пурин Эсаки</Speaker>||:Of course I remember! I came running out of the Persica's lab after Shimamura and Mizukane. It must've been really scary for you!
+()<Speaker>Командир</Speaker>||:No, I mean that time when we really got to know each other and had a chat about the future.+Back then, you came with your "key to victory"—
+NPC-Purin(0)<Position>-50,50</Position><Speaker>Пурин Эсаки</Speaker>||:You won't get anywhere if you keep clinging to the past, Commander.
+()<Speaker>Командир</Speaker>||:...+<color=#A9A9A9>Purin, what really happened...</color>
+NPC-Purin(0)<Position>-50,50</Position><Speaker>Пурин Эсаки</Speaker>||:Anyhow, just be careful, alright? If you come across anything suspicious...
 NPC-Purin(0)<Position>-50,50</Position><同时置暗><Speaker></Speaker>||:Purin leans closer to the Commander and smiles up at them.
-NPC-Purin(0)<Position>-50,50</Position><Speaker>Purin Esaki</Speaker>||:You'll let me know, right?
-()<Speaker>Commander</Speaker>||:...+You'd better get going.
-NPC-Purin(0)<Position>-50,50</Position><Speaker>Purin Esaki</Speaker>||:You're right. Then I'll see you later~!
+NPC-Purin(0)<Position>-50,50</Position><Speaker>Пурин Эсаки</Speaker>||:You'll let me know, right?
+()<Speaker>Командир</Speaker>||:...+You'd better get going.
+NPC-Purin(0)<Position>-50,50</Position><Speaker>Пурин Эсаки</Speaker>||:You're right. Then I'll see you later~!
 ()||<黑点1>:At the Commander's repeated urging, Purin finally leaves with reluctance.
 ()||<SE1>AVG_footsteps_cave</SE1><BGM>BGM_Empty</BGM><黑点2>:After double-checking there is no one behind them, the Commander goes on their way to meet up with the Major and Batou.
-()<Speaker>Commander</Speaker>||<SE1>Stop_AVG_loop</SE1>:...Major, are you suspecting Purin?
-NPC-Motoko(0)<scan><通讯框><Speaker>Motoko Kusanagi</Speaker>||:<color=#00CCFF>Doesn't hurt to be cautious before we find out what is causing her abnormal behavior.</color>
-NPC-Motoko(0)<scan><通讯框><同时置暗><Speaker>Commander</Speaker>||:Right.+I'm almost at the rendezvous point.
-NPC-Motoko(2)<scan><通讯框><Speaker>Motoko Kusanagi</Speaker>||<BGM>GF_21winter_avg_pathfinder</BGM>:<color=#00CCFF>You're bringing your little tail along?</color>
-NPC-Motoko(2)<scan><通讯框><同时置暗><Speaker>Commander</Speaker>||:...
-NPC-Motoko(2)<scan><通讯框><Speaker>Motoko Kusanagi</Speaker>||:<color=#00CCFF>7 o'clock, behind the white jeep.</color>
-NPC-Motoko(0)<scan><通讯框><Speaker>Motoko Kusanagi</Speaker>||:<color=#00CCFF>Sort that out before you come.</color>
-()<Speaker>Commander</Speaker>||<SE1>AVG_tele_disconnect</SE1>:...+<color=#A9A9A9>...Mizukane? Or is it Purin?</color>
+()<Speaker>Командир</Speaker>||<SE1>Stop_AVG_loop</SE1>:...Major, are you suspecting Purin?
+NPC-Motoko(0)<scan><通讯框><Speaker>Мотоко Кусанаги</Speaker>||:<color=#00CCFF>Doesn't hurt to be cautious before we find out what is causing her abnormal behavior.</color>
+NPC-Motoko(0)<scan><通讯框><同时置暗><Speaker>Командир</Speaker>||:Right.+I'm almost at the rendezvous point.
+NPC-Motoko(2)<scan><通讯框><Speaker>Мотоко Кусанаги</Speaker>||<BGM>GF_21winter_avg_pathfinder</BGM>:<color=#00CCFF>You're bringing your little tail along?</color>
+NPC-Motoko(2)<scan><通讯框><同时置暗><Speaker>Командир</Speaker>||:...
+NPC-Motoko(2)<scan><通讯框><Speaker>Мотоко Кусанаги</Speaker>||:<color=#00CCFF>7 o'clock, behind the white jeep.</color>
+NPC-Motoko(0)<scan><通讯框><Speaker>Мотоко Кусанаги</Speaker>||:<color=#00CCFF>Sort that out before you come.</color>
+()<Speaker>Командир</Speaker>||<SE1>AVG_tele_disconnect</SE1>:...+<color=#A9A9A9>...Mizukane? Or is it Purin?</color>
 ()||<SE1>AVG_footsteps_cave</SE1>:The Commander stops in their tracks, then doubles back as if they'd gone the wrong way.
 ()||<SE1>Stop_AVG_loop</SE1>:As they approach the jeep, they spot the familiar long white tresses.
 NPC-HK433(0)<Position>0,130</Position><Speaker>No. 390</Speaker>||:...
-()<Speaker>Commander</Speaker>||:...Why are you following me? Didn't I ask you to—
+()<Speaker>Командир</Speaker>||:...Why are you following me? Didn't I ask you to—
 ()||<SE1>AVG_2023Slow_Keyboard_Correct</SE1>:Ping—it is a file transfer request from No. 390.+30G Market Research Compressed Folder.
-()<Speaker>Commander</Speaker>||:...
+()<Speaker>Командир</Speaker>||:...
 NPC-HK433(0)<Position>0,130</Position><Speaker>No. 390</Speaker>||:I'm sorry for not doing this with your consent, but I need to monitor your bio signs.+You are currently logging into Sector 2Z64 via a simulated cyberbrain, which is still in the testing phase. Miss Mizukane says that your connection with Sector 2Z64 will gradually deteriorate.+That's why I must monitor your sensory data regularly every day.
 ()||<黑点1>:
 ()||<黑点2><回忆><BIN>9</BIN>:
-()<Speaker>Suzuka Mizukane</Speaker>||:...What you experience with the simulated cyberbrain may feel very realistic, but as time goes by, your sensory input will deteriorate.+With a cyberbrain, you won't have this problem.
+()<Speaker>Судзука Мидзукане</Speaker>||:...What you experience with the simulated cyberbrain may feel very realistic, but as time goes by, your sensory input will deteriorate.+With a cyberbrain, you won't have this problem.
 ()||<黑点1>:
 ()||<黑点2><关闭蒙版><BIN>418</BIN>:
-()<Speaker>Commander</Speaker>||:...+What symptoms will I experience when the connection deteriorates?
+()<Speaker>Командир</Speaker>||:...+What symptoms will I experience when the connection deteriorates?
 NPC-HK433(0)<Position>0,130</Position><Speaker>No. 390</Speaker>||:According to the previous experiment reports, it begins with vision loss. Your vision will become blurry, like you're losing pixels.+Then you will experience hearing loss. Sounds will gradually become more and more distorted until they sound like compressed sharp ringing.+Finally, the last to go will be your sense of touch, though by the time you reach this stage, your connection will no longer be able to sustain your activities in Sector 2Z64.
-()<Speaker>Commander</Speaker>||:...
+()<Speaker>Командир</Speaker>||:...
 ()||:The Commander gazes at the cherry blossoms dancing in the air. Even though they know full well that they are nothing but simulated illusions, they still can't help but be moved when their fingertips touch the delicate petals.
-()<Speaker>Commander</Speaker>||:How long do I have until I start developing these symptoms?
+()<Speaker>Командир</Speaker>||:How long do I have until I start developing these symptoms?
 NPC-HK433(2)<Position>0,130</Position><Speaker>No. 390</Speaker>||:The deterioration process has already begun from the very moment you first got here.
-NPC-HK433(2)<Position>0,130</Position><同时置暗><Speaker>Commander</Speaker>||:...
+NPC-HK433(2)<Position>0,130</Position><同时置暗><Speaker>Командир</Speaker>||:...
 NPC-HK433(0)<Position>0,130</Position><Speaker>No. 390</Speaker>||:Don't worry, I'll stay by your side and keep a close eye on your physical condition.
-NPC-HK433(0)<Position>0,130</Position><同时置暗><Speaker>Commander</Speaker>||:You don't have to follow me around. I'd like to be alone for a while.
+NPC-HK433(0)<Position>0,130</Position><同时置暗><Speaker>Командир</Speaker>||:You don't have to follow me around. I'd like to be alone for a while.
 NPC-HK433(0)<Position>0,130</Position><Speaker>No. 390</Speaker>||:...
 NPC-HK433(3)<Position>0,130</Position><Speaker>No. 390</Speaker>||:Is there nothing else I could do for you?
-()<Speaker>Commander</Speaker>||:You've done a brilliant job completing your mission. If I need something, I'll—
+()<Speaker>Командир</Speaker>||:You've done a brilliant job completing your mission. If I need something, I'll—
 ()||:The Commander is just about to turn down No. 390's offer to help, but they change their mind when they meet her eyes.
 ()||<黑点1>:
 ()||<黑点2><BGM>BGM_Empty</BGM><回忆><BIN>9</BIN>:
 ()||:...Restore the Dolls' memories.+...Let them tell me what they want.
 ()||<黑点1>:
 ()||<黑点2><关闭蒙版><BIN>418</BIN>:
-()<Speaker>Commander</Speaker>||<BGM>GF_2022_Summer_AVG_2</BGM>:Actually, a question has been nagging me for a while now. I'd like to hear your answer.
+()<Speaker>Командир</Speaker>||<BGM>GF_2022_Summer_AVG_2</BGM>:Actually, a question has been nagging me for a while now. I'd like to hear your answer.
 NPC-HK433(0)<Position>0,130</Position><Speaker>No. 390</Speaker>||:Please go ahead.
-()<Speaker>Commander</Speaker>||:If you were given the chance to choose between living in a ruthless reality and an ideal virtual world, which would you choose?
+()<Speaker>Командир</Speaker>||:If you were given the chance to choose between living in a ruthless reality and an ideal virtual world, which would you choose?
 NPC-HK433(4)<Position>0,130</Position><Speaker>No. 390</Speaker>||:A ruthless... reality?
 ()||:No. 390 looks around at the clean and peaceful street in perplexity.
-()<Speaker>Commander</Speaker>||:Uh... Imagine if you were living in a chaotic world filled with danger and conspiracy.
+()<Speaker>Командир</Speaker>||:Uh... Imagine if you were living in a chaotic world filled with danger and conspiracy.
 NPC-HK433(0)<Position>0,130</Position><Speaker>No. 390</Speaker>||:Right, I was born and grew up in a dark and dangerous world...
-()<Speaker>Commander</Speaker>||:Then a new world opened its doors to you. It was a peaceful and lovely place, just like Sector 2Z64, except it was a virtual world.+Now, you're given a choice—you could either continue to stay in the dark reality, or you could enter the beautiful virtual world.+Which would you choose?
+()<Speaker>Командир</Speaker>||:Then a new world opened its doors to you. It was a peaceful and lovely place, just like Sector 2Z64, except it was a virtual world.+Now, you're given a choice—you could either continue to stay in the dark reality, or you could enter the beautiful virtual world.+Which would you choose?
 NPC-HK433(2)<Position>0,130</Position><Speaker>No. 390</Speaker>||:...
 NPC-HK433(2)<Position>0,130</Position><同时置暗><Speaker></Speaker>||:No. 390 ponders the question earnestly. She remains silent for a long time.
 NPC-HK433(0)<Position>0,130</Position><Speaker>No. 390</Speaker>||:I cannot answer this question.
-NPC-HK433(0)<Position>0,130</Position><同时置暗><Speaker>Commander</Speaker>||:Why not?
+NPC-HK433(0)<Position>0,130</Position><同时置暗><Speaker>Командир</Speaker>||:Why not?
 NPC-HK433(0)<Position>0,130</Position><Speaker>No. 390</Speaker>||:It would depend on what my life was like in the real world.+Whether I had what I wanted; if I was happy...+And whether the virtual world could give me what I really wanted.
-NPC-HK433(0)<Position>0,130</Position><同时置暗><Speaker>Commander</Speaker>||:Then what is it that you really want?
+NPC-HK433(0)<Position>0,130</Position><同时置暗><Speaker>Командир</Speaker>||:Then what is it that you really want?
 NPC-HK433(2)<Position>0,130</Position><Speaker>No. 390</Speaker>||:...
-NPC-HK433(2)<Position>0,130</Position><同时置暗><Speaker>Commander</Speaker>||:Or rather, what is your purpose in life?
+NPC-HK433(2)<Position>0,130</Position><同时置暗><Speaker>Командир</Speaker>||:Or rather, what is your purpose in life?
 NPC-HK433(2)<Position>0,130</Position><Speaker>No. 390</Speaker>||:...
-NPC-HK433(2)<Position>0,130</Position><同时置暗><Speaker>Commander</Speaker>||:What's wrong? You don't look very well all of a sudden...
+NPC-HK433(2)<Position>0,130</Position><同时置暗><Speaker>Командир</Speaker>||:What's wrong? You don't look very well all of a sudden...
 NPC-HK433(3)<Position>0,130</Position><Speaker>No. 390</Speaker>||:...+Commander...
-()<Speaker>Commander</Speaker>||:I'm here! What's happening to you?!
+()<Speaker>Командир</Speaker>||:I'm here! What's happening to you?!
 ()||:No. 390 just keeps staring through the Commander at something far away.
 ()||<SE1>AVG_Team_Running</SE1><BGM>BGM_Empty</BGM>:The Major and Batou, who have been waiting to regroup with the Commander, emerge from their hiding place.
-()<Speaker>Commander</Speaker>||:What's going on...?
-NPC-Motoko(2)<Position>-40,130</Position><Speaker>Motoko Kusanagi</Speaker>||:She's not responding to any commands.
-()<Speaker>Commander</Speaker>||:Major, why is she suddenly like this?
-NPC-Batou(0)<Speaker>Batou</Speaker>||:Her neural cloud has crashed.
-NPC-Motoko(2)<Position>-40,130</Position><Speaker>Motoko Kusanagi</Speaker>||:I'm going in.
+()<Speaker>Командир</Speaker>||:What's going on...?
+NPC-Motoko(2)<Position>-40,130</Position><Speaker>Мотоко Кусанаги</Speaker>||:She's not responding to any commands.
+()<Speaker>Командир</Speaker>||:Major, why is she suddenly like this?
+NPC-Batou(0)<Speaker>Бато</Speaker>||:Her neural cloud has crashed.
+NPC-Motoko(2)<Position>-40,130</Position><Speaker>Мотоко Кусанаги</Speaker>||:I'm going in.
 ()||<黑屏1>:

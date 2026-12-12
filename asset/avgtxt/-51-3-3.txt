@@ -1,27 +1,27 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<SE2>Gunfight</SE2><BGM>10203</BGM><震屏3><BIN>480</BIN>:Bangbangbang—
 ()<Speaker></Speaker>||<SE1>AVG_Bullte_Ricochet</SE1>:No matter how unexpected the angle the bullets come from, Gray deflects them easily with her tail. +The bullets ripping through the air throw up an intense shower of sparks on the surface of Gray's tail.
-NPC-MrsGray(9)<Speaker>Gray</Speaker>||<SE1>AVG_Gray_Hand_Mech</SE1>:You should save your bullets.
+NPC-MrsGray(9)<Speaker>Серый</Speaker>||<SE1>AVG_Gray_Hand_Mech</SE1>:You should save your bullets.
 M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:Take this!
 ()<Speaker></Speaker>||<SE1>AVG_Combat_Hits</SE1><震屏3>:SOP-II sticks close to Gray and locks her movements down while delivering one savage attack after another.
 ()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake><SE1>AVG_20Winter_Knife_Whoosh</SE1>:Gray doesn't skimp on the application of her blades either, but she always ends up cutting nothing but air.
-NPC-MrsGray(9)<Speaker>Gray</Speaker>||:...Tsk.
+NPC-MrsGray(9)<Speaker>Серый</Speaker>||:...Tsk.
 ()<Speaker></Speaker>||:Gray can sense that SOP-II seems to have learned from her previous experiences, and her assault is more dynamic and deadly than before. +Gray abandons her relaxed attitude.
-NPC-MrsGray(9)<Speaker>Gray</Speaker>||:You actually memorized my moves?
+NPC-MrsGray(9)<Speaker>Серый</Speaker>||:You actually memorized my moves?
 RO635Mod(4)<Speaker>RO635</Speaker>||:SOP-II!
 M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker><Shake>0.1</Shake>||:<size=50>GRAWR—!</size>
 ()<Speaker></Speaker>||<SE1>AVG_Cloak_Whoosh</SE1>:RO635 notices Gray's moment of shock and signals to SOP-II. +SOP-II immediately leaps at her and ferociously rips and tears at Gray's arm.
 ()<Speaker></Speaker>||<SE1>AVG_Cut_Watermelon</SE1><震屏3>:Clang—+Gray barely manages to block SOP-II's vicious assault, but her arm is maimed by SOP-II's claws and she's breathing hard.
-NPC-MrsGray(9)<Speaker>Gray</Speaker>||:You learn fast.
+NPC-MrsGray(9)<Speaker>Серый</Speaker>||:You learn fast.
 M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:I'll leave that mouth of yours for last so you can scream while I shred you!
-NPC-MrsGray(9)<Speaker>Gray</Speaker>||:Hahaha...
+NPC-MrsGray(9)<Speaker>Серый</Speaker>||:Hahaha...
 RO635Mod(0)<Speaker>RO635</Speaker>||:SOP-II, back off a little.
 M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:Right!
 ()<Speaker></Speaker>||:RO635 knows that Gray no longer has the luxury of playing around now that SOP-II has seen through her moves. +However, it's obvious that SOP-II is tiring out faster than Gray. This is not a tactic that is sustainable in the long term.
 RO635Mod(0)<Speaker>RO635</Speaker>||:Save your strength.
 M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:I'm okay!
 ()<Speaker></Speaker>||:Gray narrows her eyes as she looks at the panting SOP-II and the tense RO635.
-NPC-MrsGray(9)<Speaker>Gray</Speaker>||:I had fun playing with you, but my time's almost up. +See you later, cute little doggy.
+NPC-MrsGray(9)<Speaker>Серый</Speaker>||:I had fun playing with you, but my time's almost up. +See you later, cute little doggy.
 M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||<SE1>RunStep</SE1><震屏3>:<size=50>Get back here! I'll kill you!!!</size>
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Knife_Whoosh</SE1><SE1>AVG_Cloak_Whoosh</SE1>:Gray suddenly darts aside, evading SOP-II's fierce attack while somersaulting to the upper level of the ruins.
 RO635Mod(4)<Speaker>RO635</Speaker>||:SOP-II! Don't be rash!
@@ -38,11 +38,11 @@ UMP9Mod(0)<Speaker>UMP9</Speaker>||:Well, at least you looked really cool when y
 UMP45Mod(0)<Speaker>UMP45</Speaker>||:RO, we've lost track of Gray.
 RO635Mod(0)<Speaker>RO635</Speaker>||:Yeah, I know.
 ()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:Click—+A transmission comes through the Aeneas conference room channel.
-()<Speaker>Mona</Speaker>||:<color=#00CCFF>Nitrogen here. We've reached the vicinity of the original target.</color>
+()<Speaker>Мона</Speaker>||:<color=#00CCFF>Nitrogen here. We've reached the vicinity of the original target.</color>
 RO635Mod(0)<Speaker>RO635</Speaker>||:Did you find anything?
-RO635Mod(0)<Speaker>Mona</Speaker><同时置暗>||:<color=#00CCFF>We've just locked onto Morridow's trail. We're now in pursuit.</color>
+RO635Mod(0)<Speaker>Мона</Speaker><同时置暗>||:<color=#00CCFF>We've just locked onto Morridow's trail. We're now in pursuit.</color>
 RO635Mod(0)<Speaker>RO635</Speaker>||:Roger. I'll have Squad Ferrum move up to support you. +Umbrella and Unicorn just engaged one of the targets, Gray, but she gave us the slip.
-()<Speaker>Mona</Speaker>||:<color=#00CCFF>Got it. Nitrogen will be careful.</color>
+()<Speaker>Мона</Speaker>||:<color=#00CCFF>Got it. Nitrogen will be careful.</color>
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:The transmission cuts off cleanly.
 UMP9Mod(0)<Speaker>UMP9</Speaker>||:Those Stasi agent Dolls sure are amazing, at least compared to that J from before...
 UMP45Mod(0)<Speaker>UMP45</Speaker>||:Hopefully our future cooperation will go just as well.
@@ -54,7 +54,7 @@ RO635Mod(0)<Speaker>RO635</Speaker>||:<color=#A9A9A9>I won't let you down, Comma
 ()<Speaker></Speaker>||<SE1>AVG_Team_Running</SE1><BIN>9</BIN><BGM>BGM_Empty</BGM><黑屏2>:As they follow the target coordinates, RO635 and the others enter the darkness...
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><SE1>AVG_Water_Drip</SE1>:... +... +...Darkness.
 ()<Speaker></Speaker>||<BGM>GF_21summer_avg_Demon</BGM>:Within the endless darkness, Angelia is left covered in the grimy muck. There's no telling how long she's been asleep. +The sounds of screaming and gunfire looping in her psyche have finally stopped, but they are replaced by a deathly silence. +She has no idea how long she has been immersed in this darkness...
-()<Speaker>Angelia</Speaker>||:...
+()<Speaker>Анджелия</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:(Rustle) +Fragmented whispers filter through the vacuous blackness, breaking the silence.
 ()<Speaker></Speaker>||<SE1>Rope</SE1>:She struggles to open her eyes and move her limbs, but she is immobile, as though something heavy is crushing down on her.
 ()<Speaker>???</Speaker>||:I'm counting on you, Koleda. +Take good care of her. She's yours now.
@@ -71,28 +71,28 @@ RO635Mod(0)<Speaker>RO635</Speaker>||:<color=#A9A9A9>I won't let you down, Comma
 ()<Speaker></Speaker>||<SE1>Heartbeat</SE1>:Her nerves hurt like they've been stabbed by a needle. Amidst her groaning, Ange uses all her strength to focus on her eyelids.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<睁眼><BIN>510</BIN>:...The long-awaited light floods into her eyes, and she sees a familiar transparent wall— +A Nyto dressed in tatters, like one of those abandoned Isomers, stands quietly beyond it, watching her. +She has an air of unfamiliar familiarity about her, entirely out of place in this setting.
-NPC-AngeDamage(0)<Speaker>Angelia</Speaker>||:...
+NPC-AngeDamage(0)<Speaker>Анджелия</Speaker>||:...
 NPC-Koleda(0)<Speaker>???</Speaker>||:Hello, I am Koleda. From now on, I will be in charge of your daily care.
-NPC-AngeDamage(0)<Speaker>Angelia</Speaker>||:What about that crazy Nyto from before?
-NPC-Koleda(0)<Speaker>Koleda</Speaker>||:... +She has other work lined up for her.
+NPC-AngeDamage(0)<Speaker>Анджелия</Speaker>||:What about that crazy Nyto from before?
+NPC-Koleda(0)<Speaker>Коледа</Speaker>||:... +She has other work lined up for her.
 ()<Speaker></Speaker>||:The Nyto averts her gaze a bit unnaturally. +Ange closes her bruised eyelids and a faint, mocking smile appears on her lips.
-NPC-AngeDamage(0)<Speaker>Angelia</Speaker>||:That's alright.
-NPC-Koleda(0)<Speaker>Koleda</Speaker>||:...
+NPC-AngeDamage(0)<Speaker>Анджелия</Speaker>||:That's alright.
+NPC-Koleda(0)<Speaker>Коледа</Speaker>||:...
 ()<Speaker></Speaker>||:Ange has lost track of time ever since she was imprisoned here. +She doesn't know how long she's spent like this, her left arm behind her head, her right arm behind her waist, and suspended in mid-air. +Extended periods in a custom-made straitjacket and the heavy weights around her ankles have left her body feeling like a statue... +If the Nyto assigned to her from earlier hadn't routinely kicked and punched her, she might have lost all sense of feeling in her body.
-NPC-Koleda(0)<Speaker>Koleda</Speaker>||<SE1>AVG_door_elecport</SE1>:Let me help you change your dressings.
+NPC-Koleda(0)<Speaker>Коледа</Speaker>||<SE1>AVG_door_elecport</SE1>:Let me help you change your dressings.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The Nyto called "Koleda" slowly enters the room and starts applying a cool medication to Ange's exposed wounds.
-NPC-AngeDamage(0)<Speaker>Angelia</Speaker>||:...
-NPC-Koleda(0)<Speaker>Koleda</Speaker>||:...
+NPC-AngeDamage(0)<Speaker>Анджелия</Speaker>||:...
+NPC-Koleda(0)<Speaker>Коледа</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Amidst the stiff silence, Koleda finishes treating Ange's wounds with gentle hands.
-NPC-Koleda(0)<Speaker>Koleda</Speaker>||:I'll be leaving, then.
-NPC-AngeDamage(0)<Speaker>Angelia</Speaker>||:Wait.
+NPC-Koleda(0)<Speaker>Коледа</Speaker>||:I'll be leaving, then.
+NPC-AngeDamage(0)<Speaker>Анджелия</Speaker>||:Wait.
 ()<Speaker></Speaker>||:Ange notices that Koleda was more careful while treating the wounds left behind from when she triggered that dirty bomb. +Right now, they're lost in a mess of blood and bruises and they're not particularly easy to distinguish. +There's only one way someone would be able to tell them apart—
-NPC-AngeDamage(0)<Speaker>Angelia</Speaker>||:Who ARE you?
-NPC-Koleda(0)<Speaker>Koleda</Speaker>||:... +Ange...
-NPC-AngeDamage(0)<Speaker>Angelia</Speaker>||:...
+NPC-AngeDamage(0)<Speaker>Анджелия</Speaker>||:Who ARE you?
+NPC-Koleda(0)<Speaker>Коледа</Speaker>||:... +Ange...
+NPC-AngeDamage(0)<Speaker>Анджелия</Speaker>||:...
 ()<Speaker></Speaker>||:At the quiet utterance, Ange frowns and studies this Nyto more carefully. +Looking into her eyes, Ange seems to notice something. She gapes a little.
-NPC-AngeDamage(0)<Speaker>Angelia</Speaker>||:You're...
-NPC-Koleda(0)<Speaker>Koleda</Speaker>||:I am Koleda, Ange.
+NPC-AngeDamage(0)<Speaker>Анджелия</Speaker>||:You're...
+NPC-Koleda(0)<Speaker>Коледа</Speaker>||:I am Koleda, Ange.
 ()<Speaker></Speaker>||:Through the heavy, reinforced glass, Ange sees her shocked face reflected in Koleda's clear eyes.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>9</BIN><黑屏2><BGM>BGM_Empty</BGM>:...
@@ -101,16 +101,16 @@ NPC-Koleda(0)<Speaker>Koleda</Speaker>||:I am Koleda, Ange.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:RPK-16 quietly approaches the woman, stopping two or three steps behind her. +The two seem to be maintaining an intentional silence.
 RPK16(5)<Speaker>RPK-16</Speaker>||:...
 ()<Speaker></Speaker>||:The woman glances at a Nyto beside her as she sings, and the latter obediently vacates this picturesquely pristine scene and walks up to RPK-16.
-NytoWhite(0)<Speaker>Ashley</Speaker><Position>0,50</Position>||:I am Ashley. Please come with me.
+NytoWhite(0)<Speaker>Эшли</Speaker><Position>0,50</Position>||:I am Ashley. Please come with me.
 RPK16(0)<Speaker>RPK-16</Speaker>||:Alright.
 ()<Speaker></Speaker>||:RPK-16 smiles and follows the Nyto out of the hall. Soon, the two of them are alone.
-NytoWhite(0)<Speaker>Ashley</Speaker><Position>0,50</Position>||:Has Angelia been settled in?
+NytoWhite(0)<Speaker>Эшли</Speaker><Position>0,50</Position>||:Has Angelia been settled in?
 NytoWhite(0)<Position>0,50</Position>;RPK16(5)<Speaker>RPK-16</Speaker>||:Yes.
-NytoWhite(0)<Speaker>Ashley</Speaker><Position>0,50</Position>;RPK16(5)||:Big Sister Nemhran thinks very highly of you. +She says you're more efficient than Big Sister Gray.
+NytoWhite(0)<Speaker>Эшли</Speaker><Position>0,50</Position>;RPK16(5)||:Big Sister Nemhran thinks very highly of you. +She says you're more efficient than Big Sister Gray.
 NytoWhite(0)<Position>0,50</Position>;RPK16(5)<Speaker>RPK-16</Speaker>||:That would be going too far. I'm just doing my duty.
-NytoWhite(0)<Speaker>Ashley</Speaker><Position>0,50</Position>;RPK16(5)||:We reward capable individuals appropriately... +Paradeus will make your dream come true.
+NytoWhite(0)<Speaker>Эшли</Speaker><Position>0,50</Position>;RPK16(5)||:We reward capable individuals appropriately... +Paradeus will make your dream come true.
 NytoWhite(0)<Position>0,50</Position>;RPK16(6)<Speaker>RPK-16</Speaker>||:And I am very grateful for that.
-NytoWhite(0)<Speaker>Ashley</Speaker><Position>0,50</Position>||:Come with me.
+NytoWhite(0)<Speaker>Эшли</Speaker><Position>0,50</Position>||:Come with me.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>9</BIN><黑屏2><关闭蒙版>:RPK-16 follows the Nyto with a smile.
 ()<Speaker></Speaker>||:There seems to be a deeper meaning to her smile, and her gaze is fixed on the Nyto's back.
@@ -122,38 +122,38 @@ NytoWhite(0)<Speaker>Ashley</Speaker><Position>0,50</Position>||:Come with me.
 QBZ191(0)<Speaker>No. 9</Speaker>||<SE1>ClothingUp</SE1>:...
 Rhino(0)<Speaker>Rhino</Speaker>||<SE1>ClothingUp</SE1>:...
 ()<Speaker></Speaker>||:Upon receiving the signal, the two Dolls stick to cover and proceed toward the target in an orderly fashion. +Mona opens a short-range intra-squad comms channel.
-SP9(0)<Speaker>Mona</Speaker>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Remember to conceal your signals.</color>
+SP9(0)<Speaker>Мона</Speaker>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Remember to conceal your signals.</color>
 Rhino(0)<Speaker>Rhino</Speaker>||:<color=#00CCFF>Got it.</color>
 QBZ191(0)<Speaker>No. 9</Speaker>||:<color=#00CCFF>The enemy is inside this building.</color>
-SP9(0)<Speaker>Mona</Speaker>||:<color=#00CCFF>Correct. I just scanned around us. Even if they're all mobs, we can't take on their numbers.</color> +<color=#00CCFF>Also, we're supposed to be following the target, so we need to avoid spooking her.</color>
+SP9(0)<Speaker>Мона</Speaker>||:<color=#00CCFF>Correct. I just scanned around us. Even if they're all mobs, we can't take on their numbers.</color> +<color=#00CCFF>Also, we're supposed to be following the target, so we need to avoid spooking her.</color>
 ()<Speaker></Speaker>||:Concealed in the shadows of the ruined masonry, the three girls remain motionless, like stone statues blending in with the environment.
-SP9(3)<Speaker>Mona</Speaker>||:<color=#00CCFF>Take note. The target has appeared.</color>
+SP9(3)<Speaker>Мона</Speaker>||:<color=#00CCFF>Take note. The target has appeared.</color>
 Rhino(0)<Speaker>Rhino</Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:<color=#00CCFF>Target Morridow locked. Signal from the tracking device matches our information.</color>
 QBZ191(0)<Speaker>No. 9</Speaker>||:<color=#00CCFF>The person next to her looks pretty impressive...</color>
-SP9(3)<Speaker>Mona</Speaker>||:<color=#00CCFF>That's Grig. Her swordsmanship is incredible, so make sure you don't let her get close—that's what the AR Team reported.</color>
+SP9(3)<Speaker>Мона</Speaker>||:<color=#00CCFF>That's Grig. Her swordsmanship is incredible, so make sure you don't let her get close—that's what the AR Team reported.</color>
 Rhino(0)<Speaker>Rhino</Speaker>||:<color=#00CCFF>She looks like the agile type. Those are hard to handle.</color>
-SP9(0)<Speaker>Mona</Speaker>||:<color=#00CCFF>...</color>
+SP9(0)<Speaker>Мона</Speaker>||:<color=#00CCFF>...</color>
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2>:Under the trio's watchful gaze, the white-clad Grig helps support Morridow to a ruined building ahead of them, with several Paradeus units as escorts. +They're just about to leave their range of vision... +When Mona gestures again, indicating that they should follow.
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2><SE1>AVG_Team_Running</SE1>:They close the gap between them once again, and then they see what was originally hidden in their blind spot—
 QBZ191(0)<Speaker>No. 9</Speaker>||:<color=#00CCFF>...Is that a truck?!</color>
-SP9(3)<Speaker>Mona</Speaker>||:<color=#00CCFF>Dammit, they're planning to escape in a vehicle!</color>
+SP9(3)<Speaker>Мона</Speaker>||:<color=#00CCFF>Dammit, they're planning to escape in a vehicle!</color>
 Rhino(0)<Speaker>Rhino</Speaker>||:<color=#00CCFF>Want me to bust their tires?</color>
-SP9(3)<Speaker>Mona</Speaker>||:<color=#00CCFF>Don't do anything which would risk exposing yourself.</color>
+SP9(3)<Speaker>Мона</Speaker>||:<color=#00CCFF>Don't do anything which would risk exposing yourself.</color>
 ()<Speaker></Speaker>||:The three Dolls are unable to get any closer due to a lack of cover nearby. +All they can do is watch as Morridow is stuffed into the vehicle... +Mona opens the Aeneas conference room channel.
-SP9(0)<Speaker>Mona</Speaker>||<SE1>AVG_tele_connect</SE1>:Hailing Umbrella, this is Nitrogen. We've encountered the target, Morridow. +However, it looks like she's boarded a Paradeus truck and left. We cannot pursue further.
+SP9(0)<Speaker>Мона</Speaker>||<SE1>AVG_tele_connect</SE1>:Hailing Umbrella, this is Nitrogen. We've encountered the target, Morridow. +However, it looks like she's boarded a Paradeus truck and left. We cannot pursue further.
 SP9(0)<Speaker>RO635</Speaker><同时置暗>||:<color=#00CCFF>Umbrella copies. Don't push yourself. You just need to lock onto the tracking device.</color>
-SP9(0)<Speaker>Mona</Speaker>||:Roger.
+SP9(0)<Speaker>Мона</Speaker>||:Roger.
 SP9(0)<Speaker>RO635</Speaker><同时置暗>||:<color=#00CCFF>Squad Ferrum is heading over to back you up.</color>
-SP9(0)<Speaker>Mona</Speaker>||:Roger, with heavy firepower we'll be able to—
+SP9(0)<Speaker>Мона</Speaker>||:Roger, with heavy firepower we'll be able to—
 ()<Speaker></Speaker>||:Mona suddenly stops speaking. Though she was only distracted for a moment by her conversation, she comes to an abrupt realization... The Nyto in white who was standing not too far ahead has just vanished in the blink of an eye.
-SP9(0)<Speaker>Mona</Speaker>||:...Where's Grig?
+SP9(0)<Speaker>Мона</Speaker>||:...Where's Grig?
 QBZ191(0)<Speaker>No. 9</Speaker>||:Huh? I-I don't know... +Did she just vanish into thin—?!
 ()<Speaker></Speaker>||<SE1>AVG_Sword_Scope</SE1><BGM>BGM_Empty</BGM>:Whum—
 ()<Speaker></Speaker>||<BGM>10130</BGM><common_effect>%%code=CJ_zidan%%</common_effect><SE1>AVG_20Winter_Knife_Whoosh</SE1>:The humming sabre gleams coldly as it vibrates, and its piercing white radiance is already before them in an instant—
 ()<Speaker></Speaker>||<震屏3><SE1>AVG_Cut_Watermelon</SE1>:<size=50>Shing—!</size> +The Doll called No. 9 barely manages to protect her companions by parrying the blow.
 QBZ191(0)<Speaker>No. 9</Speaker>||:That sword's fast!
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Their white-clad opponent now stands proud and alone in a high place, casually wiping her blade. +Instead of panicking, the Dolls have moved to cover with silent coordination, preparing to ply their trade.
-SP9(3)<Speaker>Mona</Speaker>||<SE1>AVG_weapon_reload</SE1>:Squad Nitrogen, prepare for battle!
+SP9(3)<Speaker>Мона</Speaker>||<SE1>AVG_weapon_reload</SE1>:Squad Nitrogen, prepare for battle!
 ()||<黑点1>:

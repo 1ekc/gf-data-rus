@@ -1,29 +1,29 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<BGM>m_avg_casual</BGM><BIN>89</BIN><黑屏2>:...Logistics Warehouse, Griffin Base.+The once spacious warehouse has been divided up into cramped passages by messily scattered goods shelves.+Under the fluorescent bulbs, a lone girl leads the transport Fairies around in their work.+She writes on the document on her clipboard as she mutters to herself. Her eyes are vacant and she looks tired—she has likely pulled an all-nighter.
-NPC-Kalin(12)<Speaker>Kalina</Speaker>||<SE1>ClothingUp</SE1>:127, 128... Finally, we've cleared the last one.+Why do we still have a hundred-plus left over? Does our company really have that many Dolls?!
+NPC-Kalin(12)<Speaker>Калина</Speaker>||<SE1>ClothingUp</SE1>:127, 128... Finally, we've cleared the last one.+Why do we still have a hundred-plus left over? Does our company really have that many Dolls?!
 ()<Speaker></Speaker>||:Kalina turns to look at the neat rows of labeled delivery boxes and gripes.+They've gone through the inventory three times already, but there are still over a hundred unclaimed items.+And apart from the address of the Griffin base, the only other thing on them is the ID "Belenko".
-NPC-Kalin(3)<Speaker>Kalina</Speaker>||:(Sighs) Let's hurry and finish up before more deliveries arrive.
-NPC-Kalin(3)<Speaker>Kalina</Speaker>||<BIN>89</BIN><黑点1>:I hope I can claim extra overtime from the Commander.
+NPC-Kalin(3)<Speaker>Калина</Speaker>||:(Sighs) Let's hurry and finish up before more deliveries arrive.
+NPC-Kalin(3)<Speaker>Калина</Speaker>||<BIN>89</BIN><黑点1>:I hope I can claim extra overtime from the Commander.
 ()<Speaker></Speaker>||<SE1>AVG_door_elecport</SE1><BIN>83</BIN><黑点2>:Kalina practically flees through the warehouse door.+However, the warm sunlight is not the only thing that greets her—there is also a fancy black truck...
 ()<Speaker></Speaker>||<SE1>AVG_lifttable</SE1><震屏>:...As well as a dull thud that echoes for a good long while.
-NPC-Kalin(2)<Speaker>Kalina</Speaker>||:Eeek! Is it... Is it a bombardment? Has Paradeus finally decided to attack us?!
-()<Speaker>Deliveryman</Speaker>||<SE1>AVG_20Winter_Door_Car_Close</SE1>:Hi, we've received an urgent request to send this order to your warehouse.+There's a total of 33.1 cubic meters of food and clothing. Please sign for the shipping container.+I'm Staffer No. 129. Wishing you good health and happy shopping!
+NPC-Kalin(2)<Speaker>Калина</Speaker>||:Eeek! Is it... Is it a bombardment? Has Paradeus finally decided to attack us?!
+()<Speaker>Курьер</Speaker>||<SE1>AVG_20Winter_Door_Car_Close</SE1>:Hi, we've received an urgent request to send this order to your warehouse.+There's a total of 33.1 cubic meters of food and clothing. Please sign for the shipping container.+I'm Staffer No. 129. Wishing you good health and happy shopping!
 ()<Speaker></Speaker>||<SE1>AVG_engine_speedup</SE1>:The deliveryman speaks through the external speakers—clearly he's done this often—then floors the gas and speeds off in a cloud of dust.+In his wake are two tire tracks and the gigantic shadow of a shipping container.+She stares incredulously at it. Her face goes pale, then red, and she sends out a furious transmission.
-NPC-Kalin(4)<Speaker>Kalina</Speaker>||<SE1>AVG_tele_connect</SE1>:All Griffin Dolls! Report to the warehouse to collect your mail immediately! Who the hell ordered over 100 packages under the name of Belenko?!
-NPC-Kalin(4)<Speaker>Kalina</Speaker><Shake>0.5</Shake>||<黑屏1>:If nobody signs for them, I'll throw them all out to make space!
+NPC-Kalin(4)<Speaker>Калина</Speaker>||<SE1>AVG_tele_connect</SE1>:All Griffin Dolls! Report to the warehouse to collect your mail immediately! Who the hell ordered over 100 packages under the name of Belenko?!
+NPC-Kalin(4)<Speaker>Калина</Speaker><Shake>0.5</Shake>||<黑屏1>:If nobody signs for them, I'll throw them all out to make space!
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1><BIN>9</BIN><黑屏2>:Kalina's angry call soon has the base abuzz, but nobody from the endless stream of Dolls who pour in is the recipient for these mysterious articles.+Just as she's about to follow through on her promise, a silvery figure squeezes her way over.
 ()||<黑点1>:
 XM8(0)<Speaker>XM8</Speaker>||<黑点2><BIN>83</BIN>:The name Belenko sounds familiar.
-XM8(0);NPC-Kalin(4)<Speaker>Kalina</Speaker>||:Then they must be your packages. Why didn't you claim them earlier?
+XM8(0);NPC-Kalin(4)<Speaker>Калина</Speaker>||:Then they must be your packages. Why didn't you claim them earlier?
 XM8(0)<Speaker>XM8</Speaker>;NPC-Kalin(4)||:Maybe it's because they just had a delivery address and a vague recipient?
-XM8(0);NPC-Kalin(4)<Speaker>Kalina</Speaker>||:Er... That seems to be the case.
+XM8(0);NPC-Kalin(4)<Speaker>Калина</Speaker>||:Er... That seems to be the case.
 XM8(0)<Speaker>XM8</Speaker>;NPC-Kalin(4)||:That would be a problem, then.+If all deliveries were brain teasers, then shopping would become edutainment.+Tsk, in any case, the sender must be a pretentious loser who's got detective stories on the brain!
-XM8(0);NPC-Kalin(1)<Speaker>Kalina</Speaker>||:Don't say that. Surely someone who's willing to mail all these packages must be on really good terms with you, right?
+XM8(0);NPC-Kalin(1)<Speaker>Калина</Speaker>||:Don't say that. Surely someone who's willing to mail all these packages must be on really good terms with you, right?
 XM8(0)<Speaker>XM8</Speaker>||:Save that for until we see what's inside them...
 ()<Speaker></Speaker>||<SE1>RunStep</SE1>:XM8 quickly loads up the packages, then vanishes from the warehouse, nearly bumping into TS12 at the doorway.
 TavorTS12(0)<Speaker>TS12</Speaker><Shake>0.5</Shake>||:Honestly, why is she so careless...+Hm? Miss Kalina, did you see the test chamber that I'd put here before I went to move stuff?+It's a limited-edition model, and I had to save up half a year's wages to buy it!
-TavorTS12(0);NPC-Kalin(5)<Speaker>Kalina</Speaker>||:So that orange box was yours? +It looked so much like a delivery package, I handed it to XM8.
-NPC-Kalin(1)<Speaker>Kalina</Speaker>||:Sorry about that... Maybe try getting it back from her at the dorm?
+TavorTS12(0);NPC-Kalin(5)<Speaker>Калина</Speaker>||:So that orange box was yours? +It looked so much like a delivery package, I handed it to XM8.
+NPC-Kalin(1)<Speaker>Калина</Speaker>||:Sorry about that... Maybe try getting it back from her at the dorm?
 ()<Speaker></Speaker>||<黑屏1>:TS12's face blanches immediately and before Kalina can finish, she's already run out of the warehouse with a wave...+This is probably the worst news she's heard all day.
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><BIN>9</BIN><黑屏2>:...Outside XM8's dorm.
 ()||<黑点1>:

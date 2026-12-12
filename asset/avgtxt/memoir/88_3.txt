@@ -32,9 +32,9 @@ NPC-Maid(0)<Speaker>Gr MG3</Speaker>||:Yes, yes! Just give me a bit...
 97typeSMod(0)<Speaker>Type 97S</Speaker><scan><通讯框>||<SE1>AVG_weapon_reload</SE1>:<color=#00CCFF>I'm reloading! Cover me!</color>
 NPC-Maid(0)<Speaker>Gr MG3</Speaker>||:Got it!
 ()<Speaker></Speaker>||<SE2>Gunfight</SE2><BGM>BGM_Empty</BGM>:After receiving another fire support request, Gr MG3 pulls the trigger and forcefully wrestles down her roaring machine gun. +However, a shrill alert suddenly rings out, and eye-catching red letters appear before her.
-()<Speaker>System</Speaker>||<SE1>AVG_ElecSpace</SE1>:<color=#FF0000>WARNING—Chassis endurance overloaded. Core operating beyond safety parameters. Mobility systems shutting down in 15 seconds...</color>
+()<Speaker>Система</Speaker>||<SE1>AVG_ElecSpace</SE1>:<color=#FF0000>WARNING—Chassis endurance overloaded. Core operating beyond safety parameters. Mobility systems shutting down in 15 seconds...</color>
 NPC-Maid(0)<Speaker>Gr MG3</Speaker>||<BGM>GF_21winter_battle_3</BGM>:You're shutting down? Right now? Are you kidding me?! +Ignore that order! System, ignore that order right now!
-()<Speaker>System</Speaker>||:<color=#FF0000>Override orders cannot be ignored. Implementing order in 12 seconds...</color>
+()<Speaker>Система</Speaker>||:<color=#FF0000>Override orders cannot be ignored. Implementing order in 12 seconds...</color>
 NPC-Maid(0)<Speaker>Gr MG3</Speaker>||:Son of a bitch!
 ()<Speaker></Speaker>||<SE1>AVG_Gatling_gun</SE1>:Gr MG3 frantically pours on the firepower, trying to wipe them all out before the override order is executed.
 97typeSMod(0)<Speaker>Type 97S</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Gr MG3, are you alright? You seem a little panicked to me!</color>
@@ -42,10 +42,10 @@ NPC-Maid(0)<Speaker>Gr MG3</Speaker>||:I'm fine! Just pull back!
 NPC-Maid(0);97typeSMod(0)<Speaker>Type 97S</Speaker><scan><通讯框>||:<color=#00CCFF>What, you can't hack it anymore?</color>
 NPC-Maid(0)<Speaker>Gr MG3</Speaker>;97typeSMod(0)||:Says who?! I was worried for you because you were waddling around like a penguin!
 97typeSMod(0)<Speaker>Type 97S</Speaker><scan><通讯框>||:<color=#00CCFF>Heh, says the one who's hiding behind me like a turtle...</color>
-()<Speaker>System</Speaker>||:<color=#FF0000>Implementing order in 6 seconds...</color>
+()<Speaker>Система</Speaker>||:<color=#FF0000>Implementing order in 6 seconds...</color>
 NPC-Maid(0)<Speaker>Gr MG3</Speaker>||:... +Hawk! Cut the crap and pull back now!
 97typeSMod(0)<Speaker>Type 97S</Speaker><scan><通讯框>||:<color=#00CCFF>Hah?! What the hell's going on with you?</color>
-()<Speaker>System</Speaker>||:<color=#FF0000>Implementing order in 3 seconds...</color>
+()<Speaker>Система</Speaker>||:<color=#FF0000>Implementing order in 3 seconds...</color>
 NPC-Maid(0)<Speaker>Gr MG3</Speaker>||:I...
 ()<Speaker></Speaker>||<SE1>AVG_ElecSpace</SE1>:As the system alerts blare out, Gr MG3's body loses control of itself, and her gun falls to the ground. +The suppressed ELID horde takes this opportunity to swarm them...
 NPC-Maid(0)<Speaker>Gr MG3</Speaker>||:Dammit! Work, damn you! Why won't my arms work!
@@ -62,14 +62,14 @@ NPC-Maid(0)<Speaker>Gr MG3</Speaker>||:Don't do it!
 ()<Speaker></Speaker>||<回忆><SE1>AVG_Gunfire</SE1>:Gunfire blasts the ground before her into the air, and clumps of dirt fall back down upon her like rain. +The covering teammates fall one after another under the enemy's ferocious firepower, but her teammates beside her continue widening the trench to save her, as though they hadn't seen it.
 MG3(1)<Speaker>Gr MG3</Speaker>||<回忆><SE1>Stop_AVG_loop</SE1>:Please, just leave me behind and go!
 ()<Speaker></Speaker>||<回忆>:Gr MG3 struggles to push her teammate away, but her teammate soon gets up and punches her in the face.
-()<Speaker>Teammate</Speaker>||<回忆><SE1>AVG_Punch</SE1>:Shut up! If you've got the strength for that, then keep digging!
+()<Speaker>Товарищ по команде</Speaker>||<回忆><SE1>AVG_Punch</SE1>:Shut up! If you've got the strength for that, then keep digging!
 MG3(1)<Speaker>Gr MG3</Speaker>||<回忆>:But why...
-()<Speaker>Teammate</Speaker>||<回忆>:We're almost done!
+()<Speaker>Товарищ по команде</Speaker>||<回忆>:We're almost done!
 ()<Speaker></Speaker>||<回忆>:Without tools, her teammates dig out the trench with their bare hands. Gr MG3 knows that at this rate, everyone is going to die in this cramped, filthy trench.
 ()<Speaker></Speaker>||<回忆><SE1>AVG_21Winter_Phone_Crash</SE1>:She grits her teeth and then rips off one of her arms.
-()<Speaker>Teammate</Speaker>||<回忆>:What are you doing?!
+()<Speaker>Товарищ по команде</Speaker>||<回忆>:What are you doing?!
 MG3(1)<Speaker>Gr MG3</Speaker>||<回忆>:I can... be slimmer like this...
-()<Speaker>Teammate</Speaker>||<回忆>:...
+()<Speaker>Товарищ по команде</Speaker>||<回忆>:...
 ()<Speaker></Speaker>||<回忆><黑屏1>:Upon seeing the incredulous look in her teammate's eyes, Gr MG3 pulls out her knife and slashes at the ballistic gel on her chest...
 97typeSMod(0)<Speaker>Type 97S</Speaker>||<黑屏2><BIN>480</BIN><关闭蒙版>:Gr MG3! Pull yourself together right now!
 NPC-Maid(0)<Speaker>Gr MG3</Speaker>||:...

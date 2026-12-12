@@ -8,39 +8,39 @@ FP6(0)<Speaker>FP-6</Speaker>||:You only say that because you get to grow a few 
 MP5(0)<Speaker>Gr MP5</Speaker><Shake>0.3</Shake>||:I'll break your kneecaps.
 ()||:100 Shiki unsuccessfully covers her mouth, and her laughter still spills out.
 M1903Cafe(0)<Speaker>Springfield</Speaker>||<SE1>AVG_va_addingredient</SE1>:Anyway, it's great news that Miss 100 Shiki got out safe and sound!
-NPC-Kalin(0)<Speaker>Kalina</Speaker>||:Sorry to interrupt you girls.
-NPC-Kalin(2)<Speaker>Kalina</Speaker><Shake>0.1</Shake>||:Miss 100 Shiki—Eh? Watch out!
+NPC-Kalin(0)<Speaker>Калина</Speaker>||:Sorry to interrupt you girls.
+NPC-Kalin(2)<Speaker>Калина</Speaker><Shake>0.1</Shake>||:Miss 100 Shiki—Eh? Watch out!
 ()||:Kalina walks in, with a tablet in hand. 100 Shiki promptly stands up, almost knocking over her coffee cup in the process.
 Type100(0)<Speaker>100 Shiki</Speaker>||:Miss Kalina! Have you found out about Afra's identity? Why would she try to harm me? And will she cause any trouble for Griffin—
-NPC-Kalin(3)<Speaker>Kalina</Speaker>||:It's alright. Calm down. FP-6 already cleared the case.
-NPC-Kalin(0)<Speaker>Kalina</Speaker>||:This Miss Afra... Her owner is a local scoundrel. They planned to go on one last scam before leaving for somewhere else, and they just happened to run into juicy prey—
-NPC-Kalin(1)<Speaker>Kalina</Speaker>||:Ahem, by that I mean Miss 100 Shiki that looks "highly valuable and easy to deceive".
-NPC-Kalin(0)<Speaker>Kalina</Speaker>||:So, Afra's owner set up a well-concealed trap by the campsite. The moment you got there, it overloaded your neural cloud, which means...
+NPC-Kalin(3)<Speaker>Калина</Speaker>||:It's alright. Calm down. FP-6 already cleared the case.
+NPC-Kalin(0)<Speaker>Калина</Speaker>||:This Miss Afra... Her owner is a local scoundrel. They planned to go on one last scam before leaving for somewhere else, and they just happened to run into juicy prey—
+NPC-Kalin(1)<Speaker>Калина</Speaker>||:Ahem, by that I mean Miss 100 Shiki that looks "highly valuable and easy to deceive".
+NPC-Kalin(0)<Speaker>Калина</Speaker>||:So, Afra's owner set up a well-concealed trap by the campsite. The moment you got there, it overloaded your neural cloud, which means...
 ()||:100 Shiki looks down.
 Type100(0)<Speaker>100 Shiki</Speaker>||:Which means Miss Afra was under someone's order to lure me into a trap? And that there were no cherry blossoms to begin with...
-NPC-Kalin(3)<Speaker>Kalina</Speaker>||:You guessed the latter half wrong. There was indeed a cherry blossom at your destination.
+NPC-Kalin(3)<Speaker>Калина</Speaker>||:You guessed the latter half wrong. There was indeed a cherry blossom at your destination.
 Type100(0)<Speaker>100 Shiki</Speaker><Shake>0.1</Shake>||:...!!!
 FP6(0)<Speaker>FP-6</Speaker>||:According to Afra's confessions, she saw a living cherry blossom 5 years ago at your destination. +During the rescue, I looked it up, and it is true. +Unfortunately, due to the deteriorating environment, only a withered trunk is left by now.
 ()||:100 Shiki bites on her lips, her eyes glued to the ground.
 Type100(0)<Speaker>100 Shiki</Speaker>||:...I'm sorry. I bothered everyone again with my little scuffles.
-NPC-Kalin(0)<Speaker>Kalina</Speaker>||:Ewww. Don't be so corny, Shiki-chan! +Oh, by the way, the Commander wants to see you. Go meet them.
+NPC-Kalin(0)<Speaker>Калина</Speaker>||:Ewww. Don't be so corny, Shiki-chan! +Oh, by the way, the Commander wants to see you. Go meet them.
 ()||<黑点1><BGM>BGM_Empty</BGM>:
 ()||<黑点2><BIN>8</BIN><BGM>GF_Memorial</BGM>:At the Commander's office.
 ()||<SE1>AVG_doorknock_wood</SE1>:100 Shiki knocks on the door.
-()<Speaker>Commander</Speaker>||:Come in.
+()<Speaker>Командир</Speaker>||:Come in.
 Type100(0)<Speaker>100 Shiki</Speaker>||<SE1>AVG_20Winter_Door_Open</SE1>:Commander...
-()<Speaker>Commander</Speaker>||:100 Shiki, your neural upgrade... might need to be put on hold for the moment.
+()<Speaker>Командир</Speaker>||:100 Shiki, your neural upgrade... might need to be put on hold for the moment.
 Type100(0)<Speaker>100 Shiki</Speaker><Shake>0.1</Shake>||:Why—
 Type100(0)<Speaker>100 Shiki</Speaker>||:I'm sorry. It's all my fault, I'm willing to take all—
-NPC-Persica(3)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>Hey, stop saying this kind of serious stuff with a straight face.</color>
-NPC-Persica(2)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>Miss 100 Shiki, do you remember that little "tweak" you asked me to perform when you first arrived at Griffin?</color>
+NPC-Persica(3)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>Hey, stop saying this kind of serious stuff with a straight face.</color>
+NPC-Persica(2)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>Miss 100 Shiki, do you remember that little "tweak" you asked me to perform when you first arrived at Griffin?</color>
 NPC-Persica(2)<scan><通讯框>;Type100(0)<Speaker>100 Shiki</Speaker>||:Ah, so that's what the green question mark in my report was...
-NPC-Persica(2)<Speaker>Persica</Speaker><scan><通讯框>；Type100(0)||:<color=#00CCFF>That's right, you modified and encrypted a section of your memory, then quarantined the data from everything else, which is why it's in an abnormal state right now. </color>+<color=#00CCFF>Now we must consider that a neural upgrade is an overhaul of every aspect of you, including your memory module.</color>
-NPC-Persica(2)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>According to my evaluation, the anomaly needs to be corrected before you can proceed with the upgrade.</color>+<color=#00CCFF>Naturally, you can also choose to delete it completely.</color>
+NPC-Persica(2)<Speaker>Персика</Speaker><scan><通讯框>；Type100(0)||:<color=#00CCFF>That's right, you modified and encrypted a section of your memory, then quarantined the data from everything else, which is why it's in an abnormal state right now. </color>+<color=#00CCFF>Now we must consider that a neural upgrade is an overhaul of every aspect of you, including your memory module.</color>
+NPC-Persica(2)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>According to my evaluation, the anomaly needs to be corrected before you can proceed with the upgrade.</color>+<color=#00CCFF>Naturally, you can also choose to delete it completely.</color>
 Type100(0)<Speaker>100 Shiki</Speaker>||:So that's how it is...
-NPC-Persica(2)<Speaker>Persica</Speaker><scan><通讯框>||:<color=#00CCFF>So... Correction or deletion?</color>
+NPC-Persica(2)<Speaker>Персика</Speaker><scan><通讯框>||:<color=#00CCFF>So... Correction or deletion?</color>
 ()||:100 Shiki caresses her cherry blossom headdress, vibrant as a green gemstone.
-()<Speaker>Commander</Speaker>||:100 Shiki, make your choice as your heart sees fit.
+()<Speaker>Командир</Speaker>||:100 Shiki, make your choice as your heart sees fit.
 Type100(0)<Speaker>100 Shiki</Speaker>||:Commander, Miss Persica, I choose to...
 ()||<黑点1><BGM>BGM_Empty</BGM>:
 ()||<黑点2><BIN>573</BIN><BGM>BGM_Wake</BGM>:
@@ -51,23 +51,23 @@ Type100(0)<Speaker>100 Shiki</Speaker>||:I should've realized...+Some mistakes..
 ()||<白屏1><BGM>BGM_Empty</BGM><关闭蒙版>:
 ()||<白屏2><BIN>269</BIN><BGM>2022_white_valentine_BGM1</BGM>:
 ()||<SE1>AVG_AMB_Street</SE1>:In the corner of a busy amusement park. +By the entrance, a poster reads, "Ancient culture's Harvest Festival, shrine maiden warding off evil, immersive interactive experience."+The set mimics that of a campsite, the actors weave across the amphitheater with smiles on their faces.
-()<Speaker>Fat Uncle</Speaker>||:Welcome to Camp Gaia! Please enjoy the joyous Harvest Festival!
-Type100Mod(3)<Speaker>Anya</Speaker>||:Today, the great maiden will personally lead a prayer ceremony under the cherry blossom to spread the radiance of the Deity!
+()<Speaker>Толстый дядя</Speaker>||:Welcome to Camp Gaia! Please enjoy the joyous Harvest Festival!
+Type100Mod(3)<Speaker>Аня</Speaker>||:Today, the great maiden will personally lead a prayer ceremony under the cherry blossom to spread the radiance of the Deity!
 ()||<SE1>AVG_AMB_Street</SE1>:Visitors roam around the campsite delighted. +The Doll actors enthusiastically deliver their scripted lines.
 ()||<黑点1><SE1>Stop_AVG_loop</SE1>:The crowd bows as the shrine maiden takes stage...
 ()||<黑点2>:The group sings, and the shrine maiden dances... +A black cat leaps onto the treetop, meowing at the shrine maiden. +A scripted voiceover rings through out the camp.
-()<Speaker>Powerful Monster's Voice</Speaker>||:Mwahaha. You mortals! Hurry up and offer me ten of your most beautiful women!
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:Don't you dare hurt my people!
+()<Speaker>Голос могущественного монстра</Speaker>||:Mwahaha. You mortals! Hurry up and offer me ten of your most beautiful women!
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:Don't you dare hurt my people!
 ()||<SE1>AVG_flag</SE1>:The shrine maiden swings her sleeve, the hidden fish jerky that's suppose to fly towards the far side of the campsite somehow lands in her own hand. +The black cat leaps down at lightning speed, pouncing on its treat with precision! +The voiceover is still playing... 
-()<Speaker>Powerful Monster's Voice</Speaker>||:You actually know how to use the power of the Deity! Hmph, I will spare you for now!
+()<Speaker>Голос могущественного монстра</Speaker>||:You actually know how to use the power of the Deity! Hmph, I will spare you for now!
 ()||:Running parallel with the voiceover, is the shrine maiden's shriek and the black cat's yowl. 
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker><Shake>0.1</Shake>||:Ahhhh—
-()<Speaker>Black Cat</Speaker>||:Meow—!
+Type100Mod(2)<Speaker>Служительница храма</Speaker><Shake>0.1</Shake>||:Ahhhh—
+()<Speaker>Чёрная кошка</Speaker>||:Meow—!
 ()||:The shrine maiden can only feel her head sinking. She flails around, trying to drive the dark-skinned monster away. +The black cat tries to slip away with the fish jerky in its jaw, but its claws snag on the shrine maiden's hair, and the maiden grabs its fur in return, making it scream in pain.
 ()||<SE1>AVG_lifttable</SE1><controll_shake>%%type_id=2%%duration=1%%delType100Mod(3)=0.1%%range=8</controll_shake>:The shrine maiden stumbles and falls, hitting the long table, which in turn knocks over the pile of wine barrels...
 ()||:... +After a series of loud thuds, all sorts of props are rolling around. +An apple even rolled to the outside of the campsite. +...
-()<Speaker>Tourist</Speaker>||:Hahaha. Look at that shrine maiden! She's so goofy!
-()<Speaker>Fellow Tourist</Speaker>||:What even is this show... It's a waste of time. Let's get out of here.
+()<Speaker>Турист</Speaker>||:Hahaha. Look at that shrine maiden! She's so goofy!
+()<Speaker>Другой турист</Speaker>||:What even is this show... It's a waste of time. Let's get out of here.
 ()||:The dazzled black cat stands back up and meows in discontent. It then precisely snatches away the fish jerky that landed on top of a pumpkin.
 ()||<controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake><SE1>AVG_21Winter_Phone_Crash</SE1>:The pumpkin wobbles before falling off, precisely smashing into the dumbstruck face of the shrine maiden.
 ()||:And so, the shrine Maiden buried in the pile of props is now completely wasted. +Other Doll actors can't help but facepalm...
@@ -75,45 +75,45 @@ Type100Mod(2)<Speaker>Shrine Maiden</Speaker><Shake>0.1</Shake>||:Ahhhh—
 Type100(0)<Speaker>100 Shiki</Speaker>||:At the moment, a black cat was the scariest monster in the world to me... +So, in the modified memory, the shrine maiden was also fighting against the so-called "dark-skinned monsters."
 ()||<黑点1><BGM>BGM_Empty</BGM>:
 ()||<黑点2><BIN>262</BIN><BGM>m_avg_casual</BGM>:The show is suspended. +Dolls gather around to criticize the shrine maiden's poor performance.
-Type100Mod(3)<Speaker>Anya</Speaker>||:Hey! Can you really handle this? I really don't know why owner chose you to be the shrine maiden!
-()<Speaker>Fat Uncle</Speaker>||:Today's show bombed, and the owner won't make a profit. He still needs to pay a large sum for renting the venue. +Shrine maiden, do you want to be scrapped and sold to the recycling plant?
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:I'm sorry, I'm sorry. I threw the jerky wrong, I'm really sorry...
-Type100Mod(3)<Speaker>Anya</Speaker>||:How did you get out of the factory if you're so dumb? +Gosh, this is so annoying, the set is all messed up. When owner comes back, we'll get scolded again!
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:I'm sorry, I'm sorry. I'll clean it up. Everyone please take a rest in the backstage first.
+Type100Mod(3)<Speaker>Аня</Speaker>||:Hey! Can you really handle this? I really don't know why owner chose you to be the shrine maiden!
+()<Speaker>Толстый дядя</Speaker>||:Today's show bombed, and the owner won't make a profit. He still needs to pay a large sum for renting the venue. +Shrine maiden, do you want to be scrapped and sold to the recycling plant?
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:I'm sorry, I'm sorry. I threw the jerky wrong, I'm really sorry...
+Type100Mod(3)<Speaker>Аня</Speaker>||:How did you get out of the factory if you're so dumb? +Gosh, this is so annoying, the set is all messed up. When owner comes back, we'll get scolded again!
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:I'm sorry, I'm sorry. I'll clean it up. Everyone please take a rest in the backstage first.
 ()||:Anya pulls out a green cherry blossom headdress and flings it at the shrine maiden in dismay.
-Type100Mod(3)<Speaker>Anya</Speaker>||:Why is my character trying to become the second shrine maiden? Not just that, I have play your attendant? +What a stupid script!
+Type100Mod(3)<Speaker>Аня</Speaker>||:Why is my character trying to become the second shrine maiden? Not just that, I have play your attendant? +What a stupid script!
 ()||<黑点1><BGM>BGM_Empty</BGM>:
 ()||<BIN>9</BIN><BGM>BGM_Wake</BGM>:As the memories accelerate, everything plays out at breakneck speed. +The Dolls performed day after day, repeating the same lines that have been uttered a thousand times before. +The Yellow Zone gradually expanded, and one day, the amusement park ran out of visitors... +On one morning, the owner of the play was sunk into deep water by a casino's black-suited goons, never to surface again. The dolls fled in terror...
 ()||<黑屏1>:...
 ()||<黑屏2><BIN>88</BIN>:100 Shiki walks past the abandoned building.
-()<Speaker>Thug in Black</Speaker>||<SE1>RunStep</SE1>:What a bastard. His debt to the boss is so deep that even selling all these Dolls won't be enough to pay for it!
-()<Speaker>Thug in Black</Speaker>||<SE1>AVG_21Winter_Error</SE1><controll_shake>%%type_id=2%%duration=1%%delType100Mod(3)=0.1%%range=8</controll_shake>:Got a signal. In that building over there—
+()<Speaker>Бандит в чёрном</Speaker>||<SE1>RunStep</SE1>:What a bastard. His debt to the boss is so deep that even selling all these Dolls won't be enough to pay for it!
+()<Speaker>Бандит в чёрном</Speaker>||<SE1>AVG_21Winter_Error</SE1><controll_shake>%%type_id=2%%duration=1%%delType100Mod(3)=0.1%%range=8</controll_shake>:Got a signal. In that building over there—
 ()||<黑点1>:...
 ()||<黑点2><BIN>88</BIN>:...
-Type100Mod(3)<Speaker>Anya</Speaker>||<SE1>Select</SE1>:Hey, stop praying like a dummy. Take this!
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:This is... a submachine gun?
-Type100Mod(3)<Speaker>Anya</Speaker>||:I stole it from the owner's safe— he's dead anyway.
-Type100Mod(3)<Speaker>Anya</Speaker>||<SE1>Select</SE1>:We are the only ones left with bodies in decent condition, so stop dawdling. Pick the gun up and fire at those suited bastards!
+Type100Mod(3)<Speaker>Аня</Speaker>||<SE1>Select</SE1>:Hey, stop praying like a dummy. Take this!
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:This is... a submachine gun?
+Type100Mod(3)<Speaker>Аня</Speaker>||:I stole it from the owner's safe— he's dead anyway.
+Type100Mod(3)<Speaker>Аня</Speaker>||<SE1>Select</SE1>:We are the only ones left with bodies in decent condition, so stop dawdling. Pick the gun up and fire at those suited bastards!
 ()||<SE1>AVG_2022Saros_SCARL2</SE1>:The shrine maiden clutches her gun in Anya's image, shivering as she pulls the trigger...
 ()||<黑点1>:...
 ()||<黑点2><BIN>318</BIN>:100 Shiki walks past the field.
 ()||<SE1>AVG_2022Saros_SCARL3</SE1>:The Maiden raises her submachine gun and shoots the ambushing black-suited goons dead, but Anya's core was already shattered.
-Type100Mod(3)<Speaker>Anya</Speaker><Shake>0.1</Shake>||:(Coughs) Finally, I don't need to play "Maiden's attendant" anymore... We've done it so many times...
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:Miss Anya, you'll be fine! +We're almost out of here. Please hold on—
-Type100Mod(3)<Speaker>Anya</Speaker>||:You silly...+Can't believe you're still wearing it...
+Type100Mod(3)<Speaker>Аня</Speaker><Shake>0.1</Shake>||:(Coughs) Finally, I don't need to play "Maiden's attendant" anymore... We've done it so many times...
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:Miss Anya, you'll be fine! +We're almost out of here. Please hold on—
+Type100Mod(3)<Speaker>Аня</Speaker>||:You silly...+Can't believe you're still wearing it...
 ()||:Anya tries to reach out to touch the green cherry blossom on the shrine maiden's head, only to realize her limbs have long become unresponsive.
-Type100Mod(3)<Speaker>Anya</Speaker>||:I don't want to be an attendant or a shrine maiden... +I want... I want to see a real cherry blossom.
-Type100Mod(3)<Speaker>Anya</Speaker><GradientHide>2</GradientHide>||:To see... if they're more beautiful... than this green one of mine...
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:Anya— Anya— +Oh Deity, save us— Please save us—
+Type100Mod(3)<Speaker>Аня</Speaker>||:I don't want to be an attendant or a shrine maiden... +I want... I want to see a real cherry blossom.
+Type100Mod(3)<Speaker>Аня</Speaker><GradientHide>2</GradientHide>||:To see... if they're more beautiful... than this green one of mine...
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:Anya— Anya— +Oh Deity, save us— Please save us—
 ()||:The shrine maiden helplessly looks around, hoping that a Deity can perform a miracle and save her last companion. +But... Nothing happened. +Anya lies in her arms, and the light in her eyes is forever extinguished...
 ()||<黑点1>:...
 ()||<黑点2><BIN>563</BIN>:100 Shiki walks over to the withered tree trunk.
 ()||:The shrine maiden, bruised and broken, whimpers against the trunk. +Over the passing years, grief, self-loathing, and guilt inside the encrypted and quarantined memory data form the invisible shackle that chains her in place.
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:I'm sorry, I can't face you all...
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:I'm sorry, I can't face you all...
 Type100(0)<Speaker>100 Shiki</Speaker>||:I'm sorry, for not being able to face myself. +Instead, I fabricated the memory, and encrypted it to imprison you.
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:I'm sorry, for not being the powerful and elegant Maiden in the show, but a weak and useless performance Doll... +I'm not supposed to be the one who survived...
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:I'm sorry, for not being the powerful and elegant Maiden in the show, but a weak and useless performance Doll... +I'm not supposed to be the one who survived...
 Type100(0)<Speaker>100 Shiki</Speaker>||:That trap was powerful enough to destroy the neural cloud of any Doll. +But you are here. Like the shrine maiden blessed by the Deity in the play, you have protected my neural cloud with all your might.
-Type100Mod(2)<Speaker>Shrine Maiden</Speaker>||:I'm sorry, I'm sorry. Waaah— I can't save anyone....
+Type100Mod(2)<Speaker>Служительница храма</Speaker>||:I'm sorry, I'm sorry. Waaah— I can't save anyone....
 Type100(0)<Speaker>100 Shiki</Speaker>||:You saved me, Miss Maiden. +You aren't the past I tried to seal away, or the graceful shrine maiden of my fantasy. +You are the weak, powerless me, but also the me who craves strength and wants to protect her fellow companions.
 ()||:The Maiden is still crying.
 ()||<SE1>Rope</SE1>:100 Shiki crouches down and gently embraces her bruised and battered self.
@@ -125,13 +125,13 @@ Type100(0)<Speaker>100 Shiki</Speaker>||:You know, Miss Maiden, here, you will a
 Type100(0)<Speaker>100 Shiki</Speaker>||:What a... beautiful miracle...
 ()||<黑点1><关闭蒙版><BGM>BGM_Empty</BGM>:...
 ()||<黑点2><BIN>22</BIN><BGM>GF_Memorial</BGM>:Griffin base. +In the repair bay, 100 Shiki sits up.
-NPC-Kalin(1)<Speaker>Kalina</Speaker>||:Congratulations, the upgrade is complete!
+NPC-Kalin(1)<Speaker>Калина</Speaker>||:Congratulations, the upgrade is complete!
 Type100Mod(0)<Speaker>100 Shiki</Speaker>||:Thank you, Miss Kalina.
-NPC-Kalin(0)<Speaker>Kalina</Speaker>||:By the way, someone sent you a mail. Guess who?
+NPC-Kalin(0)<Speaker>Калина</Speaker>||:By the way, someone sent you a mail. Guess who?
 ()||:100 Shiki's eyes widens. Everyone at the base would've messaged her directly. If it's from outside the base... Does she really have this kind of friend?
-NPC-Kalin(8)<Speaker>Kalina</Speaker>||:Yep, it's from Afra! Hmph, she told me to tell you that in a few days, a bunch of plant seeds will be sold at a proper auction, and among them, cherry blossom seeds. +She also said something along the lines of "she's deeply sorry and will make up for her previous mistake." +Who needs her fake apology? How dare she bully Griffin's T-Dolls!
+NPC-Kalin(8)<Speaker>Калина</Speaker>||:Yep, it's from Afra! Hmph, she told me to tell you that in a few days, a bunch of plant seeds will be sold at a proper auction, and among them, cherry blossom seeds. +She also said something along the lines of "she's deeply sorry and will make up for her previous mistake." +Who needs her fake apology? How dare she bully Griffin's T-Dolls!
 ()||:100 Shiki freezes, then smiles.
-NPC-Kalin(2)<Speaker>Kalina</Speaker>||:Yikes, you're not really going, are you?
+NPC-Kalin(2)<Speaker>Калина</Speaker>||:Yikes, you're not really going, are you?
 Type100Mod(0)<Speaker>100 Shiki</Speaker>||:No, Miss Kalina. I've already found...
 ()||<黑屏1>:
 ()<Speaker>100 Shiki</Speaker>||<黑屏2><BIN>572</BIN><common_effect>%%code=AVG_yinghua%%</common_effect><CGDelay>3</CGDelay>:...that cherry blossom.
