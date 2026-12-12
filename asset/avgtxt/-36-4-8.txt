@@ -137,16 +137,16 @@ M4A1Mod(0)<Speaker>M4A1</Speaker>||:<color=#00CCFF>Но оборонительн
 M4A1Mod(0)<Speaker>Командир</Speaker>||:Об этом позабочусь я. А ты обязательно останови этих мехов!
 M4A1Mod(0)<Speaker>M4A1</Speaker>||:<color=#00CCFF>Принято, мы сразу же отправляемся.</color>
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1><BGM>BGM_Empty</BGM>:Как только одна трансляция заканчивается, сразу же начинается следующая.
-NPC-AngeDamage(4)<Speaker>Анджелия</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Вы ещё живы, Командир?</color>
+NPC-AngeDamage(4)<Speaker>Анжелия</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Вы ещё живы, Командир?</color>
 NPC-AngeDamage(4);NPC-Kalin(8)<Speaker>Калина/Speaker>||<BGM>BGM_Sneak</BGM>:Мисс... Мисс Анже?
-NPC-AngeDamage(4)<Speaker>Анджелия</Speaker>;NPC-Kalin(8)||:<color=#00CCFF>Слава богу, значит, Грифон ещё не полностью уничтожен.</color>+<color=#00CCFF>Отряд 404 нашёл нас и отключил систему изоляции, так что теперь мы можем присоединиться к бою. </color>+<color=#00CCFF>Я только что услышала огромный взрыв. Что происходит?</color>
+NPC-AngeDamage(4)<Speaker>Анжелия</Speaker>;NPC-Kalin(8)||:<color=#00CCFF>Слава богу, значит, Грифон ещё не полностью уничтожен.</color>+<color=#00CCFF>Отряд 404 нашёл нас и отключил систему изоляции, так что теперь мы можем присоединиться к бою. </color>+<color=#00CCFF>Я только что услышала огромный взрыв. Что происходит?</color>
 NPC-AngeDamage(4);NPC-Kalin(8)<Speaker>Командир</Speaker>||:Мы сдерживаем войска у входа на базу. Группа механизированных единиц ворвалась на территорию базы. Полагаю, это Егор и его отряд телохранителей. Команда AR выдвигается на перехват. Надеюсь, вы сможете оказать поддержку.+Нам не удалось полностью уничтожить вход, поэтому нам придётся вступить в бой с подкреплением Военных.
-NPC-AngeDamage(4)<Speaker>Анджелия</Speaker>;NPC-Kalin(8)||:<color=#00CCFF>К ещё жив?</color>
+NPC-AngeDamage(4)<Speaker>Анжелия</Speaker>;NPC-Kalin(8)||:<color=#00CCFF>К ещё жив?</color>
 NPC-AngeDamage(4);NPC-Jason(1)<Speaker>К</Speaker>||:Я пока цел и невредим, большое спасибо.
-NPC-AngeDamage(4)<Speaker>Анджелия</Speaker>;NPC-Jason(1)||:<color=#00CCFF>Тогда сделай что-нибудь, чтобы у нас появился шанс выжить. Ты всё время хвастаешься своими блестящими достижениями — наверняка теперь сможешь их применить на практике, верно?</color>
+NPC-AngeDamage(4)<Speaker>Анжелия</Speaker>;NPC-Jason(1)||:<color=#00CCFF>Тогда сделай что-нибудь, чтобы у нас появился шанс выжить. Ты всё время хвастаешься своими блестящими достижениями — наверняка теперь сможешь их применить на практике, верно?</color>
 NPC-AngeDamage(4);NPC-Jason(1)<Speaker>К</Speaker>||:Как дела в лаборатории?
-NPC-AngeDamage(4)<Speaker>Анджелия</Speaker>;NPC-Jason(1)||:<color=#00CCFF>Мы собрали всё, что ты хотел. Здесь также есть живые экземпляры. Я пообещала им, что вывезу их отсюда живыми.</color>
+NPC-AngeDamage(4)<Speaker>Анжелия</Speaker>;NPC-Jason(1)||:<color=#00CCFF>Мы собрали всё, что ты хотел. Здесь также есть живые экземпляры. Я пообещала им, что вывезу их отсюда живыми.</color>
 NPC-AngeDamage(4);NPC-Jason(1)<Speaker>К</Speaker>||:Хм. Я что-нибудь придумаю.
-NPC-AngeDamage(4)<Speaker>Анджелия</Speaker>;NPC-Jason(1)||:<color=#00CCFF>Командир, позвольте мне возглавить Команду AR. Я обязательно разберусь с этим ублюдком Егором раз и навсегда.</color>
+NPC-AngeDamage(4)<Speaker>Анжелия</Speaker>;NPC-Jason(1)||:<color=#00CCFF>Командир, позвольте мне возглавить Команду AR. Я обязательно разберусь с этим ублюдком Егором раз и навсегда.</color>
 NPC-AngeDamage(4)<Speaker>Командир</Speaker>||:Понял. Вернись живой.
-NPC-AngeDamage(4)<Speaker>Анджелия</Speaker>||<SE1>AVG_tele_disconnect</SE1><黑屏1>:<color=#00CCFF>Попробую. Анже, конец связи.</color>
+NPC-AngeDamage(4)<Speaker>Анжелия</Speaker>||<SE1>AVG_tele_disconnect</SE1><黑屏1>:<color=#00CCFF>Попробую. Анже, конец связи.</color>

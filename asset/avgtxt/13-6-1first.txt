@@ -4,7 +4,7 @@ AK12(0)<Position>0,100</Position><Speaker>AK-12</Speaker><Position>0,100</Positi
 RPK16(0)<Speaker>РПК-16</Speaker>;AK12(0)<Position>0,100</Position><Position>0,100</Position>||:Ну что с тебя взять, 12-я, вечно всё подмечаешь.
 RPK16(0);AK12(0)<Position>0,100</Position><Speaker>AK-12</Speaker><Position>0,100</Position>||:Честно говоря, хранение всех твоих резервных копий серьёзно снижает мою скорость обработки. +Может, удалю твои, чтобы освободить место?
 RPK16(0)<Speaker>РПК-16</Speaker>;AK12(0)<Position>0,100</Position>||:Тогда в следующий раз, когда я проснусь, мы встретимся впервые. +Как чудесно — я обожаю сюрпризы.
-NPC-AngeDamage(4)<Speaker>Анджелия</Speaker><scan><通讯框>;AK12(0)<Position>0,100</Position>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Хватит болтать. Я не могу нормально услышать меха.</color>
+NPC-AngeDamage(4)<Speaker>Анжелия</Speaker><scan><通讯框>;AK12(0)<Position>0,100</Position>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Хватит болтать. Я не могу нормально услышать меха.</color>
 NPC-AngeDamage(4)<scan><通讯框>;AK12(0)<Position>0,100</Position><Speaker>AK-12</Speaker><Position>0,100</Position>||:Как только он приблизится достаточно, я синхронизирую с тобой все данные.
 AK12(0)<Position>0,100</Position><Speaker>AK-12</Speaker><Position>0,100</Position>||<SE1>AVG_tele_disconnect</SE1>:94-я, подорви точки 3 и 5.
 AN94(0)<Speaker>АН-94</Speaker><Position>0,100</Position>||:Выполнено.
@@ -19,7 +19,7 @@ RPK16(0)<Speaker>РПК-16</Speaker>||:То, что ты видишь, опре�
 AN94(0)<Speaker>АН-94</Speaker><Position>0,100</Position>||:Она всегда такая, мы все к этому привыкли.
 AK12(0)<Position>0,100</Position><Speaker>AK-12</Speaker><Position>0,100</Position>||:Когда вас всех разнесут в клочья, я перепишу ваши резервные копии. +Может, тогда вы поймёте, что значит «уважение».
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><SE2>Alarm</SE2>:Внезапно в их канале раздаётся сигнал тревоги. +Группа мгновенно прекращает дурачества — враг входит в зону засады точно по графику.
-NPC-AngeDamage(4)<Speaker>Анджелия</Speaker><scan><通讯框>||<BGM>10203</BGM><SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Егор пересек ваш периметр безопасности!</color>
+NPC-AngeDamage(4)<Speaker>Анжелия</Speaker><scan><通讯框>||<BGM>10203</BGM><SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Егор пересек ваш периметр безопасности!</color>
 NPC-AngeDamage(4)<scan><通讯框>;AK12(0)<Position>0,100</Position><Speaker>AK-12</Speaker><Position>0,100</Position>||:Поняла. Держись в укрытии.
 AK12(0)<Position>0,100</Position><Speaker>AK-12</Speaker><Position>0,100</Position>||<SE1>AVG_tele_disconnect</SE1>:РПК!
 RPK16(0)<Speaker>РПК-16</Speaker>;AK12(0)<Position>0,100</Position>||<SE2>Gunfight</SE2><CGDelay>0.6</CGDelay>:Открываем огонь!
