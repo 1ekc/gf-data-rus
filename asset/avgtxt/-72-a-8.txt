@@ -34,13 +34,13 @@ NPC-Nele(0)<Speaker>Неле</Speaker><Shake>||<SE1>AVG_Creep</SE1>:Excuse me—
 ()<Speaker></Speaker>||<黑点2><BIN>654</BIN><CGDelay>0.5</CGDelay>:
 NPC-MrsGray(2)<Speaker>???</Speaker>||<BGM>BGM_ev2408_BeeCatcher</BGM>:You alright there?
 NPC-Nele(2)<Speaker>Неле</Speaker>||:I-I'm fine...+ I'm sorry, Professor Gray...
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:Sign in first.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:Sign in first.
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Book</SE1>:At Gray's signal, her assistant walks over with a sign-in sheet.
 ()<Speaker>Ассистент преподавателя</Speaker>||:Please find your name and sign next to it.
 NPC-Nele(2)<Speaker>Неле</Speaker>||:Um... actually... I didn't manage to enroll in this course...+I... just came to sit in unofficially...
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay>:Whispers start to ripple through the seated students.
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||<SE1>Stop_AVG_loop</SE1>:That's fine. Due to the size of the lecture room, this open lecture had limited registration. I know many students weren't able to get a spot but still came.+The lecture is going to be long, so later I'll have my assistant hand out seat cushions to anyone without a seat.
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:You as well—please register your name and major with my assistant.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||<SE1>Stop_AVG_loop</SE1>:That's fine. Due to the size of the lecture room, this open lecture had limited registration. I know many students weren't able to get a spot but still came.+The lecture is going to be long, so later I'll have my assistant hand out seat cushions to anyone without a seat.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:You as well—please register your name and major with my assistant.
 NPC-Nele(2)<Speaker>Неле</Speaker>||:Alright...
 NPC-Nele(0)<Speaker>Неле</Speaker>||:I'm Cornelia, freshman in applied physics...
 ()<Speaker></Speaker>||:Even though Nele tries to keep her voice low, grumbling erupts from the seated crowd.
@@ -48,71 +48,71 @@ NPC-Nele(0)<Speaker>Неле</Speaker>||:I'm Cornelia, freshman in applied physi
 ()<Speaker>Студент F</Speaker>||:Exactly! Even our own classmates can't get seats, and here you outsiders come barging in!
 NPC-Nele(1)<Speaker>Неле</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Gray raises her hand, motioning for silence.
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:Everyone, please quiet down.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:Everyone, please quiet down.
 ()<Speaker></Speaker>||<SE1>Stop_AVG_loop</SE1>:The murmurs stop at once.
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:This new course of mine, Functional Brain Networks in ASD, is an open lecture for the entire university. Students from any department are welcome to attend if they're interested.+Cornelia, please take a seat with a cushion.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:This new course of mine, Functional Brain Networks in ASD, is an open lecture for the entire university. Students from any department are welcome to attend if they're interested.+Cornelia, please take a seat with a cushion.
 NPC-Nele(2)<Speaker>Неле</Speaker>||:Thank you...
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1><CGDelay>0.5</CGDelay>:Bowing her head, Nele finds a patch of floor near the front row and quickly sits down.
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:Come to think of it, I've had a long connection with the Department of Applied Physics.+Back when I was a student, I met a senior from that department. People say talent and hard work rarely come in the same person, but she was the exception.+Even to this day, I've never met anyone more gifted and determined than her. While I was still lost about my future, she had already made an extraordinary choice—to give up everything she'd achieved in her original major and cross into a brand-new field.+Let me give an example you'll understand...
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:Come to think of it, I've had a long connection with the Department of Applied Physics.+Back when I was a student, I met a senior from that department. People say talent and hard work rarely come in the same person, but she was the exception.+Even to this day, I've never met anyone more gifted and determined than her. While I was still lost about my future, she had already made an extraordinary choice—to give up everything she'd achieved in her original major and cross into a brand-new field.+Let me give an example you'll understand...
 ()<Speaker></Speaker>||<SE1>AVG_doorknock_wood</SE1>:Gray taps on a student's desk in the front row.
-NPC-MrsGray(0)<Speaker>Серый</Speaker>||:What's your major?
+NPC-MrsGray(0)<Speaker>Грей</Speaker>||:What's your major?
 ()<Speaker>Студент</Speaker>||:Clinical medicine.
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:If I asked you to switch to nuclear physics right now, do you think you could turn in a midterm paper?
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:If I asked you to switch to nuclear physics right now, do you think you could turn in a midterm paper?
 ()<Speaker>Студент</Speaker>||:...That's impossible. It's way too far removed from my current discipline.
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:That's how a normal person would response, right?+But this senior of mine? In under two years, she had absorbed everything a doctoral student in medicine is expected to know. She could talk to me fluently about the future of human medicine. She even published three SCI papers in her spare time.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:That's how a normal person would response, right?+But this senior of mine? In under two years, she had absorbed everything a doctoral student in medicine is expected to know. She could talk to me fluently about the future of human medicine. She even published three SCI papers in her spare time.
 ()<Speaker>Студент</Speaker>||:Whoa...
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:We're still very close. Even though we live far apart now, we still exchange letters and share academic progress.+But that's not why I mention her today.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:We're still very close. Even though we live far apart now, we still exchange letters and share academic progress.+But that's not why I mention her today.
 NPC-Nele(2)<Speaker>Неле</Speaker>||:Huh?
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:I met her at a time when I felt lost and uncertain about my future.+I grew up in an ordinary family in Berlin, and in a world where class and access to resources are so rigid, the road to education and advancement was anything but smooth.
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:At the time, academia was rife with gatekeeping. The gap between studying medicine and becoming a doctor was immense. Coming from a family of doctors was almost a requirement—if your family had any clout in the medical field, your academic path would be guaranteed smooth sailing.+I loved the subject, but I had no background, so whether it was project experience or further studies... I had no doors to knock on.
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:It was that senior in applied physics who brought me into a world-class research project—and she invited me, someone with no background at all. That project's name alone was enough to open the doors of any hospital.+She told me, "Gray, I believe in your talent and potential more than anyone. Come, stand by my side. You'll be indispensable to the field of medicine. Just your presence... will influence an entire generation."
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:People often ask me why I still bother with public lectures at this level, why I waste time grading graduate papers, when I already have my own lab. But even now, I still keep four weekly teaching clinic shifts.+I want to give newcomers a chance, the way that senior gave me a chance.
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:That's my answer.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:I met her at a time when I felt lost and uncertain about my future.+I grew up in an ordinary family in Berlin, and in a world where class and access to resources are so rigid, the road to education and advancement was anything but smooth.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:At the time, academia was rife with gatekeeping. The gap between studying medicine and becoming a doctor was immense. Coming from a family of doctors was almost a requirement—if your family had any clout in the medical field, your academic path would be guaranteed smooth sailing.+I loved the subject, but I had no background, so whether it was project experience or further studies... I had no doors to knock on.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:It was that senior in applied physics who brought me into a world-class research project—and she invited me, someone with no background at all. That project's name alone was enough to open the doors of any hospital.+She told me, "Gray, I believe in your talent and potential more than anyone. Come, stand by my side. You'll be indispensable to the field of medicine. Just your presence... will influence an entire generation."
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:People often ask me why I still bother with public lectures at this level, why I waste time grading graduate papers, when I already have my own lab. But even now, I still keep four weekly teaching clinic shifts.+I want to give newcomers a chance, the way that senior gave me a chance.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:That's my answer.
 NPC-Nele(2)<Speaker>Неле</Speaker>||:...
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:My lab is open for applications to everyone.+If you're interested in interning, you can speak to my assistant afterward.+I don't care whether you live in a luxury home in Frankfurt or a little cottage in rural Bavaria.
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:As long as you have a passion for medicine, as long as your dream is to heal people—+Then we are companions.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:My lab is open for applications to everyone.+If you're interested in interning, you can speak to my assistant afterward.+I don't care whether you live in a luxury home in Frankfurt or a little cottage in rural Bavaria.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:As long as you have a passion for medicine, as long as your dream is to heal people—+Then we are companions.
 ()<Speaker></Speaker>||<SE1>AVG_applause_indoor</SE1>:Clap clap clap...+All previous gripes forgotten, the students burst into unified applause.
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:Now then, let's begin the lecture.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:Now then, let's begin the lecture.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<SE1>Stop_AVG_loop</SE1><BIN>9</BIN><黑屏2>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<SE1>AVG_PPT_Switch</SE1><BIN>654</BIN><黑屏2><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||:Gray finishes presenting the final slide. On the screen, several children with autism gather around her, smiling shyly at the camera.
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:That concludes today's lecture. I hope everyone gained something valuable.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:That concludes today's lecture. I hope everyone gained something valuable.
 ()<Speaker></Speaker>||<SE1>AVG_applause_indoor</SE1>:Gray bows. The audience erupts into thunderous applause. Nele feels tears welling up in her eyes.
 ()<Speaker></Speaker>||:Gray's professionalism, combined with the gentle patience she shows toward people with autism, leaves Nele deeply moved.
 ()<Speaker>Ассистент преподавателя</Speaker>||:We now have five minutes of Q&A. If anyone has any questions, feel free to raise your hand.
 ()<Speaker></Speaker>||<SE1>Stop_AVG_loop</SE1>:Perhaps still caught up in the emotion, the students remain respectfully quiet.
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:The questions don't have to be limited to today's topic. If you have other academic concerns, I'm also happy to address them.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:The questions don't have to be limited to today's topic. If you have other academic concerns, I'm also happy to address them.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Nele is the first to raise her hand.
 NPC-Nele(2)<Speaker>Неле</Speaker>||:Professor Gray, I've read your recent papers and the journals you recommended. I've noticed your interest in the connection between Doll technology and human neurology.+So I wanted to ask—if Dolls were someday to possess independent consciousness, emotions, and self-awareness based on the human neural network, what kind of impact do you think that would have on human society?
-NPC-MrsGray(2)<Speaker>Серый</Speaker>||:That's a brilliant question.+It's true that I've recently been working in that area. However, the field is vast, and there has been little progress in the subject of my interest so far. As for the impact such technology might have if it truly comes to fruition...
+NPC-MrsGray(2)<Speaker>Грей</Speaker>||:That's a brilliant question.+It's true that I've recently been working in that area. However, the field is vast, and there has been little progress in the subject of my interest so far. As for the impact such technology might have if it truly comes to fruition...
 ()<Speaker></Speaker>||:She pauses for a few seconds.
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:Even I can't say whether it will be a boon or a curse to humanity.+Just as when Sertürner first isolated morphine, intending to use it as a painkiller, he certainly never imagined what humanity would eventually do with it.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:Even I can't say whether it will be a boon or a curse to humanity.+Just as when Sertürner first isolated morphine, intending to use it as a painkiller, he certainly never imagined what humanity would eventually do with it.
 NPC-MrsGray(1);NPC-Nele(2)<Speaker>Неле</Speaker>||:Are you saying technology itself is innocent?
-NPC-MrsGray(1)<Speaker>Серый</Speaker>;NPC-Nele(2)||:What I mean is that the development of science always surpasses human imagination. We, limited by the time we live in, cannot foresee the future.+What we can do is commit ourselves fully to what we believe is right—in the present.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>;NPC-Nele(2)||:What I mean is that the development of science always surpasses human imagination. We, limited by the time we live in, cannot foresee the future.+What we can do is commit ourselves fully to what we believe is right—in the present.
 NPC-MrsGray(1);NPC-Nele(2)<Speaker>Неле</Speaker>||:What we believe is right... but how do we even know if our choices are right?+Like the senior you mentioned earlier—she made the choice to switch fields, and because she succeeded, we now call it the right choice.+But for ordinary people like us, how do we know if something is truly right?
-NPC-MrsGray(1)<Speaker>Серый</Speaker>;NPC-Nele(2)||:It's not that we choose something because it's right.+It becomes right because we chose it.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>;NPC-Nele(2)||:It's not that we choose something because it's right.+It becomes right because we chose it.
 NPC-MrsGray(1);NPC-Nele(2)<Speaker>Неле</Speaker>||:...So no matter what we choose, we have to do our best to make it right?
-NPC-MrsGray(1)<Speaker>Серый</Speaker>;NPC-Nele(2)||:Indeed.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>;NPC-Nele(2)||:Indeed.
 NPC-Nele(2)<Speaker>Неле</Speaker>||<CGDelay>0.5</CGDelay>:
 NPC-Nele(2)<Speaker>Неле</Speaker>||:Thank you, Professor Gray.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Nele reflects on the words as she sits down.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay>:Back then, she doesn't yet fully grasp what Professor Gray means.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:After the Q&A session, Gray picks up a pin badge from the table.
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:That wraps up today's class. Before you leave, I'd like to give you all a small gift.
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:This gift is also related to the question asked by the last student.
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:No matter what path you take in the future, you will undoubtedly encounter dark temptations.+This has nothing to do with your own morality—it's simply because this world always holds both light and shadow.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:That wraps up today's class. Before you leave, I'd like to give you all a small gift.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:This gift is also related to the question asked by the last student.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:No matter what path you take in the future, you will undoubtedly encounter dark temptations.+This has nothing to do with your own morality—it's simply because this world always holds both light and shadow.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN><SE1>ClothingUp</SE1><CGDelay>2</CGDelay><common_effect>%%code=Medal_item%%</common_effect>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><关闭蒙版><BIN>9</BIN>:
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><回忆><BIN>654</BIN>:The badge in her hand catches the overhead lights.
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:When darkness knocks on your window, remember—you are here to change the world, not to be changed by it.+I hope this badge can serve as a small reminder during your moments of confusion.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:When darkness knocks on your window, remember—you are here to change the world, not to be changed by it.+I hope this badge can serve as a small reminder during your moments of confusion.
 ()<Speaker>Студент</Speaker>||:Wow...
 ()<Speaker></Speaker>||<SE1>AVG_Crowd_Run</SE1><BGM>BGM_Empty</BGM>:The students, full of enthusiasm, rush up to the podium, crowding around Gray's teaching assistant until he completely vanishes from view.+Nele hesitates. In the end, she decides against taking a badge for herself.+She's just an outsider from the Department of Physics sneaking into a medical course. It doesn't feel right to take something that isn't meant her...
-NPC-MrsGray(1)<Speaker>Серый</Speaker>||:Schaeffer.
+NPC-MrsGray(1)<Speaker>Грей</Speaker>||:Schaeffer.
 ()<Speaker></Speaker>||<震屏3>:Nele looks up in surprise. Something flies toward her—
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>ClothingUp</SE1>:Swish. She catches it out of reflex. It's the badge.
 NPC-Nele(2)<Speaker>Неле</Speaker>||:Professor Gray...
@@ -196,7 +196,7 @@ NPC-Nele(7)<Speaker>Неле</Speaker>||:Sorry to disturb you...
 ()<Speaker>Неле</Speaker>||<CGDelay>0.6</CGDelay>:If you knew what I'm about to do to you...+Would you still have helped me so kindly back then?
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>ClothingUp</SE1>:Rustle—+As Nele sits motionless in her chair, she can almost hear the faint sound of a lab coat shifting.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay>:Just like back in the professor's lab, when she was focused on an experiment, Professor Gray would sneak up quietly from behind to check on her progress—only to be betrayed by the subtle rustle of her coat.+She has always associated that sound with Professor Gray's gentle attentiveness.
-()<Speaker>Серый</Speaker>||<CGDelay>0.5</CGDelay>:What we can do... is to firmly carry out what we believe is right.
+()<Speaker>Грей</Speaker>||<CGDelay>0.5</CGDelay>:What we can do... is to firmly carry out what we believe is right.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>ClothingUp</SE1>:Once again, Nele feels Professor Gray's warm hand wrap around her own.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>9</BIN><黑屏2>:

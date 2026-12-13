@@ -48,14 +48,14 @@ AK15(2)<Speaker>AK-15</Speaker>||:...!
 ()||:AK-15 tries to keep her distance while laying down suppressive fire. All of a sudden, a cold and dangerous gleam appears right in front of her, forcing her back. +Acting on pure instinct, she drops her weapon and quickly vaults backward to pull away.
 ()||<SE1>AVG_Door_Hit</SE1>:Clatter.
 ()||:The AK-15 assault rifle clatters to the floor, sliced cleanly into two. The gray blur that darted out in her peripheral vision has now been retracted.
-NPC-MrsGray(9)<Speaker>Серый</Speaker>||:I'm starting to understand Father's obsession with Soviet technology. +Unfortunately, you can only put so much distance between us in this limited space.
+NPC-MrsGray(9)<Speaker>Грей</Speaker>||:I'm starting to understand Father's obsession with Soviet technology. +Unfortunately, you can only put so much distance between us in this limited space.
 ()||:An impressive-looking blade protrudes from between the middle and ring fingers on each of Gray's hands. These "claws" are twice as long as her head.
 ()||<SE1>AVG_pistol_finalshot_n</SE1><SE1>AVG_File_Put</SE1>:Bang! Clang!
 ()||:AK-15 fires a round with her MP-443 at Gray's head, but the round simply bounces off her scorpion tail.
 AK15(2)<Speaker>AK-15</Speaker>||:...
 ()||:AK-15 holsters her pistol and draws her combat knife instead. +Gray watches her with amusement, then she glances at the newcomer who has appeared behind her...
 AK12(0)<Position>0,50</Position><Speaker>AK-12</Speaker>||:...
-NPC-MrsGray(9)<Speaker>Серый</Speaker>||:The pas de deux is turning into a trio then?
+NPC-MrsGray(9)<Speaker>Грей</Speaker>||:The pas de deux is turning into a trio then?
 ()||<SE1>AVG_tele_connect</SE1>:Click.
 AK12(0)<Position>0,50</Position><Speaker>AK-12</Speaker>||:<color=#00CCFF>The quality of her build is on par with, if not superior to, that of a Military unit. However, she still takes damage from bullets. The problem is her tail.</color> +<color=#00CCFF>The mechanical tail made of unknown material is incredibly tough and sharp. The same goes for the blades protruding from her hands.</color> +<color=#00CCFF>If we don't do something about that, we won't be able to take her out... The good news is... having observed her for a while, I've found her weakness.</color>
 AK15(0)<Speaker>AK-15</Speaker>||:<color=#00CCFF>...Right.</color>
@@ -65,33 +65,33 @@ AK12(0)<Position>0,50</Position><Speaker>AK-12</Speaker>||:<color=#00CCFF>She ha
 ()||:AK-12 holds up her combat knife, her eyes ablaze as she zeroes in on Gray.
 AK12(3)<Position>0,50</Position><Speaker>AK-12</Speaker>||:<color=#00CCFF>Her tail can't fend off attacks coming in from two separate directions at the same time.</color>
 ()||<SE1>AVG_20Winter_Knife_Whoosh</SE1>:Whoosh!
-NPC-MrsGray(9)<Speaker>Серый</Speaker>||:...!
+NPC-MrsGray(9)<Speaker>Грей</Speaker>||:...!
 ()||<SE1>AVG_Cloak_Whoosh</SE1>:Swish!
 ()||<SE1>RunStep</SE1>:One in the front, and one in the back. One from the left, the other from the right. +Two snowy white shadows charge in at the same time. AK-15 causes an actual sonic boom as she takes off. +In the moment it takes to draw breath, they manage to close in and appear right in front of Gray.
-NPC-MrsGray(9)<Speaker>Серый</Speaker>||:Ugh!
+NPC-MrsGray(9)<Speaker>Грей</Speaker>||:Ugh!
 ()||<SE1>AVG_Tinnitus</SE1>:Clang!
 ()||:Sparks fly as metallic parts collide. +Gray blocks AK-12 with her scorpion tail and intercepts AK-15 with her claws. +She soon realizes her mistake.
 AK15(2)<Speaker>AK-15</Speaker>||:Hargh!
 ()||<SE1>AVG_Sword_Scope</SE1>:Her arms are not strong enough to counter AK-15's brute force. AK-15 gazes at Gray evenly as she continues to shove her combat knife closer and closer towards her face.
-NPC-MrsGray(9)<Speaker>Серый</Speaker>||:You... mad beast!
+NPC-MrsGray(9)<Speaker>Грей</Speaker>||:You... mad beast!
 ()||:Gray feels her anger rising. She seems to take personal offense at AK-15's audacity.
 ()||<SE1>AVG_lifttable</SE1>:With a flick of her enormous scorpion tail, she sends AK-12 flying. The tail then twists and makes to impale AK-15.
 AK12(0)<Position>0,50</Position><Speaker>AK-12</Speaker>||:15!
-()<Speaker>Серый</Speaker>||:!
+()<Speaker>Грей</Speaker>||:!
 ()||<SE1>Rope</SE1>:Feeling a sudden weight on her tail, Gray looks back and only then sees that AK-12, whom she thought she had dispatched, is hanging onto her tail with her ankles crossed over each other. Meanwhile...
 AK12(0)<Position>0,50</Position><Speaker>AK-12</Speaker>||:I was right—the blade is not fully integrated with the rest of the tail. The connecting section is significantly less robust.
 ()||:AK-12 grabs hold of the stinger on the Gray's tail and pulls the pin off the grenade that she has hooked onto the joint where the blade is connected to the tail. 
 ()||<SE1>AVG_Door_Hit</SE1>:Thunk!
 ()||<震屏3>:Then she lets go and swings herself off the tail, landing safely on the floor.
-()<Speaker>Серый</Speaker>||:You pesky—
+()<Speaker>Грей</Speaker>||:You pesky—
 ()||<SE1>Explode</SE1><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake>:Boom!
 ()||:Gray's scorpion tail explodes with a deafening boom.
 AK15(2)<Speaker>AK-15</Speaker>||:...Same with her hands.
 ()||<SE1>AVG_Sword_Scope</SE1>:AK-15's combat knife and Gray's claws are locked in a stalemate. +But then, AK-15 lets go of her knife and instead grabs the body of the claw extending out of Gray's arm with her bare hands.
-NPC-MrsGray(7)<Speaker>Серый</Speaker><Shake>||:?!
+NPC-MrsGray(7)<Speaker>Грей</Speaker><Shake>||:?!
 ()||<SE1>AVG_Door_Hit</SE1>:AK-15's arms emit a mechanical groan. The wooden floorboards beneath her feet splinter under the immense pressure. +Gray comes to a horrific realization... This T-Doll intends to...!
 ()||<SE1>AVG_Punch_Hit</SE1>:Crack!
-NPC-MrsGray(7)<Speaker>Серый</Speaker>||:Ugh... Argh!!
+NPC-MrsGray(7)<Speaker>Грей</Speaker>||:Ugh... Argh!!
 ()||<SE1>AVG_Explo_Close</SE1>:Blue sparks erupt, leaving black charred marks on AK-15's face. +She has ripped the blade clean off one of Gray's arms.
 AK15(2)<Speaker>AK-15</Speaker>||:Catch!
 AK12(0)<Position>0,50</Position><Speaker>AK-12</Speaker>||:Okay!
@@ -115,7 +115,7 @@ AK12(3)<Position>0,50</Position><Speaker>AK-12</Speaker>||:...Tsk.
 NPC-grig(0)<Speaker>??</Speaker>||:Gray...
 ()||:The girl's eyes light up with rage as she takes in Gray's disheveled appearance. +But she keeps her emotions under control.
 NPC-grig(0)<Speaker>??</Speaker>||:...Sister Morridow succeeded.
-NPC-MrsGray(7)<Speaker>Серый</Speaker>||:...Let's go, Grig.
+NPC-MrsGray(7)<Speaker>Грей</Speaker>||:...Let's go, Grig.
 NPC-grig(0)<Speaker>Григ</Speaker>||:...
 ()||<SE1>AVG_Door_Hit</SE1>:Grig glares at the two DEFY Dolls warily while keeping Gray shielded behind her. She cuts right through the wall with her sabre, creating an escape path.
 AK15(4)<Speaker>AK-15</Speaker>||:...!
