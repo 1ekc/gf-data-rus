@@ -1,86 +1,86 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker></Speaker>||<黑屏2><BIN>160</BIN><BGM>BGM_Room</BGM>:... +Galatea Sanatorium. +Stasi agents have set up a defensive perimeter around Leone's ward. Even the caretakers and doctors need to clear very thorough safety checks before they're let through. +This has no doubt caused no small amount of malcontent and grievances among the sanatorium staff, but J for once stands his ground, and the staff has no choice but to submit to the security measures.
-()<Speaker></Speaker>||:Inside Leone's ward...
-RPK16(0)<Speaker>RPK-16</Speaker>||:It's been a while, Miss Leone. It's a relief to see you in good health.
-()<Speaker></Speaker>||:The only person allowed in her ward is her bodyguard, who is none other than the Tactical Doll RPK-16. +...Needless to say, Leone is not at all happy with this arrangement.
-NPC-Leone(0)<Speaker>Леоне</Speaker><Shake>0.1</Shake>||<SE1>AVG_21Winter_OperatingDisc_Drop</SE1>:Stay back! Don't come any closer!
-()<Speaker></Speaker>||:Her mending fingers start throbbing with pain again.
-RPK16(2)<Speaker>RPK-16</Speaker>||:What an odd request. I'm your bodyguard. +I can't protect you if I'm too far away, can I?
-RPK16(2);NPC-Leone(0)<Speaker>Леоне</Speaker>||:I don't need your protection! +What the hell is wrong with Angelia?! +Of all her Dolls, why did she send you? +If she wants me dead, she can just give it to me straight!
-RPK16(5)<Speaker>RPK-16</Speaker>;NPC-Leone(0)||:Ange needs powerful Dolls that specialize in assault with her on her current mission. +She can't spare either 15 or 94, so that leaves only me. +Also, I actually volunteered to be your bodyguard. +I'm sure we'll enjoy each other's company.
-RPK16(5);NPC-Leone(0)<Speaker>Леоне</Speaker>||:Is something wrong with you as well?! +What about the Stasi?! Or the security guards at the sanatorium?! Literally anyone else would do! +I want you out of my face!
-RPK16(5)<Speaker>RPK-16</Speaker>;NPC-Leone(0)||:Alright, alright, calm down, Miss Leone. +Don't forget, right now you're at the top of that Mrs. Gray's hit list. You're not in any position to be picky, you know? +No matter how much you hate me, you must admit that I am very dependable. +As long as I'm with you, no one can lay a finger on you.
+()<Speaker></Speaker>||<黑屏2><BIN>160</BIN><BGM>BGM_Room</BGM>:... +Санаторий Галатеи. +Агенты Госбеза развернули оборонительный периметр вокруг палаты Леоне. Даже санитарам и врачам приходится проходить тщательную проверку безопасности, прежде чем их пропустят. +Это, несомненно, вызвало немало недовольства и жалоб среди персонала санатория, но J на этот раз стоит на своём, и у работников нет выбора, кроме как подчиниться мерам безопасности.
+()<Speaker></Speaker>||:Внутри палаты Леоне...
+RPK16(0)<Speaker>РПК-16</Speaker>||:Давно не виделись, мисс Леоне. Отрадно видеть тебя в добром здравии.
+()<Speaker></Speaker>||:Единственный, кому разрешён вход в её палату — её телохранитель, а это не кто иная, как тактическая кукла РПК-16. +...Разумеется, Леоне совершенно не в восторге от такой договорённости.
+NPC-Leone(0)<Speaker>Леоне</Speaker><Shake>0.1</Shake>||<SE1>AVG_21Winter_OperatingDisc_Drop</SE1>:Назад! Не подходи ближе!
+()<Speaker></Speaker>||:Её заживающие пальцы снова начинают пульсировать от боли.
+RPK16(2)<Speaker>РПК-16</Speaker>||:Странная просьба. Я твой телохранитель. +Как я смогу тебя защитить, если буду слишком далеко?
+RPK16(2);NPC-Leone(0)<Speaker>Леоне</Speaker>||:Мне не нужна твоя защита! +Что, чёрт возьми, не так с Анжелией?! +Из всех своих Кукол почему она отправила именно тебя? +Если она хочет меня убить, пусть скажет прямо!
+RPK16(5)<Speaker>РПК-16</Speaker>;NPC-Leone(0)||:Анже нужны мощные Куклы, специализирующиеся на штурме, для её текущей миссии. +Она не может выделить ни 15-ю, ни 94-ю, так что остаюсь только я. +К тому же, я сама вызвалась быть твоим телохранителем. +Уверена, нам будет весело вместе.
+RPK16(5);NPC-Leone(0)<Speaker>Леоне</Speaker>||:С тобой тоже что-то не так?! +А как же Госбез?! Или охрана санатория?! Да кто угодно сойдёт! +Я хочу, чтобы ты убралась с моих глаз!
+RPK16(5)<Speaker>РПК-16</Speaker>;NPC-Leone(0)||:Ладно, ладно, успокойся, мисс Леоне. +Не забывай, сейчас ты первая в списке на устранение у этой миссис Грей. Ты не в том положении, чтобы привередничать, понимаешь? +Как бы сильно ты меня ни ненавидела, ты должна признать, что на меня можно положиться. +Пока я с тобой, никто тебя и пальцем не тронет.
 RPK16(5);NPC-Leone(0)<Speaker>Леоне</Speaker>||:...
-RPK16(5)<Speaker>RPK-16</Speaker>;NPC-Leone(0)||:Someone who makes a fearsome foe but a reliable ally. Don't you find that terribly charming?
-RPK16(5);NPC-Leone(0)<Speaker>Леоне</Speaker>||:Should you be tooting your own horn?
-RPK16(4)<Speaker>RPK-16</Speaker>;NPC-Leone(0)||:Honesty is a virtue.
-RPK16(4);NPC-Leone(0)<Speaker>Леоне</Speaker>||:I'm starting to contemplate suicide.
-RPK16(5)<Speaker>RPK-16</Speaker>;NPC-Leone(0)||:You won't, Miss Leone. +I can tell that you are clinging to life as dearly—actually, more dearly—than normal people. +What happened to bring about such a change in you? +...Oh, I see. You regretted it as soon as you pulled the trigger, didn't you? +You are very fortunate. Of all the people who have sought to end their lives, you've been given a second chance.
-RPK16(5);NPC-Leone(0)<Speaker>Леоне</Speaker>||:Stop talking like you know me inside out, you psycho! +What kind of mad scientist would build an AI like you?!
-RPK16(5)<Speaker>RPK-16</Speaker>;NPC-Leone(0)||:I am the way I am, not because of mere thoughts or programming, but because of something far more valuable.
-RPK16(5);NPC-Leone(0)<Speaker>Леоне</Speaker>||:Valuable? Oh, I know. Your hydraulic fluid is probably some kind of insanely rare poison, isn't it?
-RPK16(5)<Speaker>RPK-16</Speaker>;NPC-Leone(0)||:Why, are you considering a change in career? Thinking about getting into building Dolls?
-RPK16(5);NPC-Leone(0)<Speaker>Леоне</Speaker>||:God, why am I even talking to you...
-RPK16(4)<Speaker>RPK-16</Speaker>;NPC-Leone(0)||:Oh? What a shame. I was hoping you had some good advice to offer.
-RPK16(4);NPC-Leone(0)<Speaker>Леоне</Speaker>||:If you're so interested, why don't you try your hand at it yourself? +You can building yourself an army of nutcases to play with.
-RPK16(4)<Speaker>RPK-16</Speaker>;NPC-Leone(0)||:Build Dolls? +No... Sorry to shoot down your idea, but I have absolutely no interest in Dolls. +Actually, I want to become you.
-RPK16(4);NPC-Leone(0)<Speaker>Леоне</Speaker>||:...Become me? +Are you messing with me?
-RPK16(5)<Speaker>RPK-16</Speaker>;NPC-Leone(0)||:Of course not. You make a terrible butt of a joke. +More specifically, I want to become human.
-RPK16(5);NPC-Leone(0)<Speaker>Леоне</Speaker>||:Become human?
-RPK16(4)<Speaker>RPK-16</Speaker>;NPC-Leone(0)||:To have a body made of flesh. To hurt like humans, to breathe like humans... To be fearful of death...like humans. +If I were human, I would be closer to perfection, don't you think?
+RPK16(5)<Speaker>РПК-16</Speaker>;NPC-Leone(0)||:Страшный враг, но надёжный союзник. Разве это не чертовски привлекательно?
+RPK16(5);NPC-Leone(0)<Speaker>Леоне</Speaker>||:Тебе не кажется, что хвалить себя неприлично?
+RPK16(4)<Speaker>РПК-16</Speaker>;NPC-Leone(0)||:Честность — это добродетель.
+RPK16(4);NPC-Leone(0)<Speaker>Леоне</Speaker>||:Я начинаю подумывать о самоубийстве.
+RPK16(5)<Speaker>РПК-16</Speaker>;NPC-Leone(0)||:Не станешь, мисс Леоне. +Я вижу, что ты цепляешься за жизнь так же крепко — нет, даже крепче — чем обычные люди. +Что же случилось, что так тебя изменило? +...О, понятно. Ты пожалела об этом сразу же, как только нажала на курок, верно? +Тебе очень повезло. Из всех, кто пытался покончить с собой, тебе дали второй шанс.
+RPK16(5);NPC-Leone(0)<Speaker>Леоне</Speaker>||:Хватит говорить так, будто ты меня насквозь видишь, психопатка! +Какой безумный учёный создал бы такой ИИ, как ты?!
+RPK16(5)<Speaker>РПК-16</Speaker>;NPC-Leone(0)||:Я такая не из-за каких-то там мыслей или программирования, а из-за кое-чего куда более ценного.
+RPK16(5);NPC-Leone(0)<Speaker>Леоне</Speaker>||:Ценного? О, знаю. Твоя гидравлическая жидкость, наверное, какой-то безумно редкий яд, да?
+RPK16(5)<Speaker>РПК-16</Speaker>;NPC-Leone(0)||:А что, подумываешь сменить профессию? Задумалась о производстве Кукол?
+RPK16(5);NPC-Leone(0)<Speaker>Леоне</Speaker>||:Господи, зачем я вообще с тобой разговариваю...
+RPK16(4)<Speaker>РПК-16</Speaker>;NPC-Leone(0)||:О? Как жаль. Я надеялась, что ты дашь дельный совет.
+RPK16(4);NPC-Leone(0)<Speaker>Леоне</Speaker>||:Если тебе так интересно, почему бы тебе самой не попробовать? +Можешь собрать себе армию психов для развлечения.
+RPK16(4)<Speaker>РПК-16</Speaker>;NPC-Leone(0)||:Собрать Кукол? +Нет... Прости, что разочарую, но куклы меня совершенно не интересуют. +На самом деле, я хочу стать тобой.
+RPK16(4);NPC-Leone(0)<Speaker>Леоне</Speaker>||:...Стать мной? +Ты издеваешься?
+RPK16(5)<Speaker>РПК-16</Speaker>;NPC-Leone(0)||:Конечно нет. Из тебя ужасная шутница. +Точнее говоря, я хочу стать человеком.
+RPK16(5);NPC-Leone(0)<Speaker>Леоне</Speaker>||:Стать человеком?
+RPK16(4)<Speaker>РПК-16</Speaker>;NPC-Leone(0)||:Иметь тело из плоти. Чувствовать боль, как люди, дышать, как люди... Бояться смерти... как люди. +Будь я человеком, я была бы ближе к совершенству, тебе не кажется?
 NPC-Leone(0)<Speaker>Леоне</Speaker>||:...
-()<Speaker></Speaker>||:Leone gulps nervously and shifts her chair further back.
-NPC-Leone(0)<Speaker>Леоне</Speaker>||:...That's it. I can't take it anymore. +You're honestly giving me the creeps. Get me another bodyguard—even a human will do!
-()<Speaker></Speaker>||<SE1>AVG_doorknock_wood</SE1>:As their conversation escalates, there is suddenly a knock on the door.
-RPK16(0)<Speaker>RPK-16</Speaker>||:That would be Mr. J.
-()<Speaker></Speaker>||:RPK-16 smiles faintly and rises from her chair as if the conversation just now never happened.
-NPC-Keven(1)<Speaker>Джей</Speaker>||<SE1>AVG_Door_Open_Close</SE1>:Miss Silver Fox, the director has finally agreed to share the authorization code of the security system with us. +I'm giving it to you.
-()<Speaker></Speaker>||:A tired-looking J pushes open the door with a flash drive in hand, completely oblivious to the strange atmosphere inside the room.
-RPK16(4)<Speaker>RPK-16</Speaker>||:Thank you, Mr. J. +This is incredibly helpful.
-()<Speaker></Speaker>||:RPK-16 takes the drive. She pulls out the connection cable from her neck and interfaces with the security system of the sanatorium. +J stands there and as he looks back and forth between RPK-16 and Leone, he notices that the latter is giving him an odd look.
-NPC-Keven(1)<Speaker>Джей</Speaker>||:...Why are you looking at me like that? Do I have vegetables stuck between my teeth?
-RPK16(0)<Speaker>RPK-16</Speaker>||:Miss Leone is currently feeling very torn, having to choose between dangerous safety and safe danger.
-()<Speaker></Speaker>||:RPK-16 says dully without looking up.
-NPC-Keven(1)<Speaker>Джей</Speaker>||:Huh? What's that supposed to mean? Is that a riddle?
-RPK16(4)<Speaker>RPK-16</Speaker>||:Simply put, you look too unreliable, Mr. J.
-NPC-Leone(0)<Speaker>Леоне</Speaker>||:...Is there a third option? Give me someone else!
-NPC-Keven(2)<Speaker>Джей</Speaker>||:What?!
-()<Speaker></Speaker>||:J scratches his head. He has a feeling that he's being looked down on.
-NPC-Leone(0)<Speaker>Леоне</Speaker>||:He already looks like a joke to begin with... On top of that, he's even more battered up than me! +Is the Stasi this desperate?! Are you even trying to keep me safe?!
-NPC-Keven(2)<Speaker>Джей</Speaker>||:Hey, give me some credit! I just lost a subordinate who was like a little brother to me. I'm still doing my duty even though I've suffered both physical and mental trauma! +I don't care what kind of deal Ange has struck with some bigwig, but I had to fight tooth and nail with Galatea's senior management just for your sake! +Do you have any idea how much work it took to get our men in here?!
-NPC-Leone(0)<Speaker>Леоне</Speaker>||:Only losers keep talking about how hard they work. +And none of that would matter if I end up getting hurt, would it?
-NPC-Keven(2)<Speaker>Джей</Speaker>||:Come again?!
-RPK16(4)<Speaker>RPK-16</Speaker>||:Mr. J.
-NPC-Keven(2)<Speaker>Джей</Speaker>||:What now?! I need to teach this stupid scientist a lesson!
-RPK16(4)<Speaker>RPK-16</Speaker>||:They're here.
-NPC-Keven(1)<Speaker>Джей</Speaker>||<BGM>BGM_Empty</BGM>:...What?
-()<Speaker></Speaker>||<震屏3><BGM>10230</BGM><SE1>Explode</SE1>:A massive explosion erupts from outside just as RPK-16 finishes her sentence.
-NPC-Leone(0)<Speaker>Леоне</Speaker><Shake>0.1</Shake>||:W-What's happening?!
-()<Speaker></Speaker>||:Leone jumps like a spooked cat.
-NPC-Keven(2)<Speaker>Джей</Speaker>||:Hey! Status report!
-()<Speaker>Агент Штази</Speaker>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Paradeus is here!</color> +<color=#00CCFF>Their leader is a black Nyto—</color>
-()<Speaker></Speaker>||<SE1>AVG_The_Division_Flash_Bomb_Explosion</SE1><SE1>AVG_whitenoise</SE1>:Another explosion cuts out the comms. J tears out his earpiece and racks the bolt on his rifle.
-NPC-Keven(1)<Speaker>Джей</Speaker>||:These bastards...
-RPK16(0)<Speaker>RPK-16</Speaker>||:They came after all.
-NPC-Leone(0)<Speaker>Леоне</Speaker>||:W-What...?
-()<Speaker></Speaker>||:Leone's brashness has evaporated instantly.
-NPC-Leone(0)<Speaker>Леоне</Speaker>||:Protect me! You promised, right?! +I don't want to die in this godforsaken place!
-NPC-Keven(2)<Speaker>Джей</Speaker>||:I know!
-()<Speaker></Speaker>||:J snaps at Leone before tearing out of the room and slamming the door behind him.
-RPK16(3)<Speaker>RPK-16</Speaker>||:The situation doesn't look very good.
-RPK16(3);NPC-Leone(0)<Speaker>Леоне</Speaker>||:What... H-How do you know? +Didn't the Stasi send a lot of men?
-RPK16(3)<Speaker>RPK-16</Speaker>;NPC-Leone(0)||:First of all, it's pretty clear from Mr. J's comms that Paradeus is here in large numbers. You heard it yourself. +Secondly, human soldiers are no match for Paradeus forces, let alone a bunch of them with a Nyto in the lead. The sanatorium's Dolls have decent specs, but none of them have the combat experience to take them on. +And finally, ever since we lost Mr. Light, Mr. J has not been his calm, usual self. Basically, he is currently unfit for command.
-NPC-Leone(0)<Speaker>Леоне</Speaker>||:W...What?! +Then...Then what do we do?!
-()<Speaker></Speaker>||<SE1>Explode</SE1><震屏3>:Right on cue, yet another explosion can be heard from the outside... This time, it sounds much closer. +Leone's panic seems to have overpowered her fear of RPK-16 as she clings tightly to the Doll.
-RPK16(4)<Speaker>RPK-16</Speaker>||:Judging by their speed... It'll take them five minutes max. to get here. +They're using explosives in broad daylight. +Rejoice, Miss Leone. You're being given VIP treatment that even Ange didn't receive.
-NPC-Leone(0)<Speaker>Леоне</Speaker>||:What are you babbling on about?! +I...I only agreed to work with you to keep myself alive! +Where's Angelia?! Get that woman here at once! Isn't there four of you?!
-()<Speaker></Speaker>||:Leone starts pacing in the room desperately with obvious hysteria, her one last shred of sanity threatening to give out any second.
-RPK16(5)<Speaker>RPK-16</Speaker>||:...That is correct.
-()<Speaker></Speaker>||:RPK-16 replies in a soothing voice.
-RPK16(5)<Speaker>RPK-16</Speaker>||:My mission is to keep you safe—whatever the cost. +Miss Leone... +Shall we run?
-NPC-Leone(0)<Speaker>Леоне</Speaker>||:...Run?
-()<Speaker></Speaker>||:Leone stops in her tracks and stares at RPK-16 incredulously.
-RPK16(5)<Speaker>RPK-16</Speaker>||:Yes.
-()<Speaker></Speaker>||:RPK-16 smiles. To Leone's eyes, this devil might as well be an angel here to bring her to salvation.
+()<Speaker></Speaker>||:Леоне нервно сглатывает и отодвигает стул ещё дальше.
+NPC-Leone(0)<Speaker>Леоне</Speaker>||:...Всё. Я больше не могу это терпеть. +Ты меня, честно говоря, пугаешь. Дайте мне другого телохранителя — хоть человека!
+()<Speaker></Speaker>||<SE1>AVG_doorknock_wood</SE1>:Когда их разговор накаляется, внезапно раздаётся стук в дверь.
+RPK16(0)<Speaker>РПК-16</Speaker>||:Это, должно быть, мистер J.
+()<Speaker></Speaker>||:РПК-16 слегка улыбается и поднимается со стула, будто только что состоявшегося разговора и не было.
+NPC-Keven(1)<Speaker>J</Speaker>||<SE1>AVG_Door_Open_Close</SE1>:Мисс Серебряная Лиса, директор наконец согласился поделиться с нами кодом авторизации системы безопасности. +Передаю его тебе.
+()<Speaker></Speaker>||:Усталый J толкает дверь с флешкой в руке, совершенно не замечая странной атмосферы в комнате.
+RPK16(4)<Speaker>РПК-16</Speaker>||:Спасибо, мистер J. +Это невероятно полезно.
+()<Speaker></Speaker>||:РПК-16 берёт флешку. Она вытаскивает соединительный кабель из своей шеи и подключается к системе безопасности санатория. +J стоит и, переводя взгляд с РПК-16 на Леоне, замечает, что та смотрит на него странным взглядом.
+NPC-Keven(1)<Speaker>J</Speaker>||:...Почему ты так на меня смотришь? У меня что, еда застряла между зубов?
+RPK16(0)<Speaker>РПК-16</Speaker>||:Мисс Леоне сейчас разрывается между опасной безопасностью и безопасной опасностью.
+()<Speaker></Speaker>||:РПК-16 говорит тускло, не поднимая головы.
+NPC-Keven(1)<Speaker>J</Speaker>||:А? Что это значит? Это загадка?
+RPK16(4)<Speaker>РПК-16</Speaker>||:Проще говоря, ты выглядишь слишком ненадёжно, мистер J.
+NPC-Leone(0)<Speaker>Леоне</Speaker>||:...Есть третий вариант? Дайте мне кого-нибудь другого!
+NPC-Keven(2)<Speaker>J</Speaker>||:Что?!
+()<Speaker></Speaker>||:J чешет затылок. У него такое чувство, что его здесь ни во что не ставят.
+NPC-Leone(0)<Speaker>Леоне</Speaker>||:Он уже с самого начала выглядит как посмешище... Вдобавок ко всему, он ещё более избитый, чем я! +Госбез настолько в отчаянии?! Вы вообще пытаетесь меня защитить?!
+NPC-Keven(2)<Speaker>J</Speaker>||:Эй, имей совесть! Я только что потерял подчинённого, который был мне как младший брат. Я всё ещё выполняю свой долг, несмотря на физическую и моральную травму! +Мне плевать, какую сделку Анже заключила с какой-то шишкой, но мне пришлось биться не на жизнь, а на смерть с высшим руководством Галатеи ради тебя! +Ты хоть представляешь, сколько трудов стоило протащить наших людей сюда?!
+NPC-Leone(0)<Speaker>Леоне</Speaker>||:Только неудачники продолжают трепаться о том, как тяжело они вкалывают. +И какая от этого польза, если меня в итоге ранят, верно?
+NPC-Keven(2)<Speaker>J</Speaker>||:Чего?!
+RPK16(4)<Speaker>РПК-16</Speaker>||:Мистер J.
+NPC-Keven(2)<Speaker>J</Speaker>||:Что опять?! Мне нужно проучить эту тупую учёную!
+RPK16(4)<Speaker>РПК-16</Speaker>||:Они здесь.
+NPC-Keven(1)<Speaker>J</Speaker>||<BGM>BGM_Empty</BGM>:...Что?
+()<Speaker></Speaker>||<震屏3><BGM>10230</BGM><SE1>Explode</SE1>:Снаружи гремит мощный взрыв ровно в тот момент, когда РПК-16 заканчивает фразу.
+NPC-Leone(0)<Speaker>Леоне</Speaker><Shake>0.1</Shake>||:Ч-Что происходит?!
+()<Speaker></Speaker>||:Леоне подпрыгивает, как испуганная кошка.
+NPC-Keven(2)<Speaker>J</Speaker>||:Эй! Доложи обстановку!
+()<Speaker>Агент Штази</Speaker>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Парадеус здесь!</color> +<color=#00CCFF>Их ведёт чёрная Нито</color>
+()<Speaker></Speaker>||<SE1>AVG_The_Division_Flash_Bomb_Explosion</SE1><SE1>AVG_whitenoise</SE1>:Очередной взрыв обрывает связь. J вырывает наушник и передёргивает затвор.
+NPC-Keven(1)<Speaker>J</Speaker>||:Ублюдки...
+RPK16(0)<Speaker>РПК-16</Speaker>||:Они всё-таки пришли.
+NPC-Leone(0)<Speaker>Леоне</Speaker>||:Ч-Что...?
+()<Speaker></Speaker>||:Наглость Леоне испаряется мгновенно.
+NPC-Leone(0)<Speaker>Леоне</Speaker>||:Защити меня! Ты же обещала, да?! +Я не хочу сдохнуть в этой богом забытой дыре!
+NPC-Keven(2)<Speaker>J</Speaker>||:Знаю!
+()<Speaker></Speaker>||:J огрызается на Леоне, вылетает из комнаты и с грохотом захлопывает дверь.
+RPK16(3)<Speaker>РПК-16</Speaker>||:Ситуация выглядит не очень хорошо.
+RPK16(3);NPC-Leone(0)<Speaker>Леоне</Speaker>||:Что... О-Откуда ты знаешь? +Разве Штази не прислала кучу людей?
+RPK16(3)<Speaker>РПК-16</Speaker>;NPC-Leone(0)||:Во-первых, из связи мистера J предельно ясно, что Парадеус здесь большими силами. Ты сама слышала. +Во-вторых, людские солдаты не ровня силам Парадеус, тем более когда их ведёт Нито. У кукол санатория приличные характеристики, но ни у одной нет боевого опыта, чтобы с ними тягаться. +И наконец, с тех пор как мы потеряли мистера Лайта, мистер J сам не свой. По сути, сейчас он не годится для командования.
+NPC-Leone(0)<Speaker>Леоне</Speaker>||:Ч...Что?! +Тогда... Тогда что нам делать?!
+()<Speaker></Speaker>||<SE1>Explode</SE1><震屏3>:Словно по заказу, снаружи снова гремит взрыв... На этот раз гораздо ближе. +Паника Леоне, похоже, пересилила страх перед РПК-16 — она вцепляется в куклу.
+RPK16(4)<Speaker>РПК-16</Speaker>||:Судя по их темпу... Им понадобится максимум пять минут, чтобы добраться сюда. +Они используют взрывчатку средь бела дня. +Радуйся, мисс Леоне. Тебе оказывают VIP-приём, которого не удостоилась даже Анже.
+NPC-Leone(0)<Speaker>Леоне</Speaker>||:О чём ты вообще?! +Я... Я согласилась работать с вами только чтобы выжить! +Где Анжелия?! Тащи эту женщину сюда немедленно! Вас же четверо?!
+()<Speaker></Speaker>||:Леоне в отчаянии мечется по комнате с явной истерикой — последняя нить рассудка вот-вот оборвётся.
+RPK16(5)<Speaker>РПК-16</Speaker>||:...Всё верно.
+()<Speaker></Speaker>||:РПК-16 отвечает успокаивающим голосом.
+RPK16(5)<Speaker>РПК-16</Speaker>||:Моя задача — уберечь тебя любой ценой. +Мисс Леоне... +Бежим?
+NPC-Leone(0)<Speaker>Леоне</Speaker>||:...Бежим?
+()<Speaker></Speaker>||:Леоне замирает и недоверчиво таращится на РПК-16.
+RPK16(5)<Speaker>РПК-16</Speaker>||:Да.
+()<Speaker></Speaker>||:РПК-16 улыбается. В глазах Леоне этот дьявол вполне может сойти за ангела, явившегося её спасти.
 ()<Speaker></Speaker>||:
 ()||<黑点1><BIN>10</BIN>:
