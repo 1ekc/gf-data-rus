@@ -1,171 +1,171 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker></Speaker>||<黑屏2><BIN>276</BIN><BGM>BGM_Room</BGM>:... +Ange's temporary hideout.
-NPC-Ange(6)<Speaker>Анже</Speaker>||:...Well?
-NPC-Ange(6);NPC-Light(1)<Speaker>Лайт</Speaker>||:It's no good. +J ran the DNA samples we collected through our database but there wasn't a single match. +All their criminal records are clean, and they have no medical history on file. +I'm afraid...they're unregistered population from the Yellow Zone.
-NPC-Ange(6)<Speaker>Анже</Speaker>;NPC-Light(1)||:What about the two Nyto bodies?
-NPC-Ange(6);NPC-Light(1)<Speaker>Лайт</Speaker>||:They have been inspected and an autopsy is underway. +But...we haven't discovered anything worth mentioning.
-NPC-Ange(6)<Speaker>Анже</Speaker>;NPC-Light(1)||:...Has Gray been found yet?
-NPC-Ange(6);NPC-Light(1)<Speaker>Лайт</Speaker>||:We are not authorized to place her under investigation. The evidence we've gathered so far isn't enough to threaten her. +I've tried to track down some of the security guards who were present at the storage facility the day before yesterday, but they have all gone missing. +They are most probably...
-NPC-Ange(4)<Speaker>Анже</Speaker>;NPC-Light(1)||:Silenced... +This woman is utterly ruthless.
-()<Speaker></Speaker>||:Ange grits her teeth. She has been going at it wrong since the very beginning. +Gray will go to any lengths to achieve her aim. It won't be so easy to get her hands on this woman.
-NPC-Ange(6)<Speaker>Анже</Speaker>||:So basically, we don't know where she is right now, yeah?
-NPC-Light(0)<Speaker>Лайт</Speaker>||:...That's right. +The media have found out about the attack on the sanatorium and investigated the scene. +Gray herself has not appeared to address the incident so far. +Some people are speculating that she's been abducted... But even if she shows herself, we can't really do anything to her.
-()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1>:Slam! +Ange kicks the leg of her table furiously, scattering everything onto the floor.
-NPC-Light(1)<Speaker>Лайт</Speaker>||:...Since the surveillance system was sabotaged at the crime scene, we don't know how the white Nyto managed to kill Leone. +By the time AK-15 found her, she had already committed suicide, so that doesn't lead us anywhere.
-NPC-Ange(4)<Speaker>Анже</Speaker>||:In other words, I have no more cards to play, huh?
-()<Speaker></Speaker>||:Ange's fist is clenched nearly tight enough to crush her own phalanges. She stares at the mess lying on the floor with her jaws locked and her mind racing.
+()<Speaker></Speaker>||<黑屏2><BIN>276</BIN><BGM>BGM_Room</BGM>:... +Временное убежище Анже.
+NPC-Ange(6)<Speaker>Анже</Speaker>||:...Ну?
+NPC-Ange(6);NPC-Light(1)<Speaker>Лайт</Speaker>||:Бесполезно. +Джей прогнала образцы ДНК, которые мы собрали, через нашу базу данных, но ни одного совпадения. +У всех чистая криминальная история, и никаких медицинских записей. +Боюсь... это незарегистрированное население из Желтой зоны.
+NPC-Ange(6)<Speaker>Анже</Speaker>;NPC-Light(1)||:А два тела Нито?
+NPC-Ange(6);NPC-Light(1)<Speaker>Лайт</Speaker>||:Их осмотрели, вскрытие уже идет. +Но... мы не нашли ничего стоящего упоминания.
+NPC-Ange(6)<Speaker>Анже</Speaker>;NPC-Light(1)||:...Грей уже нашли?
+NPC-Ange(6);NPC-Light(1)<Speaker>Лайт</Speaker>||:У нас нет полномочий начинать расследование против нее. Собранных доказательств пока недостаточно, чтобы ей угрожать. +Я пыталась найти охранников, что были на складе позавчера, но они все пропали. +Скорее всего, их...
+NPC-Ange(4)<Speaker>Анже</Speaker>;NPC-Light(1)||:Заткнули... +Эта женщина абсолютно безжалостна.
+()<Speaker></Speaker>||:Анже стискивает зубы. Она с самого начала шла не тем путем. +Грей пойдет на все ради своей цели. Так просто эту женщину голыми руками не взять.
+NPC-Ange(6)<Speaker>Анже</Speaker>||:То есть, по сути, мы не знаем, где она сейчас, так?
+NPC-Light(0)<Speaker>Лайт</Speaker>||:...Верно. +СМИ пронюхали о нападении на санаторий и осмотрели место. +Сама Грей до сих пор не появилась, чтобы прокомментировать инцидент. +Кто-то предполагает, что ее похитили... Но даже если она объявится, мы вряд ли что-то сможем ей предъявить.
+()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1>:Хлоп! +Анже в ярости пинает ножку стола, разбрасывая все по полу.
+NPC-Light(1)<Speaker>Лайт</Speaker>||:...Раз систему наблюдения на месте преступления саботировали, мы не знаем, как белая Нито сумела убить Леоне. +К тому времени, как AK-15 нашла ее, она уже покончила с собой, так что это никуда нас не ведет.
+NPC-Ange(4)<Speaker>Анже</Speaker>||:Иными словами, у меня больше нет козырей, да?
+()<Speaker></Speaker>||:Кулак Анже сжат так, что, кажется, вот-вот раздробит собственные фаланги. Она смотрит на бардак на полу, стиснув челюсти, мысли несутся галопом.
 ()||<黑屏1>:
-()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:Leone is dead; Gray is missing; the killer is conveniently out of the picture... All her leads turn into dead ends. +She was hoping she could find out more from Gray, but that woman is more tight-lipped than she thought. +Other than her connection with Morridow, Gray didn't reveal much about herself...
-()<Speaker></Speaker>||<SE1>AVG_20Winter_Knife_Whoosh</SE1><common_effect>%%code=CJ_zidan%%</common_effect>:...Morridow?
-NPC-Ange()<Speaker></Speaker>||<SE1>ClothingUp</SE1><BIN>276</BIN>:Ange suddenly jumps to her feet.
-NPC-Light(2)<Speaker>Лайт</Speaker>||:Miss Ange?
-NPC-Ange(4)<Speaker>Анже</Speaker>||:12, get me the Commander! +I need to see Morridow!
-RPK16(4)<Speaker>RPK-16</Speaker>||:No problem~ AK-12 at your service~
+()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:Леоне мертва; Грей пропала; убийца так удобно вышла из игры... Все ниточки обрываются в тупик. +Она надеялась вытянуть больше из Грей, но эта женщина оказалась куда скрытнее, чем думалось. +Кроме связи с Морридоу, Грей почти ничего о себе не выдала...
+()<Speaker></Speaker>||<SE1>AVG_20Winter_Knife_Whoosh</SE1><common_effect>%%code=CJ_zidan%%</common_effect>:...Морридоу?
+NPC-Ange()<Speaker></Speaker>||<SE1>ClothingUp</SE1><BIN>276</BIN>:Анже внезапно вскакивает на ноги.
+NPC-Light(2)<Speaker>Лайт</Speaker>||:Мисс Анже?
+NPC-Ange(4)<Speaker>Анже</Speaker>||:12-я, свяжи меня с Командиром! +Мне нужно увидеть Морридоу!
+RPK16(4)<Speaker>RPK-16</Speaker>||:Без проблем~ AK-12 к твоим услугам~
 NPC-Ange(6)<Speaker>Анже</Speaker>||:...
-()<Speaker></Speaker>||:AK-12... +Ange opens her mouth, but is then at a loss for words.
-NPC-Ange(6)<Speaker>Анже</Speaker>||:...Contact the Commander, RPK. +We need to talk.
-RPK16(4)<Speaker>RPK-16</Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:On it. The line is connected.
-RPK16(0)<Speaker>RPK-16</Speaker>||<SE1>AVG_tele_connect</SE1>:Hello? Commander? Are you there? +Our boss wants to talk to you.
-()<Speaker>Командир</Speaker>||:<color=#00CCFF>RPK? Is Ange looking for me?</color> +<color=#00CCFF>I'm currently...</color>
-NPC-Ange(7)<Speaker>Анже</Speaker>||:Commander.
-NPC-Ange(7)<Speaker>Командир</Speaker>||:<color=#00CCFF>Ange?</color>
-NPC-Ange(7)<Speaker>Анже</Speaker>||:Good afternoon, Commander... How are things on your end?
-NPC-Ange(7)<Speaker>Командир</Speaker>||:<color=#00CCFF>Going well, I guess. We just found a lead.</color> +<color=#00CCFF>How about you?</color>
-NPC-Ange(7)<Speaker>Анже</Speaker>||:...Humph, I'm getting by. +Actually, I have a favor to ask of you.
-NPC-Ange(7)<Speaker>Командир</Speaker>||:<color=#00CCFF>Why so formal? Just ask.</color>
-NPC-Ange(7)<Speaker>Анже</Speaker>||:Morridow—that Nyto. Is she still with you?
-NPC-Ange(7)<Speaker>Командир</Speaker>||:<color=#00CCFF>Morridow... You mean Machlian? Yeah, she is.</color>
-NPC-Ange(7)<Speaker>Анже</Speaker>||:Have you gotten anything out of her?
-NPC-Ange(7)<Speaker>Командир</Speaker>||:<color=#00CCFF>Hm? Haven't I told you already?</color>
-NPC-Ange(7)<Speaker>Анже</Speaker>||:...So did you not learn anything new after that?
-NPC-Ange(7)<Speaker>Командир</Speaker>||:<color=#00CCFF>Nothing worth mentioning for the moment, or at least nothing worth bothering you over.</color>
-NPC-Ange(7)<Speaker>Анже</Speaker>||:You need to pick up the pace. +I've told you before, Morridow is very crafty. +She's stalling for time. You should be able to tell.
-NPC-Ange(7)<Speaker>Командир</Speaker>||:<color=#00CCFF>Yeah, I'm prepared for that.</color>+<color=#00CCFF>But this is Machlian, a completely different person from Morridow altogether.</color>
-NPC-Ange(6)<Speaker>Анже</Speaker>||:...Do you really believe that?
-NPC-Ange(6)<Speaker>Командир</Speaker>||:<color=#00CCFF>Yes, I believe she is not the person you're talking about.</color>
-NPC-Ange(6)<Speaker>Анже</Speaker>||:Forget it... Who cares what she's called. +I have some questions for her. Send her to me.
-NPC-Ange(6)<Speaker>Командир</Speaker>||:<color=#00CCFF>You have something to ask her?</color> +<color=#00CCFF>But I've told you everything she knows.</color>
-NPC-Ange(4)<Speaker>Анже</Speaker>||:Then she must be hiding something! +... I don't have time to waste on this bullshit! +What are you going to do? Do you believe me or her?
-NPC-Ange(4)<Speaker>Командир</Speaker>||:<color=#00CCFF>Calm down, Ange.</color> +<color=#00CCFF>I know what you want, but I can't do that right now.</color> +<color=#00CCFF>She revealed something about a medicine that's very effective against ELID, and we're handling it right now.</color>
-NPC-Ange(6)<Speaker>Анже</Speaker>||:An ELID medicine?
-NPC-Ange(6)<Speaker>Командир</Speaker>||:<color=#00CCFF>She told me about a research on radiation sickness therapy and certain drug samples.</color> +<color=#00CCFF>If I can get my hands on them, we'll be able to help a lot of people.</color>
-NPC-Ange(6)<Speaker>Анже</Speaker>||:You actually believe that rubbish?
-NPC-Ange(6)<Speaker>Командир</Speaker>||:<color=#00CCFF>I'm not certain either, but it's worth a try. If such a medicine really does exist...</color>
-NPC-Ange(6)<Speaker>Анже</Speaker>||:You can save your precious little adjutant?
-NPC-Ange(6)<Speaker>Командир</Speaker>||:<color=#00CCFF>...!</color> +<color=#00CCFF>No, this isn't just for Kalina's sake...</color>
-NPC-Ange(6)<Speaker>Анже</Speaker>||:Enough! It has nothing to do with me. +All I'm asking is if you can send her over.
-NPC-Ange(6)<Speaker>Командир</Speaker>||:<color=#00CCFF>...I can't do that right now.</color>
+()<Speaker></Speaker>||:AK-12... +Анже открывает рот, но не находит слов.
+NPC-Ange(6)<Speaker>Анже</Speaker>||:...Свяжи меня с Командиром, RPK. +Нам надо поговорить.
+RPK16(4)<Speaker>RPK-16</Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Уже. Линия подключена.
+RPK16(0)<Speaker>RPK-16</Speaker>||<SE1>AVG_tele_connect</SE1>:Алло? Командир? Ты на месте? +Наш босс хочет с тобой поговорить.
+()<Speaker>Командир</Speaker>||:<color=#00CCFF>RPK? Анже меня ищет?</color> +<color=#00CCFF>Я сейчас...</color>
+NPC-Ange(7)<Speaker>Анже</Speaker>||:Командир.
+NPC-Ange(7)<Speaker>Командир</Speaker>||:<color=#00CCFF>Анже?</color>
+NPC-Ange(7)<Speaker>Анже</Speaker>||:Добрый день, Командир... Как у тебя дела?
+NPC-Ange(7)<Speaker>Командир</Speaker>||:<color=#00CCFF>Идут неплохо, пожалуй. Только что нашли зацепку.</color> +<color=#00CCFF>А у тебя?</color>
+NPC-Ange(7)<Speaker>Анже</Speaker>||:...Хм, держусь. +Вообще, у меня к тебе просьба.
+NPC-Ange(7)<Speaker>Командир</Speaker>||:<color=#00CCFF>К чему формальности? Говори.</color>
+NPC-Ange(7)<Speaker>Анже</Speaker>||:Морридоу — та Нито. Она все еще у тебя?
+NPC-Ange(7)<Speaker>Командир</Speaker>||:<color=#00CCFF>Морридоу... Ты имеешь в виду Махлиан? Да, у меня.</color>
+NPC-Ange(7)<Speaker>Анже</Speaker>||:Ты что-нибудь из нее вытянул?
+NPC-Ange(7)<Speaker>Командир</Speaker>||:<color=#00CCFF>Хм? Разве я тебе уже не говорил?</color>
+NPC-Ange(7)<Speaker>Анже</Speaker>||:...То есть после того ничего нового не узнал?
+NPC-Ange(7)<Speaker>Командир</Speaker>||:<color=#00CCFF>Пока ничего стоящего упоминания, во всяком случае, ничего, что стоило бы тебя беспокоить.</color>
+NPC-Ange(7)<Speaker>Анже</Speaker>||:Тебе надо ускориться. +Я уже говорила, Морридоу очень хитра. +Она тянет время. Ты должен это понимать.
+NPC-Ange(7)<Speaker>Командир</Speaker>||:<color=#00CCFF>Да, я к этому готов.</color>+<color=#00CCFF>Но это Махлиан — совершенно другой человек, не Морридоу.</color>
+NPC-Ange(6)<Speaker>Анже</Speaker>||:...Ты правда в это веришь?
+NPC-Ange(6)<Speaker>Командир</Speaker>||:<color=#00CCFF>Да, я верю, что она не тот человек, о котором ты говоришь.</color>
+NPC-Ange(6)<Speaker>Анже</Speaker>||:Забудь... Кого волнует, как ее зовут. +У меня к ней есть вопросы. Пришли ее ко мне.
+NPC-Ange(6)<Speaker>Командир</Speaker>||:<color=#00CCFF>У тебя есть к ней вопросы?</color> +<color=#00CCFF>Но я тебе уже все рассказал, что она знает.</color>
+NPC-Ange(4)<Speaker>Анже</Speaker>||:Значит, она что-то скрывает! +... У меня нет времени тратить его на эту чушь! +Что ты собираешься делать? Ты мне веришь или ей?
+NPC-Ange(4)<Speaker>Командир</Speaker>||:<color=#00CCFF>Успокойся, Анже.</color> +<color=#00CCFF>Я знаю, чего ты хочешь, но сейчас я не могу этого сделать.</color> +<color=#00CCFF>Она раскрыла информацию о лекарстве, очень эффективном против ЭЛИД, и мы сейчас этим занимаемся.</color>
+NPC-Ange(6)<Speaker>Анже</Speaker>||:Лекарство от ЭЛИД?
+NPC-Ange(6)<Speaker>Командир</Speaker>||:<color=#00CCFF>Она рассказала мне об исследовании терапии лучевой болезни и некоторых образцах препаратов.</color> +<color=#00CCFF>Если я смогу их достать, мы сможем помочь многим людям.</color>
+NPC-Ange(6)<Speaker>Анже</Speaker>||:Ты правда веришь в эту чушь?
+NPC-Ange(6)<Speaker>Командир</Speaker>||:<color=#00CCFF>Я тоже не уверен, но попробовать стоит. Если такое лекарство действительно существует...</color>
+NPC-Ange(6)<Speaker>Анже</Speaker>||:Ты сможешь спасти свою драгоценную адъютантшу?
+NPC-Ange(6)<Speaker>Командир</Speaker>||:<color=#00CCFF>...!</color> +<color=#00CCFF>Нет, это не только ради Калины...</color>
+NPC-Ange(6)<Speaker>Анже</Speaker>||:Хватит! Меня это не касается. +Я лишь спрашиваю, можешь ли ты её прислать.
+NPC-Ange(6)<Speaker>Командир</Speaker>||:<color=#00CCFF>...Сейчас я не могу этого сделать.</color>
 NPC-Ange(6)<Speaker>Анже</Speaker>||:...
-NPC-Ange(6)<Speaker>Командир</Speaker>||:<color=#00CCFF>Ange...</color>
-NPC-Ange(4)<Speaker>Анже</Speaker>||<BGM>BGM_Empty</BGM><震屏3><SE1>AVG_Door_Hit</SE1>:<Size=60>What the FUCK is wrong with you?!</Size> +How many times do I have to tell you?! Morridow excels in disguise and deception! +And now you believe everything she says? +Are you just going to ignore all my warnings?!
-NPC-Ange(4)<Speaker>Командир</Speaker>||:<color=#00CCFF>She is not Morridow!</color> +<color=#00CCFF>...Look, are you having some difficulties?</color> +<color=#00CCFF>We can talk later. Once things are settled on my end, we can pick a place and meet.</color> +<color=#00CCFF>I'll be able to explain everything then!</color>
-NPC-Ange(4)<Speaker>Анже</Speaker>||:Ha! Oh yes, she's Machlian, yeah? You'd rather believe all that crap she's spewing. You think Kalina's life is more important than tens of thousands of Berlin citizens? Are you out of your damn mind?!
-NPC-Ange(4)<Speaker>Командир</Speaker>||:<color=#00CCFF>I'm not!</color>
+NPC-Ange(6)<Speaker>Командир</Speaker>||:<color=#00CCFF>Анже...</color>
+NPC-Ange(4)<Speaker>Анже</Speaker>||<BGM>BGM_Empty</BGM><震屏3><SE1>AVG_Door_Hit</SE1>:<Size=60>Какого ЧЁРТА с тобой не так?!</Size> +Сколько раз тебе повторять?! Морридоу мастер маскировки и обмана! +И теперь ты веришь всему, что она говорит? +Ты просто собираешься игнорировать все мои предупреждения?!
+NPC-Ange(4)<Speaker>Командир</Speaker>||:<color=#00CCFF>Она не Морридоу!</color> +<color=#00CCFF>...Слушай, у тебя какие-то проблемы?</color> +<color=#00CCFF>Поговорим позже. Как только улажу дела на своей стороне, выберем место и встретимся.</color> +<color=#00CCFF>Тогда я смогу всё объяснить!</color>
+NPC-Ange(4)<Speaker>Анже</Speaker>||:Ха! Ах да, она же Махлиан, верно? Ты скорее поверишь во весь тот бред, что она несёт. Думаешь, жизнь Калины важнее десятков тысяч жителей Берлина? Ты совсем с ума сошёл?!
+NPC-Ange(4)<Speaker>Командир</Speaker>||:<color=#00CCFF>Нет!</color>
 NPC-Ange(6)<Speaker>Анже</Speaker>||:...
-NPC-Ange(6)<Speaker>Командир</Speaker>||:<color=#00CCFF>...The Earl allowed me to handle Machlian as I see fit, and I've done exactly that.</color>
-NPC-Ange(6)<Speaker>Анже</Speaker>||:So you're pulling his rank on me now, is that it?
-NPC-Ange(6)<Speaker>Командир</Speaker>||:<color=#00CCFF>That's not my intention.</color>
-NPC-Ange(4)<Speaker>Анже</Speaker>||:Fine... Fine. I get it. +Suit yourself!
-NPC-Ange(4)<Speaker>Командир</Speaker>||:<color=#00CCFF>...I'm sorry, but I think you need to calm down a little.</color> +<color=#00CCFF>We'll talk later. Once I'm finished here, I'll call you again.</color>
-()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:【Call ended】
-()<Speaker></Speaker>||<SE1>AVG_21Winter_Phone_Crash</SE1>:Thud! +Ange hurls her communicator at the wall.
-RPK16(4)<Speaker>RPK-16</Speaker>||:That's expensive.
-NPC-Light(2)<Speaker>Лайт</Speaker>||:Miss Ange...
-()<Speaker></Speaker>||:Light opens his mouth seemingly hoping to pacify Ange, but decided against it. +He knows it isn't in his place to say anything right now.
-NPC-Ange(4)<Speaker>Анже</Speaker>||:Goddammit...
-()<Speaker></Speaker>||:...This hits different. +...This is not like being betrayed by Hopps, Morridow, or anyone else. +Ange never thought the Commander would let her down. +Ange's reason tells her that this isn't exactly betrayal. +But...she is still reeling with disbelief.
-()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1><BGM>BGM_Empty</BGM>:Bam! +Ange hammers the table with her fist.
+NPC-Ange(6)<Speaker>Командир</Speaker>||:<color=#00CCFF>...Граф позволил мне разобраться с Махлиан по своему усмотрению, и я именно так и поступил.</color>
+NPC-Ange(6)<Speaker>Анже</Speaker>||:Значит, теперь ты давишь на меня его званием, так?
+NPC-Ange(6)<Speaker>Командир</Speaker>||:<color=#00CCFF>Я не это имел в виду.</color>
+NPC-Ange(4)<Speaker>Анже</Speaker>||:Ладно... Ладно. Я поняла. +Делай как знаешь!
+NPC-Ange(4)<Speaker>Командир</Speaker>||:<color=#00CCFF>...Прости, но, думаю, тебе нужно немного успокоиться.</color> +<color=#00CCFF>Поговорим позже. Как закончу здесь, перезвоню.</color>
+()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:【Вызов завершён】
+()<Speaker></Speaker>||<SE1>AVG_21Winter_Phone_Crash</SE1>:Бах! +Анже швыряет коммуникатор в стену.
+RPK16(4)<Speaker>RPK-16</Speaker>||:Это дорого стоит.
+NPC-Light(2)<Speaker>Лайт</Speaker>||:Мисс Анже...
+()<Speaker></Speaker>||:Лайт открывает рот, словно надеясь успокоить Анже, но передумывает. +Он знает, что сейчас не вправе что-либо говорить.
+NPC-Ange(4)<Speaker>Анже</Speaker>||:Чёрт побери...
+()<Speaker></Speaker>||:...Это совсем другое. +...Это не то же самое, что предательство Хоппс, Морридоу или кого-либо ещё. +Анже и подумать не могла, что Командир её подведёт. +Разум Анже говорит ей, что это не совсем предательство. +Но...она всё ещё не может поверить.
+()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1><BGM>BGM_Empty</BGM>:Бам! +Анже бьёт кулаком по столу.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:...
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1><common_effect>%%code=AVG_ink4%%</common_effect>:...But what she said was also uncalled for. +Her agitation is causing her to make rash decisions... How could she take a cheap shot at the Commander with Kalina's condition? +Calm down. She needs to calm down... +...
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1><common_effect>%%code=AVG_ink4%%</common_effect>:...Но и её слова были неуместны. +Волнение толкает её на опрометчивые решения... Как она могла ударить Командира по больному, зная о состоянии Калины? +Успокойся. Ей нужно успокоиться... +...
 ()||<黑屏1>:
-()<Speaker>Анже</Speaker>||<黑屏2><BIN>9</BIN>:Gri...
-()<Speaker>RPK-16</Speaker>||:Ange?
-()<Speaker>Анже</Speaker>||:Griffin.
-()<Speaker></Speaker>||<BIN>276</BIN><BGM>10106</BGM>:Ange looks up.
-NPC-Ange(6)<Speaker>Анже</Speaker>||:The Commander brought up the Earl, yeah? +That's right... Considering the present state of affairs, that guy should be showing himself pretty soon.
-NPC-Ange(6);RPK16(0)<Speaker>RPK-16</Speaker>||:Isn't he busy with more important matters?
-NPC-Ange(6)<Speaker>Анже</Speaker>;RPK16(0)||:What could be more important than stopping terrorist attacks?! He was totally screwing with me!
-RPK16(4)<Speaker>RPK-16</Speaker>||:Ange...
-()<Speaker></Speaker>||:RPK-16 blinks.
-RPK16(4)<Speaker>RPK-16</Speaker>||:You need to calm down. +If AK-12 were here, I'm sure that's what she'd say.
-NPC-Ange(6)<Speaker>Анже</Speaker>;RPK16(4)||:If 12 were here, she'd already be dialing the Earl's number.
-NPC-Ange(6);RPK16(4)<Speaker>RPK-16</Speaker>||:...Unfortunately, I don't have his contact details. +Actually, none of us do. Communication with him has always been one-sided. +We can't get in touch with him.
-NPC-Ange(6)<Speaker>Анже</Speaker>||:Light?
-NPC-Ange(6);NPC-Light(0)<Speaker>Лайт</Speaker>||:Miss RPK is right. +We're also only taking orders from above. +Even J doesn't know where these orders come from. +Our superior won't tell us either... Agents' rules.
-NPC-Ange(6)<Speaker>Анже</Speaker>;NPC-Light(0)||:...You have a point. Why did I even bother asking you? +I'm really at my wit's end here.
-()<Speaker></Speaker>||<SE1>AVG_doorknock_wood</SE1>:Ange taps the table softly. Her fury has slowly subsided as she appears to be deep in thought again.
-NPC-Ange(6)<Speaker>Анже</Speaker>||:Athena's Owl...
-NPC-Light(2)<Speaker>Лайт</Speaker>||:What?
-NPC-Ange(6)<Speaker>Анже</Speaker>;NPC-Light(2)||:That's the bar where we first met. +It's also where I met the Commander.
-NPC-Ange(6);NPC-Light(0)<Speaker>Лайт</Speaker>||:The one in the Old Town district? That is quite out of the way. +It does make for the perfect place for secret meetings.
-NPC-Ange(6)<Speaker>Анже</Speaker>||:It's not that simple... The Earl owns that place. +The entire bar is under his control. In other words, that's where we'll find him.
-()<Speaker></Speaker>||:Ange gets up and starts pacing back and forth.
-NPC-Ange(6)<Speaker>Анже</Speaker>||:That's right... We're setting off now. +I need to see the Earl. +I'm going to ask him what exactly he's planning to do.
-RPK16(0)<Speaker>RPK-16</Speaker>||:I don't believe this is wise... +Ange, surely you know that we're just pawns in his game of chess. +No one will ever blame a chess piece for its mistake; they'd just laugh at the player for making a bad move. +You've already done all that you can. It might not be a bad idea to just wait and see for now.
-NPC-Ange(6)<Speaker>Анже</Speaker>;RPK16(0)||:Just doing "all I can" means nothing, RPK. +What I need is results... So long as I'm still on my feet, I will never just watch while things unfold. +If I were content with being a chess piece and letting these bigwigs push me around... +How would I be any different from Yegor?
-NPC-Ange(6);RPK16(0)<Speaker>RPK-16</Speaker>||:Captain Yegor's final struggle did not change his fate as a chess piece.
-NPC-Ange(6)<Speaker>Анже</Speaker>;RPK16(0)||:He simply lost, but at least he tried. +I beat him. If even he tried to fight back, then that's also the least I can do.
-RPK16(5)<Speaker>RPK-16</Speaker>||:No wonder we're called Task Force DEFY~
-()<Speaker></Speaker>||:RPK-16 smiles sagely. She shakes her head and stops trying to talk Ange into changing her mind.
-NPC-Ange(6)<Speaker>Анже</Speaker>||:Now that we're all in agreement, get 15 and 94 here. +Light, you're also coming with me.
-NPC-Light(0)<Speaker>Лайт</Speaker>||:Right.
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Ange takes her coat off its hanger and flings it over her shoulders, then makes for the door with determination in her eyes.
+()<Speaker>Анже</Speaker>||<黑屏2><BIN>9</BIN>:Гри...
+()<Speaker>RPK-16</Speaker>||:Анже?
+()<Speaker>Анже</Speaker>||:Грифон.
+()<Speaker></Speaker>||<BIN>276</BIN><BGM>10106</BGM>:Анже поднимает голову.
+NPC-Ange(6)<Speaker>Анже</Speaker>||:Командир упомянул Графа, да? +Точно... Учитывая текущее положение дел, этот тип должен скоро объявиться.
+NPC-Ange(6);RPK16(0)<Speaker>RPK-16</Speaker>||:Разве он не занят более важными делами?
+NPC-Ange(6)<Speaker>Анже</Speaker>;RPK16(0)||:Что может быть важнее предотвращения терактов?! Он просто водил меня за нос!
+RPK16(4)<Speaker>RPK-16</Speaker>||:Анже...
+()<Speaker></Speaker>||:RPK-16 моргает.
+RPK16(4)<Speaker>RPK-16</Speaker>||:Тебе нужно успокоиться. +Если бы AK-12 была здесь, она бы наверняка так сказала.
+NPC-Ange(6)<Speaker>Анже</Speaker>;RPK16(4)||:Если бы 12-я была здесь, она бы уже набирала номер Графа.
+NPC-Ange(6);RPK16(4)<Speaker>RPK-16</Speaker>||:...К сожалению, у меня нет его контактов. +Вообще ни у кого из нас. Связь с ним всегда была односторонней. +Мы не можем с ним связаться.
+NPC-Ange(6)<Speaker>Анже</Speaker>||:Лайт?
+NPC-Ange(6);NPC-Light(0)<Speaker>Лайт</Speaker>||:Мисс RPK права. +Мы тоже получаем приказы только сверху. +Даже J не знает, откуда они исходят. +Наше начальство тоже не скажет... Правила агентов.
+NPC-Ange(6)<Speaker>Анже</Speaker>;NPC-Light(0)||:...Ты прав. Зачем я вообще у вас спрашивала? +Я совсем уже голову потеряла.
+()<Speaker></Speaker>||<SE1>AVG_doorknock_wood</SE1>:Анже тихо стучит по столу. Её ярость постепенно утихает, и она, кажется, снова погружается в раздумья.
+NPC-Ange(6)<Speaker>Анже</Speaker>||:Сова Афины...
+NPC-Light(2)<Speaker>Лайт</Speaker>||:Что?
+NPC-Ange(6)<Speaker>Анже</Speaker>;NPC-Light(2)||:Это бар, где мы впервые встретились. +Там же я познакомилась с Командиром.
+NPC-Ange(6);NPC-Light(0)<Speaker>Лайт</Speaker>||:Тот, что в районе Старого города? Довольно далеко. +Идеальное место для тайных встреч.
+NPC-Ange(6)<Speaker>Анже</Speaker>||:Всё не так просто... Граф владеет этим местом. +Весь бар под его контролем. Другими словами, там мы его и найдём.
+()<Speaker></Speaker>||:Анже встаёт и начинает расхаживать взад-вперёд.
+NPC-Ange(6)<Speaker>Анже</Speaker>||:Верно... Мы выступаем прямо сейчас. +Мне нужно увидеть Графа. +Я собираюсь спросить его, что именно он задумал.
+RPK16(0)<Speaker>RPK-16</Speaker>||:Не думаю, что это разумно... +Анже, ты же понимаешь, что мы всего лишь пешки в его шахматной партии. +Никто не станет винить фигуру за ошибку; просто посмеются над игроком, сделавшим неудачный ход. +Ты уже сделала всё, что могла. Возможно, сейчас не худшая идея — просто подождать и посмотреть, как всё обернётся.
+NPC-Ange(6)<Speaker>Анже</Speaker>;RPK16(0)||:Просто "сделать всё, что могу" — это ничего не значит, RPK. +Мне нужен результат... Пока я стою на ногах, я никогда не буду просто наблюдать за развитием событий. +Если бы меня устраивало быть пешкой и позволять этим шишкам помыкать мной... +Чем бы я тогда отличалась от Егора?
+NPC-Ange(6);RPK16(0)<Speaker>RPK-16</Speaker>||:Последняя отчаянная попытка капитана Егора не изменила его судьбы как пешки.
+NPC-Ange(6)<Speaker>Анже</Speaker>;RPK16(0)||:Он просто проиграл, но хотя бы попытался. +Я его одолела. Если даже он пытался дать отпор, то это меньшее, что могу сделать и я.
+RPK16(5)<Speaker>RPK-16</Speaker>||:Недаром нас называют оперативной группой DEFY~
+()<Speaker></Speaker>||:RPK-16 мудро улыбается. Она качает головой и перестаёт пытаться переубедить Анже.
+NPC-Ange(6)<Speaker>Анже</Speaker>||:Раз мы все согласны, тащи сюда 15-ю и 94-ю. +Лайт, ты тоже идёшь со мной.
+NPC-Light(0)<Speaker>Лайт</Speaker>||:Есть.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Анже снимает пальто с вешалки, накидывает на плечи и решительно направляется к двери.
 ()||<黑屏1>:
 ()<Speaker>Анже</Speaker>||<BGM>BGM_Empty</BGM><黑屏2><BIN>9</BIN>:...
 ()||<黑屏1>:
-()<Speaker></Speaker>||<黑屏2><BIN>313</BIN><BGM>BGM_Brain</BGM>:"Athena's Owl".
-()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1>:Bam! +Ange slams her bionic fist down on the bar table, causing the wooden surface to crack.
-NPC-Ange(6)<Speaker>Анже</Speaker>||:Where is the Earl?
-()<Speaker>Бармен</Speaker>||:I don't know what you're talking about...
-NPC-Ange(6)<Speaker>Анже</Speaker>||:Don't play dumb. +I'm asking you—Where. Is. Griffin?
-()<Speaker></Speaker>||:The bar looks very different from Ange's two previous visits. +Apart from Ange, Light, and the DEFY Dolls, the only person in here is a member of the staff. +She was prepared to have Light send away all unrelated bystanders, but things appear to be much simpler. +Ange eyes the bartender before her and sneers.
-NPC-Ange(6)<Speaker>Анже</Speaker>||:Reaching for that gun under the counter? +Wanna bet which of us will get to it sooner?
+()<Speaker></Speaker>||<黑屏2><BIN>313</BIN><BGM>BGM_Brain</BGM>:"Сова Афины".
+()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1>:Бам! +Анже с размаху опускает бионический кулак на барную стойку — дерево трескается.
+NPC-Ange(6)<Speaker>Анже</Speaker>||:Где Граф?
+()<Speaker>Бармен</Speaker>||:Я не понимаю, о чём ты...
+NPC-Ange(6)<Speaker>Анже</Speaker>||:Не прикидывайся дураком. +Я спрашиваю — Где. Гриффин?
+()<Speaker></Speaker>||:Бар выглядит совсем не так, как в два предыдущих визита Анже. +Кроме Анже, Лайта и кукол DEFY, здесь только один сотрудник. +Она была готова приказать Лайту выставить всех посторонних, но всё оказалось куда проще. +Анже смотрит на бармена перед собой и усмехается.
+NPC-Ange(6)<Speaker>Анже</Speaker>||:Тянешься к пушке под стойкой? +Хочешь поспорить, кто из нас доберётся до неё первым?
 ()<Speaker>Бармен</Speaker>||:!
-NPC-Ange(6)<Speaker>Анже</Speaker>||:Listen here.
-()<Speaker></Speaker>||:Ange leans forward with her elbow planted on the counter.
-NPC-Ange(6)<Speaker>Анже</Speaker>||:This isn't anything personal, and I'm not here looking for trouble. +You've seen me before. I met the Earl here. +I just want to get in touch with him because there's is something important that I wish to discuss. +If I don't get to him fast enough, there could be catastrophic consequences that neither of us can live with. +Do you understand?
+NPC-Ange(6)<Speaker>Анже</Speaker>||:Слушай сюда.
+()<Speaker></Speaker>||:Анже наклоняется вперёд, упираясь локтем в стойку.
+NPC-Ange(6)<Speaker>Анже</Speaker>||:Это ничего личного, и я здесь не для того, чтобы искать неприятности. +Ты меня раньше видел. Я встречалась с Графом здесь. +Я просто хочу с ним связаться, потому что есть важный разговор. +Если я не доберусь до него достаточно быстро, последствия могут быть катастрофическими — такими, с которыми ни ты, ни я не сможем жить. +Понимаешь?
 ()<Speaker>Бармен</Speaker>||:...
-()<Speaker></Speaker>||:The bartender stares at Ange and shakes his head.
-()<Speaker>Бармен</Speaker>||:I have no idea what you're on about.
-NPC-Ange(6)<Speaker>Анже</Speaker>||:Well, this isn't going anywhere... 15?
-AK15(0)<Speaker>AK-15</Speaker>||:The hidden chamber is to the left. There is a massive empty space behind the second wine rack.
-()<Speaker>Бармен</Speaker>||:What...?!
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Whoosh! +The bartender blanches. With a whoosh, he lets go of the glass he's cleaning and reaches under his counter.
-()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1>:Crack! +But Ange is faster. Her powerful bionic arm punches right through the counter and grabs the pistol that is taped to the underside.
-NPC-Ange(7)<Speaker>Анже</Speaker>||<SE1>AVG_weapon_reload</SE1>:What did I tell you?
-()<Speaker>Бармен</Speaker>||:This...!
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Light swings himself over the counter and starts inspecting the location that AK-15 pointed out.
-NPC-Light(3)<Speaker>Лайт</Speaker>||<SE1>AVG_door_storehouse</SE1>:Found it.
-()<Speaker></Speaker>||:He pulls at a wine bottle that seems to be fixed to the rack and gives it a turn, and the rack retracts to reveal an opening in the wall.
-NPC-Ange(7)<Speaker>Анже</Speaker>||:How old-school... +If it weren't for 15, no one would've thought to look for this kind of mechanism.
-()<Speaker>Бармен</Speaker>||:You'll regret this.
-NPC-Ange(7)<Speaker>Анже</Speaker>||:I've been living in regret for many years. +Over all the things I didn't do.
-()<Speaker></Speaker>||<SE1>AVG_Punch_Hit</SE1>:Thud! +After knocking out the bartender with the butt of her gun, Ange follows Light into the secret passage.
+()<Speaker></Speaker>||:Бармен смотрит на Анже и качает головой.
+()<Speaker>Бармен</Speaker>||:Понятия не имею, о чём ты.
+NPC-Ange(6)<Speaker>Анже</Speaker>||:Что ж, так мы никуда не придём... 15-я?
+AK15(0)<Speaker>AK-15</Speaker>||:Тайная комната слева. За вторым винным стеллажом огромное пустое пространство.
+()<Speaker>Бармен</Speaker>||:Что...?!
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Вжух! +Бармен бледнеет. С шумом он выпускает стакан, который протирал, и тянется под стойку.
+()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1>:Хрусть! +Но Анже быстрее. Её мощная бионическая рука пробивает стойку и хватает пистолет, приклеенный к нижней стороне.
+NPC-Ange(7)<Speaker>Анже</Speaker>||<SE1>AVG_weapon_reload</SE1>:Что я тебе говорила?
+()<Speaker>Бармен</Speaker>||:Это...!
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Лайт перемахивает через стойку и начинает осматривать место, на которое указала AK-15.
+NPC-Light(3)<Speaker>Лайт</Speaker>||<SE1>AVG_door_storehouse</SE1>:Нашёл.
+()<Speaker></Speaker>||:Он тянет за винную бутылку, которая, похоже, закреплена на стеллаже, и поворачивает её — стеллаж отъезжает, открывая проём в стене.
+NPC-Ange(7)<Speaker>Анже</Speaker>||:Как по старинке... +Если бы не 15-я, никто бы и не додумался искать такой механизм.
+()<Speaker>Бармен</Speaker>||:Ты пожалеешь об этом.
+NPC-Ange(7)<Speaker>Анже</Speaker>||:Я живу с сожалениями много лет. +Обо всём, чего я не сделала.
+()<Speaker></Speaker>||<SE1>AVG_Punch_Hit</SE1>:Тук! +Оглушив бармена рукоятью пистолета, Анже следует за Лайтом в тайный проход.
 NPC-Light(0)<Speaker>Лайт</Speaker>||:...
-()<Speaker></Speaker>||:Light suddenly stops in his tracks.
-NPC-Ange(7)<Speaker>Анже</Speaker>||:What? Have you found a comms station?
-NPC-Light(0)<Speaker>Лайт</Speaker>||:No...but...
-()<Speaker></Speaker>||:Light looks hesitant.
-NPC-Ange(7)<Speaker>Анже</Speaker>||:What is it?
-()<Speaker></Speaker>||<SE1>AVG_20Winter_Gate_Close</SE1><BGM>BGM_Empty</BGM>:Ange has a bad feeling. +She brushes past Light and enters the hidden chamber.
+()<Speaker></Speaker>||:Лайт внезапно останавливается.
+NPC-Ange(7)<Speaker>Анже</Speaker>||:Что? Нашёл станцию связи?
+NPC-Light(0)<Speaker>Лайт</Speaker>||:Нет... но...
+()<Speaker></Speaker>||:Лайт выглядит неуверенно.
+NPC-Ange(7)<Speaker>Анже</Speaker>||:В чём дело?
+()<Speaker></Speaker>||<SE1>AVG_20Winter_Gate_Close</SE1><BGM>BGM_Empty</BGM>:У Анже плохое предчувствие. +Она проскальзывает мимо Лайта и входит в тайную комнату.
 NPC-Ange(6)<Speaker>Анже</Speaker>||:...
-()<Speaker></Speaker>||:Before Ange, a giant map of Berlin takes up an entire wall in the chamber. +Ange now understands why the bar isn't well-defended at all. +Other than the map on the wall, the hidden chamber is completely empty. +Has she come at a bad time, or did the Earl know she was coming?
+()<Speaker></Speaker>||:Перед Анже — гигантская карта Берлина, занимающая всю стену комнаты. +Теперь Анже понимает, почему бар совсем не охраняется. +Кроме карты на стене, тайная комната совершенно пуста. +Она пришла не вовремя, или Граф знал, что она придёт?
 NPC-Ange(6)<Speaker>Анже</Speaker>||:...
-()<Speaker></Speaker>||:No... +The Earl wasn't expecting her. +If he were, he wouldn't have left this behind. +Ange walks up to the wall and traces the roads with a finger. +Many intelligence officers must have gathered here in the past and created a large web using pins and strings. +She can still see the numerous marks they have left on the map.
-()<Speaker></Speaker>||:Her eyes fall on one particular spot on the map. +It is circled in red and labeled "Angelia".
-AN94(5)<Speaker>АН-94</Speaker>||:A luxury residential area? +Why is it labeled with your name?
-NPC-Ange(6)<Speaker>Анже</Speaker>||:...The mansion.
+()<Speaker></Speaker>||:Нет... +Граф не ждал её. +Если бы ждал, не оставил бы это здесь. +Анже подходит к стене и проводит пальцем по дорогам. +Должно быть, здесь раньше собирались многие офицеры разведки и создали огромную сеть из булавок и нитей. +Она всё ещё видит многочисленные отметки, которые они оставили на карте.
+()<Speaker></Speaker>||:Её взгляд падает на одну конкретную точку на карте. +Она обведена красным и подписана "Анже".
+AN94(5)<Speaker>АН-94</Speaker>||:Элитный жилой район? +Почему он подписан твоим именем?
+NPC-Ange(6)<Speaker>Анже</Speaker>||:...Особняк.
 AK15(0)<Speaker>AK-15</Speaker>||:...
-NPC-Light(2)<Speaker>Лайт</Speaker>||:What?
-NPC-Ange(6)<Speaker>Анже</Speaker>||:The mansion. +The mansion is here.
-()<Speaker></Speaker>||:I see... I see now.
-NPC-Ange(6)<Speaker>Анже</Speaker>||<SE1>Rope</SE1>:It...It's been here all along. +The Earl... He knew, but he never told me.
-()<Speaker></Speaker>||:This asshole...
-()<Speaker></Speaker>||:Ange clenches her fists but soon unclenches them.
-NPC-Ange(7)<Speaker>Анже</Speaker>||:...Just as well. +Now we have a new lead.
-RPK16(0)<Speaker>RPK-16</Speaker>||:I still think this isn't wise, Ange. You're just like a moth hurtling straight towards a flame.
-NPC-Ange(6)<Speaker>Анже</Speaker>||:Enough already... Stop giving me unsolicited advice like AK-12. I've made up my mind.
-RPK16(6)<Speaker>RPK-16</Speaker>||:Really? Alright then. +...I suppose there's no stopping you.
-()<Speaker></Speaker>||:RPK-16 shakes her head. +She looks at Ange, then at the map on the wall. +Her eyes twinkle with sinister amuseument.
+NPC-Light(2)<Speaker>Лайт</Speaker>||:Что?
+NPC-Ange(6)<Speaker>Анже</Speaker>||:Особняк. +Особняк здесь.
+()<Speaker></Speaker>||:Понятно... Теперь понятно.
+NPC-Ange(6)<Speaker>Анже</Speaker>||<SE1>Верёвка</SE1>:Он... Он всё это время был здесь. +Граф... Он знал, но так и не сказал мне.
+()<Speaker></Speaker>||:Вот ублюдок...
+()<Speaker></Speaker>||:Анже сжимает кулаки, но вскоре разжимает их.
+NPC-Ange(7)<Speaker>Анже</Speaker>||:...Тем лучше. +Теперь у нас есть новая зацепка.
+RPK16(0)<Speaker>RPK-16</Speaker>||:Я всё ещё считаю, что это неразумно, Анже. Ты как мотылёк, летящий прямиком в пламя.
+NPC-Ange(6)<Speaker>Анже</Speaker>||:Хватит уже... Перестань давать мне непрошеные советы, как АК-12. Я всё решила.
+RPK16(6)<Speaker>RPK-16</Speaker>||:Правда? Ну ладно. +...Тебя, видимо, уже не остановить.
+()<Speaker></Speaker>||:RPK-16 качает головой. +Она смотрит на Анже, затем на карту на стене. +В её глазах мерцает зловещее веселье.
 ()||<黑屏1>:
