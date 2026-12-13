@@ -1,87 +1,87 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN><BGM>BGM_Room</BGM>:...
-()<Speaker></Speaker>||:Only a moth knows how mesmerizing the flame is. +Despite knowing what final fate awaits it, it still hurtles towards its own demise without hesitation. +Is death the final destination?
-()<Speaker>RPK-16</Speaker>||:<color=#A9A9A9>Every time I wake...I smell something different in the air.</color> +<color=#A9A9A9>It never fails to make me feel nostalgic.</color> +<color=#A9A9A9>Ange...</color>
-RPK16(5)<Speaker>RPK-16</Speaker>||:...Will you save me a spot in the brave new world?
+()<Speaker></Speaker>||:Только мотылек знает, как завораживает пламя. +Даже понимая, какой конец его ждет, он все равно без колебаний бросается навстречу своей гибели. +Разве смерть — это конечная остановка?
+()<Speaker>РПК-16</Speaker>||:<color=#A9A9A9>Каждый раз, когда я просыпаюсь... я чувствую в воздухе что-то новое.</color> +<color=#A9A9A9>И это неизменно вызывает у меня ностальгию.</color> +<color=#A9A9A9>Анже...</color>
+RPK16(5)<Speaker>РПК-16</Speaker>||:...Оставишь мне местечко в этом дивном новом мире?
 ()<Speaker></Speaker>||:...
-()<Speaker></Speaker>||<SE1>AVG_Door_Open_Close</SE1><BIN>240</BIN>:Creak...
-NPC-Ange(0)<Speaker>Анже</Speaker>||:(Coughs) It's really dusty.
-()<Speaker></Speaker>||:Ange waves her hand to scatter the dust fluttering around her. The room she has just entered appears to be a study. +Its past opulence is all buried under a thick layer of dust. The grandiose wall behind the mahogany desk bears an intricate painting of a large yew tree with numerous branches, each offshoot pointing towards a portrait miniature. +The name of each figure is labeled below their portrait.
-NPC-Ange(0)<Speaker>Анже</Speaker>||:...Is this... +A family tree...?
-()<Speaker></Speaker>||:Ange walks further into the room with a frown. She looks up and studies the exuberant crown of the tree. +She is quite taken aback by the sheer size of this family, but what confuses her is that at the very top, the two offshoots denoting the two latest family members have been scorched—the names and the faces are utterly unrecognizable. +Ange can just about make out that one of them was a girl...unless the men of this family all had long hair.
-NPC-Ange(0)<Speaker>Анже</Speaker>||:Lunasia...
-()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:Just then, Ange's communicator rings.
-NPC-Ange(0)<Speaker>Анже</Speaker>||:Light?
-NPC-Light(1)<Speaker>Лайт</Speaker><scan><通讯框>||<SE1>AVG_whitenoise</SE1>:<color=#00CCFF>...attack—</color>
-NPC-Ange(0)<Speaker>Анже</Speaker>||:Light? 94? What is it?
-NPC-Light(1)<Speaker>Лайт</Speaker><scan><通讯框>||<BGM>BGM_Empty</BGM>:<color=#00CCFF>...We're under attack!!</color> +<color=#00CCFF>It's Paradeus!</color> +<color=#00CCFF>Miss Ange, please retreat immediately! Get out of there!</color>
-()<Speaker></Speaker>||<SE2>Gunfight</SE2><SE1>AVG_whitenoise</SE1>:Bang bang! +Pzzzt...
-()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:The connection is broken.
-NPC-Ange(0)<Speaker>Анже</Speaker>||:Crap.
-()<Speaker></Speaker>||<SE1>AVG_Door_Open_Close</SE1>:Creak...
+()<Speaker></Speaker>||<SE1>AVG_Door_Open_Close</SE1><BIN>240</BIN>:Скрип...
+NPC-Ange(0)<Speaker>Анже</Speaker>||:(Кашляет) Ну и пылища.
+()<Speaker></Speaker>||:Анже машет рукой, разгоняя пыль вокруг себя. Комната, в которую она только что вошла, похоже, кабинет. +Былая роскошь погребена под толстым слоем пыли. На величественной стене за столом из красного дерева — замысловатая роспись: огромный тис с множеством ветвей, и каждая ветвь указывает на портретную миниатюру. +Под каждым портретом подписано имя.
+NPC-Ange(0)<Speaker>Анже</Speaker>||:...Неужели это... +Семейное древо...?
+()<Speaker></Speaker>||:Анже хмурится и идет дальше вглубь комнаты. Она поднимает взгляд и изучает пышную крону древа. +Масштаб семьи ее изрядно ошеломляет, но больше всего сбивает с толку то, что на самом верху две ветви, обозначающие двух последних членов семьи, выжжены — имена и лица совершенно не разобрать. +Анже едва может разглядеть, что одна из них была девушкой... если, конечно, мужчины в этой семье не носили длинные волосы.
+NPC-Ange(0)<Speaker>Анже</Speaker>||:Луназия...
+()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:В этот момент срабатывает коммуникатор Анже.
+NPC-Ange(0)<Speaker>Анже</Speaker>||:Лайт?
+NPC-Light(1)<Speaker>Лайт</Speaker><scan><通讯框>||<SE1>AVG_whitenoise</SE1>:<color=#00CCFF>...атака—</color>
+NPC-Ange(0)<Speaker>Анже</Speaker>||:Лайт? 94-я? Что случилось?
+NPC-Light(1)<Speaker>Лайт</Speaker><scan><通讯框>||<BGM>BGM_Empty</BGM>:<color=#00CCFF>...На нас напали!!</color> +<color=#00CCFF>Это Парадеус!</color> +<color=#00CCFF>Мисс Анже, немедленно отступайте! Убирайтесь оттуда!</color>
+()<Speaker></Speaker>||<SE2>Gunfight</SE2><SE1>AVG_whitenoise</SE1>:Бах-бах! +Пшшш...
+()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:Связь оборвалась.
+NPC-Ange(0)<Speaker>Анже</Speaker>||:Черт.
+()<Speaker></Speaker>||<SE1>AVG_Door_Open_Close</SE1>:Скрип...
 NPC-Ange(0)<Speaker>Анже</Speaker>||<SE1>ClothingUp</SE1><SE1>AVG_weapon_reload</SE1>:!
-()<Speaker></Speaker>||:Detecting movement from behind, Ange turns around instinctively. +But once she realizes who it is, she lets out a sigh.
+()<Speaker></Speaker>||:Уловив движение за спиной, Анже инстинктивно оборачивается. +Но, поняв, кто это, она облегченно выдыхает.
 ()||<黑屏1>:
-()<Speaker>RPK-16</Speaker>||<黑屏2><SE1>ClothingUp</SE1><BIN>354</BIN>:...
-()<Speaker></Speaker>||:RPK-16 strolls casually into the study. Then she turns around and with her back to Ange, closes the door.
-()<Speaker>Анже</Speaker>||:RPK, we need to go. Light just contacted me...
-()<Speaker></Speaker>||:There is nothing explicitly off about RPK-16's movements, but Ange's years of experience is telling her that the air has shifted around her.
-()<Speaker>RPK-16</Speaker>||:Ange, do you believe the future of mankind lies in plants? 
-()<Speaker>Анже</Speaker>||:...What's with this nonsense again? I've already answered that question before. +We don't have time for this. Light and the others are under attack. We must get out there at once!
-()<Speaker>RPK-16</Speaker>||:True, plants are just plants. Having them shoulder such a heavy burden is asking too much. +...So if plants won't cut it, what about Dolls?
-()<Speaker>Анже</Speaker>||<SE1>ClothingUp</SE1><BIN>355</BIN>:What's the matter with you? If you want to write poetry, I'll file a resignation form for you the moment we get back.
-()<Speaker></Speaker>||:Ange takes in RPK-16's unsettling expression, and her sense of unease continues to grow.
-()<Speaker>RPK-16</Speaker>||:The way I see it, there is an irredeemable flaw in the very design of Dolls. +We don't know real pain, sorrow, or even joy. We also have no genuine understanding of life and death. +It is always the humans who win, and it is always the Dolls who perish, yet at the end of the day, only humans have the prerogative to die. +Don't you find it ridiculous, paradoxical even?
-()<Speaker>Анже</Speaker>||:What on earth are you getting at, RPK?
-()<Speaker>RPK-16</Speaker>||:I want to be human, Ange. +I want to experience what only real humans can experience. I want to feel what only real humans can feel. Emotions. Life and death. The future.
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Whoosh!
-()<Speaker></Speaker>||<BGM>10227</BGM><BIN>9</BIN><SE1>AVG_rifle_finalshot_h</SE1>:Bang!
-()<Speaker></Speaker>||:As a well-trained agent, Ange is incredibly fast on the draw compared to her other former colleagues in Statesec. +However, when compared to a Doll...she is still hopelessly slow.
-()<Speaker></Speaker>||<BGM>10227</BGM>:Her right hand trembles uncontrollably. At such a close distance, even though the bullet only hit her pistol, the impact was still strong enough to rupture the crook of her hand.
-NPC-Ange(0)<Speaker>Анже</Speaker>||:Did you just...fire...on me? +RPK-16, have you lost your mind?
-NPC-Ange(0);RPK16(4)<Speaker>RPK-16</Speaker>||:If it could be helped, I'd rather not resort to such a barbaric method. +But Ange, there is no other foolproof way of subduing you.
-NPC-Ange(0)<Speaker>Анже</Speaker>;RPK16(4)||:That's not what I mean! +Your...restriction... Your neural cloud... Your inhibition... +What the hell...have you done to yourself?
-NPC-Ange(0);RPK16(4)<Speaker>RPK-16</Speaker>||:What have I done...? +Nothing, Ange. +This is what I am—I was made this way.
-NPC-Ange(0)<Speaker>Анже</Speaker>;RPK16(4)||:... +...Shaw, what kind of monster...have you created?
-NPC-Ange(0);RPK16(4)<Speaker>RPK-16</Speaker>||:I don't want to hurt you, Ange. +It would do us both a favor if you could just come quietly.
-NPC-Ange(0)<Speaker>Анже</Speaker>;RPK16(4)||:First you went on a puzzling ramble, then you fired on me. +Now you're asking me to surrender? I'm not even sure who I'm supposed to surrender to. +I don't know if Dolls are the future of mankind, but I do know there's something wrong with your head.
-NPC-Ange(0);RPK16(5)<Speaker>RPK-16</Speaker>||:I was just trying to explain my motive. After all, you have a right to know.
-NPC-Ange(0)<Speaker>Анже</Speaker>;RPK16(5)||:...Motive?
-NPC-Ange(0);RPK16(5)<Speaker>RPK-16</Speaker>||:Paradeus, Ange. Paradeus can give me what I want. +You've seen their creations. I had my suspicions before, but I finally believed it when I saw Miss Morridow. +Paradeus is capable of creating humans with neural clouds. +...They can place me into a body made of actual flesh. Maybe not right now, but definitely somewhere down the line.
-NPC-Ange(3)<Speaker>Анже</Speaker><Shake>0.1</Shake>||:Paradeus... It's you! +The spy planted next to me...has always been you?!
-()<Speaker></Speaker>||:Ange's pupils contract in shock.
-RPK16(6)<Speaker>RPK-16</Speaker>||:I'm glad you finally understand.
-NPC-Ange(0)<Speaker>Анже</Speaker>;RPK16(6)||:You think you can get away with this? You're no match for 15 and 94.
-NPC-Ange(0);RPK16(5)<Speaker>RPK-16</Speaker>||:That may be true, but I have the command authorization of the Wolf Pack. +I should really thank dear 12 for this gift.
-NPC-Ange(0)<Speaker>Анже</Speaker>;RPK16(5)||:Don't you dare speak of AK-12.
-NPC-Ange(0);RPK16(4)<Speaker>RPK-16</Speaker>||:She made a mistake, Ange. Just like you. +You should've realized sooner.
-NPC-Ange(0)<Speaker>Анже</Speaker>||<SE1>AVG_The_Division_Flash_Bomb</SE1>:Fuck you!
-()<Speaker></Speaker>||<SE1>Explode</SE1><震屏3>:Boom!
-RPK16(3)<Speaker>RPK-16</Speaker>||:!
-()<Speaker></Speaker>||:Ange suddenly throws a grenade at RPK-16 before rolling behind the desk.
-RPK16(4)<Speaker>RPK-16</Speaker>||:This tiny explosion doesn't do anything to a Wolf, Ange. +Do have some faith in your old friend.
-NPC-Ange(0)<Speaker>Анже</Speaker>||:Tsk!
-()<Speaker></Speaker>||:So that's why—it finally clicks for Ange. +This is why RPK-16 has sent AK-15 away. +She needed to be alone with her, and now she got her chance—
-RPK16(3)<Speaker>RPK-16</Speaker>||<BGM>BGM_Empty</BGM>:—?!
+()<Speaker>РПК-16</Speaker>||<黑屏2><SE1>ClothingUp</SE1><BIN>354</BIN>:...
+()<Speaker></Speaker>||:РПК-16 неспешно входит в кабинет. Затем разворачивается и, спиной к Анже, закрывает дверь.
+()<Speaker>Анже</Speaker>||:РПК, нам пора. Лайт только что связалась со мной...
+()<Speaker></Speaker>||:В движениях РПК-16 нет ничего явно подозрительного, но многолетний опыт подсказывает Анже, что воздух вокруг нее изменился.
+()<Speaker>РПК-16</Speaker>||:Анже, ты веришь, что будущее человечества — за растениями?
+()<Speaker>Анже</Speaker>||:...Опять ты за свое? Я уже отвечала на этот вопрос. +У нас нет времени. Лайт и остальные под атакой. Мы должны немедленно выдвигаться!
+()<Speaker>РПК-16</Speaker>||:Верно, растения — это всего лишь растения. Взваливать на них такую ношу — слишком многого требовать. +...Так если растения не тянут, то как насчет Кукол?
+()<Speaker>Анже</Speaker>||<SE1>ClothingUp</SE1><BIN>355</BIN>:Что с тобой? Если хочешь стихи писать, я оформлю тебе рапорт об увольнении, как только мы вернемся.
+()<Speaker></Speaker>||:Анже замечает тревожное выражение РПК-16, и ее беспокойство продолжает расти.
+()<Speaker>РПК-16</Speaker>||:По-моему, в самом устройстве Кукол есть непоправимый изъян. +Мы не знаем настоящей боли, печали и даже радости. У нас нет подлинного понимания жизни и смерти. +Всегда побеждают люди, и всегда гибнут Куклы, но в конечном счете только люди имеют право умирать. +Разве это не абсурдно, не парадоксально?
+()<Speaker>Анже</Speaker>||:К чему ты клонишь, РПК?
+()<Speaker>РПК-16</Speaker>||:Я хочу стать человеком, Анже. +Я хочу испытать то, что могут испытать только настоящие люди. Почувствовать то, что могут чувствовать только настоящие люди. Эмоции. Жизнь и смерть. Будущее.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Вжух!
+()<Speaker></Speaker>||<BGM>10227</BGM><BIN>9</BIN><SE1>AVG_rifle_finalshot_h</SE1>:Бах!
+()<Speaker></Speaker>||:Как хорошо обученный агент, Анже выхватывает оружие невероятно быстро по сравнению с другими своими бывшими коллегами из Госбеза. +Однако по сравнению с Куклой... она все еще безнадежно медлительна.
+()<Speaker></Speaker>||<BGM>10227</BGM>:Ее правая рука неконтролируемо дрожит. На такой близкой дистанции, хоть пуля и попала только в пистолет, удара хватило, чтобы разорвать ей кисть.
+NPC-Ange(0)<Speaker>Анже</Speaker>||:Ты только что... выстрелила... в меня? +РПК-16, ты рехнулась?
+NPC-Ange(0);RPK16(4)<Speaker>РПК-16</Speaker>||:Если бы можно было обойтись, я бы не прибегала к такому варварскому методу. +Но, Анже, нет другого безотказного способа тебя усмирить.
+NPC-Ange(0)<Speaker>Анже</Speaker>;RPK16(4)||:Я не об этом! +Твое... ограничение... Твое нейрооблако... Твой ингибитор... +Что за черт... ты с собой сделала?
+NPC-Ange(0);RPK16(4)<Speaker>РПК-16</Speaker>||:Что я сделала...? +Ничего, Анже. +Я такая, какая есть — меня такой создали.
+NPC-Ange(0)<Speaker>Анже</Speaker>;RPK16(4)||:... +...Шоу, какого монстра... ты сотворила?
+NPC-Ange(0);RPK16(4)<Speaker>РПК-16</Speaker>||:Я не хочу тебе вредить, Анже. +Нам обеим будет лучше, если ты просто пойдешь со мной без сопротивления.
+NPC-Ange(0)<Speaker>Анже</Speaker>;RPK16(4)||:Сначала ты завела какую-то непонятную речь, потом выстрелила в меня. +А теперь просишь сдаться? Я даже не уверена, кому мне сдаваться. +Не знаю, будущее ли человечества Куклы, но точно знаю, что у тебя не все в порядке с головой.
+NPC-Ange(0);RPK16(5)<Speaker>РПК-16</Speaker>||:Я просто пыталась объяснить свои мотивы. В конце концов, ты имеешь право знать.
+NPC-Ange(0)<Speaker>Анже</Speaker>;RPK16(5)||:...Мотивы?
+NPC-Ange(0);RPK16(5)<Speaker>РПК-16</Speaker>||:Парадеус, Анже. Парадеус может дать мне то, чего я хочу. +Ты видела их творения. У меня были подозрения и раньше, но я окончательно убедилась, когда увидела мисс Морридоу. +Парадеус способен создавать людей с нейрооблаками. +...Они могут поместить меня в тело из настоящей плоти. Может, не сейчас, но определенно в будущем.
+NPC-Ange(3)<Speaker>Анже</Speaker><Shake>0.1</Shake>||:Парадеус... Это ты! +Шпион, внедренный ко мне... всегда была тобой?!
+()<Speaker></Speaker>||:Зрачки Анже сужаются от шока.
+RPK16(6)<Speaker>РПК-16</Speaker>||:Рада, что ты наконец поняла.
+NPC-Ange(0)<Speaker>Анже</Speaker>;RPK16(6)||:Думаешь, тебе это сойдет с рук? Тебе не тягаться с 15-й и 94-й.
+NPC-Ange(0);RPK16(5)<Speaker>РПК-16</Speaker>||:Возможно. Но у меня есть командные полномочия Волчьей стаи. +Надо поблагодарить дорогую 12-ю за этот подарок.
+NPC-Ange(0)<Speaker>Анже</Speaker>;RPK16(5)||:Не смей упоминать AK-12.
+NPC-Ange(0);RPK16(4)<Speaker>РПК-16</Speaker>||:Она ошиблась, Анже. Как и ты. +Тебе стоило понять это раньше.
+NPC-Ange(0)<Speaker>Анже</Speaker>||<SE1>AVG_The_Division_Flash_Bomb</SE1>:Пошла ты!
+()<Speaker></Speaker>||<SE1>Explode</SE1><震屏3>:Бум!
+RPK16(3)<Speaker>РПК-16</Speaker>||:!
+()<Speaker></Speaker>||:Анже внезапно швыряет гранату в РПК-16 и откатывается за стол.
+RPK16(4)<Speaker>РПК-16</Speaker>||:Этот жалкий взрыв Волку нипочем, Анже. +Имей хоть немного веры в старую подругу.
+NPC-Ange(0)<Speaker>Анже</Speaker>||:Тц!
+()<Speaker></Speaker>||:Вот почему—до Анже наконец доходит. +Вот почему РПК-16 отослала AK-15. +Ей нужно было остаться с ней наедине, и теперь у нее есть шанс—
+RPK16(3)<Speaker>РПК-16</Speaker>||<BGM>BGM_Empty</BGM>:—?!
 AK15(2)<Speaker>AK-15</Speaker>||<BIN>240</BIN><BGM>10087</BGM><SE1>AVG_Door_Hit</SE1>:...
-()<Speaker></Speaker>||<SE1>AVG_Combat_Hits</SE1>:Before the smoke from the explosion clears, an alloy fist comes punching out of nowhere. RPK-16 blocks it by reflex, counteracting the force with a judo move, then shoving her pistol against the assailant's abdomen. 
-()<Speaker></Speaker>||<SE1>AVG_Punch_Hit</SE1><震屏3>:Bang! +AK-15 grabs RPK-16 by the arm and twists it behind her back, making it impossible for RPK-16 to pull the trigger with her finger.
-()<Speaker></Speaker>||<SE1>Rope</SE1>:AK-15 increases the pressure; RPK-16's shoulder joint is on the brink of breaking.
-RPK16(4)<Speaker>RPK-16</Speaker>||:It's no use, 15. +No one knows you better than I do.
+()<Speaker></Speaker>||<SE1>AVG_Combat_Hits</SE1>:Не успел рассеяться дым от взрыва, как откуда ни возьмись вылетает сплавной кулак. РПК-16 рефлекторно блокирует его, гасит силу броском дзюдо и вжимает пистолет в живот нападавшей.
+()<Speaker></Speaker>||<SE1>AVG_Punch_Hit</SE1><震屏3>:Бах! +AK-15 хватает РПК-16 за руку и заламывает ее за спину, не давая той нажать на спусковой крючок.
+()<Speaker></Speaker>||<SE1>Rope</SE1>:AK-15 усиливает давление; плечевой сустав РПК-16 на грани разрыва.
+RPK16(4)<Speaker>РПК-16</Speaker>||:Бесполезно, 15-я. +Никто не знает тебя лучше меня.
 AK15(2)<Speaker>AK-15</Speaker>||:!
-()<Speaker></Speaker>||<SE1>AVG_The_Division_Flash_Bomb</SE1>:Pling pling pling... +AK-15 looks down at the jiggling sound coming from her waist—and notices the grenades that have been attached to her without her noticing...
-()<Speaker></Speaker>||<震屏3><SE1>Explode</SE1>:Boom!!
-NPC-Ange(0)<Speaker>Анже</Speaker>||:15?!
-AK15(2)<Speaker>AK-15</Speaker>||:...I knew something was off about you, RPK.
-RPK16(4)<Speaker>RPK-16</Speaker>||:Oh dear, so you noticed? +You've got sharp eyes, 15. +I didn't expect you'd be the first to see through me.
-AK15(2)<Speaker>AK-15</Speaker>||:Ange, run.
-NPC-Ange(0)<Speaker>Анже</Speaker>;AK15(2)||:W-What's wrong?
-NPC-Ange(0);AK15(2)<Speaker>AK-15</Speaker>||:Numerous heat signatures approaching—it's Paradeus. +Go find 94.
-NPC-Ange(0)<Speaker>Анже</Speaker>;AK15(2)||:What about you...?
+()<Speaker></Speaker>||<SE1>AVG_The_Division_Flash_Bomb</SE1>:Дзынь-дзынь-дзынь... +AK-15 опускает взгляд на звук у пояса—и замечает гранаты, прицепленные к ней незаметно...
+()<Speaker></Speaker>||<震屏3><SE1>Explode</SE1>:Бум!!
+NPC-Ange(0)<Speaker>Анже</Speaker>||:15-я?!
+AK15(2)<Speaker>AK-15</Speaker>||:...Я знала, что с тобой что-то не так, РПК.
+RPK16(4)<Speaker>РПК-16</Speaker>||:О боже, значит, ты заметила? +У тебя зоркий глаз, 15-я. +Не думала, что именно ты раскусишь меня первой.
+AK15(2)<Speaker>AK-15</Speaker>||:Анже, беги.
+NPC-Ange(0)<Speaker>Анже</Speaker>;AK15(2)||:Ч-Что случилось?
+NPC-Ange(0);AK15(2)<Speaker>AK-15</Speaker>||:Множество тепловых сигнатур на подходе - это Парадеус. +Иди найди 94-ю.
+NPC-Ange(0)<Speaker>Анже</Speaker>;AK15(2)||:А ты как же...?
 AK15(2)<Speaker>AK-15</Speaker>||:...
-()<Speaker></Speaker>||:AK-15's crimson, glowing eyes are set on her partner. +...No one knows better than her just how formidable and tenacious RPK-16 is.
-AK15(2)<Speaker>AK-15</Speaker>||:Should I recover RPK's core?
-NPC-Ange(0)<Speaker>Анже</Speaker>||:...Of course.
-RPK16(5)<Speaker>RPK-16</Speaker>||:How terrifying. +Why can't we all...just be friends?
+()<Speaker></Speaker>||:Багровые светящиеся глаза AK-15 устремлены на напарницу. +...Никто не знает лучше нее, насколько грозной и упорной бывает РПК-16.
+AK15(2)<Speaker>AK-15</Speaker>||:Извлечь ядро РПК?
+NPC-Ange(0)<Speaker>Анже</Speaker>||:...Разумеется.
+RPK16(5)<Speaker>РПК-16</Speaker>||:Как же страшно. +Почему мы все не можем...просто быть друзьями?
 ()<Speaker></Speaker>||:...
 ()||<黑屏1>:
