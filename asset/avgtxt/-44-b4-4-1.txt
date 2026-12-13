@@ -1,176 +1,176 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker></Speaker>||<BIN>229</BIN><Night><BGM>BGM_Danger</BGM><SE1>RunStep</SE1><黑屏2><SE2>Gunfight</SE2>:As the gunshots gradually die down behind them, the Commander and Dandelion advance silently through the confusing layout of the drug plant, protected by the AR Team.
+()<Speaker></Speaker>||<BIN>229</BIN><Night><BGM>BGM_Danger</BGM><SE1>RunStep</SE1><黑屏2><SE2>Gunfight</SE2>:Перестрелка за спиной постепенно стихает. Командир и Данделион молча пробираются сквозь запутанные коридоры нарколаборатории под прикрытием Команды AR.
 ()<Speaker>Командир</Speaker>||:...
-RO635Mod(2)<Speaker>RO635</Speaker>||:...Commander.
-()<Speaker>Командир</Speaker>||:Sorry, RO. My delay cost us a lot of time.
-RO635Mod(0)<Speaker>RO635</Speaker>||:...No, that is something you would do.
-NytoIsomer(7)<Speaker>Данделион</Speaker>||:The layout here has changed too much. I can't find a path that leads upward.
-()<Speaker>Командир</Speaker>||:We don't have much time. If we don't find a way up... +Then Squad Griffin will have sacrificed themselves in vain.
-M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:Can't we just blow up the ceiling?!
-AR15Mod(4)<Speaker>ST AR-15</Speaker>||:Of course not! Who knows what's on top of us! +What if we cause a chain reaction of cave-ins that traps us here?!
-NytoIsomer(7)<Speaker>Данделион</Speaker>||:Also, we do not have enough explosives to destroy such sturdy walls.
-()<Speaker>Командир</Speaker>||:...If we delay any longer, Paradeus' pursuers will catch up and we'll all die here.
-()<Speaker></Speaker>||<震屏3><SE1>AVG_Punch_Hit</SE1>:The Commander clenches their teeth and punches the wall in the corridor.
-()<Speaker>Командир</Speaker>||:God dammit!
-()<Speaker></Speaker>||<SE1>AVG_doorknock_wood</SE1><BGM>BGM_Empty</BGM>:...Knock knock knock. +As though in response, a gentle knocking comes from the other side of the wall.
-AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Who's that!
-()<Speaker>???</Speaker>||:...Robin? Is that you, Robin?! +Can you hear me?
+RO635Mod(2)<Speaker>RO635</Speaker>||:...Командир.
+()<Speaker>Командир</Speaker>||:Прости, RO. Из-за моей задержки мы потеряли кучу времени.
+RO635Mod(0)<Speaker>RO635</Speaker>||:...Нет. Ты бы так и поступил.
+NytoIsomer(7)<Speaker>Данделион</Speaker>||:Планировка здесь сильно изменилась. Не могу найти путь наверх.
+()<Speaker>Командир</Speaker>||:Времени в обрез. Если не найдем дорогу наверх... +тогда отряд Грифон погиб зря.
+M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:А может, просто взорвем потолок?!
+AR15Mod(4)<Speaker>ST AR-15</Speaker>||:Еще чего! Кто знает, что там сверху! +А если вызовем цепную реакцию обрушений и окажемся в ловушке?!
+NytoIsomer(7)<Speaker>Данделион</Speaker>||:К тому же у нас недостаточно взрывчатки, чтобы пробить такие прочные стены.
+()<Speaker>Командир</Speaker>||:...Если промедлим еще, преследователи Парадеус нас нагонят, и мы все здесь сдохнем.
+()<Speaker></Speaker>||<震屏3><SE1>AVG_Punch_Hit</SE1>:Командир стискивает зубы и бьет кулаком по стене коридора.
+()<Speaker>Командир</Speaker>||:Черт побери!
+()<Speaker></Speaker>||<SE1>AVG_doorknock_wood</SE1><BGM>BGM_Empty</BGM>:...Тук-тук-тук. +Словно в ответ с той стороны стены раздается тихий стук.
+AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Кто там!
+()<Speaker>???</Speaker>||:...Робин? Это ты, Робин?! +Ты меня слышишь?
 ()<Speaker>Командир</Speaker>||:...
-RO635Mod(3)<Speaker>RO635</Speaker>||:Machlian?
-AR15Mod(4)<Speaker>ST AR-15</Speaker>||<SE1>AVG_weapon_reload</SE1><BGM>BGM_Room</BGM>:Tsk!
-()<Speaker></Speaker>||:ST AR-15 chambers a round immediately.
-NytoIsomer(7)<Speaker>Данделион</Speaker>||:Wait, 15.
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||:What are you waiting for?! Do you still think she's innocent at this point? Really? +Listen up! I think Perosa and the others were tricked by her!
-M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:How do you know that?
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||:I just know! And I have proof!
-()<Speaker>Командир</Speaker>||:Proof? What proof...
-()<Speaker>Махлиан</Speaker>||<SE1>AVG_doorknock_wood</SE1>:Robin! Robin!
-()<Speaker></Speaker>||:Machlian starts pounding the wall, and the frantic beats interrupt the Commander's train of thought. +The Commander hesitates for a second before knocking on the wall by way of response.
-()<Speaker>Командир</Speaker>||<SE1>AVG_doorknock_wood</SE1>:Machlian, where are you?
-()<Speaker>Махлиан</Speaker>||:I'm in the passage on the other side. +Follow the sound of my voice.
-RO635Mod(0)<Speaker>RO635</Speaker>||:...Commander?
-()<Speaker>Командир</Speaker>||:Go over and take a look.
-RO635Mod(0)<Speaker>RO635</Speaker>||:Yes.
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:RO nods and creeps slowly along the wall, following Machlian's voice.
-()<Speaker>Махлиан</Speaker>||:Yes... Over here, Robin. +There should be a secret door on this wall. Push the switch for about 15 seconds and it'll open up. +The exit is here. Come in after you open it, I'll lead you out.
-M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:Do you want me to KO her?
-()<Speaker>Командир</Speaker>||:...Don't be hasty. +Let's hear her out first, I'm still thinking.
-()<Speaker></Speaker>||<SE1>AVG_20Winter_Prison_Door</SE1>:RO feels around on the wall as directed and finds the switch for the hidden door. After pressing down on it, the wall in front of her opens slowly. +RO leads the way in. The only person inside the empty secret passage is Machlian, who is leaning against a wall and cradling several vials in her arm.
-NPC-Machlian(6)<Speaker>Махлиан</Speaker>||:Robin...
-()<Speaker></Speaker>||:She looks very weak. One arm hangs limply. Her wounds have already scabbed over, but it's clear that she has lost an incredible amount of blood.
-NytoIsomer(7)<Speaker>Данделион</Speaker>||:...It's the serum.
-()<Speaker></Speaker>||:Dandelion whispers to the Commander when she sees what Machlian is holding.
-()<Speaker>Командир</Speaker>||:...Machlian, how did you get here?
-NPC-Machlian(6)<Speaker>Махлиан</Speaker>||:This...place hasn't changed too much... +Someone had tempered with the blood-extraction device to capture me, but I managed to avoid the Paradeus troops with my knowledge of this place... +But since I couldn't find you, I had to keep running up...until I ended up here...
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||:Do you really think we'll believe that? At least put some effort into making up your pathetic lies!
-NPC-Machlian(7)<Speaker>Махлиан</Speaker>||:...I'm not lying... Please, will you believe me, Robin?
-()<Speaker></Speaker>||:Machlian directs a pleading look at the Commander. +She pants heavily as she speaks, and her feebleness doesn't seem to be an act. She looks like she might collapse at any time if she weren't leaning against a wall.
-AR15Mod(4)<Speaker>ST AR-15</Speaker>||:Can't you hear the falseness in her lies?!
-RO635Mod(0)<Speaker>RO635</Speaker>||:Thanks to you, we're surrounded and in danger, while Squad Griffin's fate hangs in the balance... +We have no reason to believe you unless you provide a convincing reason.
-M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:The Commander was so nice to you! +Why did you even come back after sneaking off by yourself?!
+RO635Mod(3)<Speaker>RO635</Speaker>||:Махлиан?
+AR15Mod(4)<Speaker>ST AR-15</Speaker>||<SE1>AVG_weapon_reload</SE1><BGM>BGM_Room</BGM>:Тц!
+()<Speaker></Speaker>||:ST AR-15 тут же досылает патрон в патронник.
+NytoIsomer(7)<Speaker>Данделион</Speaker>||:Погоди, 15-я.
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||:Чего ждать?! Ты все еще думаешь, что она невиновна? Серьезно? +Слушайте сюда! По-моему, Перозу и остальных она обвела вокруг пальца!
+M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:Откуда ты знаешь?
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||:Просто знаю! И у меня есть доказательства!
+()<Speaker>Командир</Speaker>||:Доказательства? Какие доказательства...
+()<Speaker>Махлиан</Speaker>||<SE1>AVG_doorknock_wood</SE1>:Робин! Робин!
+()<Speaker></Speaker>||:Махлиан начинает колотить по стене, и эти отчаянные удары сбивают мысли Командира. +Командир на секунду медлит, а затем стучит в ответ.
+()<Speaker>Командир</Speaker>||<SE1>AVG_doorknock_wood</SE1>:Махлиан, ты где?
+()<Speaker>Махлиан</Speaker>||:Я в проходе с другой стороны. +Иди на звук моего голоса.
+RO635Mod(0)<Speaker>RO635</Speaker>||:...Командир?
+()<Speaker>Командир</Speaker>||:Иди проверь.
+RO635Mod(0)<Speaker>RO635</Speaker>||:Есть.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:RO кивает и медленно крадется вдоль стены, следуя за голосом Махлиан.
+()<Speaker>Махлиан</Speaker>||:Да... Сюда, Робин. +На этой стене должна быть потайная дверь. Держи рычаг секунд пятнадцать, и она откроется. +Выход здесь. Как откроешь — заходи, я выведу вас.
+M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:Может, мне ее вырубить?
+()<Speaker>Командир</Speaker>||:...Не спеши. +Сначала выслушаем ее, я еще думаю.
+()<Speaker></Speaker>||<SE1>AVG_20Winter_Prison_Door</SE1>:RO нащупывает на стене рычаг потайной двери, как ей сказали. Нажимает — и стена перед ней медленно отходит в сторону. +RO идет первой. В пустом тайном проходе только Махлиан — она прислонилась к стене и прижимает к груди несколько флаконов.
+NPC-Machlian(6)<Speaker>Махлиан</Speaker>||:Робин...
+()<Speaker></Speaker>||:Выглядит она очень слабо. Одна рука безвольно висит. Раны уже покрылись коркой, но ясно, что она потеряла чудовищно много крови.
+NytoIsomer(7)<Speaker>Данделион</Speaker>||:...Это сыворотка.
+()<Speaker></Speaker>||:Увидев, что держит Махлиан, Данделион шепчет Командиру.
+()<Speaker>Командир</Speaker>||:...Махлиан, как ты сюда попала?
+NPC-Machlian(6)<Speaker>Махлиан</Speaker>||:Это... место не сильно изменилось... +Кто-то взломал аппарат для забора крови, чтобы схватить меня, но я сумела уйти от солдат Парадеус — я знаю эти места... +А раз я не нашла вас, пришлось бежать все выше... пока не оказалась здесь...
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||:Думаешь, мы в это поверим? Хоть бы постаралась, чтобы твоя жалкая ложь звучала правдоподобно!
+NPC-Machlian(7)<Speaker>Махлиан</Speaker>||:...Я не вру... Прошу, ты мне веришь, Робин?
+()<Speaker></Speaker>||:Махлиан с мольбой смотрит на Командира. +Она тяжело дышит, и ее слабость не похожа на игру. Кажется, не держись она за стену — рухнула бы в любой момент.
+AR15Mod(4)<Speaker>ST AR-15</Speaker>||:Разве ты не слышишь фальшь в ее словах?!
+RO635Mod(0)<Speaker>RO635</Speaker>||:Из-за тебя мы в окружении и в опасности, а судьба отряд Грифон висит на волоске... +У нас нет причин тебе верить, пока ты не приведет убедительный довод.
+M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:Командир так хорошо к тебе относился! +Зачем ты вообще вернулась, если сбежала сама?!
 ()<Speaker>Командир</Speaker>||:...
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||:Commander!
-()<Speaker>Командир</Speaker>||:Dandelion... What do you think?
-NytoIsomer(7)<Speaker>Данделион</Speaker>||:If Lunasia were here, I know she would trust her.
-AR15Mod(8)<Speaker>ST AR-15</Speaker>||:Huh?! Why are you bringing up M4 at a time like this?!
-NytoIsomer(7)<Speaker>Данделион</Speaker>||:Do you disagree?
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||:...In any case, I don't trust her!
-()<Speaker>Командир</Speaker>||:I...
-NPC-Machlian(6)<Speaker>Махлиан</Speaker>||:...Robin. +You once promised...that you would trust me... +And I also promised...I would get you out of this place.
-()<Speaker>Командир</Speaker>||<BGM>BGM_Empty</BGM>:...<c>Trust her.<c>Don't trust her.
-()<Speaker>Командир</Speaker>||<分支>2</分支>:...15.
-()<Speaker></Speaker>||<BGM>BGM_Wake</BGM><分支>2</分支>:Under the Commander's cold and indifferent gaze, Machlian comes to a realization. Sadness creeps into her eyes.
-NPC-Machlian(6)<Speaker>Махлиан</Speaker>||<分支>2</分支>:Robin...
-()<Speaker>Командир</Speaker>||<分支>2</分支>:I trusted you once, Machlian. +And I paid the price for it.
-()<Speaker></Speaker>||<分支>2</分支>:Machlian's face is fraught with sorrow.
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||<分支>2</分支><SE1>AVG_weapon_reload</SE1>:Oh, just drop the act!
-()<Speaker></Speaker>||<分支>2</分支>:ST AR-15 points her gun at Machlian, but even if she didn't, Machlian lacks the strength...and the will to put up any resistance.
-()<Speaker></Speaker>||<分支>2</分支><SE1>ClothingUp</SE1>:ST AR-15 snatches the serum roughly from her hands and passes the vials to RO.
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||<分支>2</分支>:You take these.
-()<Speaker></Speaker>||<分支>2</分支>:Then she fishes out a UV flashlight from her waist pouch.
-()<Speaker>Командир</Speaker>||<分支>2</分支>:What's that?
-AR15Mod(0)<Speaker>ST AR-15</Speaker>||<分支>2</分支>:Perosa and I had an arrangement. +She sprinkled fluorescent powder on Machlian's body. That is ironclad proof that she had run into Machlian in the plant earlier.
-NytoIsomer(7)<Speaker>Данделион</Speaker>||<分支>2</分支>:I see.
-()<Speaker></Speaker>||<分支>2</分支>:ST AR-15 looks at the dull-eyed Machlian and turns on the UV flashlight almost triumphantly.
-AR15Mod(0)<Speaker>ST AR-15</Speaker>||<分支>2</分支>:Now let's see you weasel your way out of—
-()<Speaker></Speaker>||<分支>2</分支>:However, the UV flashlight reveals nothing.
-AR15Mod(8)<Speaker>ST AR-15</Speaker>||<分支>2</分支>:...Huh?
-NytoIsomer(7)<Speaker>Данделион</Speaker>||<分支>2</分支>:What is it?
-AR15Mod(8)<Speaker>ST AR-15</Speaker>||<分支>2</分支>:W-Wait a minute...
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1><分支>2</分支>:ST AR-15 starts to panic as she turns Machlian this way and that. The latter offers no resistance at all as she shines the flashlight on the other shoulder, but it is just as empty. +The Commander seems to have lost patience and waves ST AR-15 off.
-()<Speaker>Командир</Speaker>||<分支>2</分支>:We're out of time. Just leave her here. We're moving on.
-AR15Mod(4)<Speaker>ST AR-15</Speaker>||<分支>2</分支>:Wait, let me think...
-NPC-Machlian(6)<Speaker>Махлиан</Speaker>||<分支>2</分支>:...Robin.
-NPC-Machlian(6)<Speaker>Командир</Speaker><同时置暗>||<分支>2</分支>:What else do you have to say?
-NPC-Machlian(6)<Speaker>Махлиан</Speaker>||<分支>2</分支>:...Go all the way down this passage and you'll find a fork in the path. +Remember, go left. That will take you to the top level.
-NPC-Machlian(6)<Speaker>Командир</Speaker><同时置暗>||<分支>2</分支>:...Do you think I'll still believe you?
-()<Speaker></Speaker>||<分支>2</分支>:Machlian gives the Commander a sad smile.
-NPC-Machlian(8)<Speaker>Махлиан</Speaker>||<分支>2</分支>:...I promised I would you out of here.
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||:Командир!
+()<Speaker>Командир</Speaker>||:Данделион... Что думаешь?
+NytoIsomer(7)<Speaker>Данделион</Speaker>||:Если бы Луназия была здесь, она бы точно ей доверилась.
+AR15Mod(8)<Speaker>ST AR-15</Speaker>||:А?! С чего ты вдруг про М4 вспомнила?!
+NytoIsomer(7)<Speaker>Данделион</Speaker>||:Ты не согласна?
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||:...Так или иначе, я ей не верю!
+()<Speaker>Командир</Speaker>||:Я...
+NPC-Machlian(6)<Speaker>Махлиан</Speaker>||:...Робин. +Ты когда-то обещал... что доверишься мне... +И я тоже обещала... что вытащу тебя отсюда.
+()<Speaker>Командир</Speaker>||<BGM>BGM_Empty</BGM>:...<c>Доверься ей.<c>Не доверяй ей.
+()<Speaker>Командир</Speaker>||<分支>2</分支>:...15-я.
+()<Speaker></Speaker>||<BGM>BGM_Wake</BGM><分支>2</分支>:Под холодным и безразличным взглядом Командира Махлиан всё понимает. В её глазах появляется печаль.
+NPC-Machlian(6)<Speaker>Махлиан</Speaker>||<分支>2</分支>:Робин...
+()<Speaker>Командир</Speaker>||<分支>2</分支>:Я однажды тебе доверился, Махлиан. +И поплатился за это.
+()<Speaker></Speaker>||<分支>2</分支>:Лицо Махлиан искажено скорбью.
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||<分支>2</分支><SE1>AVG_weapon_reload</SE1>:Хватит, брось этот спектакль!
+()<Speaker></Speaker>||<分支>2</分支>:ST AR-15 наставляет на Махлиан оружие, но даже если бы она этого не делала, у Махлиан нет ни сил... ни воли сопротивляться.
+()<Speaker></Speaker>||<分支>2</分支><SE1>ClothingUp</SE1>:ST AR-15 грубо выхватывает сыворотку из её рук и передаёт флаконы RO.
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||<分支>2</分支>:Держи.
+()<Speaker></Speaker>||<分支>2</分支>:Затем она достаёт из поясной сумки УФ-фонарь.
+()<Speaker>Командир</Speaker>||<分支>2</分支>:Это ещё что?
+AR15Mod(0)<Speaker>ST AR-15</Speaker>||<分支>2</分支>:Мы с Перозой договорились. +Она посыпала тело Махлиан флуоресцентным порошком. Это железное доказательство, что она столкнулась с Махлиан на заводе раньше.
+NytoIsomer(7)<Speaker>Данделион</Speaker>||<分支>2</分支>:Понятно.
+()<Speaker></Speaker>||<分支>2</分支>:ST AR-15 смотрит на потухшую Махлиан и почти торжествующе включает УФ-фонарь.
+AR15Mod(0)<Speaker>ST AR-15</Speaker>||<分支>2</分支>:Ну-ка, посмотрим, как ты теперь выкрутишься—
+()<Speaker></Speaker>||<分支>2</分支>:Однако УФ-фонарь ничего не показывает.
+AR15Mod(8)<Speaker>ST AR-15</Speaker>||<分支>2</分支>:...А?
+NytoIsomer(7)<Speaker>Данделион</Speaker>||<分支>2</分支>:Что такое?
+AR15Mod(8)<Speaker>ST AR-15</Speaker>||<分支>2</分支>:П-погоди секунду...
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1><分支>2</分支>:ST AR-15 начинает паниковать, крутя Махлиан так и эдак. Та совсем не сопротивляется, когда луч фонаря скользит по другому плечу, но там тоже пусто. +Командир, похоже, теряет терпение и отмахивается от ST AR-15.
+()<Speaker>Командир</Speaker>||<分支>2</分支>:Время вышло. Оставь её здесь. Двигаемся дальше.
+AR15Mod(4)<Speaker>ST AR-15</Speaker>||<分支>2</分支>:Подожди, дай подумать...
+NPC-Machlian(6)<Speaker>Махлиан</Speaker>||<分支>2</分支>:...Робин.
+NPC-Machlian(6)<Speaker>Командир</Speaker><同时置暗>||<分支>2</分支>:Что ещё ты хочешь сказать?
+NPC-Machlian(6)<Speaker>Махлиан</Speaker>||<分支>2</分支>:...Иди до конца этого прохода, там будет развилка. +Запомни, иди налево. Так ты выйдешь на верхний уровень.
+NPC-Machlian(6)<Speaker>Командир</Speaker><同时置暗>||<分支>2</分支>:...Думаешь, я всё ещё тебе поверю?
+()<Speaker></Speaker>||<分支>2</分支>:Махлиан печально улыбается Командиру.
+NPC-Machlian(8)<Speaker>Махлиан</Speaker>||<分支>2</分支>:...Я обещала, что вытащу тебя отсюда.
 ()<Speaker>Командир</Speaker>||<分支>2</分支>:...
-()<Speaker></Speaker>||<分支>2</分支>:The Commander turns and gestures to the others.
-()<Speaker>Командир</Speaker>||<分支>2</分支>:Let's go.
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||<分支>2</分支>:Wait, don't go yet...!
-NytoIsomer(7)<Speaker>Данделион</Speaker>||<分支>2</分支>:Who would have thought that at a time like this, YOU would be the one to split hairs. +You're such a fussy one.
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||<分支>2</分支>:That's not what I mean! +I just think this doesn't make sense!
-AR15Mod(5)<Speaker>Командир</Speaker><同时置暗>||<分支>2</分支>:What doesn't make sense?! She lied to us! +Isn't that the truth?!
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||<分支>2</分支>:But—
-()<Speaker></Speaker>||<分支>2</分支><SE1>AVG_whitenoise</SE1>:Just as the Commander bellows in rage, the lights overhead suddenly flicker. +The stifling air in the secret passage suddenly grows damp and cold.
-()<Speaker></Speaker>||<分支>2</分支><SE1>AVG_Walk</SE1>:Tap, tap... +In the empty corridor, in the darkness. +A pair of high heels pound out a bone-chilling rhythm on the ground.
-()<Speaker>Командир</Speaker>||<分支>2</分支>:...What's going on?
-NytoIsomer(7)<Speaker>Данделион</Speaker>||<分支>2</分支>:Commander!
-()<Speaker>Командир</Speaker>||<分支>2</分支>:What?!
-()<Speaker></Speaker>||<分支>2</分支><SE1>ClothingUp</SE1>:The moment the Commander turns around, a flash of cold light streaks out of the darkness!
-NPC-Machlian(7)<Speaker>Махлиан</Speaker>||<分支>2</分支><SE1>RunStep</SE1>:Robin! Look out!
+()<Speaker></Speaker>||<分支>2</分支>:Командир разворачивается и подаёт знак остальным.
+()<Speaker>Командир</Speaker>||<分支>2</分支>:Уходим.
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||<分支>2</分支>:Стой, не уходи пока...!
+NytoIsomer(7)<Speaker>Данделион</Speaker>||<分支>2</分支>:Кто бы мог подумать, что именно ТЫ будешь цепляться к мелочам в такой момент. +Такая придирчивая.
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||<分支>2</分支>:Я не об этом! +Просто я думаю, тут что-то не сходится!
+AR15Mod(5)<Speaker>Командир</Speaker><同时置暗>||<分支>2</分支>:Что не сходится?! Она нам врала! +Разве не так?!
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||<分支>2</分支>:Но—
+()<Speaker></Speaker>||<分支>2</分支><SE1>AVG_whitenoise</SE1>:Едва Командир успевает рявкнуть в ярости, как свет над головой внезапно мигает. +Спёртый воздух в тайном проходе вдруг становится сырым и холодным.
+()<Speaker></Speaker>||<分支>2</分支><SE1>AVG_Walk</SE1>:Тук, тук... +В пустом коридоре, в темноте. +Пара высоких каблуков выбивает по полу леденящий душу ритм.
+()<Speaker>Командир</Speaker>||<分支>2</分支>:...Что происходит?
+NytoIsomer(7)<Speaker>Данделион</Speaker>||<分支>2</分支>:Командир!
+()<Speaker>Командир</Speaker>||<分支>2</分支>:Что?!
+()<Speaker></Speaker>||<分支>2</分支><SE1>ClothingUp</SE1>:В тот миг, когда Командир оборачивается, из темноты вылетает вспышка холодного света!
+NPC-Machlian(7)<Speaker>Махлиан</Speaker>||<分支>2</分支><SE1>RunStep</SE1>:Робин! Берегись!
 ()<Speaker></Speaker>||<分支>2</分支><BGM>BGM_Empty</BGM><BIN>9</BIN><SE1>AVG_Cut_Watermelon</SE1>:—!
-()<Speaker>Командир</Speaker>||<分支>1</分支><BGM>BGM_Room</BGM>:...I believe you. +Where's the exit?
-AR15Mod(8)<Speaker>ST AR-15</Speaker>||<分支>1</分支>:Commander!
-()<Speaker></Speaker>||<分支>1</分支>:ST AR-15 gapes at the Commander with abject disbelief. +Machlian breathes a sigh of relief and gives the Commander a grateful look, all the while struggling to keep herself upright. +The Commander is about to reach out when ST AR-15 steps in and blocks everyone's path.
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||<分支>1</分支>:Commander, there really is something fishy about her!
-()<Speaker>Командир</Speaker>||<分支>1</分支>:...Didn't you say you had proof, 15? +If you don't agree with my decision, show me your evidence.
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||<分支>1</分支>:Humph! Fine! I'll show you all right now!
-()<Speaker></Speaker>||<分支>1</分支><SE1>ClothingUp</SE1>:ST AR-15 takes a UV flashlight out of her waist pouch.
-M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||<分支>1</分支>:What's that?
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||<分支>1</分支>:Look closely now!
-()<Speaker></Speaker>||<分支>1</分支>:ST AR-15 points the UV flashlight at Machlian and turns it on.
-NPC-Machlian(6)<Speaker>Махлиан</Speaker>||<分支>1</分支>:(Whimpers)
-AR15Mod(8)<Speaker>ST AR-15</Speaker>||<分支>1</分支>:...Huh?
-()<Speaker></Speaker>||<分支>1</分支>:She directs the beam onto Machlian's shoulder. +However, even under UV light, Machlian's shoulder is still clean.
-()<Speaker>Командир</Speaker>||<分支>1</分支>:15?
-AR15Mod(8)<Speaker>ST AR-15</Speaker>||<分支>1</分支>:No way... It can't be?!
-NytoIsomer(7)<Speaker>Данделион</Speaker>||<分支>1</分支>:Lunasia would have laughed at this.
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||<分支>1</分支>:Shut up! +...This can't be right! Perosa clearly gave me a hint back then!
-NytoIsomer(7)<Speaker>Данделион</Speaker>||<分支>1</分支>:Stop wasting time. SOP-II, help her up. +Machlian, get us out of here.
-M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||<分支>1</分支>:Gimme your hand!
-NPC-Machlian(8)<Speaker>Махлиан</Speaker>||<分支>1</分支>:...Okay!
-()<Speaker></Speaker>||<分支>1</分支>:While ST AR-15 is still reeling from the shock, the group is ready to move out. +With SOP-II's taking some of her weight and all the vials handed over to RO, Machlian hobbles up to the front of the group.
+()<Speaker>Командир</Speaker>||<分支>1</分支><BGM>BGM_Room</BGM>:...Я тебе верю. +Где выход?
+AR15Mod(8)<Speaker>ST AR-15</Speaker>||<分支>1</分支>:Командир!
+()<Speaker></Speaker>||<分支>1</分支>:ST AR-15 таращится на Командира с откровенным недоверием. +Махлиан с облегчением выдыхает и благодарно смотрит на Командира, из последних сил стараясь держаться на ногах. +Командир уже тянется к ней, но ST AR-15 встает между ними и преграждает всем путь.
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||<分支>1</分支>:Командир, с ней и правда что-то нечисто!
+()<Speaker>Командир</Speaker>||<分支>1</分支>:...Разве ты не говорила, что у тебя есть доказательства, 15-я? +Если не согласна с моим решением — покажи свои доводы.
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||<分支>1</分支>:Хм! Ладно! Сейчас я вам всем покажу!
+()<Speaker></Speaker>||<分支>1</分支><SE1>ClothingUp</SE1>:ST AR-15 достает из поясной сумки ультрафиолетовый фонарь.
+M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||<分支>1</分支>:Это еще что?
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||<分支>1</分支>:Смотрите внимательно!
+()<Speaker></Speaker>||<分支>1</分支>:ST AR-15 направляет ультрафиолетовый фонарь на Махлиан и включает его.
+NPC-Machlian(6)<Speaker>Махлиан</Speaker>||<分支>1</分支>:(Всхлипывает)
+AR15Mod(8)<Speaker>ST AR-15</Speaker>||<分支>1</分支>:...А?
+()<Speaker></Speaker>||<分支>1</分支>:Она переводит луч на плечо Махлиан. +Однако даже под ультрафиолетом плечо Махлиан остается чистым.
+()<Speaker>Командир</Speaker>||<分支>1</分支>:15-я?
+AR15Mod(8)<Speaker>ST AR-15</Speaker>||<分支>1</分支>:Не может быть... Этого не может быть?!
+NytoIsomer(7)<Speaker>Данделион</Speaker>||<分支>1</分支>:Луназия бы над этим посмеялась.
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||<分支>1</分支>:Заткнись! +...Этого не может быть! Пероза тогда явно дала мне подсказку!
+NytoIsomer(7)<Speaker>Данделион</Speaker>||<分支>1</分支>:Хватит терять время. SOP-II, помоги ей встать. +Махлиан, выводи нас отсюда.
+M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||<分支>1</分支>:Дай руку!
+NPC-Machlian(8)<Speaker>Махлиан</Speaker>||<分支>1</分支>:...Хорошо!
+()<Speaker></Speaker>||<分支>1</分支>:Пока ST AR-15 еще не оправилась от шока, группа готова двигаться. +SOP-II берет на себя часть ее веса, все пробирки переданы RO, и Махлиан, хромая, выходит в голову группы.
 ()||<黑点1><分支>1</分支>:
-()<Speaker></Speaker>||<黑点2><BIN>324</BIN><分支>1</分支>:With Machlian leading the way, their progress is much faster. +As she has promised, she is intimately familiar with the mechanisms in this facility.
+()<Speaker></Speaker>||<黑点2><BIN>324</BIN><分支>1</分支>:С Махлиан во главе они продвигаются куда быстрее. +Как она и обещала, она в совершенстве знает механизмы этого объекта.
 ()<Speaker>Командир</Speaker>||<分支>1</分支>:...
-()<Speaker></Speaker>||<分支>1</分支>:The Commander looks up. + The surroundings are now familiar to even the Commander. +ST AR-15, still seething in silence, has been shining her UV flashlight around all this time, until the illumination shows that the group is moving along a familiar trail. +At this point, even ST AR-15 has to admit that they're almost at the exit.
-()<Speaker>Командир</Speaker>||<分支>1</分支>:...Dandelion?
-NytoIsomer(7)<Speaker>Данделион</Speaker>||<分支>1</分支>:We haven't fully left the jamming radius yet. +Once we get out of here, we'll be fine no matter how many Paradeus units come at us.
-()<Speaker></Speaker>||<分支>1</分支>:They are about to succeed.
+()<Speaker></Speaker>||<分支>1</分支>:Командир поднимает взгляд. +Окружение теперь знакомо даже Командиру. +ST AR-15, все это время молча кипящая от злости, водит ультрафиолетовым фонарем по сторонам, пока свет не показывает, что группа идет по знакомому маршруту. +Теперь даже ST AR-15 вынуждена признать, что они почти у выхода.
+()<Speaker>Командир</Speaker>||<分支>1</分支>:...Данделион?
+NytoIsomer(7)<Speaker>Данделион</Speaker>||<分支>1</分支>:Мы еще не вышли из радиуса глушения. +Как только выберемся отсюда, нам будет плевать, сколько боевых единиц Парадеус на нас навалится.
+()<Speaker></Speaker>||<分支>1</分支>:Еще немного — и у них получится.
 NPC-Machlian(5)<Speaker>Махлиан</Speaker>||<分支>1</分支><BGM>BGM_Empty</BGM><SE1>ClothingUp</SE1>:...
-()<Speaker>Командир</Speaker>||<分支>1</分支>:Machlian?
-NPC-Machlian(8)<Speaker>Махлиан</Speaker>||<分支>1</分支>:...Thank you, Robin.
-NPC-Machlian(8)<Speaker>Командир</Speaker><同时置暗>||<分支>1</分支>:What?
-NPC-Machlian(8)<Speaker>Махлиан</Speaker>||<分支>1</分支><BGM>GF_Memorial</BGM>:...Thank you for believing in me.
-NPC-Machlian(8)<Speaker>Командир</Speaker><同时置暗>||<分支>1</分支>:We made a promise.
-NPC-Machlian(8)<Speaker>Махлиан</Speaker>||<分支>1</分支>:Yeah. I promised I'd give you the serum.
-NPC-Machlian(8)<Speaker>Командир</Speaker><同时置暗>||<分支>1</分支>:And you did.
-NPC-Machlian(8)<Speaker>Махлиан</Speaker>||<分支>1</分支>:I also promised that I'd get you out of here.
-NPC-Machlian(8)<Speaker>Командир</Speaker><同时置暗>||<分支>1</分支>:You're doing that right now.
-()<Speaker></Speaker>||<分支>1</分支>:Machlian smiles weakly, then with energy that she seemingly conjures out of nowhere, she skips a few steps forward in excitement.
-NPC-Machlian(8)<Speaker>Махлиан</Speaker>||<分支>1</分支>:We're almost there, Robin! +Look!
-()<Speaker></Speaker>||<分支>1</分支>:Machlian points ahead. Natural light is coming in through the entrance up ahead, beckoning to them like a lighthouse. +Machlian turns around and spreads her arms, displaying her joy like an ordinary girl.
-()<Speaker>Командир</Speaker>||<分支>1</分支>:Ah.
-()<Speaker></Speaker>||<分支>1</分支>:The sight also puts the Commander more at ease, and they smile back at Machlian. +Just a few more steps, and their mission will be...
+()<Speaker>Командир</Speaker>||<分支>1</分支>:Махлиан?
+NPC-Machlian(8)<Speaker>Махлиан</Speaker>||<分支>1</分支>:...Спасибо, Робин.
+NPC-Machlian(8)<Speaker>Командир</Speaker><同时置暗>||<分支>1</分支>:Что?
+NPC-Machlian(8)<Speaker>Махлиан</Speaker>||<分支>1</分支><BGM>GF_Memorial</BGM>:...Спасибо, что поверил мне.
+NPC-Machlian(8)<Speaker>Командир</Speaker><同时置暗>||<分支>1</分支>:Мы дали обещание.
+NPC-Machlian(8)<Speaker>Махлиан</Speaker>||<分支>1</分支>:Ага. Я обещала отдать тебе сыворотку.
+NPC-Machlian(8)<Speaker>Командир</Speaker><同时置暗>||<分支>1</分支>:И ты отдала.
+NPC-Machlian(8)<Speaker>Махлиан</Speaker>||<分支>1</分支>:Еще я обещала вытащить тебя отсюда.
+NPC-Machlian(8)<Speaker>Командир</Speaker><同时置暗>||<分支>1</分支>:Ты как раз это и делаешь.
+()<Speaker></Speaker>||<分支>1</分支>:Махлиан слабо улыбается, а затем, словно откуда-то черпая силы, возбужденно проскакивает несколько шагов вперед.
+NPC-Machlian(8)<Speaker>Махлиан</Speaker>||<分支>1</分支>:Мы почти на месте, Робин! +Смотри!
+()<Speaker></Speaker>||<分支>1</分支>:Махлиан показывает вперед. Через вход впереди пробивается естественный свет, маня их, как маяк. +Махлиан оборачивается и раскидывает руки, показывая свою радость, как обычная девчонка.
+()<Speaker>Командир</Speaker>||<分支>1</分支>:Ага.
+()<Speaker></Speaker>||<分支>1</分支>:Это зрелище немного успокаивает и Командира, и он улыбается Махлиан в ответ. +Еще несколько шагов, и их миссия будет...
 ()<Speaker></Speaker>||<分支>1</分支><SE1>AVG_Walk</SE1><BGM>BGM_Empty</BGM>:—
 AR15Mod(5)<Speaker>ST AR-15</Speaker>||<分支>1</分支>:—!
-()<Speaker></Speaker>||<分支>1</分支><SE1>ClothingUp</SE1>:A familiar sound suddenly come from the end of the corridor. +ST AR-15 holds up her UV flashlight and shines beam forward. +For just a moment, the Commander's breath catches in their throat.
-()<Speaker>Командир</Speaker>||<分支>1</分支>:—Machlian!!!
-NPC-Machlian(6)<Speaker>Махлиан</Speaker>||<分支>1</分支>:Ro...
-()<Speaker></Speaker>||<分支>1</分支>:Machlian doesn't even realize what has happened. +Those nightmarish footsteps which have always tormented her have now arrived behind her.
+()<Speaker></Speaker>||<分支>1</分支><SE1>ClothingUp</SE1>:Знакомый звук внезапно доносится из конца коридора. +ST AR-15 вскидывает ультрафиолетовый фонарь и светит вперед. +На мгновение дыхание Командира перехватывает.
+()<Speaker>Командир</Speaker>||<分支>1</分支>:—Махлиан!!!
+NPC-Machlian(6)<Speaker>Махлиан</Speaker>||<分支>1</分支>:Ро...
+()<Speaker></Speaker>||<分支>1</分支>:Махлиан даже не понимает, что произошло. +Те кошмарные шаги, что всегда мучили её, теперь раздаются за спиной.
 ()<Speaker></Speaker>||<分支>1</分支><BIN>9</BIN><SE1>AVG_Cut_Watermelon</SE1>:—!
 ()||<黑屏1>:
-()<Speaker>Махлиан</Speaker>||<BIN>363</BIN><黑屏2>:...Got you at last, my dear big sister.
+()<Speaker>Махлиан</Speaker>||<BIN>363</BIN><黑屏2>:...Наконец-то ты у меня, дорогая сестрёнка.
 ()<Speaker>Махлиан</Speaker>||<BGM>GF_21winter_avg_mahaline</BGM>:...
-()<Speaker></Speaker>||<SE1>Rope</SE1>:Limbs, segmented like spider legs, reach out from behind Machlian, pinning her arms in place and stabbing her through the chest. +A face which looks completely identical to Machlian's emerges from beside her, gently pressing her chin to the cheek of the steadily weakening Machlian. +That bewitching smile is definitely not an expression which could ever be found on the Machlian that the Commander knows.
+()<Speaker></Speaker>||<SE1>Rope</SE1>:Конечности, сегментированные, словно паучьи лапы, тянутся из-за спины Махлиан, пригвождая её руки и пронзая грудь. +Лицо, совершенно идентичное лицу Махлиан, появляется рядом с ней и мягко прижимается щекой к щеке слабеющей Махлиан. +Эта колдовская улыбка — точно не то выражение, которое Командир когда-либо видел на лице Махлиан.
 ()<Speaker>Махлиан</Speaker>||:...
-()<Speaker>Махлиан</Speaker>||:We don't feel so far apart when we're in each other's embrace, don't you think?
-()<Speaker>Махлиан</Speaker>||<BIN>362</BIN>:No matter how many times we embrace each other...
-()<Speaker>Махлиан</Speaker>||:Hm?
-()<Speaker>Махлиан</Speaker>||:But you will never close the distance between us...
-()<Speaker>Махлиан</Speaker>||:My dear sister, you are ever so stubborn. Still refusing to reconcile with me even in death, huh. +But that's fine. Go in peace. +I will send off everyone close to you to keep you company, one by one...
+()<Speaker>Махлиан</Speaker>||:В объятиях друг друга мы не чувствуем себя такими далёкими, правда?
+()<Speaker>Махлиан</Speaker>||<BIN>362</BIN>:Сколько бы раз мы ни обнимали друг друга...
+()<Speaker>Махлиан</Speaker>||:Хм?
+()<Speaker>Махлиан</Speaker>||:Но ты никогда не сократишь расстояние между нами...
+()<Speaker>Махлиан</Speaker>||:Дорогая сестрёнка, ты такая упрямая. Даже перед смертью отказываешься примириться со мной, да. +Но ничего. Уходи с миром. +Я отправлю к тебе всех, кто тебе дорог, одного за другим...
 ()<Speaker>Махлиан</Speaker>||<BIN>361</BIN>:...
-()<Speaker></Speaker>||:Machlian looks at the Commander.
-()<Speaker>Махлиан</Speaker>||:Ro...bin...
-()<Speaker></Speaker>||:Machlian's body twitches slightly, and streams of tears flow from her eyes.
-()<Speaker>Махлиан</Speaker>||:The exit's...just... +...Up ahead.
-()<Speaker>Махлиан</Speaker>||:Oh, how pitiful.
-()<Speaker></Speaker>||<SE1>AVG_Cut_Watermelon</SE1><震屏3>:The massive cybernetic limbs retract. +Machlian's last words lodge in her throat, inaudible. +They can only be vaguely guessed from the shape of her lips.
+()<Speaker></Speaker>||:Махлиан смотрит на Командира.
+()<Speaker>Махлиан</Speaker>||:Ро...бин...
+()<Speaker></Speaker>||:Тело Махлиан слегка дёргается, из глаз текут потоки слёз.
+()<Speaker>Махлиан</Speaker>||:Выход... просто... +...Впереди.
+()<Speaker>Махлиан</Speaker>||:Ох, какая жалость.
+()<Speaker></Speaker>||<SE1>AVG_Cut_Watermelon</SE1><震屏3>:Массивные кибернетические конечности втягиваются. +Последние слова Махлиан застревают в горле, неслышные. +Их можно лишь смутно угадать по форме её губ.
 ()||<黑屏1>:
-()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:"...Thank you, Robin."
-()<Speaker>Командир</Speaker>||:<Size=60>MORRIDOW!!!</Size>
-()<Speaker></Speaker>||:And as Machlian falls, the fluorescent powder on Morridow's shoulder glows with brilliant, dazzling intensity.
+()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:"...Спасибо, Робин."
+()<Speaker>Командир</Speaker>||:<Size=60>МОРРИДОУ!!!</Size>
+()<Speaker></Speaker>||:И когда Махлиан падает, флуоресцентный порошок на плече Морридоу вспыхивает ослепительно ярко.
 ()||<黑点1><BIN>10</BIN>:
