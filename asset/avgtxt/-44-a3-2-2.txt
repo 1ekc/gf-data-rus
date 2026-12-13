@@ -1,75 +1,75 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker></Speaker>||<黑屏2><BIN>315</BIN><BGM>10230</BGM><SE1>Explode</SE1><震屏3>:Boom!
-NPC-Keven(2)<Speaker>Джей</Speaker>||:Dammit dammit dammit... +What the hell?! The audacity! +We're smack in the center of Berlin!
-()<Speaker></Speaker>||:The enemy has deployed a far larger force than J had anticipated. The combined forces of sanatorium's own security team and the Stasi are barely enough to keep the Nyto from breaking through the door. +He had considered many possible scenarios, but he never thought they would just bulldoze their way in! +If reinforcements make it here in time, taking out these intruders will be a piece of cake—but the enemy is obviously also aware of that.
-()<Speaker></Speaker>||:Even though J had tried his utmost to inform the sanatorium of the potential threat, the institution refused to transfer any of their patients, including Leone. +In other words, right now there are a lot of civilians and caretakers inside this building, and he simply does not have the manpower to keep everyone safe.
-NPC-Keven(2)<Speaker>Джей</Speaker>||:I need to figure out something...anything...
-()<Speaker></Speaker>||:J mutters as his forehead becomes clammy with perspiration. +If only Light were here... 
-()<Speaker>Лайт</Speaker>||:Full-scale attack!
-NPC-Keven(2)<Speaker>Джей</Speaker><Shake>0.1</Shake>||<BGM>BGM_Empty</BGM>:...Hm?!
-()<Speaker></Speaker>||:Just as J is on the verge of despair, a familiar voice shouts from Paradeus' flank.
-NPC-Ange(4)<Speaker>Анже</Speaker>||<BGM>10118</BGM>:15!
-AK15(2)<Speaker>AK-15</Speaker>||:Roger!
-()<Speaker></Speaker>||<SE2>Gunfight</SE2>:J peers out from behind his cover and sees a silvery figure snaking its way into the heart of the Paradeus force.
+()<Speaker></Speaker>||<黑屏2><BIN>315</BIN><BGM>10230</BGM><SE1>Explode</SE1><震屏3>:Бум!
+NPC-Keven(2)<Speaker>J</Speaker>||:Чёрт, чёрт, чёрт... +Какого дьявола?! Вот наглость! +Мы прямо в центре Берлина!
+()<Speaker></Speaker>||:Противник развернул силы куда большие, чем предполагал J. Объединённых сил собственной охраны санатория и Госбеза едва хватает, чтобы не дать Нито прорваться через дверь. +Он рассматривал множество сценариев, но никак не думал, что они просто снесут всё на своём пути! +Если подкрепление успеет — разделаться с этими незваными гостями будет проще простого. Но враг, очевидно, это тоже понимает.
+()<Speaker></Speaker>||:Хотя J изо всех сил пытался предупредить санаторий о потенциальной угрозе, учреждение отказалось переводить кого-либо из пациентов, включая Леоне. +Иными словами, прямо сейчас в здании полно гражданских и медперсонала, а у него просто нет людей, чтобы всех защитить.
+NPC-Keven(2)<Speaker>J</Speaker>||:Надо что-то придумать... хоть что-нибудь...
+()<Speaker></Speaker>||:Бормочет J, лоб покрывается холодным потом. +Был бы здесь Лайт...
+()<Speaker>Лайт</Speaker>||:Полномасштабная атака!
+NPC-Keven(2)<Speaker>J</Speaker><Shake>0.1</Shake>||<BGM>BGM_Empty</BGM>:...А?!
+()<Speaker></Speaker>||:Когда J уже на грани отчаяния, со стороны фланга Парадеус раздаётся знакомый голос.
+NPC-Ange(4)<Speaker>Анже</Speaker>||<BGM>10118</BGM>:15-я!
+AK15(2)<Speaker>AK-15</Speaker>||:Есть!
+()<Speaker></Speaker>||<SE2>Gunfight</SE2>:J выглядывает из-за укрытия и видит серебристую фигуру, змеёй врезающуюся в самое сердце сил Парадеус.
 Nyto(1)<Speaker>Нито</Speaker>||:...!
-()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1>:As black and white collide, a powerful arm grips the Nyto by the throat and smashes her into the ground.
-Nyto(1)<Speaker>Нито</Speaker>||:Gah!
+()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1>:Чёрное сталкивается с белым — мощная рука хватает Нито за горло и впечатывает её в землю.
+Nyto(1)<Speaker>Нито</Speaker>||:Гха!
 NPC-Light(1)<Speaker>Лайт</Speaker>||:J!
-NPC-Keven(2)<Speaker>Джей</Speaker>||:What... Oh, got it!
-NPC-Keven(2)<Speaker>Джей</Speaker>||<SE1>AVG_tele_connect</SE1>:Group A, Group B! +Get in there!
+NPC-Keven(2)<Speaker>J</Speaker>||:Что... А, понял!
+NPC-Keven(2)<Speaker>J</Speaker>||<SE1>AVG_tele_connect</SE1>:Группа А, группа Б! +Вперёд!
 ()<Speaker></Speaker>||:... +... +...
 ()||<黑点1>:
-()<Speaker></Speaker>||<黑点2>:With Ange and Light's intervention, Paradeus' attack is subdued in a matter of seconds. +Only then does J realize that other than the leading Nyto, the assault force is made up entirely of human soldiers armed with high-tech weapons. +Also...
-NPC-Keven(1)<Speaker>Джей</Speaker>||:...They're all dead.
-AK15(0)<Speaker>AK-15</Speaker>||:The Nyto also stopped breathing.
-NPC-Ange(7)<Speaker>Анже</Speaker>||:They ingested delayed-action poison. +Whether they succeed or not, they'd die here... Can they be identified?
-AN94(0)<Speaker>АН-94</Speaker>||:They have all been disfigured, and I'm not getting any fingerprints. +I've extracted DNA samples from each of them. I'll send the data over to Mr. Light in a moment.
-NPC-Light(0)<Speaker>Лайт</Speaker>||:I got them. J, please cross-check these with what we have in the Stasi database.
+()<Speaker></Speaker>||<黑点2>:С вмешательством Анже и Лайт атака Парадеус подавлена за считанные секунды. +Только теперь J понимает: помимо ведущей Нито, штурмовой отряд целиком состоит из людей, вооружённых высокотехнологичным оружием. +А ещё...
+NPC-Keven(1)<Speaker>J</Speaker>||:...Все мертвы.
+AK15(0)<Speaker>AK-15</Speaker>||:Нито тоже перестала дышать.
+NPC-Ange(7)<Speaker>Анже</Speaker>||:Они приняли яд замедленного действия. +Добьются успеха или нет — умрут здесь... Их можно опознать?
+AN94(0)<Speaker>АН-94</Speaker>||:Лица обезображены, отпечатков не снять. +Я взяла образцы ДНК у каждого. Чуть позже передам данные мистеру Лайт.
+NPC-Light(0)<Speaker>Лайт</Speaker>||:Принял. J, сверь их с базой Госбез.
 NPC-Light(2)<Speaker>Лайт</Speaker>||<BGM>BGM_Empty</BGM>:...J?
-NPC-Keven(1)<Speaker>Джей</Speaker>||:You...little piece of...
-NPC-Light(2)<Speaker>Лайт</Speaker>||:Uh...
-NPC-Keven(2)<Speaker>Джей</Speaker>||<BGM>m_avg_casual</BGM><SE1>AVG_Punch_Hit</SE1>:"Please cross-check the data"?! +You owe me an explanation here!
-NPC-Light(2)<Speaker>Лайт</Speaker>;NPC-Keven(2)||:S-Sorry... I didn't want to keep you in the dark...
-NPC-Ange(7)<Speaker>Анже</Speaker>;NPC-Keven(2)||:I told him to keep it a secret. +...Worked pretty well, didn't it?
-NPC-Ange(7);NPC-Keven(2)<Speaker>Джей</Speaker>||:You'd better explain yourself.
-NPC-Ange(7)<Speaker>Анже</Speaker>;NPC-Keven(2)||:As you can see, Paradeus is getting desperate. +When they tried to assassinate me, they knew they had to avoid being discovered. +But this time, because we already knew their target and were well-prepared, assassination wasn't going to work. +So they had to risk it and take a more direct approach. +They sent a force just large enough to overpower you—no more, no less.
-NPC-Light(3)<Speaker>Лайт</Speaker>;NPC-Keven(2)||:And when I ambushed them out of the blue, things got completely out of hand for them.
-NPC-Light(3);NPC-Keven(2)<Speaker>Джей</Speaker>||:Wait, so when did you escape from the fire?
-NPC-Light(3)<Speaker>Лайт</Speaker>;NPC-Keven(2)||:...Once Miss Ange had fled, the assassins retreated. +But I couldn't get out with my twisted ankle.
-NPC-Light(2)<Speaker>Лайт</Speaker>;NPC-Keven(2)||:It was Miss AK-12...
-NPC-Light(2);NPC-Keven(1)<Speaker>Джей</Speaker>||:...I see, so it's all thanks to Miss Snow Wolf. +When she gets downloaded into a new body, remind me to buy her a drink.
-NPC-Ange(7)<Speaker>Анже</Speaker>;NPC-Keven(1)||:Enough chit-chat. We're on a tight schedule here. +Take the Nyto's corpse away. It's importance evidence. +...Where's Leone?
-NPC-Ange(7);NPC-Keven(1)<Speaker>Джей</Speaker>||:Your Silver Fox is watching her.
-NPC-Ange(7)<Speaker>Анже</Speaker>;NPC-Keven(1)||:So where are they?
-NPC-Keven(1)<Speaker>Джей</Speaker>||:...Huh?
-()<Speaker></Speaker>||:J turns around and scans the surroundings.
-NPC-Keven(2)<Speaker>Джей</Speaker>||:That's strange, wasn't she guarding the ward?
-AN94(2)<Speaker>АН-94</Speaker>||:A-Ange!
-NPC-Ange(7)<Speaker>Анже</Speaker>||:What is it?
-AN94(2)<Speaker>АН-94</Speaker>||:It's RPK!
-RPK16(3)<Speaker>RPK-16</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>...Ange.</color>
-NPC-Ange(7)<Speaker>Анже</Speaker>;RPK16(3)<scan><通讯框>||:What happened? Where are you? Is Leone safe?
-NPC-Ange(7);RPK16(3)<Speaker>RPK-16</Speaker><scan><通讯框>||<BGM>BGM_Empty</BGM>:<color=#00CCFF>I'm sorry.</color>
-NPC-Ange(7)<Speaker>Анже</Speaker>||:...What?
+NPC-Keven(1)<Speaker>J</Speaker>||:Ах ты... мелкий кусок...
+NPC-Light(2)<Speaker>Лайт</Speaker>||:Э-э...
+NPC-Keven(2)<Speaker>J</Speaker>||<BGM>m_avg_casual</BGM><SE1>AVG_Punch_Hit</SE1>:"Сверь данные"?! +Ты мне задолжал объяснение!
+NPC-Light(2)<Speaker>Лайт</Speaker>;NPC-Keven(2)||:П-прости... Я не хотел держать тебя в неведении...
+NPC-Ange(7)<Speaker>Анже</Speaker>;NPC-Keven(2)||:Это я велела ему молчать. +...Сработало неплохо, верно?
+NPC-Ange(7);NPC-Keven(2)<Speaker>J</Speaker>||:Лучше объяснись.
+NPC-Ange(7)<Speaker>Анже</Speaker>;NPC-Keven(2)||:Как видишь, Парадеус в отчаянии. +Когда они пытались убить меня, то знали, что нельзя попасться. +Но в этот раз мы уже знали их цель и были готовы — убийство не сработало бы. +Пришлось рискнуть и действовать напрямую. +Они отправили ровно столько сил, чтобы вас одолеть — ни больше, ни меньше.
+NPC-Light(3)<Speaker>Лайт</Speaker>;NPC-Keven(2)||:А когда я внезапно ударил им во фланг, всё пошло совсем не по их плану.
+NPC-Light(3);NPC-Keven(2)<Speaker>J</Speaker>||:Погоди, так когда ты выбрался из огня?
+NPC-Light(3)<Speaker>Лайт</Speaker>;NPC-Keven(2)||:...Как только мисс Анже скрылась, убийцы отступили. +Но я не мог уйти — подвернул лодыжку.
+NPC-Light(2)<Speaker>Лайт</Speaker>;NPC-Keven(2)||:Это была мисс AK-12...
+NPC-Light(2);NPC-Keven(1)<Speaker>J</Speaker>||:...Понятно, значит, всё благодаря мисс Снежной Волчице. +Когда её загрузят в новое тело, напомни — я ей проставлюсь.
+NPC-Ange(7)<Speaker>Анже</Speaker>;NPC-Keven(1)||:Хватит болтовни. У нас мало времени. +Уберите труп Нито. Это важная улика. +...Где Леоне?
+NPC-Ange(7);NPC-Keven(1)<Speaker>J</Speaker>||:Твоя Серебряная Лиса присматривает за ней.
+NPC-Ange(7)<Speaker>Анже</Speaker>;NPC-Keven(1)||:И где они?
+NPC-Keven(1)<Speaker>J</Speaker>||:...А?
+()<Speaker></Speaker>||:J оборачивается и осматривает окрестности.
+NPC-Keven(2)<Speaker>J</Speaker>||:Странно, разве она не охраняла палату?
+AN94(2)<Speaker>АН-94</Speaker>||:А-Анже!
+NPC-Ange(7)<Speaker>Анже</Speaker>||:Что такое?
+AN94(2)<Speaker>АН-94</Speaker>||:Это РПК!
+RPK16(3)<Speaker>РПК-16</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>...Анже.</color>
+NPC-Ange(7)<Speaker>Анже</Speaker>;RPK16(3)<scan><通讯框>||:Что случилось? Где ты? Леоне в безопасности?
+NPC-Ange(7);RPK16(3)<Speaker>РПК-16</Speaker><scan><通讯框>||<BGM>BGM_Empty</BGM>:<color=#00CCFF>Прости.</color>
+NPC-Ange(7)<Speaker>Анже</Speaker>||:...Что?
 ()<Speaker></Speaker>||:...
 ()||<黑点1>:
-()<Speaker></Speaker>||<黑点2><BIN>167</BIN>:In the underground tunnel.
-()<Speaker></Speaker>||:Ange arrives at the scene, only to find it in total shambles. +RPK-16 is sitting stooped on the floor, leaning heavily on her gun and looking very bleak.
+()<Speaker></Speaker>||<黑点2><BIN>167</BIN>:В подземном тоннеле.
+()<Speaker></Speaker>||:Анже прибывает на место — и видит сплошной разгром. +РПК-16 сидит ссутулившись на полу, тяжело опираясь на винтовку, вид у неё мрачнее некуда.
 NPC-Ange(7)<Speaker>Анже</Speaker>||:...!
 ()||<黑屏1>:
-()<Speaker></Speaker>||<BIN>329</BIN><黑屏2>:Leone's lifeless body is slumped against the wall, splashes of blood unfurl behind her like wings. +From the stairs, Ange cannot see her face except for the beads of blood dripping down from her drooped head.
-()<Speaker></Speaker>||:Moths dance around the light, casting fluttery shadows on the tragically beautiful corpse.
-()<Speaker></Speaker>||:Leone is dead.
-()<Speaker>AK-15</Speaker>||:...How did this happen?
-()<Speaker>RPK-16</Speaker>||:We were ambushed... It was a white Nyto.
-()<Speaker>АН-94</Speaker>||:A white Nyto?
-()<Speaker></Speaker>||:Ange walks down the stairs wordlessly and kneels down next to Leone. +Leone's eyelashes, which were always trembling with fear, have grown still, and her eyes are now completely dull and soulless. +The ghastly wound across her throat was no doubt inflicted by a sharp blade. Ange can't help but picture a white Nyto brandishing a large scythe.
-()<Speaker>RPK-16</Speaker>||:... +...At least she never has to be fearful of anything ever again.
+()<Speaker></Speaker>||<BIN>329</BIN><黑屏2>:Бездыханное тело Леоне привалилось к стене, брызги крови раскинулись за её спиной, словно крылья. +С лестницы Анже не видит её лица — только капли крови, стекающие с опущенной головы.
+()<Speaker></Speaker>||:Мотыльки вьются вокруг лампы, отбрасывая трепещущие тени на трагически прекрасный труп.
+()<Speaker></Speaker>||:Леоне мертва.
+()<Speaker>AK-15</Speaker>||:...Как это случилось?
+()<Speaker>РПК-16</Speaker>||:Была засада... Это была белая Нито.
+()<Speaker>АН-94</Speaker>||:Белая Нито?
+()<Speaker></Speaker>||:Анже молча спускается по лестнице и опускается на колени рядом с Леоне. +Ресницы Леоне, что всегда дрожали от страха, застыли, а глаза теперь совсем потускнели и безжизненны. +Жуткая рана на горле — без сомнений, дело рук острого клинка. Анже невольно представляет белую Нито, заносящую огромную косу.
+()<Speaker>РПК-16</Speaker>||:... +...По крайней мере, ей больше никогда не придётся ничего бояться.
 ()||<黑屏1>:
-()<Speaker>Анже</Speaker>||<黑屏2><BIN>9</BIN>:I promised her...
-()<Speaker>RPK-16</Speaker>||:Hm?
-()<Speaker>Анже</Speaker>||<SE1>Heartbeat</SE1><common_effect>%%code=AVG_ink4%%</common_effect>:I promised...I'd keep her safe.
+()<Speaker>Анже</Speaker>||<黑屏2><BIN>9</BIN>:Я обещала ей...
+()<Speaker>РПК-16</Speaker>||:М?
+()<Speaker>Анже</Speaker>||<SE1>Heartbeat</SE1><common_effect>%%code=AVG_ink4%%</common_effect>:Я обещала... что защищу её.
 ()||<黑屏1>:
-()<Speaker></Speaker>||<黑屏2><BIN>167</BIN>:Ange clenches her fists in bitterness. She reaches out to close Leone's eyes. +This time...she didn't manage to protect anyone either.
+()<Speaker></Speaker>||<黑屏2><BIN>167</BIN>:Анже с горечью сжимает кулаки. Она протягивает руку, чтобы закрыть глаза Леоне. +В этот раз... она снова никого не смогла защитить.
 ()<Speaker></Speaker>||:...
 ()||<黑屏1>:
