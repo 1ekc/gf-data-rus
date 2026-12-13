@@ -1,64 +1,64 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<黑屏2><BIN>201</BIN><BGM>BGM_Room</BGM>:...
-()<Speaker></Speaker>||:A little earlier.
+()<Speaker></Speaker>||:Чуть раньше.
 AN94(4)<Speaker>АН-94</Speaker>||:...
-()<Speaker></Speaker>||:AN-94 and Light are hidden in the quiet front yard, keeping watch outside the main entrance of the mansion.
-NPC-Light(0)<Speaker>Лайт</Speaker>||:...Stay hidden and don't alert any civilians. +Keep monitoring the official channel, make sure you don't draw any attention. +Report back in five minutes.
-()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:Light ends the transmission after confirming the status with one of his subordinates.
+()<Speaker></Speaker>||:АН-94 и Лайт затаились в тихом дворе, ведя наблюдение у главного входа в особняк.
+NPC-Light(0)<Speaker>Лайт</Speaker>||:...Сиди тихо, гражданских не вспугни. +Продолжай слушать официальный канал, не привлекай внимания. +Доложишь через пять минут.
+()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:Лайт отключается, сверив обстановку с одним из подчинённых.
 AN94(4)<Speaker>АН-94</Speaker>||:...
-AN94(4);NPC-Light(0)<Speaker>Лайт</Speaker>||:Miss 94?
-AN94(5)<Speaker>АН-94</Speaker>;NPC-Light(0)||:Yes?
-AN94(5);NPC-Light(3)<Speaker>Лайт</Speaker>||:Nothing, you just look a little distracted to me. +Is something on your mind?
-AN94(0)<Speaker>АН-94</Speaker>;NPC-Light(3)||:No. What are you implying?
-AN94(0);NPC-Light(0)<Speaker>Лайт</Speaker>||:Ever since Miss AK-12...signed off temporarily... +You've been feeling a little out of it.
-AN94(0)<Speaker>АН-94</Speaker>;NPC-Light(0)||:You're mistaken. +Besides, even if I were not at my best, I am still more than good enough.
-AN94(0);NPC-Light(3)<Speaker>Лайт</Speaker>||:Please don't get me wrong, I don't mean to find fault with you. I'm just a bit concerned. +After all, all members of Task Force DEFY seem to share a really strong bond.
-AN94(0)<Speaker>АН-94</Speaker>;NPC-Light(3)||:Dolls don't really die. Besides, 12 fought to the bitter end for Ange. +It's a result that I find acceptable, and I have no complaints. +If anything, I'm just sorry that I wasn't able to help her back then.
-AN94(0);NPC-Light(0)<Speaker>Лайт</Speaker>||:I see...
-AN94(0)<Speaker>АН-94</Speaker>;NPC-Light(0)||:Why do you care?
-AN94(0);NPC-Light(0)<Speaker>Лайт</Speaker>||:Hm? +Well...I can relate to how you feel.
-AN94(5)<Speaker>АН-94</Speaker>||:Relate? To how I feel?
-()<Speaker></Speaker>||:AN-94 stares at Light blankly, perplexed about his answer.
-NPC-Light(3)<Speaker>Лайт</Speaker>||:You and Miss AK-12 look very much like sisters to me. +I also have an elder sister, so when I see you, I can't help but see myself.
-AN94(0)<Speaker>АН-94</Speaker>;NPC-Light(3)||:You will not make your sister sad.
-AN94(0);NPC-Light(3)<Speaker>Лайт</Speaker>||:I hope not.
-AN94(0)<Speaker>АН-94</Speaker>;NPC-Light(3)||:Ange and K have been at this for years. It is only by sheer dumb luck that they have managed to survive for so long. +If you're afraid to die, you shouldn't be in this line of work.
-AN94(0);NPC-Light(0)<Speaker>Лайт</Speaker>||:I'm not afraid to die; I just don't want to break my sister's heart.
-AN94(0)<Speaker>АН-94</Speaker>;NPC-Light(0)||:If you wish to avoid that... +Then make sure you stay alive. Unlike 12, you cannot come back to life.
-AN94(0);NPC-Light(3)<Speaker>Лайт</Speaker>||:I've already done "that" once, and that's enough for me. +Not to mention...
-AN94(5)<Speaker>АН-94</Speaker>||<BGM>BGM_Empty</BGM>:...Hush.
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:All of a sudden, AN-94 raises a hand to silence Light.
-()<Speaker></Speaker>||<SE1>AVG_weapon_reload</SE1>:The smile remained on Light's face, yet he also drew his weapon.
-()<Speaker></Speaker>||<SE1>AVG_wind_grass</SE1>:... +The front yard is still quiet. Not even an insect can be heard.
-NPC-Light(3)<Speaker>Лайт</Speaker>||:Group A? +...Group B?
-()<Speaker></Speaker>||<SE1>AVG_whitenoise</SE1>:The communicator is also eerily silent.
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Light's smile finally fades. Crouching back-to-back with AN-94, he scans the surroundings with narrowed eyes.
-NPC-Light(0)<Speaker>Лайт</Speaker>||:...When did you notice something's wrong?
-AN94(0)<Speaker>АН-94</Speaker>;NPC-Light(0)||:I've been ambushed during a past mission, which taught me a lesson about reading the atmosphere in my surroundings. +...The bees in the front yard are all gone.
-AN94(0);NPC-Light(2)<Speaker>Лайт</Speaker>||:The bees?
-AN94(0)<Speaker>АН-94</Speaker>||:The bees.
-()<Speaker></Speaker>||:Light studies the spacious front yard again. +The bees that were buzzing around the rampant and untended flowerbeds just a while ago are now twitching limply on the ground, as if under the effect of some chemical.
-()<Speaker></Speaker>||<SE1>AVG_20Winter_Knife_Whoosh</SE1>:Whoosh!
-AN94(2)<Speaker>АН-94</Speaker>||:Watch out!
-()<Speaker></Speaker>||<SE1>AVG_Cut_Watermelon</SE1>:AN-94 shoves Light aside as a blur of gray slashes through the air, splitting the tree trunk that they've been using as cover right down the center.
-NPC-MrsGray(4)<Speaker>???</Speaker>||<BGM>10130</BGM>:Heh.
-NPC-Light(1)<Speaker>Лайт</Speaker>||:Mrs. Gray...
-()<Speaker></Speaker>||<SE2>Gunfight</SE2>:Bang bang!
-()<Speaker></Speaker>||:AN-94 rolls behind another piece of obstacle and raises her weapon without hesitation.
-()<Speaker></Speaker>||<SE1>AVG_20Winter_Knife_Whoosh</SE1>:Clang! +The bullet collides with the enormous metallic tail that's shielding a slender figure, producing a crisp sound.
-NPC-MrsGray(4)<Speaker>Грей</Speaker>||:Very graceful.
-()<Speaker></Speaker>||:Mrs. Gray praises AN-94's nimble movements.
-NPC-Light(1)<Speaker>Лайт</Speaker>||<SE1>AVG_tele_connect</SE1>:Attack—
-NPC-Ange(0)<Speaker>Анже</Speaker><scan><通讯框>||:<color=#00CCFF>Light?</color>
-NPC-Light(1)<Speaker>Лайт</Speaker>||:We're under attack!! +It's Paradeus! +Miss Ange, please retreat immediately! Get out of there!
-()<Speaker></Speaker>||<SE1>AVG_20Winter_Knife_Whoosh</SE1><BGM>10130</BGM>:Whoosh! +The massive stinger on Mrs. Gray's tail swipes at Light faster than the eye can see. Light lurches back, but a wound still opens up on his right arm.
-NPC-Light(1)<Speaker>Лайт</Speaker>||:Tsk! +The communicator!
-()<Speaker></Speaker>||:The pain has caused Light to drop the communicator.
-()<Speaker></Speaker>||<SE1>AVG_21Winter_OperatingDisc_Drop</SE1>:The device falls to the ground. Before Light can dive for it, Gray's sharp blade has already sliced it in two.
-AN94(2)<Speaker>АН-94</Speaker>||:Light! Run!
-()<Speaker></Speaker>||<SE2>Gunfight</SE2>:AN-94 unleashes another barrage to pin Gray down. +That's when Light spots more Nytos and Paradeus soldiers behind Gray. +What happened to his men?
-NPC-Light(1)<Speaker>Лайт</Speaker>||<SE1>Heartbeat</SE1>:I doubt they made it...
-()<Speaker></Speaker>||:Before remorse can consume him, Light is struck by another frightening thought. +How does Gray know where Ange is? +Why does it look like she came prepared? +...A trap?
-NPC-Light(1)<Speaker>Лайт</Speaker>||:Ange!
-()<Speaker></Speaker>||:Light glances at AN-94, who is hopelessly trying to evade the enemies' counterattack, anf then, with gritted teeth, he turns and sprints towards the mansion.
+AN94(4);NPC-Light(0)<Speaker>Лайт</Speaker>||:94-я?
+AN94(5)<Speaker>АН-94</Speaker>;NPC-Light(0)||:Да?
+AN94(5);NPC-Light(3)<Speaker>Лайт</Speaker>||:Ничего, просто ты какая-то рассеянная. +Что-то на уме?
+AN94(0)<Speaker>АН-94</Speaker>;NPC-Light(3)||:Нет. На что ты намекаешь?
+AN94(0);NPC-Light(0)<Speaker>Лайт</Speaker>||:С тех пор как АК-12...временно отключилась... +Ты сама не своя.
+AN94(0)<Speaker>АН-94</Speaker>;NPC-Light(0)||:Ошибаешься. +И вообще, даже не в лучшей форме я всё ещё более чем хороша.
+AN94(0);NPC-Light(3)<Speaker>Лайт</Speaker>||:Не пойми меня неправильно, я не придираюсь. Просто беспокоюсь. +Всё-таки у всех в оперативной группе DEFY связи крепкие.
+AN94(0)<Speaker>АН-94</Speaker>;NPC-Light(3)||:Куклы не умирают по-настоящему. К тому же 12-я дралась до конца за Анже. +Результат меня устраивает, претензий нет. +Разве что жалею, что тогда не смогла ей помочь.
+AN94(0);NPC-Light(0)<Speaker>Лайт</Speaker>||:Понятно...
+AN94(0)<Speaker>АН-94</Speaker>;NPC-Light(0)||:С чего тебе вдруг не всё равно?
+AN94(0);NPC-Light(0)<Speaker>Лайт</Speaker>||:Хм? +Ну...я понимаю, что ты чувствуешь.
+AN94(5)<Speaker>АН-94</Speaker>||:Понимаешь? Что я чувствую?
+()<Speaker></Speaker>||:АН-94 тупо уставилась на Лайта, озадаченная его ответом.
+NPC-Light(3)<Speaker>Лайт</Speaker>||:Вы с АК-12 как сёстры. +У меня тоже есть старшая сестра, так что глядя на тебя, я будто вижу себя.
+AN94(0)<Speaker>АН-94</Speaker>;NPC-Light(3)||:Ты не заставишь сестру страдать.
+AN94(0);NPC-Light(3)<Speaker>Лайт</Speaker>||:Надеюсь, что нет.
+AN94(0)<Speaker>АН-94</Speaker>;NPC-Light(3)||:Анже и К в этом деле годами. Только чудом и выживают так долго. +Боишься умереть — не лезь в эту работу.
+AN94(0);NPC-Light(0)<Speaker>Лайт</Speaker>||:Я не смерти боюсь; я не хочу разбить сестре сердце.
+AN94(0)<Speaker>АН-94</Speaker>;NPC-Light(0)||:Если не хочешь... +Тогда выживи. В отличие от 12-й, ты обратно не вернёшься.
+AN94(0);NPC-Light(3)<Speaker>Лайт</Speaker>||:Я уже однажды сделал "это", и с меня хватит. +Не говоря уже о...
+AN94(5)<Speaker>АН-94</Speaker>||<BGM>BGM_Empty</BGM>:...Тихо.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:АН-94 внезапно вскидывает руку, заставляя Лайта замолчать.
+()<Speaker></Speaker>||<SE1>AVG_weapon_reload</SE1>:Улыбка не сходит с лица Лайта, но он тоже достаёт оружие.
+()<Speaker></Speaker>||<SE1>AVG_wind_grass</SE1>:... +Передний двор по-прежнему тих. Даже насекомых не слышно.
+NPC-Light(3)<Speaker>Лайт</Speaker>||:Группа А? +...Группа Б?
+()<Speaker></Speaker>||<SE1>AVG_whitenoise</SE1>:В рации тоже жуткая тишина.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Улыбка Лайта наконец гаснет. Присев спиной к спине с АН-94, он прищурившись сканирует округу.
+NPC-Light(0)<Speaker>Лайт</Speaker>||:...Когда ты заметила, что что-то не так?
+AN94(0)<Speaker>АН-94</Speaker>;NPC-Light(0)||:Меня однажды подловили в засаде на задании — с тех пор читаю обстановку вокруг. +...Пчёлы из переднего двора все исчезли.
+AN94(0);NPC-Light(2)<Speaker>Лайт</Speaker>||:Пчёлы?
+AN94(0)<Speaker>АН-94</Speaker>||:Пчёлы.
+()<Speaker></Speaker>||:Лайт снова оглядывает просторный передний двор. +Пчёлы, что ещё недавно жужжали над запущенными клумбами, теперь вяло дёргаются на земле, будто под действием химии.
+()<Speaker></Speaker>||<SE1>AVG_20Winter_Knife_Whoosh</SE1>:Вжух!
+AN94(2)<Speaker>АН-94</Speaker>||:Берегись!
+()<Speaker></Speaker>||<SE1>AVG_Cut_Watermelon</SE1>:АН-94 отталкивает Лайта в сторону — серая тень рассекает воздух, разрубая ствол дерева, за которым они укрывались, ровно пополам.
+NPC-MrsGray(4)<Speaker>???</Speaker>||<BGM>10130</BGM>:Хех.
+NPC-Light(1)<Speaker>Лайт</Speaker>||:Миссис Грей...
+()<Speaker></Speaker>||<SE2>Gunfight</SE2>:Бах-бах!
+()<Speaker></Speaker>||:АН-94 перекатывается за другое укрытие и без колебаний вскидывает оружие.
+()<Speaker></Speaker>||<SE1>AVG_20Winter_Knife_Whoosh</SE1>:Дзынь! +Пуля сталкивается с огромным металлическим хвостом, прикрывающим стройную фигуру, и звонко отскакивает.
+NPC-MrsGray(4)<Speaker>Грей</Speaker>||:Весьма изящно.
+()<Speaker></Speaker>||:Миссис Грей хвалит ловкость АН-94.
+NPC-Light(1)<Speaker>Лайт</Speaker>||<SE1>AVG_tele_connect</SE1>:Атака—
+NPC-Ange(0)<Speaker>Анже</Speaker><scan><通讯框>||:<color=#00CCFF>Лайт?</color>
+NPC-Light(1)<Speaker>Лайт</Speaker>||:Нас атакуют!! +Это Парадеус! +Мисс Анже, немедленно отступай! Убирайся оттуда!
+()<Speaker></Speaker>||<SE1>AVG_20Winter_Knife_Whoosh</SE1><BGM>10130</BGM>:Вжух! +Огромное жало на хвосте миссис Грей взмахивает в сторону Лайта быстрее, чем можно уследить глазом. Лайт отшатывается, но на его правой руке всё равно открывается рана.
+NPC-Light(1)<Speaker>Лайт</Speaker>||:Тц! +Коммуникатор!
+()<Speaker></Speaker>||:От боли Лайт роняет коммуникатор.
+()<Speaker></Speaker>||<SE1>AVG_21Winter_OperatingDisc_Drop</SE1>:Устройство падает на землю. Прежде чем Лайт успевает нырнуть за ним, острый клинок Грей уже разрубает его надвое.
+AN94(2)<Speaker>АН-94</Speaker>||:Лайт! Беги!
+()<Speaker></Speaker>||<SE2>Gunfight</SE2>:АН-94 выдаёт очередную очередь, прижимая Грей к земле. +Именно тогда Лайт замечает за спиной Грей ещё Нито и солдат Парадеус. +Что случилось с его людьми?
+NPC-Light(1)<Speaker>Лайт</Speaker>||<SE1>Heartbeat</SE1>:Сомневаюсь, что они выжили...
+()<Speaker></Speaker>||:Прежде чем раскаяние успевает поглотить его, Лайта пронзает другая страшная мысль. +Откуда Грей знает, где Анже? +Почему кажется, что она пришла подготовленной? +...Ловушка?
+NPC-Light(1)<Speaker>Лайт</Speaker>||:Анже!
+()<Speaker></Speaker>||:Лайт бросает взгляд на АН-94, которая безнадёжно пытается уйти от контратаки противника, а затем, стиснув зубы, разворачивается и срывается с места к особняку.
 ()||<黑点1><BIN>10</BIN>:
