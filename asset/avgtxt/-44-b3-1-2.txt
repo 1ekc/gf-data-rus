@@ -1,76 +1,76 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker></Speaker>||<黑屏2><BIN>167</BIN><SE1>AVG_21Winter_Subway</SE1>:In an underground passage of an old Berlin U-Bahn station.
-UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||<BGM>BGM_Room</BGM>:<color=#00CCFF>Yo, Commander.</color>
-UMP45Mod(0)<Speaker>Командир</Speaker><scan><通讯框>||:45, how are things?
-UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||:<color=#00CCFF>Scared the crap out of me.</color> +<color=#00CCFF>Turns out it WAS real. 9 and I found lots of explosives, enough to bring the whole place down.</color> +<color=#00CCFF>I've recorded the locations; I'll send them to you afterwards.</color>
-UMP45Mod(0)<Speaker>Командир</Speaker><scan><通讯框>||:...Got it. +The AR Team and I have arrived, we're going to defuse them right now.
-UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||:<color=#00CCFF>Be careful.</color> +<color=#00CCFF>Gr G11 and 416 found lots of those White Faction soldiers.</color> +<color=#00CCFF>Looks like they've been waiting there for a long time, because they stink.</color>
-M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:There they are! +The Paradeus forces are over there!
-()<Speaker></Speaker>||:SOP-II bares her teeth, eager to be let off the leash.
+()<Speaker></Speaker>||<黑屏2><BIN>167</BIN><SE1>AVG_21Winter_Subway</SE1>:В подземном переходе старой станции берлинского метро.
+UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||<BGM>BGM_Room</BGM>:<color=#00CCFF>Здорово, Командир.</color>
+UMP45Mod(0)<Speaker>Командир</Speaker><scan><通讯框>||:45-я, как обстановка?
+UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||:<color=#00CCFF>Я чуть не обделалась от страха.</color> +<color=#00CCFF>Оказалось, это ВСЁ-ТАКИ правда. Мы с 9-й нашли кучу взрывчатки — хватит, чтобы сравнять всё здесь с землёй.</color> +<color=#00CCFF>Я записала координаты; скину тебе потом.</color>
+UMP45Mod(0)<Speaker>Командир</Speaker><scan><通讯框>||:...Принял. +Мы с Командой AR на месте, сейчас пойдём разминировать.
+UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||:<color=#00CCFF>Будь осторожен.</color> +<color=#00CCFF>Gr G11 и 416-я нашли кучу солдат Белой фракции.</color> +<color=#00CCFF>Похоже, они торчали там давно — воняют так, что сдохнуть можно.</color>
+M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:Вон они! +Силы Парадеус там!
+()<Speaker></Speaker>||:SOP-II скалит зубы, словно рвётся с поводка.
 NPC-Machlian(6)<Speaker>Махлиан</Speaker>||:...
-()<Speaker></Speaker>||:Machlian looks visibly uneasy hearing UMP45's report.
-()<Speaker>Командир</Speaker>||:...It'll be fine.
-NPC-Machlian(6)<Speaker>Махлиан</Speaker>||:...I don't know. Half of my memories have already come to pass. +Do you think we'll get lucky with the other half?
-RO635Mod(0)<Speaker>RO635</Speaker>||<SE1>AVG_tele_disconnect</SE1>:Commander, we've verified all the coordinates 404 sent us.
-()<Speaker>Командир</Speaker>||:15, SOP-II, go link up with 404. +Defuse all the explosives before they manually trigger the detonation.
+()<Speaker></Speaker>||:Махлиан заметно нервничает, услышав доклад UMP45.
+()<Speaker>Командир</Speaker>||:...Всё будет в порядке.
+NPC-Machlian(6)<Speaker>Махлиан</Speaker>||:...Не знаю. Половина моих воспоминаний уже сбылась. +Думаешь, нам повезёт со второй половиной?
+RO635Mod(0)<Speaker>RO635</Speaker>||<SE1>AVG_tele_disconnect</SE1>:Командир, мы проверили все координаты, что прислал отряд 404.
+()<Speaker>Командир</Speaker>||:15-я, SOP-II, идите на соединение с 404. +Обезвредьте всю взрывчатку, пока она не рванули.
 AR15Mod(0)<Speaker>ST AR-15</Speaker>||:...
-M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:Come on, 15, let's go! Don't get all mopey because Machlian turned out to be telling the truth!
-AR15Mod(4)<Speaker>ST AR-15</Speaker>||:I am NOT moping! +I'm just...finding it hard to believe all this!
+M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:Давай, 15-я, пошли! Не кисни из-за того, что Махлиан оказалась права!
+AR15Mod(4)<Speaker>ST AR-15</Speaker>||:Я НЕ кисну! +Просто...мне трудно во всё это поверить!
 NPC-Machlian(6)<Speaker>Махлиан</Speaker>||:...
-()<Speaker></Speaker>||:Machlian grips the corners of her clothes as her forehead grows clammy with perspiration.
+()<Speaker></Speaker>||:Махлиан комкает края одежды, лоб покрывается холодным потом.
 ()<Speaker>Командир</Speaker>||:...
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The Commander pats her shoulder without saying a word.
-()<Speaker>Командир</Speaker>||:...I don't know what you're worried about. +Still, have some faith in us.
-NPC-Machlian(5)<Speaker>Махлиан</Speaker>||:Robin...
-()<Speaker>Командир</Speaker>||:Machlian lifts her head, as though she wants to say something.
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||:Commander, don't fall behind!
-()<Speaker>Командир</Speaker>||:Got it! +...You were about to say something?
-NPC-Machlian(5)<Speaker>Махлиан</Speaker>||:... +...No, it's nothing.
-()<Speaker></Speaker>||:Machlian shakes her head and goes back to her quiet self.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Командир молча хлопает её по плечу.
+()<Speaker>Командир</Speaker>||:...Не знаю, о чём ты волнуешься. +Но ты уж поверь в нас.
+NPC-Machlian(5)<Speaker>Махлиан</Speaker>||:Робин...
+()<Speaker>Командир</Speaker>||:Махлиан поднимает голову, будто хочет что-то сказать.
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||:Командир, не отставай!
+()<Speaker>Командир</Speaker>||:Понял! +...Ты что-то хотела сказать?
+NPC-Machlian(5)<Speaker>Махлиан</Speaker>||:... +...Нет, ничего.
+()<Speaker></Speaker>||:Махлиан качает головой и снова замыкается в себе.
 ()||<黑点1>:
-UMP9Mod(0)<Speaker>UMP9</Speaker>||<黑点2><BGM>BGM_Empty</BGM><SE1>AVG_keyboardtype_sci</SE1>:Hup! This is the last one!
-UMP45Mod(0)<Speaker>UMP45</Speaker>||:Now this side is secure.
-()<Speaker>Командир</Speaker>||:Very good. Well done, 404.
-G11Mod(0)<Speaker>Gr G11</Speaker>||<震屏3><BGM>BGM_War</BGM>:<Size=55>What the hell! Pull yourself together, Commander!</Size>+<Size=55>Why are you dragging your feet?!</Size>
-()<Speaker>Командир</Speaker>||:...Has Gr G11 always been like this?
-UMP45Mod(0)<Speaker>UMP45</Speaker>||:416, unplug her.
-()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><SE1>AVG_21Winter_Error</SE1>:416 rolls her eyes at 45 and pulls out the plug connected to Gr G11's body.
-G11Mod(0)<Speaker>Gr G11</Speaker>||:Ehhh... (Snores)
-HK416Mod(0)<Speaker>416</Speaker>||:We just exchanged fire with Paradeus. +If this metro station is any indication, they'll probably have forces guarding the other locations too.
-HK416Mod(0)<Speaker>Командир</Speaker>||:But Squad Griffin hasn't contacted me yet. +If they've engaged Paradeus, I'll be the first to know.
-HK416Mod(0)<Speaker>416</Speaker>||:Just pointing out a possibility. Obviously, it would be best if the other locations aren't defended.
-HK416Mod(0)<Speaker>Командир</Speaker>||:You're right. Thanks, 416.
+UMP9Mod(0)<Speaker>UMP9</Speaker>||<黑点2><BGM>BGM_Empty</BGM><SE1>AVG_keyboardtype_sci</SE1>:Оп! Последняя!
+UMP45Mod(0)<Speaker>UMP45</Speaker>||:Теперь этот участок чист.
+()<Speaker>Командир</Speaker>||:Отлично. Молодцы, 404.
+G11Mod(0)<Speaker>Gr G11</Speaker>||<震屏3><BGM>BGM_War</BGM>:<Size=55>Какого чёрта! Соберись, Командир!</Size>+<Size=55>Чего ты тормозишь?!</Size>
+()<Speaker>Командир</Speaker>||:...Gr G11 всегда такая?
+UMP45Mod(0)<Speaker>UMP45</Speaker>||:416-я, выруби её.
+()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><SE1>AVG_21Winter_Error</SE1>:416-я закатывает глаза на 45-ю и выдёргивает кабель из тела Gr G11.
+G11Mod(0)<Speaker>Gr G11</Speaker>||:Э-э-э... (Храп)
+HK416Mod(0)<Speaker>416</Speaker>||:Мы только что перестреливались с Парадеус. +Судя по этой станции метро, у них, скорее всего, и на других точках стоят силы.
+HK416Mod(0)<Speaker>Командир</Speaker>||:Но отряд Грифон ещё не выходил на связь. +Если они схлестнулись с Парадеус, я узнаю первым.
+HK416Mod(0)<Speaker>416</Speaker>||:Просто указываю на вероятность. Очевидно, лучше всего, если другие точки не прикрыты.
+HK416Mod(0)<Speaker>Командир</Speaker>||:Ты права. Спасибо, 416-я.
 HK416Mod(0)<Speaker>416</Speaker>||:...
-()<Speaker></Speaker>||:416 looks away and notices the evident unease on Machlian's face.
-HK416Mod(0)<Speaker>416</Speaker>||:What's with you?
-NPC-Machlian(6)<Speaker>Махлиан</Speaker>||:...There's one more.
-NPC-Machlian(6)<Speaker>Командир</Speaker>||<BGM>BGM_Brain</BGM>:What?
-NPC-Machlian(6)<Speaker>Махлиан</Speaker>||:There's one more bomb.
-UMP45Mod(0)<Speaker>UMP45</Speaker>||:That's impossible. +We've checked the entire area carefully. +Are you questioning our competence, young lady?
-NPC-Machlian(6)<Speaker>Махлиан</Speaker>||:It's in the narrow pipe.
-()<Speaker></Speaker>||:Machlian shoots the Commander a pleading look.
-NPC-Machlian(6)<Speaker>Махлиан</Speaker>||:Please believe me!
-()<Speaker>Командир</Speaker>||:...Go take a look. +I'm sorry, 45. I'll make it up to you if there's nothing there.
-UMP45Mod(0)<Speaker>UMP45</Speaker>||:...Humph, you'd better prepare yourself. I'm going to soak the hell out of you.
+()<Speaker></Speaker>||:416-я отводит взгляд и замечает явное беспокойство на лице Махлиан.
+HK416Mod(0)<Speaker>416</Speaker>||:Что с тобой?
+NPC-Machlian(6)<Speaker>Махлиан</Speaker>||:...Есть ещё одна.
+NPC-Machlian(6)<Speaker>Командир</Speaker>||<BGM>BGM_Brain</BGM>:Что?
+NPC-Machlian(6)<Speaker>Махлиан</Speaker>||:Есть ещё одна бомба.
+UMP45Mod(0)<Speaker>UMP45</Speaker>||:Это невозможно. +Мы тщательно проверили весь район. +Ты сомневаешься в нашей компетенции, барышня?
+NPC-Machlian(6)<Speaker>Махлиан</Speaker>||:Она в узкой трубе.
+()<Speaker></Speaker>||:Махлиан бросает на Командира умоляющий взгляд.
+NPC-Machlian(6)<Speaker>Махлиан</Speaker>||:Прошу, поверь мне!
+()<Speaker>Командир</Speaker>||:...Ладно, идем посмотрим. +Прости, 45-я. Я перед тобой буду в долгу, если там ничего не окажется.
+UMP45Mod(0)<Speaker>UMP45</Speaker>||:...Хмф, лучше бы тебе подготовиться. Я из тебя всю душу вытрясу.
 ()||<黑点1>:
-UMP9Mod(4)<Speaker>UMP9</Speaker>||<黑点2>:Wow... Th-There really IS something in here!
-UMP45Mod(0)<Speaker>UMP45</Speaker>||:Tsk... There's a signal jammer.
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:45 holds up a small, intricate device glumly. +9 cautiously extracts the explosives from the narrow pipe and manages to disarm it without any difficulty.
-AR15Mod(0)<Speaker>ST AR-15</Speaker>||:How did you know?
-()<Speaker></Speaker>||:Meanwhile, ST AR-15 eyes Machlian with undisguised hostility.
-NPC-Machlian(5)<Speaker>Махлиан</Speaker>||:I don't know, I just...
-()<Speaker></Speaker>||:Machlian bites her lip.
-NPC-Machlian(5)<Speaker>Махлиан</Speaker>||:While you were preparing to leave, I had a weird hunch.
-AR15Mod(4)<Speaker>ST AR-15</Speaker>||:Huh, really now? +A hunch. Now that's convenient.
-()<Speaker></Speaker>||:ST AR-15 doesn't hold back on the sarcasm, but this time, nobody stops her. +RO and SOP-II stare at Machlian in surprise. After all, such a thing is quite hard to believe.
-UMP9Mod(4)<Speaker>UMP9</Speaker>||:Maybe it happened because she saw the actual location. +It helped refresh her memory or something. +Isn't this the outcome you wanted, Commander?
-UMP45Mod(0)<Speaker>UMP45</Speaker>||:Well, good thing this little lady did us a favor in the end. +Otherwise, our reputation would have been ruined.
-UMP9Mod(3)<Speaker>UMP9</Speaker>||:It already is...
-UMP9Mod(2)<Speaker>UMP9</Speaker><Shake>0.1</Shake>||<震屏3><SE1>AVG_Punch_Hit</SE1>:Ow!
-()<Speaker>Командир</Speaker>||:That's enough, 15. +If there really had been an explosion here, many people would have been caught up in it. +...Machlian isn't only helping just us.
+UMP9Mod(4)<Speaker>UMP9</Speaker>||<黑点2>:Ого... Т-Там и правда что-то есть!
+UMP45Mod(0)<Speaker>UMP45</Speaker>||:Тц... Глушилка сигнала.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:45-я хмуро поднимает небольшое замысловатое устройство. +9-я осторожно извлекает взрывчатку из узкой трубы и без труда обезвреживает ее.
+AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Откуда ты знала?
+()<Speaker></Speaker>||:Тем временем ST AR-15 смотрит на Махлиан с неприкрытой враждебностью.
+NPC-Machlian(5)<Speaker>Махлиан</Speaker>||:Я не знаю, просто...
+()<Speaker></Speaker>||:Махлиан кусает губу.
+NPC-Machlian(5)<Speaker>Махлиан</Speaker>||:Пока вы готовились уходить, у меня было странное предчувствие.
+AR15Mod(4)<Speaker>ST AR-15</Speaker>||:Ага, вот как? +Предчувствие. Как удобно.
+()<Speaker></Speaker>||:ST AR-15 не сдерживает сарказма, но на этот раз никто ее не останавливает. +RO и SOP-II удивленно смотрят на Махлиан. В такое и правда трудно поверить.
+UMP9Mod(4)<Speaker>UMP9</Speaker>||:Может, это потому, что она увидела реальное место. +Это помогло освежить ее память или вроде того. +Разве не такого результата ты хотел, Командир?
+UMP45Mod(0)<Speaker>UMP45</Speaker>||:Что ж, хорошо, что эта барышня в итоге оказала нам услугу. +Иначе наша репутация была бы разрушена.
+UMP9Mod(3)<Speaker>UMP9</Speaker>||:Она уже...
+UMP9Mod(2)<Speaker>UMP9</Speaker><Shake>0.1</Shake>||<震屏3><SE1>AVG_Punch_Hit</SE1>:Ай!
+()<Speaker>Командир</Speaker>||:Хватит, 15-я. +Если бы здесь действительно рвануло, многие бы пострадали. +...Махлиан помогает не только нам.
 NPC-Machlian(5)<Speaker>Махлиан</Speaker>||:...
-()<Speaker></Speaker>||:Machlian says nothing, and the Commander can only shake their head.
-()<Speaker>Командир</Speaker>||:Let's go, we're heading over to the quarantine wall. +Squad Griffin might need backup.
-RO635Mod(0)<Speaker>RO635</Speaker>||:Got it.
+()<Speaker></Speaker>||:Махлиан молчит, и Командир может лишь покачать головой.
+()<Speaker>Командир</Speaker>||:Идем, двигаемся к карантинной стене. +Отряду Грифон может понадобиться подкрепление.
+RO635Mod(0)<Speaker>RO635</Speaker>||:Поняла.
 ()<Speaker></Speaker>||:...
 ()||<黑屏1>:
