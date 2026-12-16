@@ -1,84 +1,84 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker></Speaker>||<黑屏2><BIN>9</BIN><narrator>:Two weeks ago.
-()<Speaker></Speaker>||<common_effect>%%code=DoomsdayClock02%%wait=1%%</common_effect>:... 
+()<Speaker></Speaker>||<黑屏2><BIN>9</BIN><narrator>:Две недели назад.
+()<Speaker></Speaker>||<common_effect>%%code=DoomsdayClock02%%wait=1%%</common_effect>:...
 ()||<黑屏1>:
-()<Speaker>???</Speaker>||<黑屏2><SE1>AVG_Water_Drip</SE1><SE1>AVG_Walk</SE1><BGM>BGM_Room</BGM>:... 
-NPC-MrsGray(3)<Speaker>Миссис Грей</Speaker>||:... 
+()<Speaker>???</Speaker>||<黑屏2><SE1>AVG_Water_Drip</SE1><SE1>AVG_Walk</SE1><BGM>BGM_Room</BGM>:...
+NPC-MrsGray(3)<Speaker>Миссис Грей</Speaker>||:...
 ()||<黑屏1>:
-()<Speaker></Speaker>||<黑屏2><SE1>ClothingUp</SE1><BIN>324</BIN>:After coming to a halt in front of the familiar building, Mrs. Gray reaches into her pocket to produce a lollipop as she looks at the rubble protruding from a pool of sticky black fluid.
-NPC-MrsGray(3)<Speaker>Миссис Грей</Speaker>||:...This place stinks.
-NytoWhite(0)<Speaker>Белая Нито</Speaker>||:Radioactive fluid... It has permeated this far.
-()<Speaker></Speaker>||<SE1>AVG_Walk</SE1>:The White Nyto behind her follows nervously as Gray strides into the rubble. +Her high heels tread on the shattered tiles and the splashed mud almost stains the hem of her slacks.
-NytoWhite(0)<Speaker>Белая Нито</Speaker>||:...This is too much, even for Lady Narciss.
-NPC-MrsGray(0)<Speaker>Миссис Грей</Speaker>||:... 
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Within the next few steps, a strange noise comes from under her feet. +It is one of Narciss' floating blades... or rather, its fragments.
-NytoWhite(0)<Speaker>Белая Нито</Speaker>||:This is... +This is one of Lady Narciss' floating blades, Father's best work! How could it have... 
-()<Speaker></Speaker>||<SE1>AVG_fall_into_water</SE1>:Glug glug glug... 
+()<Speaker></Speaker>||<黑屏2><SE1>ClothingUp</SE1><BIN>324</BIN>:Остановившись перед знакомым зданием, миссис Грей лезет в карман за леденцом и смотрит на обломки, торчащие из лужи липкой черной жижи.
+NPC-MrsGray(3)<Speaker>Миссис Грей</Speaker>||:...Воняет здесь.
+NytoWhite(0)<Speaker>Белая Нито</Speaker>||:Радиоактивная жидкость... Она просочилась даже сюда.
+()<Speaker></Speaker>||<SE1>AVG_Walk</SE1>:Белая Нито нервно плетется следом, пока Грей шагает в завал. +Ее каблуки ступают по разбитой плитке, а брызги грязи едва не пачкают подол брюк.
+NytoWhite(0)<Speaker>Белая Нито</Speaker>||:...Это слишком даже для леди Нарцисс.
+NPC-MrsGray(0)<Speaker>Миссис Грей</Speaker>||:...
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Через пару шагов из-под ее ног раздается странный звук. +Это один из парящих клинков Нарцисс... вернее, его обломки.
+NytoWhite(0)<Speaker>Белая Нито</Speaker>||:Это... +Это же один из парящих клинков леди Нарцисс, лучшая работа Отца! Как он мог...
+()<Speaker></Speaker>||<SE1>AVG_fall_into_water</SE1>:Буль-буль-буль...
 NytoWhite(0)<Speaker>Белая Нито</Speaker>||:!
-()<Speaker></Speaker>||:The corner of Gray's mouth turns up at a mirthful angle, but the ball of candy between her teeth cracks quietly.
-()<Speaker></Speaker>||<SE1>AVG_splash_water</SE1><震屏3>:As the White Nyto picks up the fragment, the filthy water suddenly churns. +A black shape emerges from the muck, splashing muddy water over the White Nyto's face, and the latter instinctively closes her eyes.
-NytoWhite(0)<Speaker>Белая Нито</Speaker><Shake>0.1</Shake>||<SE1>AVG_Punch_Hit</SE1>:Urgh—?!
-()<Speaker></Speaker>||<SE1>Rope</SE1>:Her throat is in the firm grip of a severed arm. The mangled limb which has sprung up from the muck, covered in reeking, sticky slime, is unmistakably Narciss'.
-NPC-MrsGray(0)<Speaker>Миссис Грей</Speaker>||:A power that could tear Narciss apart... 
-()<Speaker></Speaker>||:Gray pays no heed to the Nyto's struggles as she thoughtfully studies the surrounding rubble.
-NytoWhite(0)<Speaker>Белая Нито</Speaker><Shake>0.1</Shake>||<SE1>Rope</SE1>:Urgh... Guh... Argh... 
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Just as the White Nyto's tortured breaths are about to cease for good, Gray finally reaches out and pulls the severed arm off her.
-NytoWhite(0)<Speaker>Белая Нито</Speaker>||:(Gasps for air)
-()<Speaker>Нарцисс</Speaker>||<SE1>AVG_Slime_Movement</SE1>:Dammit... Dammit... +Go...To hell... 
-()<Speaker></Speaker>||:Narciss' ruined face rises out of the swamp as she curses incessantly, sending a tremor through the swamp. Only her upper body is left, and it is incomplete at that.
-NytoWhite(0)<Speaker>Белая Нито</Speaker>||:L-Lady Narciss!
-NPC-MrsGray(0)<Speaker>Миссис Грей</Speaker>||:...Pathetic.
-()<Speaker>Нарцисс</Speaker>||<SE1>AVG_20Winter_Knife_Whoosh</SE1>:Go... to hell...
-NytoWhite(0)<Speaker>Белая Нито</Speaker>||:...How could the invincible Lady Narciss have been beaten this badly? +...Damage levels are at 80%... We must return her to the plant for repairs immediately.
-NytoWhite(0)<Speaker>Белая Нито</Speaker>||:...And... Where has Lady Morridow gone? T-There isn't even a trace of the enemy left behind...
-NPC-MrsGray(0)<Speaker>Миссис Грей</Speaker>||:Teacher is no longer here.
-()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:Click. +Just then, the White Nyto's communicator chirps.
-NytoWhite(0)<Speaker>Белая Нито</Speaker>||:... 
-NytoWhite(0)<Speaker>Белая Нито</Speaker>||:...They've made their move. So what should we do about Big Sister... 
-NPC-MrsGray(0)<Speaker>Миссис Грей</Speaker>||:... 
-NPC-MrsGray(0)<Speaker>Миссис Грей</Speaker>||:Bring her back and get someone to clean this place up. +...As for the rest, just blow it up.
-NytoWhite(0)<Speaker>Белая Нито</Speaker>||:Understood.
-()<Speaker>Нарцисс</Speaker>||<SE1>AVG_20Winter_Knife_Whoosh</SE1>:Kill you... Kill you all... 
-NytoWhite(0)<Speaker>Белая Нито</Speaker>||:... 
+()<Speaker></Speaker>||:Уголок рта Грей приподнимается в веселой усмешке, но леденец между ее зубов тихо хрустит.
+()<Speaker></Speaker>||<SE1>AVG_splash_water</SE1><震屏3>:Как только Белая Нито поднимает обломок, грязная вода внезапно вскипает. +Из жижи выныривает черный силуэт, обдавая лицо Белой Нито грязной водой, и та инстинктивно зажмуривается.
+NytoWhite(0)<Speaker>Белая Нито</Speaker><Shake>0.1</Shake>||<SE1>AVG_Punch_Hit</SE1>:Ургх—?!
+()<Speaker></Speaker>||<SE1>Rope</SE1>:Ее горло сжимает оторванная рука. Изуродованная конечность, вынырнувшая из жижи и покрытая вонючей липкой слизью, безошибочно принадлежит Нарцисс.
+NPC-MrsGray(0)<Speaker>Миссис Грей</Speaker>||:Сила, способная разорвать Нарцисс на части...
+()<Speaker></Speaker>||:Грей не обращает внимания на трепыхания Нито и задумчиво изучает окружающие обломки.
+NytoWhite(0)<Speaker>Белая Нито</Speaker><Shake>0.1</Shake>||<SE1>Rope</SE1>:Ургх... Гх... Аргх...
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Когда истерзанные вздохи Белой Нито вот-вот должны были стихнуть навсегда, Грей наконец протягивает руку и снимает с нее оторванную руку.
+NytoWhite(0)<Speaker>Белая Нито</Speaker>||:(Судорожно хватает воздух)
+()<Speaker>Нарцисс</Speaker>||<SE1>AVG_Slime_Movement</SE1>:Черт... Черт... +Пошла... к черту...
+()<Speaker></Speaker>||:Изуродованное лицо Нарцисс поднимается из болота, она без остановки сыплет проклятиями, отчего по трясине идет дрожь. От нее осталась только верхняя половина тела, да и та не целиком.
+NytoWhite(0)<Speaker>Белая Нито</Speaker>||:Л-леди Нарцисс!
+NPC-MrsGray(0)<Speaker>Миссис Грей</Speaker>||:...Жалкое зрелище.
+()<Speaker>Нарцисс</Speaker>||<SE1>AVG_20Winter_Knife_Whoosh</SE1>:Пошла... к черту...
+NytoWhite(0)<Speaker>Белая Нито</Speaker>||:...Как непобедимую леди Нарцисс могли так разделать? +...Уровень повреждений — 80%... Надо немедленно вернуть ее на завод для ремонта.
+NytoWhite(0)<Speaker>Белая Нито</Speaker>||:...И... Куда делась леди Морридоу? О-От противника вообще ни следа не осталось...
+NPC-MrsGray(0)<Speaker>Миссис Грей</Speaker>||:Учителя здесь больше нет.
+()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:Щелк. +В этот момент чирикает коммуникатор Белой Нито.
+NytoWhite(0)<Speaker>Белая Нито</Speaker>||:...
+NytoWhite(0)<Speaker>Белая Нито</Speaker>||:...Они начали действовать. Так что нам делать со Старшей сестрой...
+NPC-MrsGray(0)<Speaker>Миссис Грей</Speaker>||:...
+NPC-MrsGray(0)<Speaker>Миссис Грей</Speaker>||:Забери ее и найди кого-нибудь, чтобы здесь все вычистили. +...А остальное просто взорви.
+NytoWhite(0)<Speaker>Белая Нито</Speaker>||:Поняла.
+()<Speaker>Нарцисс</Speaker>||<SE1>AVG_20Winter_Knife_Whoosh</SE1>:Убью тебя... Всех вас убью...
+NytoWhite(0)<Speaker>Белая Нито</Speaker>||:...
 ()||<黑屏1>:
-()<Speaker></Speaker>||<黑屏2><BGM>BGM_Truth</BGM><BIN>239</BIN><Night>:... +The mansion is surrounded by Stasi barricade tape. Not even the Berlin police is authorized to investigate this crime scene. +Stasi agents can be glimpsed standing watch against trespasses by busybody reporters and other individuals.
+()<Speaker></Speaker>||<黑屏2><BGM>BGM_Truth</BGM><BIN>239</BIN><Night>:... +Особняк окружен оградительной лентой Госбеза. Даже берлинской полиции не разрешено расследовать это место преступления. +Можно заметить агентов Госбеза, стоящих на страже и не пускающих пронырливых репортеров и прочих любопытных.
 ()||<黑屏1>:
-NPC-Keven(4)<Speaker>Джей</Speaker>||<SE1>AVG_tele_connect</SE1>:—I don't understand. +This case has always been mine, so why can't I investigate it? +You came running back all of sudden and took it over without saying a word. +And now you're freezing me out? What the hell is wrong with you, Schwaben?
-NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>... Calm down, J. </color>
-()<Speaker></Speaker>||:The image of K in the communicator pauses for a moment to choose his words carefully.
-NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>First of all, opinions in the Ministry are divided on this case, as I'm sure you already know. </color> +<color=#00CCFF>While you're certain that it must have been Paradeus who attacked Light and Angelia, that's not what the scene looks like to us. </color> +<color=#00CCFF>Other than our people, the only remains we found are those of the Soviet Dolls. There isn't even a trace of these Paradeus forces!</color>
-NPC-Keven(4)<Speaker>Джей</Speaker>;NPC-Jason(2)||:So what?! Do you actually believe those stupid bastards, huh?! +"Angelia attacked Light and ran off," is that it?! +Do you actually believe that bullshit?!
-NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>It doesn't matter what I believe!</color>
-()<Speaker></Speaker>||:K finds himself unconsciously raising his voice to quell J's hysteria.
-NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>The problem doesn't lie with Angelia. There have always been people harboring hostility to the Soviets. </color> +<color=#00CCFF>It's not like they appeared out of nowhere, so why are you so surprised?</color> +<color=#00CCFF>Also, nothing is conclusive right now! Nobody's got a clear-cut answer!</color>
-NPC-Keven(4)<Speaker>Джей</Speaker>;NPC-Jason(2)||:Then let me look into it! This is the last night we have! +They'll be handing over the premises tomorrow, and then there really will be nothing we can do!
-NPC-Keven(4);NPC-Jason(4)<Speaker>К</Speaker>||:<color=#00CCFF>No!</color>
-NPC-Keven(5)<Speaker>Джей</Speaker>;NPC-Jason(4)||:...Why not?
-NPC-Keven(5);NPC-Jason(4)<Speaker>К</Speaker>||:<color=#00CCFF>...This doesn't matter anymore. </color> +<color=#00CCFF>Do you understand? Things have become far more complex than we can handle. </color> +<color=#00CCFF>Rather than pouring resources into investigating Angelia, you should deal with more pressing, more concrete problems. </color>
-NPC-Keven(5)<Speaker>Джей</Speaker>;NPC-Jason(4)||:So you're saying we should just give up on Angelia? +And we aren't even going to inquire into the deaths of those rookies?
-NPC-Keven(5);NPC-Jason(2)<Speaker>К</Speaker>||:<color=#00CCFF>Yes. That is what our new director intends. </color>
-NPC-Keven(5)<Speaker>Джей</Speaker>||:(Scoffs) Looks like the new boss is throwing his weight around to show he means business.
-()<Speaker></Speaker>||:J doesn't even bother hiding his derision.
-NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>I only want the best for you. </color> +<color=#00CCFF>This is a sensitive period, so don't be foolish—</color>
-()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:Click—the call ends.
-()<Speaker></Speaker>||<SE1>AVG_Punch_Hit</SE1><震屏3>:Thud! J squeezes his communicator and pounds the steering wheel.
-NPC-Keven(5)<Speaker>Джей</Speaker>||:...Don't be foolish? +You're the fool here, Schwaben.
-NPC-Keven(4)<Speaker>Джей</Speaker>||:How can you even swallow that shit... +I'm going in today, no matter what, and nobody's going to get in my way.
-()<Speaker></Speaker>||:Even though the Stasi had rushed to the scene right after receiving the alert, they could not keep all news of the incident from leaking out. +Fortunately, they managed to keep the clues which could not be publicly revealed a secret, and now the public's attention is focused on the deceased, with accusing and doubtful voices directed at the government. +The loudest of these voices belongs to the renowned news anchor Shadowless.
-NPC-Keven(5)<Speaker>Джей</Speaker>||:Shadow... 
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:J leans back in his seat, knocking the back of his head against the headrest. Witnessing J's frustration, one of his accompanying subordinates can't help but feel worried.
-()<Speaker>Агент Штази</Speaker>||:...Boss, are you really going to do this?
-NPC-Keven(5)<Speaker>Джей</Speaker>||:...Do I look like I'm kidding?
-()<Speaker>Агент Штази</Speaker>||:Well, no... But this isn't your style at all. +A Stasi agent sneaking into a building that was sealed off by the Stasi is just too weird... +And if they catch us, we won't be able to get off with just a simple self-reflection essay!
-NPC-Keven(5)<Speaker>Джей</Speaker>||:You think I don't know that?!
-NPC-Keven(5)<Speaker>Джей</Speaker>||:Everything in there is going to be emptied out by tomorrow morning. They won't even leave a single hair for us to find. +Then, all you can do at that point is pray that you can meet God someday and get the answers out of Him!
-()<Speaker>Агент Штази</Speaker>||:... 
-()<Speaker></Speaker>||:J takes a deep breath. After all, there are more and more things to worry about these days, what with the previous director being removed at lightning speed after the mansion incident and the growing tensions inside the country... +Frankly speaking, the old J would be the first to get out of the hellhole that Berlin has become. But now... 
-()<Speaker>Агент Штази</Speaker>||:Can't we just request permission to view the relevant evidence when the time comes?
-NPC-Keven(5)<Speaker>Джей</Speaker>||:... +Nobody knows how the Stasi operate better than I do. +If they didn't let you in at the beginning, they won't ever let you in afterwards.
-NPC-Keven(5)<Speaker>Джей</Speaker>||:Look, I'm not going to make things difficult for you... Just leave the door open, I'll go in myself.
-()<Speaker>Агент Штази</Speaker>||:...Got it.
-()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Car_Open</SE1>:J nods, then puts on a cap that covers his face before opening the door and stepping outside.
+NPC-Keven(4)<Speaker>J</Speaker>||<SE1>AVG_tele_connect</SE1>:—Не понимаю. +Это дело всегда было моим, так почему я не могу его расследовать? +Ты вдруг примчался обратно и молча забрал его себе. +А теперь еще и отстраняешь меня? Что с тобой, черт возьми, Швабен?
+NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>... Успокойся, J. </color>
+()<Speaker></Speaker>||:Изображение К в коммуникаторе замирает на миг, подбирая слова.
+NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>Во-первых, мнения в Министерстве по этому делу разделились, ты и сам наверняка знаешь. </color> +<color=#00CCFF>Ты уверен, что на Лайта и Анджел напал именно Парадеус, но для нас картина на месте выглядит иначе. </color> +<color=#00CCFF>Кроме наших людей, мы нашли только останки советских Кукол. От этих сил Парадеус вообще ни следа!</color>
+NPC-Keven(4)<Speaker>J</Speaker>;NPC-Jason(2)||:И что?! Ты правда веришь этим тупым ублюдкам, а?! +"Анджелия напала на Лайта и сбежала" — так, что ли?! +Ты правда веришь в эту чушь?!
+NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>Неважно, во что верю я!</color>
+()<Speaker></Speaker>||:К ловит себя на том, что неосознанно повышает голос, чтобы осадить истерику Джея.
+NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>Проблема не в Анджелии. Всегда находились те, кто питал вражду к советским. </color> +<color=#00CCFF>Они ведь не из ниоткуда взялись, так чего ты так удивляешься?</color> +<color=#00CCFF>К тому же, сейчас ничего не доказано! Ни у кого нет четкого ответа!</color>
+NPC-Keven(4)<Speaker>J</Speaker>;NPC-Jason(2)||:Тогда дай мне разобраться! Это наша последняя ночь! +Завтра они передадут помещение, и тогда мы уже ничего не сможем сделать!
+NPC-Keven(4);NPC-Jason(4)<Speaker>К</Speaker>||:<color=#00CCFF>Нет!</color>
+NPC-Keven(5)<Speaker>J</Speaker>;NPC-Jason(4)||:...Почему нет?
+NPC-Keven(5);NPC-Jason(4)<Speaker>К</Speaker>||:<color=#00CCFF>...Это уже неважно. </color> +<color=#00CCFF>Ты понимаешь? Всё стало куда сложнее, чем мы можем потянуть. </color> +<color=#00CCFF>Вместо того чтобы вбухивать ресурсы в расследование по Анже, тебе стоит заняться проблемами поважнее и поконкретнее. </color>
+NPC-Keven(5)<Speaker>J</Speaker>;NPC-Jason(4)||:То есть ты предлагаешь просто забить на Анже? +И даже не будем разбираться, почему погибли те новички?
+NPC-Keven(5);NPC-Jason(2)<Speaker>К</Speaker>||:<color=#00CCFF>Да. Так намерен действовать наш новый директор. </color>
+NPC-Keven(5)<Speaker>J</Speaker>||:(Фыркает) Похоже, новый начальник решил показать, кто тут главный.
+()<Speaker></Speaker>||:J даже не пытается скрыть своё презрение.
+NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>Я хочу для тебя только лучшего. </color> +<color=#00CCFF>Сейчас период щекотливый, так что не дури—</color>
+()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:Щёлк—вызов сброшен.
+()<Speaker></Speaker>||<SE1>AVG_Punch_Hit</SE1><震屏3>:Бах! J сжимает коммуникатор и бьёт по рулю.
+NPC-Keven(5)<Speaker>J</Speaker>||:...Не дури? +Это ты тут дурак, Швабен.
+NPC-Keven(4)<Speaker>J</Speaker>||:Как ты вообще можешь это проглотить... +Я сегодня войду туда, чего бы это ни стоило, и никто меня не остановит.
+()<Speaker></Speaker>||:Хотя Госбез бросился на место сразу после сигнала тревоги, полностью замять новости об инциденте не удалось. +К счастью, улики, которые нельзя было предавать огласке, удалось сохранить в тайне, и теперь внимание публики приковано к погибшим, а обвиняющие и сомневающиеся голоса направлены на правительство. +Самый громкий из этих голосов принадлежит известному ведущему по прозвищу Шедоулесс.
+NPC-Keven(5)<Speaker>J</Speaker>||:Шедоулесс...
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:J откидывается на спинку сиденья, затылком ударяясь о подголовник. Видя его раздражение, один из сопровождающих подчинённых не может не забеспокоиться.
+()<Speaker>Агент Госбез</Speaker>||:...Босс, ты правда собираешься это сделать?
+NPC-Keven(5)<Speaker>J</Speaker>||:...Я похож на того, кто шутит?
+()<Speaker>Агент Госбез</Speaker>||:Ну, нет... Но это вообще не в твоём стиле. +Агент Госбеза пробирается в здание, которое оцепил сам Госбез — это же полный бред... +А если нас поймают, нам не отделаться простым объяснительным!
+NPC-Keven(5)<Speaker>J</Speaker>||:Думаешь, я этого не знаю?!
+NPC-Keven(5)<Speaker>J</Speaker>||:Всё, что там есть, к утру вынесут подчистую. Ни единого волоска не оставят. +Так что потом тебе останется только молиться, чтобы когда-нибудь встретить Бога и вытрясти из него ответы!
+()<Speaker>Агент Госбез</Speaker>||:...
+()<Speaker></Speaker>||:J глубоко вздыхает. В конце концов, забот с каждым днём всё больше: прежнего директора сняли со скоростью молнии после инцидента в особняке, а напряжение внутри страны растёт... +Честно говоря, старый J первым бы свалил из этого пекла, в которое превратился Берлин. Но сейчас...
+()<Speaker>Агент Госбез</Speaker>||:А нельзя просто запросить разрешение на ознакомление с уликами, когда придёт время?
+NPC-Keven(5)<Speaker>J</Speaker>||:... +Никто не знает, как работает Госбез, лучше меня. +Если тебя не пустили в самом начале, потом уже не пустят никогда.
+NPC-Keven(5)<Speaker>J</Speaker>||:Слушай, я не собираюсь тебя подставлять... Просто оставь дверь открытой, я войду сам.
+()<Speaker>Агент Госбез</Speaker>||:...Понял.
+()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Car_Open</SE1>:J кивает, затем натягивает кепку, скрывающую лицо, открывает дверь и выходит наружу.
 ()||<黑屏1>:
-()<Speaker></Speaker>||<黑屏2><BIN>9</BIN><SE1>AVG_20Winter_Door_Car_Close</SE1>:...The death of Light cannot go unanswered.
+()<Speaker></Speaker>||<黑屏2><BIN>9</BIN><SE1>AVG_20Winter_Door_Car_Close</SE1>:...Смерть Лайта не может остаться без ответа.
 ()||<黑点1><BIN>10</BIN>:
