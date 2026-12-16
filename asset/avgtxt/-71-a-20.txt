@@ -93,14 +93,14 @@ NPC-MK18(0)<Speaker>Соня</Speaker>||<SE1>AVG_20Winter_Door_Open</SE1>:Frau N
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><CGDelay>0.5</CGDelay><BIN>757</BIN>:
 ()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:...Beep-beep.+An urgent comms request stops J in his tracks.
-NPC-Keven(6)<Speaker>Джей</Speaker>||<BGM>Campaion-34</BGM>:Yes?
+NPC-Keven(6)<Speaker>J</Speaker>||<BGM>Campaion-34</BGM>:Yes?
 NPC-Bodyguard2(0)<Speaker>Агент</Speaker><scan><通讯框>||:<color=#00CCFF>This is our patrol route and schedule for today.</color>+<color=#00CCFF>Here's a pass with your name on it.</color>
-NPC-Keven(14)<Speaker>Джей</Speaker>;NPC-Bodyguard2(0)<scan><通讯框>||:...
-NPC-Keven(12)<Speaker>Джей</Speaker><Shake>;NPC-Bodyguard2(0)<scan><通讯框>||<SE1>AVG_Punch_Hit</SE1><震屏3>:<size=50>We are Stasi agents! Not security guards!</size>
+NPC-Keven(14)<Speaker>J</Speaker>;NPC-Bodyguard2(0)<scan><通讯框>||:...
+NPC-Keven(12)<Speaker>J</Speaker><Shake>;NPC-Bodyguard2(0)<scan><通讯框>||<SE1>AVG_Punch_Hit</SE1><震屏3>:<size=50>We are Stasi agents! Not security guards!</size>
 NPC-Keven(12);NPC-Bodyguard2(0)<Speaker>Агент</Speaker><scan><通讯框>||:<color=#00CCFF>But Boss, we got put in charge of patrolling the White Zone...</color>
-NPC-Keven(7)<Speaker>Джей</Speaker>;NPC-Bodyguard2(0)<scan><通讯框>||:Get a rookie to sub me.
+NPC-Keven(7)<Speaker>J</Speaker>;NPC-Bodyguard2(0)<scan><通讯框>||:Get a rookie to sub me.
 NPC-Keven(7);NPC-Bodyguard2(0)<Speaker>特工</Speaker><scan><通讯框>||:<color=#00CCFF>Herr Hoffmann said there are fingerprint and retinal scans everywhere here.</color>+<color=#00CCFF>Some areas even require four-factor identity authentication.</color>
-NPC-Keven(12)<Speaker>Джей</Speaker><Shake>||:...
+NPC-Keven(12)<Speaker>J</Speaker><Shake>||:...
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>Rope</SE1>:J rubs his forehead in frustration.
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2><BIN>9</BIN>:
@@ -112,13 +112,13 @@ NPC-Nele(2)<Speaker>Неле</Speaker>||:<color=#A9A9A9>I've got to find a way t
 ()<Speaker>???</Speaker>||:Hm? A person not accompanied by a White Zone Doll?+Frau, please present your ID and visitor permit.
 ()<Speaker></Speaker>||<CGDelay>0.5</CGDelay><SE1>ClothingUp</SE1>:Nele turns around.
 NPC-Keven(9)<Speaker>Джей и Неле</Speaker><Shake>;NPC-Nele(2)<Shake><同时点亮>||<SE1>AVG_Punch</SE1><震屏3>:<size=50>It's you?!</size>
-NPC-Keven(9)<Speaker>Джей</Speaker>;NPC-Nele(2)||:What are you doing here?
+NPC-Keven(9)<Speaker>J</Speaker>;NPC-Nele(2)||:What are you doing here?
 NPC-Nele(2)<Speaker></Speaker>||<CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Nele pushes her glasses up her nose and eyes this Stasi agent who is evidently authorized to operate within the White Zone. A plan begins to emerge in her head.
 NPC-Nele(0)<Speaker>Неле</Speaker>||:Agent J, it's been a while. I came to visit my grandfather.+Unfortunately, his health doesn't allow him to go on long walks. Do you have time? Would you like to take a stroll around with me?
-NPC-Keven(7)<Speaker>Джей</Speaker>;NPC-Nele(0)||:Huh?
-NPC-Keven(7)<Speaker>Джей</Speaker>||:You wanna stroll? With me?
-NPC-Keven(13)<Speaker>Джей</Speaker>||<BIN>9</BIN>:Isn't this the perfect time to loaf a bit on the job?
+NPC-Keven(7)<Speaker>J</Speaker>;NPC-Nele(0)||:Huh?
+NPC-Keven(7)<Speaker>J</Speaker>||:You wanna stroll? With me?
+NPC-Keven(13)<Speaker>J</Speaker>||<BIN>9</BIN>:Isn't this the perfect time to loaf a bit on the job?
 NPC-Nele(0)<Speaker>Неле</Speaker>||<BIN>757</BIN>:I've never been here before and don't really know the area.+I'm afraid I got lost...
-NPC-Keven(6)<Speaker>Джей</Speaker>||<SE1>AVG_Rromantic</SE1>:Well, since a lady finds herself lost in the White Zone, it is my duty to ensure your safety.
+NPC-Keven(6)<Speaker>J</Speaker>||<SE1>AVG_Rromantic</SE1>:Well, since a lady finds herself lost in the White Zone, it is my duty to ensure your safety.
 ()||<黑屏1>:

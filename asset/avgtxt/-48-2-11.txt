@@ -1,30 +1,30 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<BIN>276</BIN><BGM>m_avg_casual</BGM>:The tiny safe house is packed full of people. Mia uses the crude facilities to make coffee for everyone. +The windows are latched and Mona is squeezed in between Nele and Leni on the two-seater bench. J, on the other hand, leans on the table like he owns the place.
-NPC-Keven(0)<Speaker>Джей</Speaker>||:They've got the apartment block sealed off tight. You can spend the next couple of days here.
+NPC-Keven(0)<Speaker>J</Speaker>||:They've got the apartment block sealed off tight. You can spend the next couple of days here.
 NPC-Nele(2)<Speaker>Неле</Speaker>||:...I didn't think you'd be so considerate.
-NPC-Keven(0)<Speaker>Джей</Speaker>;NPC-Nele(2)||:This is a Stasi safe house, it's not like I'm paying the rent for this place. +Oh yeah, don't stay here for more than two days, I haven't applied for permission to use this place yet.
+NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(2)||:This is a Stasi safe house, it's not like I'm paying the rent for this place. +Oh yeah, don't stay here for more than two days, I haven't applied for permission to use this place yet.
 NPC-Keven(0);NPC-Nele(3)<Speaker>Неле</Speaker>||:I take back what I just said.
-NPC-Keven(0)<Speaker>Джей</Speaker>;NPC-Nele(3)||:Alright, so what do you have?
+NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(3)||:Alright, so what do you have?
 NPC-Keven(0);NPC-Nele(0)<Speaker>Неле</Speaker>||:Agent J, I've thought things through. +It isn't about what I have, but what you want me to do. +I'm sure a high-ranking Stasi agent wouldn't have the time to escort me home and take statements. +So what do you want to know about Galatea?
-NPC-Keven(0)<Speaker>Джей</Speaker>;NPC-Nele(0)||:Huh~ Looks like I've underestimated you, Frau Nele.
+NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(0)||:Huh~ Looks like I've underestimated you, Frau Nele.
 NPC-Keven(0);NPC-Nele(0)<Speaker>Неле</Speaker>||:I can help you find the information you want.
-NPC-Keven(0)<Speaker>Джей</Speaker>;NPC-Nele(0)||:Pfft... You know, you're being so cooperative all of a sudden, I'm starting to feel suspicious.
+NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(0)||:Pfft... You know, you're being so cooperative all of a sudden, I'm starting to feel suspicious.
 NPC-Keven(0);NPC-Nele(0)<Speaker>Неле</Speaker>||:You can trust me, because there's something I want to find out too.
-NPC-Keven(0)<Speaker>Джей</Speaker>;NPC-Nele(0)||:About Idunn or your precious Mrs. Gray?
+NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(0)||:About Idunn or your precious Mrs. Gray?
 NPC-Keven(0);NPC-Nele(3)<Speaker>Неле</Speaker>||:Both. I want to be your informant. +That way, you can follow through if we find something, right?
-NPC-Keven(5)<Speaker>Джей</Speaker>;NPC-Nele(3)||:It's not easy being an informant, Frau Nele.
+NPC-Keven(5)<Speaker>J</Speaker>;NPC-Nele(3)||:It's not easy being an informant, Frau Nele.
 NPC-Keven(5);NPC-Nele(3)<Speaker>Неле</Speaker>||:Please don't make light of my determination. +I will treat your requests the same way I treat my experiments.
-NPC-Keven(0)<Speaker>Джей</Speaker>||:Then we'll see how committed you really are.
+NPC-Keven(0)<Speaker>J</Speaker>||:Then we'll see how committed you really are.
 ()<Speaker></Speaker>||:J produces a picture and hands it to Mia.
 SP9(0)<Speaker>Мона</Speaker>||:We can't just go around giving out... 
-NPC-Keven(5)<Speaker>Джей</Speaker>||:Do we have a choice, Agent Mona?!
+NPC-Keven(5)<Speaker>J</Speaker>||:Do we have a choice, Agent Mona?!
 SP9(0)<Speaker>Мона</Speaker>||:... 
 ()<Speaker></Speaker>||:J turns to Nele and taps the picture with his fingertip.
-NPC-Keven(0)<Speaker>Джей</Speaker>||:Go to the Galatea database and get me the transport details on this truck. That shouldn't be a problem for you, right?
+NPC-Keven(0)<Speaker>J</Speaker>||:Go to the Galatea database and get me the transport details on this truck. That shouldn't be a problem for you, right?
 NPC-Nele(3)<Speaker>Неле</Speaker>||:Not at all.
-NPC-Keven(0)<Speaker>Джей</Speaker>||:Start with that, then. My colleague here is getting very impatient.
+NPC-Keven(0)<Speaker>J</Speaker>||:Start with that, then. My colleague here is getting very impatient.
 SP9(0)<Speaker>Мона</Speaker>||:...I'm not.
-NPC-Keven(0)<Speaker>Джей</Speaker>||:If there's nothing else, we'll keep in touch. Right now, time is of the essence
+NPC-Keven(0)<Speaker>J</Speaker>||:If there's nothing else, we'll keep in touch. Right now, time is of the essence
 NPC-Nele(0)<Speaker>Неле</Speaker>||:...Goodbye, then.
 ()<Speaker></Speaker>||<SE1>AVG_Door_Open_Close</SE1>:J and Mona take their leave, and the room finally falls silent. Nele stares intently at the closed door, feeling very tired.
 APC556(2)<Speaker>Мия</Speaker>||:That isn't the only task the agent has given us.
@@ -67,18 +67,18 @@ NPC-Hopps(0)<Speaker>???</Speaker>||:...
 ()<Speaker></Speaker>||:... 
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2><BIN>417</BIN><BGM>GF_21summer_avg_SecretAgent</BGM><SE1>AVG_20Winter_Drink_Tea</SE1>:The coffee machine comes to life after the button is pressed, dispensing a black double espresso into a white porcelain cup. Hardly anyone is left in the Stasi agent offices. After all, the people here spend more of their time on field work than hunched over a desk writing reports.
-NPC-Keven(0)<Speaker>Джей</Speaker>||:I caught a big one! Remind me not to mess with those guys in Traffic~
+NPC-Keven(0)<Speaker>J</Speaker>||:I caught a big one! Remind me not to mess with those guys in Traffic~
 NPC-Keven(0);NPC-Jason(3)<Speaker>К</Speaker>||:Well done! The old Kevin I knew is back.
-NPC-Keven(0)<Speaker>Джей</Speaker>;NPC-Jason(3)||:Rather than fish for tadpoles in the sea, we've got information on several transport routes now.
+NPC-Keven(0)<Speaker>J</Speaker>;NPC-Jason(3)||:Rather than fish for tadpoles in the sea, we've got information on several transport routes now.
 NPC-Keven(0);NPC-Jason(3)<Speaker>К</Speaker>||:Good, drinks are on me tonight! +We'll go check the terrain near those routes later. There's no way things can just disappear into thin air.
-NPC-Keven(0)<Speaker>Джей</Speaker>;NPC-Jason(3)||:Oh yeah, have I sent you this license plate number yet?
+NPC-Keven(0)<Speaker>J</Speaker>;NPC-Jason(3)||:Oh yeah, have I sent you this license plate number yet?
 NPC-Keven(0);NPC-Jason(3)<Speaker>К</Speaker>||:Nope, let's turn on the PC and sort it out.
-NPC-Keven(0)<Speaker>Джей</Speaker>||:Right.
+NPC-Keven(0)<Speaker>J</Speaker>||:Right.
 ()<Speaker></Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:The power switch is on, the power button on the CPU chassis is pressed, and within 10 seconds the computer has finished booting up and is now displaying the desktop—a sign that the computer is in very good condition. +Just then, J's facial expression undergoes a dramatic shift—
-NPC-Keven(4)<Speaker>Джей</Speaker>||<BGM>BGM_Empty</BGM>:Schwaben! Who messed with my PC?!
+NPC-Keven(4)<Speaker>J</Speaker>||<BGM>BGM_Empty</BGM>:Schwaben! Who messed with my PC?!
 NPC-Jason(2)<Speaker>К</Speaker>||:Relax, all these computers have restricted access. +What about the physical evidence?
 ()<Speaker></Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:After a brief but intense search... 
-NPC-Keven(4)<Speaker>Джей</Speaker>||:...It's all gone. Even that picture!
+NPC-Keven(4)<Speaker>J</Speaker>||:...It's all gone. Even that picture!
 ()<Speaker></Speaker>||<SE1>AVG_Walk</SE1>:A door opens with a "bang", followed by the crisp sound of footsteps. Someone has entered the office.
 ()<Speaker></Speaker>||<BGM>BGM_Room</BGM>:The first to enter is Romy, who has a thick stack of data in her hand. Mona follows closely behind her. Both of them have grave looks on their faces.
 NPC-Romy(0)<Speaker>Роми</Speaker>||:Did you look into the Galatea logistics data?
@@ -92,16 +92,16 @@ NPC-Romy(0)<Speaker>Роми</Speaker>||:If this was a simple job, I wouldn't ne
 NPC-Romy(2)<Speaker>Роми</Speaker>||:How many times do I have to tell you?! +The truck, the truck! I want the truck and what's in it!
 NPC-Jason(2)<Speaker>К</Speaker>||:...Yes.
 NPC-Romy(0)<Speaker>Роми</Speaker>||:And you can't even maintain basic opsec. Looks like it's time for the Stasi to start hiring again.
-NPC-Keven(4)<Speaker>Джей</Speaker>||:You—
+NPC-Keven(4)<Speaker>J</Speaker>||:You—
 ()<Speaker></Speaker>||:Romy shoots him a glance, then hands down her orders.
 NPC-Romy(0)<Speaker>Роми</Speaker>||:Your mission is over. +The follow-up work will be suspended for now!
 ()<Speaker></Speaker>||:... 
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1><BGM>BGM_Empty</BGM><黑屏2><BIN>356</BIN>:Everyone is resting peacefully when the phone suddenly rings. The call goes straight to voicemail without waiting for anyone to pick up.
-NPC-Keven(0)<Speaker>Джей</Speaker><scan><通讯框>||:<color=#00CCFF>Ahem... Hello? Is this recording?</color> +<color=#00CCFF>Sorry, Commander, but I need to bother you about something again. </color>
-NPC-Keven(5)<Speaker>Джей</Speaker>||:<color=#00CCFF>So our vase of a boss gave us a mission recently. The details are confidential, but it's essentially looking for a missing cargo truck. </color> +<color=#00CCFF>Guess what? That truck belonged to Galatea. Just as things were getting a little interesting, Frau Vase snapped at us for literally no reason and terminated the mission. </color>
-NPC-Keven(5)<Speaker>Джей</Speaker>||:<color=#00CCFF>Weird, right? I thought it was weird too... It's just like when Light died. </color> +<color=#00CCFF>The supervisor back then didn't know anything either—this was confidential, that was confidential... I'm starting to wonder if I'm an agent or a janitor. </color>
-NPC-Keven(0)<Speaker>Джей</Speaker>||:<color=#00CCFF>I digress again... In any case, I'm sure you get the idea—this job is a fishy one. </color> +<color=#00CCFF>I'm starting to have my suspicions about the "cargo" in the truck. </color>
-NPC-Keven(0)<Speaker>Джей</Speaker>||:<color=#00CCFF>For all I know, this might end up being linked to my colleague and Ange. </color> +<color=#00CCFF>You're the only one I can count on, Commander. I'll be waiting to hear from you— J. </color>
+NPC-Keven(0)<Speaker>J</Speaker><scan><通讯框>||:<color=#00CCFF>Ahem... Hello? Is this recording?</color> +<color=#00CCFF>Sorry, Commander, but I need to bother you about something again. </color>
+NPC-Keven(5)<Speaker>J</Speaker>||:<color=#00CCFF>So our vase of a boss gave us a mission recently. The details are confidential, but it's essentially looking for a missing cargo truck. </color> +<color=#00CCFF>Guess what? That truck belonged to Galatea. Just as things were getting a little interesting, Frau Vase snapped at us for literally no reason and terminated the mission. </color>
+NPC-Keven(5)<Speaker>J</Speaker>||:<color=#00CCFF>Weird, right? I thought it was weird too... It's just like when Light died. </color> +<color=#00CCFF>The supervisor back then didn't know anything either—this was confidential, that was confidential... I'm starting to wonder if I'm an agent or a janitor. </color>
+NPC-Keven(0)<Speaker>J</Speaker>||:<color=#00CCFF>I digress again... In any case, I'm sure you get the idea—this job is a fishy one. </color> +<color=#00CCFF>I'm starting to have my suspicions about the "cargo" in the truck. </color>
+NPC-Keven(0)<Speaker>J</Speaker>||:<color=#00CCFF>For all I know, this might end up being linked to my colleague and Ange. </color> +<color=#00CCFF>You're the only one I can count on, Commander. I'll be waiting to hear from you— J. </color>
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:... 
 ()||<黑屏1>:

@@ -34,17 +34,17 @@ NPC-Hoffmann(1)<Speaker>Финн Хоффманн</Speaker><scan><通讯框>||:<
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>730</BIN><黑屏2><CGDelay>0.5</CGDelay>:
 ()<Speaker></Speaker>||<BGM>GF_21winter_avg_nightbar</BGM>:A nondescript white sedan drives along the highway. A Doll wearing a white cap grips the steering wheel in silence, while the man sitting in the passenger's seat tugs at his tie, which is caught in his seatbelt.
-NPC-Keven(6)<Speaker>Джей</Speaker>||:What's the time?
+NPC-Keven(6)<Speaker>J</Speaker>||:What's the time?
 NPC-Keven(6);NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||:It is currently 1147, Frankfurt time, October 23rd, 2064. The day is Thursday.
-NPC-Keven(7)<Speaker>Джей</Speaker>;NPC-SCAR-H(0)||:How much longer will it take to get there?
+NPC-Keven(7)<Speaker>J</Speaker>;NPC-SCAR-H(0)||:How much longer will it take to get there?
 NPC-Keven(7);Sterling(0)<Speaker>Sterling</Speaker>||:Agent J, it hasn't even been two hours since we left Berlin. +We're only about halfway there. We haven't even reached Weimar.
 NPC-Keven(12)<Speaker></Speaker>;Sterling(0)||<SE1>Rope</SE1>:J scrunches up his tie in great frustration.
-NPC-Keven(12)<Speaker>Джей</Speaker>||:Verdammtes Frankfurt! Just the thought of going to the meeting makes me wanna die. +Tell me, why do special agents even have to attend such meetings?!
+NPC-Keven(12)<Speaker>J</Speaker>||:Verdammtes Frankfurt! Just the thought of going to the meeting makes me wanna die. +Tell me, why do special agents even have to attend such meetings?!
 ()<Speaker></Speaker>||:The Dolls are all suddenly very busy with their own things, as if they have just received a dozen work calls and got no time for their colleague's gripes.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:J clicks his tongue in annoyance. When he realizes that even Amaris is ignoring him deliberately, he puts his seat back as far as it can go with quiet indignation and puts on an eye mask and earplugs that seems to have been conjured out of thin air.
 PPQ(0)<Speaker>Бригитта</Speaker><Shake>||:Hey, your chair is taking up my space!
-NPC-Keven(8)<Speaker>Джей</Speaker>;PPQ(0)||:I'm taking a snooze! Y'all shut up!
-NPC-Keven(8)<Speaker>Джей</Speaker>||<CGDelay>0.6</CGDelay>:
+NPC-Keven(8)<Speaker>J</Speaker>;PPQ(0)||:I'm taking a snooze! Y'all shut up!
+NPC-Keven(8)<Speaker>J</Speaker>||<CGDelay>0.6</CGDelay>:
 ()<Speaker></Speaker>||:In just a few minutes, J has gone from grumbling to snoring happily.
 NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||:The windbag finally shut up.
 Sterling(0)<Speaker>Sterling</Speaker>||:Now we can finally talk serious business without getting interrupted.
@@ -139,23 +139,23 @@ NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||:The "Heart of the German Democrat
 ()||<黑点1>:
 NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||<黑点2><BIN>730</BIN>:However much Frankfurt has changed, the traffic is still horrendous as ever. +Heck knows if we can even make it there in time.
 PPQ(0)<Speaker>Бригитта</Speaker>||:Who cares if we're late? They'll just dock Agent J's pay.
-NPC-Keven(8)<Speaker>Джей</Speaker><Shake>||<SE1>AVG_XXS_kick</SE1><震屏3>:<size=50>Dock my pay?! Who dares dock my pay?!</size>
+NPC-Keven(8)<Speaker>J</Speaker><Shake>||<SE1>AVG_XXS_kick</SE1><震屏3>:<size=50>Dock my pay?! Who dares dock my pay?!</size>
 ()<Speaker></Speaker>||<SE1>AVG_Rain_Heavy</SE1>:Vroom... A municipal cleaning vehicle drives past them along a frontage road, spraying a high-pressure jet of water so loud it completely drowns out J's voice.
 NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||:<size=50>What did you just say?</size>
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Having jolted awake, J pulls off his eye mask and lets out a heavy huff.
-NPC-Keven(12)<Speaker>Джей</Speaker>||:<size=50>Just focus on driving!</size>
+NPC-Keven(12)<Speaker>J</Speaker>||:<size=50>Just focus on driving!</size>
 NPC-Keven(12);NPC-SCAR-H(0)<Speaker></Speaker>||:Amaris shrugs.
 NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||:We're on your payroll, so whatever you say.
-NPC-Keven(9)<Speaker>Джей</Speaker><Shake>||<SE1>AVG_brake</SE1>:<size=50>Whoaaa!</size>
+NPC-Keven(9)<Speaker>J</Speaker><Shake>||<SE1>AVG_brake</SE1>:<size=50>Whoaaa!</size>
 ()<Speaker></Speaker>||<震屏3>:Screeeech! The car brakes abruptly. The three Dolls remain securely seated; only J almost gets thrown against the windshield.
 NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||:There's been a collision up ahead.
 ()<Speaker></Speaker>||:J cranes his neck for a better look. The water vapor in the air is obscuring the view. He can just about make out the chassis of a large vehicle lying on its side.
 NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||<SE1>Stop_AVG_loop</SE1>:A car turning right skidded and crashed into the street-cleaning vehicle, causing a multiple pile-up. +More cars not braking in time and rear-ending the cars in front.
 ()<Speaker></Speaker>||<CGDelay>0.4</CGDelay><SE1>AVG_20Winter_Horn_Car</SE1>:
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Horn_Car</SE1>:The already-slow traffic has ground to a total standstill. Restless drivers take their exasperation out on their car horns, and deafening honks instantly fill the air.
-NPC-Keven(9)<Speaker>Джей</Speaker>||<CGDelay>0.5</CGDelay>:...
+NPC-Keven(9)<Speaker>J</Speaker>||<CGDelay>0.5</CGDelay>:...
 ()<Speaker></Speaker>||<SE1>AVG_Alarm_Distance</SE1>:A few minutes later, three ambulances arrive at the scene with their sirens blaring. +Paramedic Dolls file out of the ambulances. They quickly take stock of the situation and get to work triaging and moving the injured. +J stares out the window pensively.
-NPC-Keven(10)<Speaker>Джей</Speaker>||:You never know if tomorrow will ever come.
+NPC-Keven(10)<Speaker>J</Speaker>||:You never know if tomorrow will ever come.
 NPC-Keven(10);NPC-SCAR-H(0)<Speaker>Амарис</Speaker>||:All I know is that you're definitely gonna be late, J.
-NPC-Keven(9)<Speaker>Джей</Speaker>;NPC-SCAR-H(0)||<SE1>AVG_Thunder_Dry</SE1><震屏3>:!
+NPC-Keven(9)<Speaker>J</Speaker>;NPC-SCAR-H(0)||<SE1>AVG_Thunder_Dry</SE1><震屏3>:!
 ()||<黑点1>:

@@ -60,24 +60,24 @@ NPC-Nele(3)<Speaker>Неле</Speaker>||:That agent—help me contact him!
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2><BIN>84</BIN><BGM>m_avg_casual</BGM>:At the entrance of a certain logistics company, people occasionally go in and out through the main door. J is boredly watching Mona talk to people there. +Soon, Mona returns.
 SP9(0)<Speaker>Мона</Speaker>||:I just finished checking their transport route data. +We've managed to narrow down the possible incident area, should we go back and meet up with K?
-NPC-Keven(0)<Speaker>Джей</Speaker>;SP9(0)||:Whatever you say. I'm just a tagalong lackey, after all.
+NPC-Keven(0)<Speaker>J</Speaker>;SP9(0)||:Whatever you say. I'm just a tagalong lackey, after all.
 NPC-Keven(0);SP9(0)<Speaker>Мона</Speaker>||:... +The people from the technical department should be able to send us a restored HD image this afternoon. We might learn something new from it.
-NPC-Keven(0)<Speaker>Джей</Speaker>;SP9(0)||:I don't understand why you and K are so serious about a mission like this which is clearly meant to mess with us.
+NPC-Keven(0)<Speaker>J</Speaker>;SP9(0)||:I don't understand why you and K are so serious about a mission like this which is clearly meant to mess with us.
 NPC-Keven(0);SP9(0)<Speaker>Мона</Speaker>||:...Agent J.
-NPC-Keven(0)<Speaker>Джей</Speaker>||:Still alive!
+NPC-Keven(0)<Speaker>J</Speaker>||:Still alive!
 ()<Speaker></Speaker>||:"Ding!" Mona receives an HD photo.
 SP9(0)<Speaker>Мона</Speaker>||:...Wait a minute, this logo...!
 ()<Speaker></Speaker>||:J's eyes go wide, +That logo now has his full and undivided attention.
-NPC-Keven(5)<Speaker>Джей</Speaker>||:That's Galatea's logo... 
+NPC-Keven(5)<Speaker>J</Speaker>||:That's Galatea's logo... 
 ()<Speaker></Speaker>||:This is the first time Mona has seen a serious expression on J's lackadaisical face.
-NPC-Keven(0)<Speaker>Джей</Speaker>||:Ha~ Now this is getting interesting. +Them again... 
+NPC-Keven(0)<Speaker>J</Speaker>||:Ha~ Now this is getting interesting. +Them again... 
 ()<Speaker></Speaker>||:J's communicator suddenly rings. It's a number he hasn't seen before.
 NPC-Nele(0)<Speaker>Неле</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Hello, Agent J. </color>
-NPC-Keven(0)<Speaker>Джей</Speaker>;NPC-Nele(0)||:Nele?
+NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(0)||:Nele?
 NPC-Keven(0);NPC-Nele(0)<Speaker>Неле</Speaker>||:<color=#00CCFF>Our apartment block is under siege by refugees. We have information that the police must never find out. </color> +<color=#00CCFF>But I'm pretty sure you'll be interested in this info. </color>
-NPC-Keven(5)<Speaker>Джей</Speaker>;NPC-Nele(0)||:Give me the address.
+NPC-Keven(5)<Speaker>J</Speaker>;NPC-Nele(0)||:Give me the address.
 NPC-Nele(0)<Speaker>Неле</Speaker>||:<color=#00CCFF> Okay, I have a friend at the door. You might want to meet up with her, she's called Leni. </color>
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:Nele hangs up, and then she sends her address over shortly afterwards. +J turns to leave, but finds Mona blocking him.
 SP9(0)<Speaker>Мона</Speaker>||:Agent J, I insist that we act together. I will not budge on this.
-NPC-Keven(0)<Speaker>Джей</Speaker>||:Hey, didn't you want to work the case? We've got a Galatea informant offering herself up to us, so why are we still wasting time here?
+NPC-Keven(0)<Speaker>J</Speaker>||:Hey, didn't you want to work the case? We've got a Galatea informant offering herself up to us, so why are we still wasting time here?
 ()||<黑点1><BIN>10</BIN>:

@@ -6,9 +6,9 @@ NytoIsomer(3)<Speaker>Данделион</Speaker>||:Is that it...? +Commander, 
 ()<Speaker>Командир</Speaker>||:...Good.
 ()<Speaker></Speaker>||:The Commander is unhappy to let Bramedb get away just like that, but at least they aren't coming away completely empty-handed.
 ()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1><BGM>BGM_Empty</BGM>:Click. +Call connected.
-NPC-Keven(0)<Speaker>Джей</Speaker><scan><通讯框>||:<color=#00CCFF>Commander, is everything alright on your end? What's the holdup?</color>
+NPC-Keven(0)<Speaker>J</Speaker><scan><通讯框>||:<color=#00CCFF>Commander, is everything alright on your end? What's the holdup?</color>
 NPC-Keven(0)<Speaker>Командир</Speaker>||:We had a minor situation. We're coming right— No, you guys come over. +We've removed the electronic seal down here. Get your people over here too and we'll search the place again. +We'll discuss the rest back at HQ.
-NPC-Keven(0)<Speaker>Джей</Speaker>||:<color=#00CCFF>"We'll discuss the rest back at HQ." God, you sound like a proper Stasi.</color>
+NPC-Keven(0)<Speaker>J</Speaker>||:<color=#00CCFF>"We'll discuss the rest back at HQ." God, you sound like a proper Stasi.</color>
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:Still oblivious to what happened on the Commander's end, J makes a gibe and terminates the transmission.
 ()<Speaker></Speaker>||:... 
 ()||<黑屏1>:
@@ -16,7 +16,7 @@ NPC-Keven(0)<Speaker>Джей</Speaker>||:<color=#00CCFF>"We'll discuss the rest
 NPC-Jason(2)<Speaker>К</Speaker>||:...In other words, we still haven't found Ange?
 ()<Speaker></Speaker>||:J, K, and the Commander gather again at the Stasi office. +In response to K's question, the Commander shakes their head and sighs.
 ()<Speaker>Командир</Speaker>||:Ange was there, that much we know. +Gray must've picked up on the message that Ange tried to send me. +They used it to manipulate us.
-NPC-Keven(0)<Speaker>Джей</Speaker>||:...But it's not all bad news. We confiscated all the goods in the warehouse. +We've gained a lot—we took quite a significant chunk out of them.
+NPC-Keven(0)<Speaker>J</Speaker>||:...But it's not all bad news. We confiscated all the goods in the warehouse. +We've gained a lot—we took quite a significant chunk out of them.
 ()<Speaker>Командир</Speaker>||:Indeed. The base also holds a vast amount of clues. +Not only that, they are incredibly detailed... So detailed it's almost suspicious. +Does anyone actually keep such meticulous records?
 NPC-Jason(3)<Speaker>К</Speaker>||:Perhaps it's their way of keeping a firm hold on their operations.
 ()<Speaker></Speaker>||:The Commander snorts at K's remark.
@@ -25,15 +25,15 @@ NPC-Jason(2)<Speaker>К</Speaker>||:...What is it?
 ()<Speaker>Командир</Speaker>||:I told you, didn't I? We fought that Nyto named Bramedb. +Dandelion dug out a lot of stuff while engaging her in an EW battle. +With all the data decrypted, we have learned some useful information.
 ()<Speaker>Командир</Speaker>||:Dandelion.
 NytoIsomer(3)<Speaker>Данделион</Speaker>||:We've found an audio recording.
-NPC-Keven(0)<Speaker>Джей</Speaker>||:An audio recording?
+NPC-Keven(0)<Speaker>J</Speaker>||:An audio recording?
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Dandelion nods and places a tablet in the center of the desk.
 ()<Speaker>???</Speaker>||<BGM>BGM_Empty</BGM><SE1>AVG_whitenoise</SE1>:... 
 ()<Speaker>???</Speaker>||:<color=#00CCFF>...The technology supplied by Galatea is essential to Germany and to the Ministry of Defense.</color> +<color=#00CCFF>I hope you'll agree, General Schweinsteiger.</color>
-NPC-Keven(0)<Speaker>Джей</Speaker>||<BGM>BGM_Brain</BGM>:!
+NPC-Keven(0)<Speaker>J</Speaker>||<BGM>BGM_Brain</BGM>:!
 ()<Speaker></Speaker>||:J's eyes widen while the other three stare at each other in grim silence.
 ()<Speaker>Швайнштайгер</Speaker>||:<color=#00CCFF>Yes, yes, I understand... I do agree.</color> +<color=#00CCFF>Thank you very much for being our intermediary. I'm sure our cooperation will be a fruitful one.</color>
 ()<Speaker>???</Speaker>||:<color=#00CCFF>Oh yes, I'm certain of that.</color>
-NPC-Keven(5)<Speaker>Джей</Speaker>||:That voice... 
+NPC-Keven(5)<Speaker>J</Speaker>||:That voice... 
 NPC-Jason(4)<Speaker>К</Speaker>||:Hush!
 ()<Speaker></Speaker>||:K's breathing quickens.
 ()<Speaker>???</Speaker>||:<color=#00CCFF>...I believe... </color> +<color=#00CCFF>...That today is a great and important day for Germany.</color>

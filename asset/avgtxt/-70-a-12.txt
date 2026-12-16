@@ -67,17 +67,17 @@ PPQ(0)<Speaker>Бригитта</Speaker><Shake>||:Why, you!
 ()<Speaker></Speaker>||<黑点2><BIN>749</BIN>:Brigitte can only back up to the entrance of the elevator lobby.
 ()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:After finally connecting to the Stasi's intercom, Brigitte unleashes her bottled-up fury into her communicator.
 PPQ(0)<Speaker>Бригитта</Speaker>||<controll_shake>%%type_id=2%%duration=5%%delay=0.1%%range=8</controll_shake>:<size=50>J—!!!!!!</size>
-PPQ(0);NPC-Keven(9)<Speaker>Джей</Speaker><scan><通讯框>||:<color=#00CCFF>What?! Is there an emergency?</color>
+PPQ(0);NPC-Keven(9)<Speaker>J</Speaker><scan><通讯框>||:<color=#00CCFF>What?! Is there an emergency?</color>
 PPQ(0)<Speaker>Бригитта</Speaker>;NPC-Keven(9)||:The garrison isn't letting me through to get to the archive.
-PPQ(0);NPC-Keven(9)<Speaker>Джей</Speaker><scan><通讯框>||:<color=#00CCFF>Huh? But the request has been approved. What's their reason?</color>
+PPQ(0);NPC-Keven(9)<Speaker>J</Speaker><scan><通讯框>||:<color=#00CCFF>Huh? But the request has been approved. What's their reason?</color>
 PPQ(0)<Speaker>Бригитта</Speaker>;NPC-Keven(9)||:The guy said that, according to the rules, Dolls with a functional neural cloud like me aren't permitted entry. +He said to send a Doll with no neural cloud or a human who can pass the security checks.
-PPQ(0);NPC-Keven(7)<Speaker>Джей</Speaker><scan><通讯框>||:<color=#00CCFF>What kind of rule is that? I've never heard of such nonsense.</color> +<color=#00CCFF>They're deliberately trying to trip us up.</color>
+PPQ(0);NPC-Keven(7)<Speaker>J</Speaker><scan><通讯框>||:<color=#00CCFF>What kind of rule is that? I've never heard of such nonsense.</color> +<color=#00CCFF>They're deliberately trying to trip us up.</color>
 PPQ(0)<Speaker>Бригитта</Speaker>;NPC-Keven(7)||:So what am I supposed to do?
-PPQ(0);NPC-Keven(7)<Speaker>Джей</Speaker><scan><通讯框>||:<color=#00CCFF>Give me 15 minutes. I'll be right there.</color>
+PPQ(0);NPC-Keven(7)<Speaker>J</Speaker><scan><通讯框>||:<color=#00CCFF>Give me 15 minutes. I'll be right there.</color>
 PPQ(0)<Speaker>Бригитта</Speaker>;NPC-Keven(7)||:15 minutes? Why will you have to take so long? What are you doing?
-PPQ(0);NPC-Keven(9)<Speaker>Джей</Speaker><scan><通讯框>||:<color=#00CCFF>Stop asking questions!</color>
+PPQ(0);NPC-Keven(9)<Speaker>J</Speaker><scan><通讯框>||:<color=#00CCFF>Stop asking questions!</color>
 PPQ(0)<Speaker>Бригитта</Speaker>;NPC-Keven(9)||:You didn't get pulled over by the traffic police, did you?
-NPC-Keven(12)<Speaker>Джей</Speaker><scan><通讯框>||:<color=#00CCFF>Shut up!</color> +<color=#00CCFF>15 minutes!!!</color>
+NPC-Keven(12)<Speaker>J</Speaker><scan><通讯框>||:<color=#00CCFF>Shut up!</color> +<color=#00CCFF>15 minutes!!!</color>
 ()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:J hangs up.
 ()<Speaker></Speaker>||<SE1>AVG_door_elecport</SE1>:After spending some time to psych herself up, Brigitte returns to the elevator with a smile...
 ()||<黑屏1><CGDelay>0.7</CGDelay>:
@@ -191,31 +191,31 @@ PPQ(0)<Speaker>Бригитта</Speaker>||:...We're all following the same set 
 PPQ(0)<Speaker>Солдат гарнизона</Speaker><同时置暗>||:If you have any objections, you should report them to your superiors instead of arguing with me here. +Please leave, or I will have to request assistance from my other colleagues.
 ()<Speaker></Speaker>||<SE2>Alarm</SE2>:Wooooooo... +The sudden alarm interrupts the argument. Brigitte watches as the blood drains from the soldier's face.
 ()<Speaker></Speaker>||<SE1>RunStep</SE1>:Tap-tap-tap... Following a series of rapid footsteps, J finally arrives at the scene.
-NPC-Keven(12)<Speaker>Джей</Speaker>||:Verdammte Scheiße! The traffic police are so not understanding... +Brigitte, what's the deal with the alarm?
+NPC-Keven(12)<Speaker>J</Speaker>||:Verdammte Scheiße! The traffic police are so not understanding... +Brigitte, what's the deal with the alarm?
 PPQ(0)<Speaker>Бригитта</Speaker>||:I don't know.
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Whoosh. +After answering the emergency call, the garrison soldier gives J and Brigitte a somber look.
 ()<Speaker>Солдат гарнизона</Speaker>||:Someone triggered the alarm inside the Archive of the Ministry for State Security. +Come with me.
 PPQ(0)<Speaker>Бригитта</Speaker>||:Huh? Which archive?
-NPC-Keven(7)<Speaker>Джей</Speaker>||:Could you repeat that?
+NPC-Keven(7)<Speaker>J</Speaker>||:Could you repeat that?
 ()<Speaker>Солдат гарнизона</Speaker>||:The Stasi's archive.
 ()||<黑点1><CGDelay>0.7</CGDelay>:
 ()<Speaker></Speaker>||<黑点2><CGDelay>0.5</CGDelay><BIN>742</BIN>:
 ()<Speaker></Speaker>||<SE1>AVG_Team_Running</SE1>:Whoosh... +By the time the garrison troops arrive, the medical Doll named Laura has already crashed and is unresponsive.
-NPC-Keven(7)<Speaker>Джей</Speaker>||:Doll info?
+NPC-Keven(7)<Speaker>J</Speaker>||:Doll info?
 ()<Speaker>Солдат гарнизона</Speaker>||:Laura, Military Medical Doll, 7th Battalion of the Garrison Regiment.
-NPC-Keven(7)<Speaker>Джей</Speaker>||:Laura?
+NPC-Keven(7)<Speaker>J</Speaker>||:Laura?
 ()<Speaker></Speaker>||:J beckons for Brigitte, who has drawn her weapon, to approach slowly.
 ()<Speaker></Speaker>||<SE1>AVG_XXS_kick</SE1><震屏3>:Clatter. The Doll topples right over.
-NPC-Keven(7)<Speaker>Джей</Speaker>||:Brigitte, stay where you are and keep a lookout. +You go up and take a closer look.
+NPC-Keven(7)<Speaker>J</Speaker>||:Brigitte, stay where you are and keep a lookout. +You go up and take a closer look.
 ()<Speaker></Speaker>||:The garrison soldier draws closer to the Doll warily and only bends down to inspect her after making sure it's safe.
 ()<Speaker>Солдат гарнизона</Speaker>||:She's crashed alright.
-NPC-Keven(7)<Speaker>Джей</Speaker>||:Check carefully—any unknown signal connections?
+NPC-Keven(7)<Speaker>J</Speaker>||:Check carefully—any unknown signal connections?
 ()<Speaker>Солдат гарнизона</Speaker>||:No, all signals are disconnected.
 PPQ(0)<Speaker>Бригитта</Speaker>||:Then her neural cloud was hacked. Someone was controlling her frame...
 ()<Speaker>Солдат гарнизона</Speaker>||:All external signals are blocked within the White Zone. We just checked all signal sources within the time window and found no traces of external access.
 PPQ(0)<Speaker>Бригитта</Speaker>||:Which means the signal could only have come from within the White Zone.
-NPC-Keven(7)<Speaker>Джей</Speaker>||:It's short-range radio communication. Whoever took control of Laura's frame... is less than 300 meters away!
-NPC-Keven(12)<Speaker>Джей</Speaker>||<BGM>BGM_Empty</BGM><SE1>AVG_Punch_Hit</SE1><震屏3>:Using our location as the center, search the area within a radius of 300 meters!
+NPC-Keven(7)<Speaker>J</Speaker>||:It's short-range radio communication. Whoever took control of Laura's frame... is less than 300 meters away!
+NPC-Keven(12)<Speaker>J</Speaker>||<BGM>BGM_Empty</BGM><SE1>AVG_Punch_Hit</SE1><震屏3>:Using our location as the center, search the area within a radius of 300 meters!
 ()||<黑屏1><CGDelay>0.7</CGDelay>:
 ()<Speaker></Speaker>||<BIN>9</BIN><黑屏2><BGM>GF_22W_BGM_4</BGM>:
 ()||<黑屏1><CGDelay>0.7</CGDelay><SE1>AVG_AMB_Wind</SE1>:
