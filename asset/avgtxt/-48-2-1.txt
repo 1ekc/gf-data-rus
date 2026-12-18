@@ -1,62 +1,62 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker></Speaker>||<BIN>9</BIN><黑屏2><narrator>:Stasi Interrogation Room, Berlin, Germany.
+()<Speaker></Speaker>||<BIN>9</BIN><黑屏2><narrator>:Комната для допросов Госбеза, Берлин, Германия.
 ()||<黑屏1>:
-()<Speaker></Speaker>||<BIN>158</BIN><黑屏2><BGM>BGM_Room</BGM>:The sealed interrogation room is cut off from all kinds of signals, listening devices, and daylight. +It is silent, and 100% suited for waiting.
-NPC-Jason(2)<Speaker>К</Speaker>||:... 
-SP9(0)<Speaker>Мона</Speaker>||:... 
-()<Speaker></Speaker>||:The oppressive mood here does not come from the seated people, but the person pacing back and forth is most definitely filling the air with tension... 
-NPC-Keven(4)<Speaker>J</Speaker>||:Is she coming or not? She calls us over saying it's urgent and then she leaves us hanging? +Hello! I'm a subordinate, not a criminal!
-NPC-Keven(4)<Speaker>J</Speaker>||:...Come on, you two, say something! +I've never seen a leader like her before! Hell, I've never seen a woman like her before!
-NPC-Keven(5)<Speaker>J</Speaker>||:I have no idea what the hell she's thinking! If she has so little regard for us, then she shouldn't have called us over in the first place! +All the brass know how to do is send ornamental vases over, would it kill them to spare a thought for us—
-()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1><震屏3>:Wham! +The door to the room flies open with a mighty kick and the tall, imposing "ornamental vase" in question storms in, slamming the door shut behind her.
-NPC-Keven(5)<Speaker>J</Speaker>||:... 
-NPC-Romy(0)<Speaker>Роми</Speaker>||:This mission is codenamed "Neo". Our objective is to find a missing cargo truck. +It went missing between Segments C6 and C9 of Autobahn A109.
-()<Speaker></Speaker>||<SE1>AVG_20Winter_Book</SE1>:A picture flies out and lands in front of K. The extremely low resolution means that the only thing they can make out is the silhouette of a truck.
-NPC-Keven(5)<Speaker>J</Speaker>||:Police work again... 
-()<Speaker></Speaker>||:Romy's eyes sweep over to him. J immediately swallows the words he was about to say and shuts up.
-NPC-Romy(0)<Speaker>Роми</Speaker>||:All the highway surveillance footage along this region was destroyed. You must recover the vehicle and its cargo.
-NPC-Romy(0);NPC-Jason(2)<Speaker>К</Speaker>||:Understood. What resources do we have...?
-NPC-Romy(0)<Speaker>Роми</Speaker>;NPC-Jason(2)||:Only the personnel present. You are not to leave any traces behind during the course of this mission. +Also, don't overstep your boundaries.
-NPC-Romy(0);NPC-Jason(2)<Speaker>К</Speaker>||:Understood.
-NPC-Romy(0)<Speaker>Роми</Speaker>;NPC-Jason(2)||:Schwaben, this is the first job I have assigned you.
-NPC-Romy(0);NPC-Jason(2)<Speaker>К</Speaker>||:I am honored to have gained your trust.
-NPC-Romy(0)<Speaker>Роми</Speaker>||:You didn't get this assignment because I trust you. You got it because your record proves that you are suited to this job. +Any questions?
-NPC-Keven(5)<Speaker>J</Speaker>||:... 
-SP9(0)<Speaker>Мона</Speaker>||:... 
-NPC-Jason(2)<Speaker>К</Speaker>||:No questions. You've made yourself very clear.
-NPC-Romy(0)<Speaker>Роми</Speaker>||:Make sure you check in on time.
-NPC-Jason(2)<Speaker>К</Speaker>||:Yes, ma'am.
-()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Close</SE1>:Romy nods, then pivots on her heels and leaves. +It has been less than a minute since she entered, but the tension in the air fades with the sound of the closing door.
+()<Speaker></Speaker>||<BIN>158</BIN><黑屏2><BGM>BGM_Room</BGM>:Герметичная комната для допросов отрезана от любых сигналов, прослушки и дневного света. +Здесь тихо, и на все сто располагает к ожиданию.
+NPC-Jason(2)<Speaker>К</Speaker>||:...
+SP9(0)<Speaker>Мона</Speaker>||:...
+()<Speaker></Speaker>||:Гнетущая атмосфера здесь исходит не от сидящих, а от того, кто меряет комнату шагами — этот точно нагнетает напряжение...
+NPC-Keven(4)<Speaker>J</Speaker>||:Она идет или нет? Вызывает нас, говорит, что срочно, а потом бросает висеть? +Эй! Я подчиненный, а не преступник!
+NPC-Keven(4)<Speaker>J</Speaker>||:...Давайте, вы двое, скажите хоть что-нибудь! +Я никогда не видел такого командира! Черт, я вообще никогда не видел такой женщины!
+NPC-Keven(5)<Speaker>J</Speaker>||:Понятия не имею, что у нее в голове! Если ей на нас так плевать, нечего было нас сюда звать! +Все начальство умеет только декоративные вазы присылать, неужели так трудно о нас подумать—
+()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1><震屏3>:Бах! +Дверь в комнату чуть не слетает с петель от мощного пинка, и высокая, внушительная «декоративная ваза» собственной персоной врывается внутрь, с грохотом захлопывая дверь за собой.
+NPC-Keven(5)<Speaker>J</Speaker>||:...
+NPC-Romy(0)<Speaker>Роми</Speaker>||:Операция носит кодовое имя «Нео». Наша цель — найти пропавший грузовик. +Он исчез между сегментами C6 и C9 автострады A109.
+()<Speaker></Speaker>||<SE1>AVG_20Winter_Book</SE1>:Снимок летит по воздуху и падает перед К. Разрешение настолько низкое, что разобрать можно только силуэт грузовика.
+NPC-Keven(5)<Speaker>J</Speaker>||:Опять полицейская работа...
+()<Speaker></Speaker>||:Роми переводит на него взгляд. J тут же проглатывает то, что собирался сказать, и замолкает.
+NPC-Romy(0)<Speaker>Роми</Speaker>||:Все записи с камер наблюдения вдоль этой трассы уничтожены. Ты должен вернуть машину и груз.
+NPC-Romy(0);NPC-Jason(2)<Speaker>К</Speaker>||:Понял. Какие у нас ресурсы...?
+NPC-Romy(0)<Speaker>Роми</Speaker>;NPC-Jason(2)||:Только присутствующий личный состав. Во время операции не оставлять следов. +И не переступать границы.
+NPC-Romy(0);NPC-Jason(2)<Speaker>К</Speaker>||:Понял.
+NPC-Romy(0)<Speaker>Роми</Speaker>;NPC-Jason(2)||:Швабен, это первое задание, которое я тебе поручаю.
+NPC-Romy(0);NPC-Jason(2)<Speaker>К</Speaker>||:Для меня честь, что вы мне доверяешь.
+NPC-Romy(0)<Speaker>Роми</Speaker>||:Ты получил это задание не потому, что я тебе доверяю. А потому, что твоя биография доказывает, что ты подходишь для этой работы. +Вопросы есть?
+NPC-Keven(5)<Speaker>J</Speaker>||:...
+SP9(0)<Speaker>Мона</Speaker>||:...
+NPC-Jason(2)<Speaker>К</Speaker>||:Вопросов нет. Вы все ясно дала понять.
+NPC-Romy(0)<Speaker>Роми</Speaker>||:Докладывай вовремя.
+NPC-Jason(2)<Speaker>К</Speaker>||:Так точно, мэм.
+()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Close</SE1>:Роми кивает, разворачивается на каблуках и уходит. +Прошло меньше минуты с ее появления, но напряжение в воздухе рассеивается вместе со звуком закрывающейся двери.
 ()||<黑点1>:
-()<Speaker></Speaker>||<黑点2><BIN>417</BIN>:Inside a Stasi office.
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Large, crude letters fly across the display board. K turns around, then spins the stylus in his hand.
-NPC-Jason(2)<Speaker>К</Speaker>||:These are our upcoming work arrangements.
-NPC-Keven(0)<Speaker>J</Speaker>||:...Are you serious?
-NPC-Jason(2)<Speaker>К</Speaker>||:Do I look like I'm kidding?
-NPC-Keven(5)<Speaker>J</Speaker>||:...Schwaben, did she drug you or something? +We have a blurry photo and a stretch of Autobahn long enough to race on. +Could she be making it any more obvious that she's messing with us?! It's so simple that even I could see through it, how come you can't?!
-SP9(0)<Speaker>Мона</Speaker>||:I do not believe that is Madam Romy's intention. +Also, this mission is of the utmost secrecy. She would not have assigned it to people she did not trust.
-NPC-Keven(5)<Speaker>J</Speaker>||:Do I look like someone she trusts?
-SP9(0)<Speaker>Мона</Speaker>||:Everyone in the bureau knows the two of you work very well together and you have lots of experience in handling such things.
-NPC-Keven(5)<Speaker>J</Speaker>||:Humph.
-SP9(0)<Speaker>Мона</Speaker>||:You are more experienced than me when it comes to these matters. +How should we proceed?
-NPC-Jason(2)<Speaker>К</Speaker>||:Things don't just vanish into thin air. We need to check the transport route. I'll feel better letting you handle that. Take note—time is very tight.
-SP9(0)<Speaker>Мона</Speaker>||:Understood. I'll go now.
-NPC-Keven(0)<Speaker>J</Speaker>||:You take your time.
-()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:J flops down on a nearby sofa and turns on the TV.
+()<Speaker></Speaker>||<黑点2><BIN>417</BIN>:В кабинете Госбеза.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Крупные, грубые буквы летят по доске. К оборачивается, затем крутит стилус в руке.
+NPC-Jason(2)<Speaker>К</Speaker>||:Вот наши дальнейшие задачи.
+NPC-Keven(0)<Speaker>J</Speaker>||:...Ты серьезно?
+NPC-Jason(2)<Speaker>К</Speaker>||:Я похож на того, кто шутит?
+NPC-Keven(5)<Speaker>J</Speaker>||:...Швабен, она тебя что, накачала чем-то? +У нас размытая фотка и кусок автострады, на котором можно гонки устраивать. +Она что, не могла еще очевиднее показать, что издевается над нами?! Тут даже я вижу подвох, а ты — нет?!
+SP9(0)<Speaker>Мона</Speaker>||:Не думаю, что у мадам Роми были такие намерения. +К тому же операция строго засекречена. Она бы не поручила ее людям, которым не доверяет.
+NPC-Keven(5)<Speaker>J</Speaker>||:Я похож на того, кому она доверяет?
+SP9(0)<Speaker>Мона</Speaker>||:В бюро все знают, что вы двое отлично сработались и у тебя большой опыт в таких делах.
+NPC-Keven(5)<Speaker>J</Speaker>||:Хм.
+SP9(0)<Speaker>Мона</Speaker>||:В таких делах ты опытнее меня. +Как действуем?
+NPC-Jason(2)<Speaker>К</Speaker>||:Вещи не исчезают в воздухе. Нужно проверить маршрут перевозки. Тебе это сподручнее. Учти — времени в обрез.
+SP9(0)<Speaker>Мона</Speaker>||:Поняла. Я пошла.
+NPC-Keven(0)<Speaker>J</Speaker>||:Не торопись.
+()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:J плюхается на ближайший диван и включает телевизор.
 ()||<黑屏1>:
-()<Speaker>Шедоулесс</Speaker>||<BGM>BGM_Empty</BGM><黑屏2><BIN>343</BIN><BGM>GF_EV9_Story</BGM><common_effect>%%code=NPC_TV_3%%</common_effect>:An ELID patient in Berlin has suddenly developed symptoms of shock and has been admitted to the ICU in St. Marien's Hospital. +According to our sources, said patient claims to have been dosed with a drug produced by Galatea Corporation, but Galatea claims that the product in question has not yet passed the Phase III trials and is not being distributed on the market through any channels. The truth of the matter warrants further investigation.
-()<Speaker>Шедоулесс</Speaker>||:This incident not only highlights the chaotic situation of the drug market, but also the negligence of the National Drug Regulatory Administration! +Many Galatea pharmaceutical plants have been shut down recently, pushing back the release of Idunn indefinitely and slowing the development of therapeutic medicines. +The suffering patients have no choice but to seek aid through unorthodox means. Such incidents can only be stopped if the government puts the lives of the people first and gives them safe and reliable channels through which they can purchase legitimate medicines!
+()<Speaker>Шедоулесс</Speaker>||<BGM>BGM_Empty</BGM><黑屏2><BIN>343</BIN><BGM>GF_EV9_Story</BGM><common_effect>%%code=NPC_TV_3%%</common_effect>:У пациента с ЭЛИД в Берлине внезапно развились симптомы шока, его доставили в реанимацию больницы Святой Марии. +По нашим данным, пациент утверждает, что получил дозу препарата производства корпорации Галатея, но Галатея заявляет, что этот продукт еще не прошел третью фазу испытаний и не распространяется на рынке ни по каким каналам. Истину в этом деле еще предстоит выяснить.
+()<Speaker>Шедоулесс</Speaker>||:Этот случай не только высвечивает хаос на рынке препаратов, но и халатность Национального управления по контролю за лекарствами! +Многие фармацевтические заводы Галатеи недавно закрылись, что отодвигает выпуск «Идунн» на неопределенный срок и тормозит разработку лечебных средств. +Страдающим пациентам не остается ничего, кроме как искать помощи нелегальными путями. Остановить это можно, только если правительство поставит жизни людей на первое место и даст им безопасные и надежные каналы для покупки легальных лекарств!
 ()||<黑屏1>:
-()<Speaker></Speaker>||<关闭蒙版>%%</关闭蒙版><黑屏2><BIN>84</BIN><BGM>BGM_Room</BGM>:On the streets of Berlin.
-()<Speaker></Speaker>||<SE1>AVG_The_Division_Camera</SE1>:Ka-click.
-FARA83(2)<Speaker>Fara</Speaker>||:Heehee, Shadowless looks really good against the backdrop of this big screen today... Hm, I wonder if one of Galatea's rivals is trying to deliberately stir something up— +Hm? You are...?
-()<Speaker></Speaker>||:A beautiful face suddenly presses itself up in front of her. This woman looks like she has just stepped off a fashion spread.
-NPC-Bramedb(0)<Speaker>???</Speaker>||:Excuse me, miss, but may I check your camera?
-FARA83(2)<Speaker>Fara</Speaker>||:...Uh, s-sure... 
-()<Speaker></Speaker>||:Fara hands her camera over. All she sees is the woman's alluring eyes and the curve of her lips.
-NPC-Bramedb(0)<Speaker>???</Speaker>||:So you were taking pictures of Shadowless. +She sure is popular.
-NPC-Bramedb(0);FARA83(2)<Speaker>Fara</Speaker>||:Hm?
-NPC-Bramedb(2)<Speaker>???</Speaker>;FARA83(2)||:And here I thought you were taking pictures of me~ Ah, I guess I was merely flattering myself.
-NPC-Bramedb(2);FARA83(2)<Speaker>Fara</Speaker>||:Oh! Then... may I take a picture of you now?
-NPC-Bramedb(2)<Speaker>???</Speaker>||:Hm, my makeup today isn't the best. Some other time, maybe~
+()<Speaker></Speaker>||<关闭蒙版>%%</关闭蒙版><黑屏2><BIN>84</BIN><BGM>BGM_Room</BGM>:На улицах Берлина.
+()<Speaker></Speaker>||<SE1>AVG_The_Division_Camera</SE1>:Щелк.
+FARA83(2)<Speaker>Фара</Speaker>||:Хи-хи, Шедоулесс сегодня отлично смотрится на фоне этого большого экрана... Хм, интересно, не пытается ли кто-то из конкурентов Галатеи намеренно поднять шумиху— +Хм? Ты...?
+()<Speaker></Speaker>||:Прекрасное лицо внезапно возникает прямо перед ней. Эта женщина выглядит так, будто только что сошла со страниц модного журнала.
+NPC-Bramedb(0)<Speaker>???</Speaker>||:Прошу прощения, мисс, можно взглянуть на твою камеру?
+FARA83(2)<Speaker>Фара</Speaker>||:...Э-э, д-да, конечно...
+()<Speaker></Speaker>||:Фара протягивает ей камеру. Всё, что она видит — это манящие глаза женщины и изгиб её губ.
+NPC-Bramedb(0)<Speaker>???</Speaker>||:Значит, ты снимала Шедоулесс. +Она и правда популярна.
+NPC-Bramedb(0);FARA83(2)<Speaker>Фара</Speaker>||:Хм?
+NPC-Bramedb(2)<Speaker>???</Speaker>;FARA83(2)||:А я-то думала, ты меня снимаешь~ Ах, видимо, я просто себе льстила.
+NPC-Bramedb(2);FARA83(2)<Speaker>Фара</Speaker>||:О! Тогда... можно я теперь тебя сфотографирую?
+NPC-Bramedb(2)<Speaker>???</Speaker>||:Хм, макияж у меня сегодня так себе. Может, как-нибудь в другой раз~
 ()||<黑屏1>:
