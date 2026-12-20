@@ -1,118 +1,118 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker></Speaker>||<BIN>9</BIN><黑屏2>:Rustle rustle... 
-()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Open</SE1>:Creeeak... The two slip into the apartment, making as little noise as possible.
-()<Speaker>Неле</Speaker>||<SE1>AVG_20Winter_Door_Close</SE1>:Is there anyone inside?
-()<Speaker>Мия</Speaker>||:Relax, I checked. Those people are long gone. +People only get fired up about the news for a day or two. Time is the best sedative.
-()<Speaker></Speaker>||<BIN>129</BIN><SE1>AVG_tele_disconnect</SE1>:She flips on the light switch and the room immediately brightens up.
-NPC-Nele(0)<Speaker>Неле</Speaker>||:Ahhhh~ There's no place like home!
-APC556(2)<Speaker>Мия</Speaker><Position>0,120</Position>||:But you're still going down to the lab tomorrow, right?
-NPC-Nele(1)<Speaker>Неле</Speaker>||:Of course! They finally opened the place back up again. Granted, it's just to tell everyone that they're fired... 
-APC556(2)<Speaker>Мия</Speaker><Position>0,120</Position>||:Yeah, I'll go tidy up the house. You'd better hurry up if you want to contact that agent. You need to be up bright and early tomorrow.
-NPC-Nele(0)<Speaker>Неле</Speaker>||:Okay.
+()<Speaker></Speaker>||<BIN>9</BIN><黑屏2>:Шорох, шорох...
+()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Open</SE1>:Скрииип... Обе проскальзывают в квартиру, стараясь не шуметь.
+()<Speaker>Неле</Speaker>||<SE1>AVG_20Winter_Door_Close</SE1>:Внутри кто-нибудь есть?
+()<Speaker>Мия</Speaker>||:Расслабься, я проверила. Эти давно свалили. +Люди шумят из-за новостей день-два, не больше. Время — лучшее успокоительное.
+()<Speaker></Speaker>||<BIN>129</BIN><SE1>AVG_tele_disconnect</SE1>:Она щёлкает выключателем, и комната тут же заливается светом.
+NPC-Nele(0)<Speaker>Неле</Speaker>||:Аааа~ В гостях хорошо, а дома лучше!
+APC556(2)<Speaker>Мия</Speaker><Position>0,120</Position>||:Но ты ведь всё равно завтра пойдёшь в лабораторию, да?
+NPC-Nele(1)<Speaker>Неле</Speaker>||:Конечно! Они наконец снова открылись. Правда, только чтобы объявить всем, что они уволены...
+APC556(2)<Speaker>Мия</Speaker><Position>0,120</Position>||:Ага, я пойду дом приберу. А ты пошевеливайся, если хочешь связаться с тем агентом. Завтра тебе вставать ни свет ни заря.
+NPC-Nele(0)<Speaker>Неле</Speaker>||:Ладно.
 ()||<黑屏1>:
-()<Speaker></Speaker>||<BIN>129</BIN><黑屏2><BGM>BGM_Room</BGM><SE1>AVG_tele_connect</SE1>:Click. The call goes through, and she is answered by a lazy-sounding voice.
-NPC-Keven(0)<Speaker>J</Speaker><scan><通讯框>||:<color=#00CCFF>Good news?</color>
-NPC-Keven(0);NPC-Nele(0)<Speaker>Неле</Speaker>||:...There's news, but whether or not it's good is up to you. +About the truck—it was definitely from Galatea, but there are many such vehicles. Also each truck makes a lot of trips, so the transport logs alone are several hundred pages long.
-NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(0)||:<color=#00CCFF>What information do those logs contain?</color>
-NPC-Keven(0);NPC-Nele(0)<Speaker>Неле</Speaker>||:My clearance only gives me access to names, warehouses, times and so on—basic stuff. +And the system doesn't let me do open searches.
-NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(0)||:<color=#00CCFF>Speaking of names, I have a piece of info for you. </color>+<color=#00CCFF>The consignee is called "Umruss". </color>
-NPC-Keven(0);NPC-Nele(2)<Speaker>Неле</Speaker>||:... +Come to think of it, you've got a technical department, right? +Can't you do something to boost my access clearance?
-NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(2)||:<color=#00CCFF>If we could do that, why not just hack your intranet directly?</color> +<color=#00CCFF>That sort of thing leaves traces, Frau Informant. </color>
-NPC-Keven(0);NPC-Nele(1)<Speaker>Неле</Speaker>||:Alright, I'll try to think of something else.
-NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(1)||:<color=#00CCFF>Does Gray Elementary only take first-grade students?</color>+<color=#00CCFF>Get some of your seniors to help, Frau Nele. </color>
-NPC-Keven(0);NPC-Nele(2)<Speaker>Неле</Speaker>||:Wait, are you suggesting that I use other people's... 
-NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(2)||:<color=#00CCFF>I didn't say anything. </color>
-NPC-Keven(0);NPC-Nele(3)<Speaker>Неле</Speaker>||:...Yes, you said nothing at all.
-NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(3)||:<color=#00CCFF>What about the mansion?</color>
-NPC-Keven(0);NPC-Nele(1)<Speaker>Неле</Speaker>||:Same thing. I don't have access.
-NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(1)||:<color=#00CCFF>...Alright then. I can't count on you for everything, after all. </color>
-NPC-Keven(0);NPC-Nele(1)<Speaker>Неле</Speaker>||:...I'll do my best.
-NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(1)||:<color=#00CCFF>Anyone can say that. </color> +<color=#00CCFF>Right, I've got stuff to do on my end. Talk to you later. </color>
-NPC-Nele(1)<Speaker>Неле</Speaker>||<SE1>AVG_tele_disconnect</SE1>:... 
-()<Speaker></Speaker>||:Nele hangs up and exhales heavily.
-APC556(2)<Speaker>Мия</Speaker><Position>0,120</Position>||:Nele, you're a scientist, not a spy.
-NPC-Nele(0)<Speaker>Неле</Speaker>||:I brought this on myself... +Whew... I'll go check again tomorrow.
-()<Speaker></Speaker>||:... 
+()<Speaker></Speaker>||<BIN>129</BIN><黑屏2><BGM>BGM_Room</BGM><SE1>AVG_tele_connect</SE1>:Щёлк. Вызов проходит, и на том конце отвечает ленивый голос.
+NPC-Keven(0)<Speaker>J</Speaker><scan><通讯框>||:<color=#00CCFF>Есть хорошие новости?</color>
+NPC-Keven(0);NPC-Nele(0)<Speaker>Неле</Speaker>||:...Новости есть, а хорошие они или нет — решай сам. +Насчёт грузовика — он точно принадлежал Галатеи, но таких машин полно. К тому же каждый грузовик делает кучу рейсов, так что одни только транспортные логи — это несколько сотен страниц.
+NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(0)||:<color=#00CCFF>Что в этих логах?</color>
+NPC-Keven(0);NPC-Nele(0)<Speaker>Неле</Speaker>||:Мой допуск даёт доступ только к именам, складам, времени и прочему — базовые данные. +И система не позволяет мне вести открытый поиск.
+NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(0)||:<color=#00CCFF>Кстати об именах, у меня для тебя есть кое-какая информация. </color>+<color=#00CCFF>Получателя зовут "Умрусс". </color>
+NPC-Keven(0);NPC-Nele(2)<Speaker>Неле</Speaker>||:... +Кстати, у вас ведь есть технический отдел, да? +Нельзя как-нибудь повысить мой уровень допуска?
+NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(2)||:<color=#00CCFF>Если бы мы могли это сделать, чего бы нам просто не взломать вашу внутреннюю сеть?</color> +<color=#00CCFF>Такие вещи оставляют следы, фрау информатор. </color>
+NPC-Keven(0);NPC-Nele(1)<Speaker>Неле</Speaker>||:Ладно, попробую придумать что-нибудь ещё.
+NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(1)||:<color=#00CCFF>В начальной школе Грей берут только первоклашек?</color>+<color=#00CCFF>Привлеки кого-нибудь из старших, фрау Неле. </color>
+NPC-Keven(0);NPC-Nele(2)<Speaker>Неле</Speaker>||:Погоди, ты предлагаешь мне использовать чужие...
+NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(2)||:<color=#00CCFF>Я ничего не говорил. </color>
+NPC-Keven(0);NPC-Nele(3)<Speaker>Неле</Speaker>||:...Да, ты вообще ничего не говорил.
+NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(3)||:<color=#00CCFF>А что насчёт особняка?</color>
+NPC-Keven(0);NPC-Nele(1)<Speaker>Неле</Speaker>||:То же самое. Доступа у меня нет.
+NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(1)||:<color=#00CCFF>...Ну ладно. В конце концов, на тебя во всём не положишься. </color>
+NPC-Keven(0);NPC-Nele(1)<Speaker>Неле</Speaker>||:...Я сделаю всё, что смогу.
+NPC-Keven(0)<Speaker>J</Speaker>;NPC-Nele(1)||:<color=#00CCFF>Это любой может сказать. </color> +<color=#00CCFF>Ладно, у меня свои дела. Созвонимся позже. </color>
+NPC-Nele(1)<Speaker>Неле</Speaker>||<SE1>AVG_tele_disconnect</SE1>:...
+()<Speaker></Speaker>||:Неле сбрасывает вызов и тяжело выдыхает.
+APC556(2)<Speaker>Мия</Speaker><Position>0,120</Position>||:Неле, ты учёный, а не шпион.
+NPC-Nele(0)<Speaker>Неле</Speaker>||:Сама в это влезла... +Уф... Завтра ещё раз проверю.
+()<Speaker></Speaker>||:...
 ()||<黑屏1>:
-APC556(5)<Speaker>Мия</Speaker><scan><通讯框>||<BGM>BGM_Empty</BGM><黑屏2><BIN>325</BIN><SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Don't push yourself too hard. You're just an ordinary girl. </color>
-NPC-Nele(0)<Speaker>Неле</Speaker>||:Relax, Mia. I've got this.
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Nele puts her communicator away and pulls her coat over her body as Mia watches on with concern.
-()<Speaker></Speaker>||<BGM>BGM_Brain</BGM>:... 
-NPC-Nele(4)<Speaker>Неле</Speaker>||:Hi~ Herr Eicher.
-()<Speaker>Айхер</Speaker>||:...Nele? What are you doing here?
-()<Speaker></Speaker>||:The researcher who's about to leave is surprised to see Nele as she enters the workroom.
-()<Speaker>Айхер</Speaker>||:I thought you'd already... 
-NPC-Nele(4)<Speaker>Неле</Speaker>||:I just came to get some things. I left some personal items here.
-()<Speaker>Айхер</Speaker>||:I see... +Well, Professor Iverson's finished handing his work over. We'll be having a farewell dinner later with Sara and Melanie. Are you coming?
-NPC-Nele(4)<Speaker>Неле</Speaker>||:Uh... Sure.
-()<Speaker>Айхер</Speaker>||:I'll leave the lights on for you. Make sure you turn them off when you go. +See you at the pantry later.
-NPC-Nele(4)<Speaker>Неле</Speaker>||:Okay.
-()<Speaker></Speaker>||:After smiling and waving goodbye to Eicher, Nele goes up to her computer.
-()<Speaker></Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:Logging in to the Gray Institute of Biology Database— +"Umruss"—begin search.
-NPC-Nele(6)<Speaker>Неле</Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Huh? There's only one entry!
-()<Speaker></Speaker>||:The red underline means that it is highly classified.
-NPC-Nele(4)<Speaker>Неле</Speaker>||<SE1>ClothingUp</SE1>:Good thing I'm using Professor Iverson's card... +Hmm... Now then... 
-()<Speaker></Speaker>||:Gray—the teacher who shone a light on her life.
-NPC-Nele(7)<Speaker>Неле</Speaker>||:Mrs. Gray, to me, you are like a fire that illuminates a traveler's path. +If you ARE innocent, then I won't let anyone besmirch you.
-NPC-Nele(6)<Speaker>Неле</Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:13, 14, 15... +Got it!
-()<Speaker></Speaker>||:There are org charts, meeting minutes, schedules and diaries—
-()<Speaker></Speaker>||<SE1>Heartbeat</SE1>:Her heart begins to pound.
-NPC-Nele(6)<Speaker>Неле</Speaker>||:...A project direction change meeting... on May 22nd? +Looks like that was before I came in.
-()<Speaker></Speaker>||<SE1>AVG_doorknock_wood</SE1><BGM>BGM_Empty</BGM>:Knock knock knock.
+APC556(5)<Speaker>Мия</Speaker><scan><通讯框>||<BGM>BGM_Empty</BGM><黑屏2><BIN>325</BIN><SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Не перегружай себя. Ты всего лишь обычная девушка. </color>
+NPC-Nele(0)<Speaker>Неле</Speaker>||:Расслабься, Мия. Я справлюсь.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Неле убирает коммуникатор и натягивает пальто, а Мия смотрит на неё с тревогой.
+()<Speaker></Speaker>||<BGM>BGM_Brain</BGM>:...
+NPC-Nele(4)<Speaker>Неле</Speaker>||:Привет~ герр Айхер.
+()<Speaker>Айхер</Speaker>||:...Неле? Ты что здесь делаешь?
+()<Speaker></Speaker>||:Исследователь, который вот-вот уйдёт, удивляется, увидев Неле, когда она входит в рабочую комнату.
+()<Speaker>Айхер</Speaker>||:Я думал, ты уже...
+NPC-Nele(4)<Speaker>Неле</Speaker>||:Я просто зашла забрать кое-что. Я оставила здесь личные вещи.
+()<Speaker>Айхер</Speaker>||:Понятно... +Ну, профессор Айверсон уже передал дела. Позже у нас прощальный ужин с Сарой и Мелани. Ты с нами?
+NPC-Nele(4)<Speaker>Неле</Speaker>||:Э-э... Конечно.
+()<Speaker>Айхер</Speaker>||:Я оставлю свет включённым. Только не забудь выключить, когда будешь уходить. +Увидимся позже в комнате отдыха.
+NPC-Nele(4)<Speaker>Неле</Speaker>||:Хорошо.
+()<Speaker></Speaker>||:Улыбнувшись и помахав Айхеру на прощание, Неле подходит к своему компьютеру.
+()<Speaker></Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:Вход в базу данных Института биологии Грей — +"Умрусс" — начать поиск.
+NPC-Nele(6)<Speaker>Неле</Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:А? Всего одна запись!
+()<Speaker></Speaker>||:Красное подчёркивание означает, что это совершенно секретно.
+NPC-Nele(4)<Speaker>Неле</Speaker>||<SE1>ClothingUp</SE1>:Хорошо, что я пользуюсь картой профессора Айверсона... +Хм... Так, теперь...
+()<Speaker></Speaker>||:Грей — преподавательница, которая осветила её жизнь.
+NPC-Nele(7)<Speaker>Неле</Speaker>||:Миссис Грей, для меня ты как огонь, что освещает путь путнику. +Если ты НЕВИНОВНА, то я никому не позволю тебя очернить.
+NPC-Nele(6)<Speaker>Неле</Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:13, 14, 15... +Есть!
+()<Speaker></Speaker>||:Тут оргсхемы, протоколы совещаний, графики и дневники —
+()<Speaker></Speaker>||<SE1>Heartbeat</SE1>:Сердце начинает колотиться.
+NPC-Nele(6)<Speaker>Неле</Speaker>||:...Совещание по смене направления проекта... 22 мая? +Похоже, это было до того, как я пришла.
+()<Speaker></Speaker>||<SE1>AVG_doorknock_wood</SE1><BGM>BGM_Empty</BGM>:Тук-тук-тук.
 NPC-Nele(7)<Speaker>Неле</Speaker>||<SE1>AVG_20Winter_Door_Open</SE1>:—!
-()<Speaker>Айхер</Speaker>||:I forgot my scarf. +Oh yeah, two people are already here, make sure you hurry.
-NPC-Nele(4)<Speaker>Неле</Speaker>||:...Okay, give me 5 minutes.
-()<Speaker></Speaker>||:Nele minimizes the window with a perfectly even expression and greets the person who came in.
-()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Close</SE1>:Eicher gets his scarf and closes the door once again.
-NPC-Nele(5)<Speaker>Неле</Speaker>||:Whew... That scared the hell out of me.
-()<Speaker></Speaker>||:She enters the server again and looks at the personnel records again. Gray's vivacious face looks back at her. +Nele's hands tremble.
-NPC-Nele(6)<Speaker>Неле</Speaker>||:Mrs. Gray wasn't in the lab that day! +As for her carpool records... Sh-she went to...Neu-Tempelhof... 
-()<Speaker></Speaker>||<SE1>AVG_doorknock_wood</SE1>:Knock knock knock. +—There is a knocking on the door once again.
-()<Speaker>Айхер</Speaker>||:Nele! Everyone's here, are you done yet?
-NPC-Nele(6)<Speaker>Неле</Speaker>||:Y-yes, I am, I'm coming right now.
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Nele silently turns off her computer and enters the pantry with a big smile. Then she returns her "borrowed" card to its owner, who is none the wiser.
-NPC-Nele(4)<Speaker>Неле</Speaker>||:Let's head out!
+()<Speaker>Айхер</Speaker>||:Я забыл шарф. +А, да, там уже двое, так что давай быстрее.
+NPC-Nele(4)<Speaker>Неле</Speaker>||:...Ладно, дай мне 5 минут.
+()<Speaker></Speaker>||:Неле сворачивает окно с абсолютно невозмутимым лицом и приветствует вошедшего.
+()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Close</SE1>:Айхер забирает шарф и снова закрывает дверь.
+NPC-Nele(5)<Speaker>Неле</Speaker>||:Ух... Чёрт, как же я перепугалась.
+()<Speaker></Speaker>||:Она снова заходит на сервер и опять смотрит на кадровые записи. На неё смотрит живое лицо Грей. +Руки Неле дрожат.
+NPC-Nele(6)<Speaker>Неле</Speaker>||:Миссис Грей в тот день не было в лаборатории! +А насчёт её записей о совместных поездках... О-она поехала в... Ной-Темпельхоф...
+()<Speaker></Speaker>||<SE1>AVG_doorknock_wood</SE1>:Тук-тук-тук. +— В дверь снова стучат.
+()<Speaker>Айхер</Speaker>||:Неле! Все уже здесь, ты закончила?
+NPC-Nele(6)<Speaker>Неле</Speaker>||:Д-да, закончила, уже иду.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Неле молча выключает компьютер и с широкой улыбкой заходит в кладовку. Затем возвращает «одолженную» карту владельцу, который ни о чём не подозревает.
+NPC-Nele(4)<Speaker>Неле</Speaker>||:Пошли!
 ()||<黑点1>:
-()<Speaker></Speaker>||<黑点2><BIN>80</BIN><BGM>GF_21winter_avg_nightbar</BGM>:... 
-()<Speaker></Speaker>||:The waiter brings out a tray laden with sausage platters and beer.
-()<Speaker>Айхер</Speaker>||:So, will you be going to that research institute in Bremen, Professor Iverson?
-()<Speaker>Айверсон</Speaker>||:Yeah, they have an immunology project there too. +They're asking if I want to bring my team with me. Any takers?
-()<Speaker>Мелани</Speaker>||:My family lives here, so moving to another city would be too much of a pain. +(Sighs) I haven't even finished a full year here, it's going to look bad on my resume.
-()<Speaker>Айхер</Speaker>||:Well, everyone's spent pretty much the same amount of time here, so don't worry, we can be witnesses for each other's background checks. +Also, they gave us a pretty hefty severance package, so we can take half a year to slowly find new work. +Still, I'm kind of interested in the Bremen position. They're more developed than Berlin, so they'll probably be able to get bigger grants.
-()<Speaker>Айверсон</Speaker>||:Yeah, they're quite generous with their salaries.
-()<Speaker>Сара</Speaker>||:It's worth it no matter how much they pay us. +After all, we're the only ones in the industry with exclusive first-hand information.
-()<Speaker>Айверсон</Speaker>||:Oh no, animal trials are a far cry from human trials.
-()<Speaker>Айхер</Speaker>||:Yup~ As they say, the best scientists are often the mad ones.
-NPC-Nele(0)<Speaker>Неле</Speaker>||:First-hand "information"? Do you mean Idunn? +I noticed quite a few companies seem to have special anti-ELID projects going on a while back.
-()<Speaker>Айверсон</Speaker>||:Yes, and Gray is one of the leaders in the field. +There are hundreds, if not thousands of companies that want to start projects like that, and there are dozens who already have. +But she's the only one that has been able to push a project this far. +For starters, our research is 90% finalized.
-NPC-Nele(1)<Speaker>Неле</Speaker>||:Yeah, so all that's left are the Phase III trials. I can't think of why it would have resulted in brain death. Fortunately the final tests showed that they were fine.
-()<Speaker>Айверсон</Speaker>||<BGM>BGM_Empty</BGM>:... 
-()<Speaker>Айхер</Speaker>||:... 
-()<Speaker>Мелани</Speaker>||:... 
-()<Speaker>Сара</Speaker>||:... 
-NPC-Nele(2)<Speaker>Неле</Speaker>||<BGM>BGM_Truth</BGM>:Huh? What... What's wrong?
-()<Speaker>Айхер</Speaker>||:You didn't know? +When I saw the news, I thought someone stole your serum. Did you really not know?
-NPC-Nele(2)<Speaker>Неле</Speaker>||:...What should I know?
-()<Speaker>Айхер</Speaker>||:...That serum's not meant to be used outside the lab.
-()<Speaker></Speaker>||:Nele puts down her cup and tenses up.
-NPC-Nele(0)<Speaker>Неле</Speaker>||:Why?
-()<Speaker>Сара</Speaker>||:Oh boy... I can't believe you actually don't know... Should we tell her...Or not?
-()<Speaker>Мелани</Speaker>||:But that was the direction they were going with when we came in. How could you NOT have known when you joined?
-NPC-Nele(1)<Speaker>Неле</Speaker>||:... 
-NPC-Nele(3)<Speaker>Неле</Speaker>||:(I need to get to the bottom of this... )
-NPC-Nele(0)<Speaker>Неле</Speaker>||:Come to think of it, there was an NDA, but I didn't have the time to read through the whole thing.
-()<Speaker></Speaker>||:Her heart pounds faster and faster... The truth hidden in the mists all this while is about to be revealed—
-()<Speaker>Мелани</Speaker>||:No wonder you didn't know. +At your next job, make sure you finish reading the NDA before signing your contract!
-NPC-Nele(0)<Speaker>Неле</Speaker>||:Thank you for the reminder. +So, what is it?
-()<Speaker>Айверсон</Speaker>||:I'm talking about the direction of our research. We're not working towards treatment, but selection. +We're using the human immune system to select for the most appropriate antibodies.
-NPC-Nele(3)<Speaker>Неле</Speaker>||:Isn't that killing people?
-()<Speaker></Speaker>||:Nele's voice unconsciously rises by a couple of decibels.
-()<Speaker>Сара</Speaker>||:It's SAVING people. +Nele, we're saving people.
-()<Speaker>Мелани</Speaker>||:There's no perfect treatment for ELID. You ought to know that, right?
-NPC-Nele(3)<Speaker>Неле</Speaker>||:Which is why Idunn is the salvation everyone's hoping for!
-()<Speaker>Айверсон</Speaker>||:Oh, you're too naive! +We can only find a true immunosome after a great deal of experimentation. The only effective treatment is by obtaining a blood serum sample from them and replicating it.
-NPC-Nele(1)<Speaker>Неле</Speaker>||:... +No wonder the government took so long to approve it. Did they know what we were researching?
-()<Speaker>Айверсон</Speaker>||:Of course. The publicly-stated goal of Idunn was a Tower of Babel to begin with, something that could never come true. +But when you use it as a political slogan, you can make a ton of money. +I thought Mrs. Gray explained all this to you. +How did you even make it onto the team if you can't even accept that?
-NPC-Nele(3)<Speaker>Неле</Speaker>||:... +I'd like to know myself!
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Nele scoops up her sling bag on the bench and strides out of the hotel's private dining room, leaving a group of people looking at each other behind her.
+()<Speaker></Speaker>||<黑点2><BIN>80</BIN><BGM>GF_21winter_avg_nightbar</BGM>:...
+()<Speaker></Speaker>||:Официант выносит поднос, уставленный тарелками с колбасами и пивом.
+()<Speaker>Айхер</Speaker>||:Так ты поедешь в тот исследовательский институт в Бремене, профессор Айверсон?
+()<Speaker>Айверсон</Speaker>||:Ага, у них там тоже проект по иммунологии. +Спрашивают, хочу ли я взять свою команду. Желающие есть?
+()<Speaker>Мелани</Speaker>||:Моя семья живёт здесь, переезд в другой город — слишком геморройно. +(Вздыхает) Я тут и года не отработала, в резюме это будет выглядеть паршиво.
+()<Speaker>Айхер</Speaker>||:Ну, все здесь примерно столько же проработали, так что не парься, друг другу как свидетели на проверках сгодимся. +К тому же выходное пособие дали приличное, полгода можно не спеша новую работу искать. +Всё равно мне интересна бременская вакансия. Там развитее, чем в Берлине, гранты наверняка будут жирнее.
+()<Speaker>Айверсон</Speaker>||:Ага, платят они щедро.
+()<Speaker>Сара</Speaker>||:Сколько бы ни платили — оно того стоит. +Всё-таки мы единственные в отрасли, у кого есть эксклюзивные данные из первых рук.
+()<Speaker>Айверсон</Speaker>||:Ох, нет, испытания на животных — это совсем не то же самое, что на людях.
+()<Speaker>Айхер</Speaker>||:Ага~ Как говорится, лучшие учёные — часто те, кто с приветом.
+NPC-Nele(0)<Speaker>Неле</Speaker>||:Данные из первых рук? Ты про Идунн? +Я заметила, что у кучи компаний в последнее время появились особые анти-ЭЛИД проекты.
+()<Speaker>Айверсон</Speaker>||:Да, и Грей — одна из лидеров в этой области. +Сотни, если не тысячи компаний хотят запустить подобные проекты, а десятки уже запустили. +Но только она смогла продвинуть проект так далеко. +Для начала, наши исследования готовы на 90%.
+NPC-Nele(1)<Speaker>Неле</Speaker>||:Ага, остались только испытания третьей фазы. Не понимаю, с чего бы от них наступала смерть мозга. К счастью, финальные тесты показали, что с ними всё в порядке.
+()<Speaker>Айверсон</Speaker>||<BGM>BGM_Empty</BGM>:...
+()<Speaker>Айхер</Speaker>||:...
+()<Speaker>Мелани</Speaker>||:...
+()<Speaker>Сара</Speaker>||:...
+NPC-Nele(2)<Speaker>Неле</Speaker>||<BGM>BGM_Truth</BGM>:А? Что... Что не так?
+()<Speaker>Айхер</Speaker>||:Ты что, не знала? +Когда я увидел новости, то подумал, что кто-то спёр твою сыворотку. Ты правда не знала?
+NPC-Nele(2)<Speaker>Неле</Speaker>||:...А что я должна знать?
+()<Speaker>Айхер</Speaker>||:...Эту сыворотку нельзя применять вне лаборатории.
+()<Speaker></Speaker>||:Неле ставит чашку и напрягается.
+NPC-Nele(0)<Speaker>Неле</Speaker>||:Почему?
+()<Speaker>Сара</Speaker>||:Ох, блин... Не верится, что ты правда не в курсе... Рассказать ей... Или нет?
+()<Speaker>Мелани</Speaker>||:Но ведь именно в этом направлении они и шли, когда мы пришли. Как ты могла не знать, когда устроилась?
+NPC-Nele(1)<Speaker>Неле</Speaker>||:...
+NPC-Nele(3)<Speaker>Неле</Speaker>||:(Надо во всём этом разобраться... )
+NPC-Nele(0)<Speaker>Неле</Speaker>||:Если подумать, там было соглашение о неразглашении, но у меня не было времени прочитать его целиком.
+()<Speaker></Speaker>||:Сердце колотится всё быстрее и быстрее... Правда, всё это время скрытая в тумане, вот-вот выйдет наружу —
+()<Speaker>Мелани</Speaker>||:Неудивительно, что ты не знала. +В следующий раз, прежде чем подписывать контракт, дочитай соглашение о неразглашении до конца!
+NPC-Nele(0)<Speaker>Неле</Speaker>||:Спасибо, что напомнила. +Так в чём дело?
+()<Speaker>Айверсон</Speaker>||:Я о направлении наших исследований. Мы работаем не на лечение, а на отбор. +Мы используем иммунную систему человека, чтобы отбирать наиболее подходящие антитела.
+NPC-Nele(3)<Speaker>Неле</Speaker>||:Разве это не убийство людей?
+()<Speaker></Speaker>||:Голос Неле невольно поднимается на пару децибел.
+()<Speaker>Сара</Speaker>||:Это СПАСЕНИЕ людей. +Неле, мы спасаем людей.
+()<Speaker>Мелани</Speaker>||:Идеального лечения ЭЛИД не существует. Ты ведь это знаешь, да?
+NPC-Nele(3)<Speaker>Неле</Speaker>||:Именно поэтому Идунн — спасение, на которое все надеются!
+()<Speaker>Айверсон</Speaker>||:Ох, какая же ты наивная! +Настоящий иммунитет можно найти только после массы экспериментов. Единственное эффективное лечение — получить образец их сыворотки крови и размножить его.
+NPC-Nele(1)<Speaker>Неле</Speaker>||:... +Неудивительно, что правительство так долго тянуло с одобрением. Они знали, над чем мы работаем?
+()<Speaker>Айверсон</Speaker>||:Конечно. Заявленная цель Идунн изначально была Вавилонской башней — тем, чему никогда не суждено сбыться. +Но если использовать это как политический лозунг, можно загрести кучу денег. +Я думал, миссис Грей всё это тебе объяснила. +Как ты вообще попала в команду, если даже этого не можешь принять?
+NPC-Nele(3)<Speaker>Неле</Speaker>||:... +Я бы и сама хотела это знать!
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Неле хватает свою сумку через плечо со скамьи и вылетает из отдельного обеденного зала отеля, оставляя позади растерянных людей, переглядывающихся друг с другом.
 ()||<黑屏1>:
