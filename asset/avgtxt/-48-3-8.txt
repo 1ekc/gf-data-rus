@@ -1,100 +1,100 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker></Speaker>||<黑屏2><BGM>BGM_Room</BGM><SE1>Explode</SE1><震屏3><BIN>166</BIN>:BOOM!!!!
-NPC-Bodyguard1(0)<Speaker>Телохранитель</Speaker>||<SE1>AVG_alarm</SE1>:?! +Alarm! Alarm! +Explosives detected in Sector B! Calling for backup!
-NPC-Bodyguard1(0)<Speaker>Телохранитель</Speaker>||:Activate the backup power supply! Stay alert! Keep the clients calm! +Get the bomb squad over here!
-()<Speaker></Speaker>||:... 
+()<Speaker></Speaker>||<黑屏2><BGM>BGM_Room</BGM><SE1>Explode</SE1><震屏3><BIN>166</BIN>:БАБАХ!!!!
+NPC-Bodyguard1(0)<Speaker>Телохранитель</Speaker>||<SE1>AVG_alarm</SE1>:?! +Тревога! Тревога! +В секторе B обнаружены взрывные устройства! Вызываем подкрепление!
+NPC-Bodyguard1(0)<Speaker>Телохранитель</Speaker>||:Запустить резервное питание! Не расслабляться! Клиентов успокоить! +Сюда сапёров!
+()<Speaker></Speaker>||:...
 ()||<黑点1>:
-()<Speaker></Speaker>||<黑点2><BIN>82</BIN>:The man stands in front of the floor-to-ceiling window, silently watching the commotion on the ground floor. +Perhaps he's being paranoid, or perhaps not. +Any abnormality is enough to make him nervous until the job is complete. After all, he's already failed once.
-()<Speaker></Speaker>||<SE1>AVG_doorknock_wood</SE1>:Knock knock.
-NPC-Hopps(0)<Speaker>???</Speaker>||:Who is it?
-()<Speaker>Голос из-за двери</Speaker>||:Sir, there's been an explosion on the first floor. +We need to ensure all our residents are safe. +Would you mind opening the door?
-NPC-Hopps(0)<Speaker>???</Speaker>||:I'm fine.
-()<Speaker></Speaker>||<SE1>AVG_weapon_reload</SE1>:The man picks up his handgun from the coffee table.
-()<Speaker>Голос из-за двери</Speaker>||:Please open the door so that we can confirm your safety.
-()<Speaker></Speaker>||:With his gun behind his back, the man slowly approaches the main door... 
-()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Open</SE1>:There is a muscular, hulking security guard standing outside the door. At this range, he can easily kill the man if he tries anything unusual.
-NPC-Bodyguard2(0)<Speaker>Телохранитель</Speaker>||:... 
-NPC-Hopps(0)<Speaker>???</Speaker>||:...Is there anything else?
-NPC-Bodyguard2(0)<Speaker>Телохранитель</Speaker>||:No, our apologies. It's just that the brass want us to do door-to-door checks. +Sorry to disturb you. Have a good day.
-NPC-Hopps(0)<Speaker>???</Speaker>||:Don't bother me again if there's nothing else.
-NPC-Bodyguard2(0)<Speaker>Телохранитель</Speaker>||:Yes, sir. Once again, our apologies.
-()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><SE1>AVG_20Winter_Door_Close</SE1>:Thud. The door closes, and the room is silent again.
+()<Speaker></Speaker>||<黑点2><BIN>82</BIN>:Мужчина стоит у панорамного окна, молча наблюдая за суматохой на первом этаже. +Может, он просто параноик, а может, и нет. +Любая аномалия выбивает его из колеи, пока дело не сделано. В конце концов, однажды он уже облажался.
+()<Speaker></Speaker>||<SE1>AVG_doorknock_wood</SE1>:Тук-тук.
+NPC-Hopps(0)<Speaker>???</Speaker>||:Кто там?
+()<Speaker>Голос из-за двери</Speaker>||:Сэр, на первом этаже произошёл взрыв. +Нам нужно убедиться, что все жильцы в безопасности. +Не откроете дверь?
+NPC-Hopps(0)<Speaker>???</Speaker>||:Со мной всё в порядке.
+()<Speaker></Speaker>||<SE1>AVG_weapon_reload</SE1>:Мужчина берёт пистолет с журнального столика.
+()<Speaker>Голос из-за двери</Speaker>||:Пожалуйста, откройте дверь, чтобы мы могли убедиться, что вы в безопасности.
+()<Speaker></Speaker>||:Держа пистолет за спиной, мужчина медленно подходит к входной двери...
+()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Open</SE1>:За дверью стоит здоровенный, массивный охранник. На такой дистанции он без труда прикончит мужчину, если тот дёрнется.
+NPC-Bodyguard2(0)<Speaker>Телохранитель</Speaker>||:...
+NPC-Hopps(0)<Speaker>???</Speaker>||:...Что-то ещё?
+NPC-Bodyguard2(0)<Speaker>Телохранитель</Speaker>||:Нет, приносим извинения. Просто начальство приказало проверить все квартиры. +Извините за беспокойство. Хорошего дня.
+NPC-Hopps(0)<Speaker>???</Speaker>||:Больше не беспокойте, если нет других вопросов.
+NPC-Bodyguard2(0)<Speaker>Телохранитель</Speaker>||:Есть, сэр. Ещё раз извините.
+()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><SE1>AVG_20Winter_Door_Close</SE1>:Хлоп. Дверь закрывается, и в комнате снова тишина.
 ()||<黑屏1>:
-()<Speaker></Speaker>||<黑屏2><BIN>82</BIN>:The man slowly returns to the living room, where he stands in front of the window once again. The commotion is still going on, and he can make out the outlines of fire engines in the distance.
-()<Speaker>???</Speaker>||<SE1>Select</SE1>:Freeze.
+()<Speaker></Speaker>||<黑屏2><BIN>82</BIN>:Мужчина медленно возвращается в гостиную и снова встаёт у окна. Суматоха не утихает, вдалеке уже угадываются силуэты пожарных машин.
+()<Speaker>???</Speaker>||<SE1>Select</SE1>:Стоять.
 NPC-Hopps(0)<Speaker>???</Speaker>||:...!
-()<Speaker>???</Speaker>||:Umruss, you are suspected of endangering the safety of the State. Do not resist, and cooperate with our investigation!
+()<Speaker>???</Speaker>||:Умрусс, ты подозреваешься в угрозе безопасности государства. Не сопротивляйся и сотрудничай со следствием!
 ()||<黑点1>:
-()<Speaker></Speaker>||<黑点2><BIN>403</BIN><BGM>GF_21summer_avg_SecretAgent</BGM>:The two Stasi agents appear soundlessly from behind the man. When he turns around, they both exclaim in surprise.
-()<Speaker>J</Speaker>||:...It's you?!
-()<Speaker>К</Speaker>||:...This is not funny at all.
-()<Speaker>J</Speaker>||:Umruss... Hopps... +I see... 
-()<Speaker></Speaker>||:J mutters to himself as he glares at the tall man in front of him.
-()<Speaker>Хоппс</Speaker>||:...Stasi.
-()<Speaker></Speaker>||:Hopps' face darkens.
-()<Speaker>Хоппс</Speaker>||:Endangering national security? Do you no longer need proof when framing people for crimes now?
-()<Speaker>J</Speaker>||:You know if there's proof or not.
-()<Speaker>Хоппс</Speaker>||:You set off that explosion down there, didn't you? +The fact that you had to draw off security like that means you are operating under limited authority. +Which means you have no right to arrest me, and what you're doing now is illegally trespassing on private property. +...You don't think this is the last century, do you?
-()<Speaker>К</Speaker>||:Where did you send that cargo?
-()<Speaker>Хоппс</Speaker>||:...I see. +This isn't something the Stasi ought to be interfering in.
-()<Speaker>К</Speaker>||:Unfortunately, we DO have to interfere when they're used for terrorist activities.
-()<Speaker>Хоппс</Speaker>||:You think that's enough to shake me?
-()<Speaker>К</Speaker>||:At the very least, I think you are not in full possession of the facts. +Things are far more complicated than you understand.
-()<Speaker>Хоппс</Speaker>||:...And what makes you say that?
-()<Speaker>К</Speaker>||:I read your file. You once worked for the GIP. They have nothing to do with Galatea... +I don't know why they got you out of jail or why they made you do this. Going by your previous experiences alone, I believe what you know is very limited.
-()<Speaker>J</Speaker>||:They used you again, du volltrottel.
-()<Speaker>Хоппс</Speaker>||:Surely there must be a limit to how arrogant you can be, Stasi. +What I do and who I do it for are none of your business, and I certainly have no obligation to tell you.
-()<Speaker>J</Speaker>||:I can shoot you right now if you don't tell the truth. +So many people have died in Berlin already that nobody's going to blame me for killing a murderer's accomplice.
-()<Speaker>Хоппс</Speaker>||:The futility of your anger makes it all the more laughable.
-()<Speaker>К</Speaker>||:...Iaso's Boxes.
-()<Speaker>Хоппс</Speaker>||:Hm?
-()<Speaker>К</Speaker>||:The cargo you were transporting are biochemical weapons called Iaso's Boxes. +Several dozen small-scale terrorist attacks have taken place in and around Berlin over the past few months. Those were the weapons used during those incidents.
-()<Speaker>Хоппс</Speaker>||:The weapons I transported have nothing to do with terrorist attacks.
-()<Speaker>J</Speaker>||:Oh, don't give me any of that! Did your client tell you they were going to use those weapons as fertilizer? +Wake the hell up! There's only one reason they were made, which is to KILL people! Transporting biochemical weapons makes you an accomplice to the murder of German citizens! +You were mouthing off about protecting the State the last time we met, is this how you're going to do it?
-()<Speaker>Хоппс</Speaker>||:... 
-()<Speaker></Speaker>||:For the first time in the conversation, Hopps falls silent.
-()<Speaker>Хоппс</Speaker>||:Do you have proof of this?
-()<Speaker>К</Speaker>||:...You can choose not to believe us. +But if you refuse to cooperate with us, then the price will be the lives of several million Berlin citizens.
-()<Speaker>Хоппс</Speaker>||:... 
-()<Speaker></Speaker>||:Hopps turns his back to the two men. He looks down over the Berlin skyline, and falls silent once again.
-()<Speaker>Хоппс</Speaker>||:I don't know the ultimate destination of that cargo.
-()<Speaker>J</Speaker>||:What?!
-()<Speaker>К</Speaker>||:...Are you willing to cooperate with us?
-()<Speaker>Хоппс</Speaker>||:Terrorist attacks and political movements are different. They differ in their original intentions. +I will not do anything that will jeopardize the future of our people. Everything I do is for the State.
-()<Speaker>Хоппс</Speaker>||:...I hate traitors more than anything.
-()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:Click. +Just then, Hopps' communicator suddenly rings.
-()<Speaker>Хоппс</Speaker>||:...Hello? +...Yes, well done. +...Stay there, watch their movements.
-()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:After that terse exchange, he hangs up.
-()<Speaker>Хоппс</Speaker>||:The cargo is being sent to Berlin Airport right now. That's where the job they assigned me ends. +However, I've arranged for my people to lie in wait and keep an eye on the movement of the weapons. Soon we will know what they're doing.
-()<Speaker>J</Speaker>||:So you already planned for this?
-()<Speaker>Хоппс</Speaker>||:...I knew they didn't choose me to do this for no reason.
-()<Speaker>К</Speaker>||:Berlin Airport... For safety's sake, let's get this information—
-()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><震屏3><SE1>AVG_Sniper_Glass_Break</SE1><BIN>404</BIN>:The glass in front of Hopps' shatters as the sound of a gunshot fills the air. +Hopps' expression changes immediately.
-()<Speaker>К</Speaker>||<BGM>GF_21summer_avg_Crisis</BGM>:—Sniper! Get to cover!
+()<Speaker></Speaker>||<黑点2><BIN>403</BIN><BGM>GF_21summer_avg_SecretAgent</BGM>:Два агента Госбеза бесшумно появляются за спиной мужчины. Когда он оборачивается, оба удивлённо восклицают.
+()<Speaker>J</Speaker>||:...Это ты?!
+()<Speaker>К</Speaker>||:...Это совсем не смешно.
+()<Speaker>J</Speaker>||:Умрусс... Хоппс... +Понятно...
+()<Speaker></Speaker>||:J бормочет себе под нос, сверля взглядом высокого мужчину перед собой.
+()<Speaker>Хоппс</Speaker>||:...Госбез.
+()<Speaker></Speaker>||:Лицо Хоппса мрачнеет.
+()<Speaker>Хоппс</Speaker>||:Угроза безопасности государства? Теперь для фабрикации дел доказательства уже не нужны?
+()<Speaker>J</Speaker>||:Ты сам знаешь, есть доказательства или нет.
+()<Speaker>Хоппс</Speaker>||:Это ты устроил взрыв внизу, верно? +Раз тебе пришлось отвлекать охрану, значит, действуешь с ограниченными полномочиями. +А значит, права арестовать меня у тебя нет, и то, что ты сейчас делаешь, — незаконное вторжение в частную собственность. +...Ты же не думаешь, что сейчас прошлый век?
+()<Speaker>К</Speaker>||:Куда ты отправил тот груз?
+()<Speaker>Хоппс</Speaker>||:...Понятно. +Госбезу не стоит в это лезть.
+()<Speaker>К</Speaker>||:К сожалению, мы ОБЯЗАНЫ вмешаться, когда это используют для террористической деятельности.
+()<Speaker>Хоппс</Speaker>||:Думаешь, этого хватит, чтобы меня сломать?
+()<Speaker>К</Speaker>||:По крайней мере, ты владеешь информацией не полностью. +Всё куда сложнее, чем ты понимаешь.
+()<Speaker>Хоппс</Speaker>||:...С чего ты взял?
+()<Speaker>К</Speaker>||:Я читал твоё дело. Ты когда-то работал на ГИП. К Галатее они отношения не имеют... +Не знаю, зачем они вытащили тебя из тюрьмы и зачем заставили это делать. Судя по твоему прошлому опыту, полагаю, ты знаешь очень мало.
+()<Speaker>J</Speaker>||:Тебя снова использовали, ты тупой идиот.
+()<Speaker>Хоппс</Speaker>||:У наглости Госбеза, конечно, должен быть предел. +Что я делаю и на кого работаю — не твоё дело, и уж точно я не обязан тебе докладывать.
+()<Speaker>J</Speaker>||:Могу пристрелить тебя прямо сейчас, если не скажешь правду. +В Берлине уже столько народу полегло, что никто не осудит меня за убийство пособника убийцы.
+()<Speaker>Хоппс</Speaker>||:Бесполезность твоей злости делает её ещё более смехотворной.
+()<Speaker>К</Speaker>||:...Ящики Иасо.
+()<Speaker>Хоппс</Speaker>||:Хм?
+()<Speaker>К</Speaker>||:Груз, который ты перевозил, — биохимическое оружие под названием «Ящики Иасо». +За последние месяцы в Берлине и окрестностях произошло несколько десятков мелких терактов. Именно это оружие использовалось в тех инцидентах.
+()<Speaker>Хоппс</Speaker>||:Оружие, которое я перевозил, к терактам отношения не имеет.
+()<Speaker>J</Speaker>||:Ой, не заливай! Твой заказчик тебе сказал, что это оружие пойдёт на удобрения? +Очнись, чёрт возьми! Его создают с одной целью — УБИВАТЬ людей! Перевозка биохимического оружия делает тебя пособником убийства немецких граждан! +В прошлый раз ты тут распинался о защите государства — так вот как ты собираешься это делать?
+()<Speaker>Хоппс</Speaker>||:...
+()<Speaker></Speaker>||:Впервые за весь разговор Хоппс замолкает.
+()<Speaker>Хоппс</Speaker>||:У тебя есть доказательства?
+()<Speaker>К</Speaker>||:...Можешь не верить. +Но если откажешься с нами сотрудничать, цена — жизни нескольких миллионов жителей Берлина.
+()<Speaker>Хоппс</Speaker>||:...
+()<Speaker></Speaker>||:Хоппс поворачивается спиной к обоим. Он смотрит вниз на берлинский горизонт и снова замолкает.
+()<Speaker>Хоппс</Speaker>||:Я не знаю конечного пункта назначения этого груза.
+()<Speaker>J</Speaker>||:Что?!
+()<Speaker>К</Speaker>||:...Ты готов с нами сотрудничать?
+()<Speaker>Хоппс</Speaker>||:Теракты и политические движения — разные вещи. У них разные изначальные намерения. +Я не сделаю ничего, что поставит под угрозу будущее нашего народа. Всё, что я делаю, — ради Государства.
+()<Speaker>Хоппс</Speaker>||:...Предателей я ненавижу больше всего на свете.
+()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:Щелчок. +В этот момент внезапно звонит коммуникатор Хоппса.
+()<Speaker>Хоппс</Speaker>||:...Алло? +...Да, молодец. +...Оставайся там, следи за их передвижениями.
+()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:После этого короткого обмена он кладёт трубку.
+()<Speaker>Хоппс</Speaker>||:Груз прямо сейчас отправляют в аэропорт Берлина. Там моя работа, которую мне поручили, заканчивается. +Однако я организовал своим людям засаду, чтобы следить за перемещением оружия. Скоро мы узнаем, что они затевают.
+()<Speaker>J</Speaker>||:Значит, ты уже всё спланировал?
+()<Speaker>Хоппс</Speaker>||:...Я знал, что меня выбрали для этого не просто так.
+()<Speaker>К</Speaker>||:Аэропорт Берлина... Ради безопасности давай передадим эту информацию—
+()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><震屏3><SE1>AVG_Sniper_Glass_Break</SE1><BIN>404</BIN>:Стекло перед Хоппсом разлетается вдребезги, воздух наполняет звук выстрела. +Выражение лица Хоппса мгновенно меняется.
+()<Speaker>К</Speaker>||<BGM>GF_21summer_avg_Crisis</BGM>:—Снайпер! В укрытие!
 ()<Speaker>J</Speaker>||:Scheiße!
-()<Speaker></Speaker>||:K swiftly ducks behind the sofa. Meanwhile, J's eyes widen and he lunges at Hopps, who has crumpled to the ground.
+()<Speaker></Speaker>||:К стремительно ныряет за диван. Тем временем глаза J расширяются, и он бросается к Хоппсу, который уже рухнул на пол.
 ()||<黑点1>:
-NPC-Keven(4)<Speaker>J</Speaker>||<黑点2><BIN>82</BIN>:Who was it? +Who asked you to send that cargo?! +A name! Give me a name!
-()<Speaker>Хоппс</Speaker>||:...Medb... 
-NPC-Keven(4)<Speaker>J</Speaker>||:...Medb? As in Queen Medb? +Is it a codename? A woman? Is it a woman? Hey!
-()<Speaker></Speaker>||:Hopps' eyes go wide. His chest has long since been soaked in the blood geysering from it. +He is no longer breathing.
-NPC-Jason(0)<Speaker>К</Speaker>||:J! We have to go now! The security guards will be here any moment!
-NPC-Jason(0)<Speaker>К</Speaker>||<SE1>AVG_tele_connect</SE1>:Mona!
+NPC-Keven(4)<Speaker>J</Speaker>||<黑点2><BIN>82</BIN>:Кто это был? +Кто велел тебе отправить этот груз?! +Имя! Назови имя!
+()<Speaker>Хоппс</Speaker>||:...Медб...
+NPC-Keven(4)<Speaker>J</Speaker>||:...Медб? Та самая королева Медб? +Это кодовое имя? Женщина? Это женщина? Эй!
+()<Speaker></Speaker>||:Глаза Хоппса расширяются. Его грудь давно залита хлещущей из неё кровью. +Он больше не дышит.
+NPC-Jason(0)<Speaker>К</Speaker>||:J! Нам пора уходить! Охрана будет здесь с минуты на минуту!
+NPC-Jason(0)<Speaker>К</Speaker>||<SE1>AVG_tele_connect</SE1>:Мона!
 ()||<黑点1>:
-SP9(0)<Speaker>Мона</Speaker>||<黑点2><BIN>166</BIN>:I've pinpointed the sniper's location, I'm now in pursuit!
+SP9(0)<Speaker>Мона</Speaker>||<黑点2><BIN>166</BIN>:Я засекла позицию снайпера, преследую!
 ()||<黑点1>:
-()<Speaker></Speaker>||<黑点2><BIN>315</BIN><SE1>RunStep</SE1>:... 
-()<Speaker></Speaker>||<震屏3><BIN>315</BIN><SE1>AVG_pistol_finalshot_n</SE1>:Bang!
-SP9(0)<Speaker>Мона</Speaker>||:Stop right there!
-()<Speaker></Speaker>||:The black shadow leaps from building to building, and Mona is having a hard time keeping up with her. +It's unbelievable... She's an elite Doll, but it's taken her so long just to close the distance between the two of them. +There's no way her quarry is human.
+()<Speaker></Speaker>||<黑点2><BIN>315</BIN><SE1>RunStep</SE1>:...
+()<Speaker></Speaker>||<震屏3><BIN>315</BIN><SE1>AVG_pistol_finalshot_n</SE1>:Бах!
+SP9(0)<Speaker>Мона</Speaker>||:Стоять!
+()<Speaker></Speaker>||:Чёрная тень перепрыгивает с крыши на крышу, и Мона едва поспевает за ней. +Невероятно... Она элитная Кукла, но ей потребовалось столько времени, чтобы просто сократить дистанцию. +Её цель никак не может быть человеком.
 SP9(0)<Speaker>Мона</Speaker>||:...!
-NPC-Bramedb(3)<Speaker>Брамедб</Speaker>||:You just don't know when to back off, do you? Women who don't know their place aren't popular with men, you know.
-()<Speaker></Speaker>||:The tall woman suddenly comes to a halt. Mona stops as well, and the two of them face off on the roof as the cold wind blows.
-SP9(0)<Speaker>Мона</Speaker>||<SE1>Select</SE1>:Drop your weapon! You're coming with me!
-()<Speaker></Speaker>||:Mona takes aim at the beautiful woman in front of her.
-SP9(0)<Speaker>Мона</Speaker>||<BGM>BGM_Empty</BGM><SE1>AVG_whitenoise</SE1>:You... 
-()<Speaker></Speaker>||:The strength drains out of Mona's arms, and her weapon falls from her limp fingers. Her vision gradually grays out and darkens. All she can do is watch as the woman slowly approaches, but her limbs refuse to respond. +...It all happens in an instant.
-NPC-Bramedb(3)<Speaker>Брамедб</Speaker>||:What a shame... +If you weren't a Doll, I might consider dating you.
-()<Speaker></Speaker>||:Thud. +Mona collapses like a puppet whose strings have been cut.
-()<Speaker></Speaker>||:... 
+NPC-Bramedb(3)<Speaker>Брамедб</Speaker>||:Никак не знаешь, когда отступить, да? Женщины, которые не знают своего места, у мужчин не в почёте, знаешь ли.
+()<Speaker></Speaker>||:Высокая женщина внезапно останавливается. Мона тоже замирает, и они обе встают друг напротив друга на крыше под холодным ветром.
+SP9(0)<Speaker>Мона</Speaker>||<SE1>Select</SE1>:Брось оружие! Ты идёшь со мной!
+()<Speaker></Speaker>||:Мона целится в прекрасную женщину перед собой.
+SP9(0)<Speaker>Мона</Speaker>||<BGM>BGM_Empty</BGM><SE1>AVG_whitenoise</SE1>:Ты...
+()<Speaker></Speaker>||:Силы покидают руки Моны, и оружие выпадает из её ослабевших пальцев. Зрение постепенно сереет и темнеет. Всё, что она может, — смотреть, как женщина медленно приближается, но конечности отказываются повиноваться. +...Всё происходит в одно мгновение.
+NPC-Bramedb(3)<Speaker>Брамедб</Speaker>||:Как жаль... +Если бы ты не была Куклой, я бы, пожалуй, согласилась с тобой встречаться.
+()<Speaker></Speaker>||:Глухой удар. +Мона падает, как марионетка, которой перерезали нити.
+()<Speaker></Speaker>||:...
 ()||<黑屏1>:
