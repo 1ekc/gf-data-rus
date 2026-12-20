@@ -1,66 +1,66 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker></Speaker>||<黑屏2><BIN>82</BIN><BGM>BGM_Room</BGM><Night>:The night view outside the French windows is dazzling. The glow of a cigarette lighting up twinkled like a beautiful firefly blinking in and out of sight.
-NPC-Bramedb(2)<Speaker>???</Speaker>||:(Exhales)
-()<Speaker></Speaker>||:The woman's eyes fall on a large poster advertising the Galatea Corporation. +She takes out her communicator... 
-NPC-Bramedb(2)<Speaker>???</Speaker>||<SE1>AVG_tele_connect</SE1>:(Exhales) Esteemed tsundere of Galatea—Mrs. Gray, how have you been?
-NPC-MrsGray(4)<Speaker>Миссис Грей</Speaker><scan><通讯框>;NPC-Bramedb(2)||:<color=#00CCFF>You actually got in touch with me.</color> +<color=#00CCFF>How very unusual, Bramedb.</color>
-NPC-MrsGray(4);NPC-Bramedb(2)<Speaker>Брамедб</Speaker>||:The route is compromised.
-NPC-MrsGray(0)<Speaker>Миссис Грей</Speaker>;NPC-Bramedb(2)||:<color=#00CCFF>...I see.</color> +<color=#00CCFF>Aren't you taking a bit too long?</color>
-NPC-MrsGray(0);NPC-Bramedb(2)<Speaker>Брамедб</Speaker>||:(Exhales) Am I? +We're working non-stop 24/7 over here. Unlike you, we don't have the luxury of enjoying the AC in an office.
-NPC-MrsGray(4)<Speaker>Миссис Грей</Speaker>;NPC-Bramedb(2)||:<color=#00CCFF>If I'm not mistaken, you're the one who's asking for help here.</color>
-NPC-MrsGray(4);NPC-Bramedb(2)<Speaker>Брамедб</Speaker>||:Should I put your portrait on a shrine and pray to it before every meal then? +Humph, I'd never stoop to calling you if I could reach the boss.
-NPC-MrsGray(0)<Speaker>Миссис Грей</Speaker>||:<color=#00CCFF>We should be the only ones with access to this route, so who on earth—</color>
-()<Speaker></Speaker>||:The sound of footsteps comes from behind. The woman named Bramedb turns around quickly and cracks an alluring smile.
-()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:She hides the communicator behind her back and presses the off button surreptitiously.
-NPC-Hopps(0)<Speaker>???</Speaker>||:The goat cheese that you asked for.
-NPC-Bramedb(0)<Speaker>Брамедб</Speaker>||:(Exhales) Thanks, you're such a dear~
-()<Speaker></Speaker>||:... 
+()<Speaker></Speaker>||<黑屏2><BIN>82</BIN><BGM>BGM_Room</BGM><Night>:Ночной вид за французскими окнами слепит глаза. Огонёк зажжённой сигареты мерцает, словно прекрасный светлячок, то появляясь, то исчезая из виду.
+NPC-Bramedb(2)<Speaker>???</Speaker>||:(Выдыхает)
+()<Speaker></Speaker>||:Взгляд женщины падает на большой плакат с рекламой корпорации «Галатея». +Она достаёт коммуникатор...
+NPC-Bramedb(2)<Speaker>???</Speaker>||<SE1>AVG_tele_connect</SE1>:(Выдыхает) Многоуважаемая цундэрэ из «Галатеи» — миссис Грей, как поживаешь?
+NPC-MrsGray(4)<Speaker>Миссис Грей</Speaker><scan><通讯框>;NPC-Bramedb(2)||:<color=#00CCFF>Ты всё-таки вышла на связь со мной.</color> +<color=#00CCFF>Как необычно, Брамедб.</color>
+NPC-MrsGray(4);NPC-Bramedb(2)<Speaker>Брамедб</Speaker>||:Канал скомпрометирован.
+NPC-MrsGray(0)<Speaker>Миссис Грей</Speaker>;NPC-Bramedb(2)||:<color=#00CCFF>...Понятно.</color> +<color=#00CCFF>Ты не слишком долго?</color>
+NPC-MrsGray(0);NPC-Bramedb(2)<Speaker>Брамедб</Speaker>||:(Выдыхает) Правда? +Мы тут пашем двадцать четыре на семь без передышки. Не то что ты — у тебя есть роскошь прохлаждаться под кондиционером в офисе.
+NPC-MrsGray(4)<Speaker>Миссис Грей</Speaker>;NPC-Bramedb(2)||:<color=#00CCFF>Если я не ошибаюсь, это ты здесь просишь о помощи.</color>
+NPC-MrsGray(4);NPC-Bramedb(2)<Speaker>Брамедб</Speaker>||:Мне что, повесить твой портрет в алтарь и молиться на него перед каждой трапезой? +Хм, я бы ни за что не унизилась до звонка тебе, если бы могла дотянуться до босса.
+NPC-MrsGray(0)<Speaker>Миссис Грей</Speaker>||:<color=#00CCFF>Доступ к этому каналу должны быть только у нас, так кто же, чёрт возьми—</color>
+()<Speaker></Speaker>||:Сзади раздаются шаги. Женщина по имени Брамедб быстро оборачивается и выдаёт обольстительную улыбку.
+()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:Она прячет коммуникатор за спину и украдкой жмёт на кнопку отключения.
+NPC-Hopps(0)<Speaker>???</Speaker>||:Козий сыр, который ты просила.
+NPC-Bramedb(0)<Speaker>Брамедб</Speaker>||:(Выдыхает) Спасибо, ты такая душка~
+()<Speaker></Speaker>||:...
 ()||<黑点1>:
-()<Speaker></Speaker>||<黑点2><BIN>229</BIN><SE1>AVG_tele_disconnect</SE1>:Beepbeepbeep... +The call has been terminated.
-NPC-MrsGray(0)<Speaker>Миссис Грей</Speaker>||:... 
-NPC-grig(0)<Speaker>???</Speaker>||:You know what Bramadb is like.
-()<Speaker></Speaker>||:Gray's brow furrows. This isn't the only thing troubling her at the moment.
-NPC-MrsGray(0)<Speaker>Миссис Грей</Speaker>||:...You're right, she won't get to be cocky for long. +I'll have to trouble you with sorting out the route.
-NPC-grig(0)<Speaker>???</Speaker>||:Don't worry and leave it to me.
+()<Speaker></Speaker>||<黑点2><BIN>229</BIN><SE1>AVG_tele_disconnect</SE1>:Пип-пип-пип... +Вызов прерван.
+NPC-MrsGray(0)<Speaker>Миссис Грей</Speaker>||:...
+NPC-grig(0)<Speaker>???</Speaker>||:Ты знаешь, какая Брамедб.
+()<Speaker></Speaker>||:Грей хмурится. Это не единственное, что её сейчас тревожит.
+NPC-MrsGray(0)<Speaker>Миссис Грей</Speaker>||:...Ты прав, долго она борзеть не будет. +Придётся потревожить тебя насчёт канала.
+NPC-grig(0)<Speaker>???</Speaker>||:Не волнуйся, предоставь это мне.
 ()||<黑屏1>:
-()<Speaker></Speaker>||<黑屏2><BIN>1</BIN><Night><BGM>BGM_Empty</BGM><SE1>AVG_keyboardtype_sci</SE1>:A bionic robot dog comes to halt in front of a small house and refuses to move any further.
-KH2002(0)<Speaker>Хайбар</Speaker>||:Looks like this is the place. They're pretty cautious.
-KH2002(0)<Speaker>Хайбар</Speaker>||:Hm... But nobody's home... +Bailey, let's get to work!
-()<Speaker>Бейли</Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Woof!
+()<Speaker></Speaker>||<黑屏2><BIN>1</BIN><Night><BGM>BGM_Empty</BGM><SE1>AVG_keyboardtype_sci</SE1>:Бионическая робособака останавливается перед небольшим домом и дальше идти отказывается.
+KH2002(0)<Speaker>Хайбар</Speaker>||:Похоже, здесь. Осторожные, однако.
+KH2002(0)<Speaker>Хайбар</Speaker>||:Хм... Но дома никого... +Бейли, за работу!
+()<Speaker>Бейли</Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Гав!
 ()||<黑点1>:
-()<Speaker></Speaker>||<黑点2><BIN>2</BIN><Night><BGM>BGM_Sneak</BGM>:By an Autobahn in Berlin, Germany.
-()<Speaker></Speaker>||:An Autobahn snakes around a mountain like a scarf, with vehicles whizzing by every so often. +One must raise their voice by several decibels in order to be heard over the noise.
-()<Speaker>Командир</Speaker>||:Begin the investigation. Leave no stone unturned.
-()<Speaker></Speaker>||:Upon receiving the order, the AR Team spread out and slowly starts searching the area.
-UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>I've taken a look at the surveillance cameras nearby. Whoever sabotaged the system...Is an EW expert.</color>
-UMP45Mod(0)<Speaker>Командир</Speaker>||:The truck couldn't have just vanished into thin air... +It's not exactly easy to build any mechanisms on a highway without attracting attention.
-UMP45Mod(0)<Speaker>UMP45</Speaker>||:<color=#00CCFF>Hm... There's no sign of emergency braking on the surface of the road, and the Traffic Department has no record of any tailgating or traffic accidents either.</color> +<color=#00CCFF>I've inspected the Autobahn closely—I don't see any unnatural joints on the road, so there shouldn't be any major mechanisms.</color>
-UMP45Mod(0)<Speaker>Командир</Speaker>||:...What if it's underground?
-UMP45Mod(0)<Speaker>UMP45</Speaker>||:<color=#00CCFF>There's no evidence that any recent road work has been carried out along the Autobahn in this area.</color>
-UMP45Mod(0)<Speaker>Командир</Speaker>||:...Looks like the road itself is fine. +Alright, keep a close eye on Morridow and guard the search perimeter.
-UMP45Mod(0)<Speaker>UMP45</Speaker>||:<color=#00CCFF>Understood.</color>
+()<Speaker></Speaker>||<黑点2><BIN>2</BIN><Night><BGM>BGM_Sneak</BGM>:На автобане под Берлином, Германия.
+()<Speaker></Speaker>||:Автобан змеится вокруг горы, словно шарф, и время от времени по нему проносятся машины. +Чтобы тебя услышали сквозь этот шум, приходится повышать голос на несколько децибел.
+()<Speaker>Командир</Speaker>||:Начинайте осмотр. Не оставьте камня на камне.
+()<Speaker></Speaker>||:Получив приказ, Команда AR рассредоточивается и медленно начинает прочёсывать местность.
+UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Я проверила ближайшие камеры наблюдения. Тот, кто саботировал систему... спец по РЭБ.</color>
+UMP45Mod(0)<Speaker>Командир</Speaker>||:Грузовик не мог просто взять и испариться в воздухе... +Не так-то просто соорудить механизмы на трассе, не привлекая внимания.
+UMP45Mod(0)<Speaker>UMP45</Speaker>||:<color=#00CCFF>Хм... Следов экстренного торможения на покрытии нет, и в Транспортном управлении нет записей ни о превышении дистанции, ни о ДТП.</color> +<color=#00CCFF>Я внимательно осмотрела автобан — никаких неестественных стыков на дороге, так что крупных механизмов там быть не должно.</color>
+UMP45Mod(0)<Speaker>Командир</Speaker>||:...А если под землёй?
+UMP45Mod(0)<Speaker>UMP45</Speaker>||:<color=#00CCFF>Нет данных о том, что на этом участке автобана недавно велись дорожные работы.</color>
+UMP45Mod(0)<Speaker>Командир</Speaker>||:...Похоже, сама дорога в порядке. +Ладно, не спускай глаз с Морридоу и держи периметр поиска.
+UMP45Mod(0)<Speaker>UMP45</Speaker>||:<color=#00CCFF>Поняла.</color>
 ()||<黑屏1>:
-()<Speaker></Speaker>||<黑屏2><BIN>2</BIN><Night>:... +Half an hour later, all the Dolls return to the Commander one after the other.
-RO635Mod(0)<Speaker>RO635</Speaker>||:We have completed our examination in the area. After eliminating traces left by small and mid-sized vehicles, we discovered a problem when comparing the tyre tracks and the small debris on the road—the radioactivity levels of the debris are significantly lower beyond the beltway 0.5km ahead.
-RO635Mod(0)<Speaker>Командир</Speaker>||:Something disappeared after passing that beltway... Possibly the truck.
-RO635Mod(0)<Speaker>RO635</Speaker>||:Yes. The truck could also be carrying contaminated goods, or at the very least, the packaging could no longer keep the radioactive particles contained.
-AR15Mod(0)<Speaker>ST AR-15</Speaker>||:This piece of broken strap is the last thing we found that contains a high concentration of radioactivity.
-()<Speaker></Speaker>||:ST AR-15 holds out a black object of almost unidentifiable texture. SOP-II lets out a cry of surprise. 
-M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:Huh? I think I've seen this thing before!
-AR15Mod(0)<Speaker>ST AR-15</Speaker>||:What? How could you have? This isn't just any ordinary strap. It's almost as strong as metal and probably military-grade. It's certainly not available to the public.
-()<Speaker>Командир</Speaker>||:This thing was probably on the truck. A truck that two senior Stasi agents have been tasked to find must be transporting no ordinary cargo. If it's from the Military, it'll all make sense.
-M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:I've really seen it!!! At that place, you know...Where Morridow took us to. I saw many rolls of this kind of strap in there. +If I'd known this was so valuable, I'd have taken two rolls with me!
-AR15Mod(0)<Speaker>ST AR-15</Speaker>||:...You found many rolls of this in the plant where you secured the Iaso's Box?
-M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:Yeah!
-()<Speaker></Speaker>||<BIN>9</BIN><SE1>AVG_20Winter_Knife_Whoosh</SE1><common_effect>%%code=CJ_zidan%%</common_effect>:The dots seem to be getting connected.
-()<Speaker></Speaker>||<narrator>:The truck... Galatea... Paradeus... The Military... 
+()<Speaker></Speaker>||<黑屏2><BIN>2</BIN><Night>:... +Спустя полчаса все Куклы по очереди возвращаются к Командиру.
+RO635Mod(0)<Speaker>RO635</Speaker>||:Осмотр участка завершён. Отсеяв следы малых и средних машин, мы обнаружили проблему при сверке следов шин и мелкого мусора на дороге — уровень радиоактивности обломков заметно ниже за кольцевой дорогой в 0,5 км впереди.
+RO635Mod(0)<Speaker>Командир</Speaker>||:Что-то исчезло после той кольцевой... Возможно, грузовик.
+RO635Mod(0)<Speaker>RO635</Speaker>||:Да. Грузовик мог везти заражённый груз, или как минимум упаковка перестала удерживать радиоактивные частицы.
+AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Этот обрывок ремня — последнее, что мы нашли с высокой концентрацией радиоактивности.
+()<Speaker></Speaker>||:ST AR-15 протягивает чёрный предмет с почти неразличимой текстурой. SOP-II удивлённо вскрикивает.
+M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:А? Кажется, я уже видела такую штуку!
+AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Что? Где ты могла её видеть? Это не обычный ремень. Он почти такой же прочный, как металл, и, скорее всего, военного образца. Гражданским точно не достать.
+()<Speaker>Командир</Speaker>||:Эта штука, вероятно, была на грузовике. Грузовик, который поручено найти двум старшим агентам Госбез, не может везти обычный груз. Если он военный — всё сходится.
+M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:Я правда её видела!!! В том месте, ну ты знаешь... Куда Морридоу нас водила. Там было много рулонов такого ремня. +Знала бы я, что он такой ценный, прихватила бы пару рулонов!
+AR15Mod(0)<Speaker>ST AR-15</Speaker>||:...Ты нашла много рулонов этого на заводе, где вы захватили «Ящик Иасо»?
+M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:Ага!
+()<Speaker></Speaker>||<BIN>9</BIN><SE1>AVG_20Winter_Knife_Whoosh</SE1><common_effect>%%code=CJ_zidan%%</common_effect>:Кажется, пазл начинает складываться.
+()<Speaker></Speaker>||<narrator>:Грузовик... Галатея... Парадеус... Военные...
 ()||<黑屏1>:
-()<Speaker>Командир</Speaker>||<黑点2><BIN>2</BIN><Night>:The truck was transporting Iaso's Boxes.
-AR15Mod(0)<Speaker>ST AR-15</Speaker>||:What?!!! So the truck was related to Galatea?
-()<Speaker></Speaker>||:Just then, the communicator suddenly comes to life—it's M4, who is still in the middle of her own investigation.
-NytoIsomer(11)<Speaker>M4A1</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Commander!</color> +<color=#00CCFF>I followed the tracks and found an exit from the Autobahn over here.</color>
-NytoIsomer(11)<Speaker>Командир</Speaker>||:There shouldn't be any junctions here.
-NytoIsomer(11)<Speaker>M4A1</Speaker>||:<color=#00CCFF>It looks like two straight roads plus a beltway on the surface.</color> +<color=#00CCFF>But there's actually a very well-hidden mine entrance next to one of the straight roads directly underneath the beltway.</color> +<color=#00CCFF>One can drive straight into it with sufficient skills.</color> +<color=#00CCFF>The junction is obscured by grass and rocks—perfect and natural camouflage.</color>
-NytoIsomer(11)<Speaker>Командир</Speaker>||:We're heading over right away.
-NytoIsomer(11)<Speaker>M4A1</Speaker>||<BGM>BGM_Empty</BGM>:<color=#00CCFF>Commander!</color> +<color=#00CCFF>Enemies approaching!</color>
+()<Speaker>Командир</Speaker>||<黑点2><BIN>2</BIN><Night>:Грузовик перевозил Ящики Иасо.
+AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Что?!!! Значит, грузовик был связан с Галатеей?
+()<Speaker></Speaker>||:В этот момент коммуникатор внезапно оживает — это M4, которая всё ещё ведёт собственное расследование.
+NytoIsomer(11)<Speaker>M4A1</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Командир!</color> +<color=#00CCFF>Я пошла по следам и нашла здесь выход с автобана.</color>
+NytoIsomer(11)<Speaker>Командир</Speaker>||:Здесь не должно быть никаких развязок.
+NytoIsomer(11)<Speaker>M4A1</Speaker>||:<color=#00CCFF>На поверхности вроде бы две прямые дороги плюс кольцевая.</color> +<color=#00CCFF>Но на самом деле прямо под кольцевой, рядом с одной из прямых дорог, есть очень хорошо замаскированный вход в шахту.</color> +<color=#00CCFF>При достаточном навыке туда можно въехать прямо на ходу.</color> +<color=#00CCFF>Развязку скрывают трава и камни — идеальная естественная маскировка.</color>
+NytoIsomer(11)<Speaker>Командир</Speaker>||:Мы сейчас же туда выдвигаемся.
+NytoIsomer(11)<Speaker>M4A1</Speaker>||<BGM>BGM_Empty</BGM>:<color=#00CCFF>Командир!</color> +<color=#00CCFF>Противник приближается!</color>
 ()||<黑点1><BIN>10</BIN>:
