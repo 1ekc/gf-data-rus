@@ -1,240 +1,240 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()||<黑屏2><BIN>393</BIN><BGM>GF_21summer_battle_4</BGM>:...In a Basement 2 corridor of the Griffin base. +A rebel Spetsnaz trooper stands atop the corpses of the Dolls, reporting the situation to his commander.
-NPC-Soldier(0)<Speaker>Командир отделения спецназа</Speaker>||:Sir, we're pursuing Doll squads in the Griffin base and we've found traces of human blood, but there's still no sign of Kryuger. +A Doll squad is holding the passage to Basement 2 and they ambushed us. We're working to overcome them.
-NPC-Soldier(0)<Speaker>Офицер спецназа</Speaker><同时置暗>||:<color=#00CCFF>Don't hold back your ammo. Break through them ASAP and continue pursuing Kryuger. </color>
-NPC-Soldier(0)<Speaker>Командир отделения спецназа</Speaker>||:Copy that. Also, a solitary Doll has been sighted in Zone D7.
-NPC-Soldier(0)<Speaker>Офицер спецназа</Speaker><同时置暗>||:<color=#00CCFF>While she's probably just running around blindly because her neural cloud is confused... </color> +<color=#00CCFF>Send a few people over to make sure. </color>
-NPC-Soldier(0)<Speaker>Командир отделения спецназа</Speaker>||:Roger!
-()||<SE1>AVG_tele_disconnect</SE1><黑屏1>:After hanging up, the Spetsnaz squad leader signals to the rest of his squad to follow him.
-()||<黑屏2><BIN>419</BIN>:... 570 meters from the damaged power conduit. +Onward, onward, Tokarev runs alone through the darkness, toward the location of the damaged power conduit that Helian shared with her.
-TT33(0)<Speaker>Tokarev</Speaker>||:PPK, acknowledge!
-TT33(0);PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>PPK copies, go ahead. </color>
-TT33(0)<Speaker>Tokarev</Speaker>;PPK(0)<scan><通讯框>||:I just heard an explosion from your direction, are you guys okay?
-TT33(0);mp443(0)<Speaker>MP-443</Speaker><scan><通讯框>||:<color=#00CCFF>Oh, it was just an enemy bombardment, the base's structure should be able to hold out for a while. </color>
-TT33(0)<Speaker>Tokarev</Speaker>;mp443(0)<scan><通讯框>||:Glad to hear that...
-TT33(0);PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>Unfortunately, our location has been exposed. </color>
-PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>And slightly sooner than expected. </color>
-TT33(0)<Speaker>Tokarev</Speaker>||:... 
-Ribeyrolles(0)<Speaker>Ribeyrolles</Speaker><scan><通讯框>||:<color=#00CCFF>Footsteps... They're very close. </color>
-PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>Talk to you later. It's time for us to go. </color>
-()||<SE1>AVG_tele_disconnect</SE1>:The call ends.
-TT33(0)<Speaker>Tokarev</Speaker>||<黑点1>:Please be alright... 
-()||<黑点2><BIN>393</BIN>:...At the blockade line, which has lasted for 7 minutes and 16 seconds so far.
-mp443(0)<Speaker>MP-443</Speaker>||:I'm impressed, PPK. You totally downplayed our situation.
-PPK(0)<Speaker>PPK</Speaker>||:Well, what did you expect me to say, that we're out of ammo, our cover is Swiss cheese, and we three pieces of trash are about to be forced into hand-to-hand combat?
-Ribeyrolles(0)<Speaker>Ribeyrolles</Speaker>||:... +I'll cover you... 
-mp443(0)<Speaker>MP-443</Speaker>||:Well, it's not like I haven't done close combat before, it's just that when I have to give up my pistol and fight with my shovel all of a sudden, it kind of—
-()||:An enemy rushes through the smoke of the explosion and is about to reach their battle line.
-()||<SE1>AVG_20Winter_Knife_Whoosh</SE1>:Whoosh! +With brutal efficiency, MP-443 swings her shovel down and chops deep into his neck.
-mp443(0)<Speaker>MP-443</Speaker>||:—Feels like a metal hurdle. You know what I mean?
-PPK(0)<Speaker>PPK</Speaker>||:...You're actually in the mood to crack jokes at a time like this. You're tougher than I thought.
-mp443(0)<Speaker>MP-443</Speaker>||:... 
-Ribeyrolles(0)<Speaker>Ribeyrolles</Speaker>||:More enemies incoming... 
-mp443(0)<Speaker>MP-443</Speaker>||:No problem, we'll kill them as they come.
-()||:PPK and company duck behind cover again, counting the heavy footsteps of the incoming enemies. +MP-443 glances at Ribeyrolles. She gets the message and slowly moves to the leading edge of their cover to deliver a volley of preparation fire.
-Ribeyrolles(0)<Speaker>Ribeyrolles</Speaker>||:Locking onto enemy... +Target locked, preparing to fire.
-()||<SE1>AVG_rifle_finalshot_h</SE1>:Ping! +It is the sound of the shot being deflected by heavy armor.
-mp443(0)<Speaker>MP-443</Speaker>||:Crap, it's one of the big ones.
-PPK(0)<Speaker>PPK</Speaker>||:Looks like we'll have to use the grenades we were saving for ourselves.
-()||:The Dolls are forced to draw on their what little ammo they have left to handle this tough fight.
-()||<BGM>BGM_Empty</BGM>:As they listen closely again, the footsteps vanish.
-mp443(0)<Speaker>MP-443</Speaker>||:Ribeyrolles, where's the enemy?
-Ribeyrolles(0)<Speaker>Ribeyrolles</Speaker>||:They're gone... 
-PPK(0)<Speaker>PPK</Speaker>||:... 
-()||<BGM>10106</BGM>:The three Dolls carefully poke their heads out from behind their cover.
-()||<SE1>RunStep</SE1>:Thud. +Thud thud thud... +Hasty footsteps ring out again, and a heavily-armored Military automaton sprints at them, holding bundled grenades in its arms... 
-PPK(0)<Speaker>PPK</Speaker>||:Retreat! RETREAT!
-()||<SE1>AVG_Explo_Close</SE1><黑点1>:Kaboom!
-()||<BIN>15</BIN><黑点2>:... 173 meters from the damaged power conduit.
-()||<SE2>Gunfight</SE2>:Bangbangbang! +Tokarev huddles behind a door frame, avoiding the enemy's sweeping fire.
-TT33(0)<Speaker>Tokarev</Speaker>||:PPK, I've been spotted and I can't contact Miss Helian.
-TT33(0);PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>Can you still run? As for comms, we can't contact her either. </color> +<color=#00CCFF>Don't go imagining things, it's probably just signal jamming. </color>
-TT33(0)<Speaker>Tokarev</Speaker>;PPK(0)<scan><通讯框>||:Yeah, I'm okay. I'm just trapped for a bit.
-TT33(0);PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>Think of a way to get rid of them, otherwise they'll just destroy the conduit again after you fix it. </color>
-TT33(0)<Speaker>Tokarev</Speaker>;PPK(0)<scan><通讯框>||:Let me see...
-TT33(0)<Speaker>Tokarev</Speaker>||:Are things going well for you?
-PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>Hehe, very well indeed, we're running circles around the enemy. </color>
-TT33(0)<Speaker>Tokarev</Speaker>||:That's good to hear.
-PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>See you at the next check-in. </color>
-()||<SE1>AVG_tele_disconnect</SE1>:PPK hangs up. +The call seems to have given Tokarev strength, because she works up her courage and leaps out of the doorway.
-()||<SE2>Gunfight</SE2><黑点1>:Bangbangbang! +The bullets seem to be grazing past her... 
-()||<黑点2><BIN>393</BIN><BGM>BGM_Empty</BGM>:...At the blockade. It has lasted for 9 minutes and 23 seconds so far.
-mp443(0)<Speaker>MP-443</Speaker>||<BGM>GF_21summer_intro_DemonVariation</BGM>:... 
-PPK(0)<Speaker>PPK</Speaker>||:What, not going to make a wisecrack?
-mp443(0)<Speaker>MP-443</Speaker>||:Do I LOOK like I have the energy to wisecrack?
-()||:MP-443 has only one leg left, so PPK is dragging her to the second defense line. The Dolls here have long since been blown up. +PPK collects what little ammo remains on the fallen Dolls.
-PPK(0)<Speaker>PPK</Speaker>||:As I thought, it's down to us.
-PPK(0);mp443(0)<Speaker>MP-443</Speaker>||:Did you get any mementos from Ribeyrolles just now?
-PPK(0)<Speaker>PPK</Speaker>;mp443(0)||:... +No, she was too close to the explosion. There was nothing left of her.
-PPK(0);mp443(0)<Speaker>MP-443</Speaker>||:I should have kept a little pebble on me or something when we were gearing up earlier... +At least you'd have something to remember me by.
-PPK(0)<Speaker>PPK</Speaker>;mp443(0)||:Well, you can forget about that. Neither of us is going back. +When we wake up again, we won't even have these memories.
-PPK(0);mp443(0)<Speaker>MP-443</Speaker>||:Then who will remember us?
-PPK(0)<Speaker>PPK</Speaker>;mp443(0)||:Nobody, MP-443. Nobody will know what happened here except us, right now.
-PPK(0);mp443(0)<Speaker>MP-443</Speaker>||:That's awful. Could there be anything worse than that?
-PPK(0)<Speaker>PPK</Speaker>;mp443(0)||:... +Of course. Don't forget, I'll still have to hold out after you bite it.
-PPK(0);mp443(0)<Speaker>MP-443</Speaker>||:I didn't know you were so good at comforting people.
-mp443(0)<Speaker>MP-443</Speaker>||:In that case, can you sing me "Katyusha" before I'm gone?
-PPK(0)<Speaker>PPK</Speaker>||:I only know how to sing "Erika".
-mp443(0)<Speaker>MP-443</Speaker>||:That's fine too. Not like I can be picky when I'm about to die.
-()||<SE1>AVG_Explo_Distance</SE1>:Kaboom! +The enemy's furious bombardment is very close by. The first defense line has been completely leveled.
+()||<黑屏2><BIN>393</BIN><BGM>GF_21summer_battle_4</BGM>:...В коридоре второго подземного уровня базы Грифон. +Мятежный боец спецназа стоит на трупах Кукол и докладывает обстановку своему командиру.
+NPC-Soldier(0)<Speaker>Командир отделения спецназа</Speaker>||:Товарищ командир, преследуем отряд Кукол на базе Грифон, нашли следы человеческой крови, но Крюгера всё ещё нигде нет. +Отряд Кукол держит проход на второй подземный уровень и устроил нам засаду. Работаем над тем, чтобы их продавить.
+NPC-Soldier(0)<Speaker>Офицер спецназа</Speaker><同时置暗>||:<color=#00CCFF>Патроны не жалей. Пробивай их как можно быстрее и продолжай преследование Крюгера. </color>
+NPC-Soldier(0)<Speaker>Командир отделения спецназа</Speaker>||:Принял. Ещё: в зоне D7 замечена одиночная Кукла.
+NPC-Soldier(0)<Speaker>Офицер спецназа</Speaker><同时置暗>||:<color=#00CCFF>Скорее всего, она просто мечется вслепую из-за сбоя нейрооблака... </color> +<color=#00CCFF>Отправь пару бойцов проверить. </color>
+NPC-Soldier(0)<Speaker>Командир отделения спецназа</Speaker>||:Есть!
+()||<SE1>AVG_tele_disconnect</SE1><黑屏1>:После отбоя командир отделения спецназа подаёт остальным знак следовать за ним.
+()||<黑屏2><BIN>419</BIN>:... 570 метров от повреждённого силового кабеля. +Вперёд, вперёд — Токарев бежит одна сквозь тьму к повреждённому силовому кабелю, координаты которого передала ей Хелиан.
+TT33(0)<Speaker>Tokarev</Speaker>||:PPK, приём!
+TT33(0);PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>PPK на связи, слушаю. </color>
+TT33(0)<Speaker>Tokarev</Speaker>;PPK(0)<scan><通讯框>||:Только что слышала взрыв с твоей стороны, у вас всё нормально?
+TT33(0);mp443(0)<Speaker>MP-443</Speaker><scan><通讯框>||:<color=#00CCFF>Да это просто вражеский обстрел, конструкция базы ещё какое-то время выдержит. </color>
+TT33(0)<Speaker>Tokarev</Speaker>;mp443(0)<scan><通讯框>||:Слава богу...
+TT33(0);PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>К сожалению, наша позиция раскрыта. </color>
+PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>И чуть раньше, чем мы рассчитывали. </color>
+TT33(0)<Speaker>Tokarev</Speaker>||:...
+Ribeyrolles(0)<Speaker>Ribeyrolles</Speaker><scan><通讯框>||:<color=#00CCFF>Шаги... Совсем близко. </color>
+PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>Поговорим позже. Нам пора. </color>
+()||<SE1>AVG_tele_disconnect</SE1>:Вызов завершён.
+TT33(0)<Speaker>Tokarev</Speaker>||<黑点1>:Только бы у них всё было в порядке...
+()||<黑点2><BIN>393</BIN>:...На линии обороны, которая держится уже 7 минут 16 секунд.
+mp443(0)<Speaker>MP-443</Speaker>||:Впечатляет, PPK. Ты прямо-таки приукрасила наше положение.
+PPK(0)<Speaker>PPK</Speaker>||:А что ты хотела, чтобы я сказала — что патроны кончились, укрытие у нас как швейцарский сыр, и три наши железяки вот-вот пойдут в рукопашную?
+Ribeyrolles(0)<Speaker>Ribeyrolles</Speaker>||:... +Я вас прикрою...
+mp443(0)<Speaker>MP-443</Speaker>||:Да я и раньше в ближнем бою бывала, просто когда приходится бросать пистолет и внезапно махать лопатой, это как-то—
+()||:Вражеский боец прорывается сквозь дым взрыва и вот-вот достигнет их линии обороны.
+()||<SE1>AVG_20Winter_Knife_Whoosh</SE1>:Вжик! +С жестокой эффективностью MP-443 опускает лопату и врубается ему глубоко в шею.
+mp443(0)<Speaker>MP-443</Speaker>||:—Ощущение, будто металлический барьер. Понимаешь, о чём я?
+PPK(0)<Speaker>PPK</Speaker>||:...Ты ещё и шутить настроена в такой момент. Крепче, чем я думала.
+mp443(0)<Speaker>MP-443</Speaker>||:...
+Ribeyrolles(0)<Speaker>Ribeyrolles</Speaker>||:Ещё враги на подходе...
+mp443(0)<Speaker>MP-443</Speaker>||:Не вопрос, будем валить по мере поступления.
+()||:PPK и остальные снова ныряют за укрытие, считая тяжёлые шаги приближающихся врагов. +MP-443 бросает взгляд на Ribeyrolles. Та всё понимает и медленно выдвигается к переднему краю укрытия, чтобы дать залп пристрелочного огня.
+Ribeyrolles(0)<Speaker>Ribeyrolles</Speaker>||:Захват цели... +Цель захвачена, готовлюсь к выстрелу.
+()||<SE1>AVG_rifle_finalshot_h</SE1>:Дзынь! +Это звук рикошета от тяжёлой брони.
+mp443(0)<Speaker>MP-443</Speaker>||:Чёрт, это один из здоровяков.
+PPK(0)<Speaker>PPK</Speaker>||:Похоже, придётся пустить в ход гранаты, которые мы берегли для себя.
+()||:Куклы вынуждены тратить остатки патронов, чтобы выдержать этот тяжёлый бой.
+()||<BGM>BGM_Empty</BGM>:Они снова прислушиваются — шаги стихли.
+mp443(0)<Speaker>MP-443</Speaker>||:Ribeyrolles, где враг?
+Ribeyrolles(0)<Speaker>Ribeyrolles</Speaker>||:Их нет...
+PPK(0)<Speaker>PPK</Speaker>||:...
+()||<BGM>10106</BGM>:Три Куклы осторожно высовывают головы из-за укрытия.
+()||<SE1>RunStep</SE1>:Топ. +Топ-топ-топ... +Снова раздаются торопливые шаги, и тяжелобронированный военный автомат несётся на них, сжимая в руках связку гранат...
+PPK(0)<Speaker>PPK</Speaker>||:Отходим! ОТХОДИМ!
+()||<SE1>AVG_Explo_Close</SE1><黑点1>:Бабах!
+()||<BIN>15</BIN><黑点2>:... 173 метра от повреждённого силового кабеля.
+()||<SE2>Gunfight</SE2>:Тра-та-та-та! +Токарев вжимается в дверной проём, уходя от веерного огня противника.
+TT33(0)<Speaker>Tokarev</Speaker>||:PPK, меня засекли, и я не могу связаться с мисс Хелиан.
+TT33(0);PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>Ты ещё можешь бежать? С ней тоже связи нет.</color> +<color=#00CCFF>Не накручивай себя, скорее всего, просто глушат сигнал.</color>
+TT33(0)<Speaker>Токарев</Speaker>;PPK(0)<scan><通讯框>||:Да, я в порядке. Просто застряла ненадолго.
+TT33(0);PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>Придумай, как от них избавиться, иначе они снова разнесут энерговод, как только ты его починишь.</color>
+TT33(0)<Speaker>Токарев</Speaker>;PPK(0)<scan><通讯框>||:Дай подумать...
+TT33(0)<Speaker>Токарев</Speaker>||:У тебя-то как дела?
+PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>Хе-хе, просто отлично, мы кружим врага вокруг пальца.</color>
+TT33(0)<Speaker>Токарев</Speaker>||:Рада слышать.
+PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>Увидимся на следующей проверке.</color>
+()||<SE1>AVG_tele_disconnect</SE1>:PPK сбрасывает вызов. +Похоже, звонок придал Токарев сил — она собирается с духом и выскакивает из дверного проёма.
+()||<SE2>Gunfight</SE2><黑点1>:Тра-та-та-та! +Пули, кажется, проходят впритирку...
+()||<黑点2><BIN>393</BIN><BGM>BGM_Empty</BGM>:...На месте обоороны. Держимся уже 9 минут 23 секунды.
+mp443(0)<Speaker>MP-443</Speaker>||<BGM>GF_21summer_intro_DemonVariation</BGM>:...
+PPK(0)<Speaker>PPK</Speaker>||:Что, остротой не блеснёшь?
+mp443(0)<Speaker>MP-443</Speaker>||:Я что, похожа на ту, у кого есть силы острить?
+()||:У MP-443 осталась одна нога, так что PPK тащит её ко второй линии обороны. Кукол здесь давно уже разнесло в клочья. +PPK собирает остатки патронов с павших Кукол.
+PPK(0)<Speaker>PPK</Speaker>||:Как я и думала, остались только мы.
+PPK(0);mp443(0)<Speaker>MP-443</Speaker>||:Ты не взяла что-нибудь на память от Рибейроль?
+PPK(0)<Speaker>PPK</Speaker>;mp443(0)||:... +Нет, она была слишком близко к взрыву. От неё ничего не осталось.
+PPK(0);mp443(0)<Speaker>MP-443</Speaker>||:Надо было прихватить с собой камешек, когда мы снаряжались... +Хоть что-то бы осталось на память обо мне.
+PPK(0)<Speaker>PPK</Speaker>;mp443(0)||:Да забудь ты об этом. Ни одна из нас не вернётся. +Когда мы снова проснёмся, у нас даже этих воспоминаний не будет.
+PPK(0);mp443(0)<Speaker>MP-443</Speaker>||:Тогда кто нас запомнит?
+PPK(0)<Speaker>PPK</Speaker>;mp443(0)||:Никто, MP-443. Никто не узнает, что здесь произошло, кроме нас — прямо сейчас.
+PPK(0);mp443(0)<Speaker>MP-443</Speaker>||:Это ужасно. Бывает что-то хуже?
+PPK(0)<Speaker>PPK</Speaker>;mp443(0)||:... +Конечно. Не забывай, мне ещё придётся держаться после того, как ты загнёшься.
+PPK(0);mp443(0)<Speaker>MP-443</Speaker>||:Не знала, что ты так хорошо умеешь утешать.
+mp443(0)<Speaker>MP-443</Speaker>||:Тогда, может, споёшь мне «Катюшу», пока я не отключилась?
+PPK(0)<Speaker>PPK</Speaker>||:Я знаю только «Эрику».
+mp443(0)<Speaker>MP-443</Speaker>||:Сойдёт. Не до привередничества, когда помираешь.
+()||<SE1>AVG_Explo_Distance</SE1>:Бабах! +Яростный обстрел врага совсем рядом. Первая линия обороны сровнена с землёй.
 PPK(0)<Speaker>PPK</Speaker>||:Auf der Heide blüht ein kleines Blümelein ♪ +Und das heißt Erika. ♪
-()||:PPK's song seems distant and unreal amidst the explosions.
+()||:Песня PPK кажется далёкой и нереальной среди взрывов.
 PPK(0)<Speaker>PPK</Speaker>||:Heiß von hunderttausend kleinen Bienelein ♪+ Wird umschwärmt Erika. ♪
-()||<黑点1>:She can no longer hear the cannonfire and the hurried steps of the enemy. All that remains is PPK's quavering voice as she sings her song. MP-443 clutches her shovel and smiles.
-()||<黑点2><BIN>15</BIN>:... 0 meters from the damaged power conduit. +Tokarev rushes to repair the severed power lines with trembling hands. +The footsteps of the enemy behind her draw close. It seems they're just one corner away from coming up behind her... 
-TT33(0)<Speaker>Tokarev</Speaker>||:PPK, I'm almost done!
-TT33(0);PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>How much longer?</color>
-TT33(0)<Speaker>Tokarev</Speaker>;PPK(0)<scan><通讯框>||:37 seconds!
-TT33(0);PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>Work faster. </color>
-TT33(0)<Speaker>Tokarev</Speaker>;PPK(0)<scan><通讯框>||:I'm going as fast as I can... +PPK, why does your voice sound so weird?
-TT33(0);PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>Is that a confusing kind of weird or a sexy kind of weird?</color>
-TT33(0)<Speaker>Tokarev</Speaker>;PPK(0)<scan><通讯框>||:... +Okay, seriously, are you guys alright? It feels like I haven't heard from Ribeyrolles and MP-443 in a while...
-TT33(0);PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>What, are you so sick of hearing my voice?</color>
-TT33(0)<Speaker>Tokarev</Speaker>PPK(0)<scan><通讯框>||:No! Good thing you've been talking to me all this time...
-TT33(0)<Speaker>Tokarev</Speaker>||:Otherwise, I'd probably have broken down by now... 
-PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>I'm sorry. </color>
-TT33(0)<Speaker>Tokarev</Speaker>||:Huh?
-()<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>This is as far as I can go with you. </color>
-TT33(0)<Speaker>Tokarev</Speaker>||:PPK, what happened to you?
-()||:The power conduit is repaired and the power comes back on.
-()<Speaker>PPK</Speaker><scan><通讯框>||<BGM>BGM_Empty</BGM>:<color=#00CCFF>Run, Tokarev. Run and don't look back. </color>
+()||<黑点1>:Она уже не слышит ни канонады, ни торопливых шагов врага. Остаётся лишь дрожащий голос PPK, поющей свою песню. MP-443 сжимает лопату и улыбается.
+()||<黑点2><BIN>15</BIN>:... 0 метров до повреждённого энерговода. +Токарев бросается чинить перебитые силовые линии дрожащими руками. +Шаги врага за спиной всё ближе. Кажется, им остался всего один поворот, чтобы выйти ей в тыл...
+TT33(0)<Speaker>Токарев</Speaker>||:PPK, я почти закончила!
+TT33(0);PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>Сколько ещё?</color>
+TT33(0)<Speaker>Токарев</Speaker>;PPK(0)<scan><通讯框>||:37 секунд!
+TT33(0);PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>Шевелись быстрее.</color>
+TT33(0)<Speaker>Токарев</Speaker>;PPK(0)<scan><通讯框>||:Я и так на пределе... +PPK, чего голос у тебя такой странный?
+TT33(0);PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>Это странно-непонятный или странно-сексуальный?</color>
+TT33(0)<Speaker>Токарев</Speaker>;PPK(0)<scan><通讯框>||:... +Ладно, серьёзно, вы там в порядке? Что-то от Рибейроль и MP-443 давно ничего не слышно...
+TT33(0);PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>Что, мой голос тебе уже так осточертел?</color>
+TT33(0)<Speaker>Токарев</Speaker>PPK(0)<scan><通讯框>||:Нет! Хорошо, что ты всё это время со мной говорила...
+TT33(0)<Speaker>Токарев</Speaker>||:А то я бы, наверное, уже сломалась...
+PPK(0)<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>Прости.</color>
+TT33(0)<Speaker>Токарев</Speaker>||:А?
+()<Speaker>PPK</Speaker><scan><通讯框>||:<color=#00CCFF>Дальше я с тобой не пойду.</color>
+TT33(0)<Speaker>Токарев</Speaker>||:PPK, что с тобой?
+()||:Энерговод починен, питание возвращается.
+()<Speaker>PPK</Speaker><scan><通讯框>||<BGM>BGM_Empty</BGM>:<color=#00CCFF>Беги, Токарев. Беги и не оглядывайся.</color>
 TT33(0)<Speaker>Tokarev</Speaker>||:PPK?!
-()||<SE1>AVG_Explo_Distance</SE1>:Kaboom! The sound of a massive explosion assaults Tokarev's ear.
+()||<SE1>AVG_Explo_Distance</SE1>:Бабах! Звук мощного взрыва бьёт по ушам Tokarev.
 TT33(0)<Speaker>Tokarev</Speaker>||<震屏>:...PPK!!!
-NPC-Soldier(0)<Speaker>Боец спецназа 1</Speaker>||<BGM>10082</BGM>:There she is!
-()||<SE2>Gunfight</SE2>:Bangbangbang! +Tokarev rolls behind a corner and bullets whiz past her ear.
-NPC-Soldier(0)<Speaker>Боец спецназа 2</Speaker>||:Use the explosives! Flush it out and open fire!
-TT33(0)<Speaker>Tokarev</Speaker>||:<color=#A9A9A9>Oh no... If they throw explosives this way, it might cut the power again... </color> +<color=#A9A9A9>There's no way Miss Helian and the others can drag all those heavy servers down the stairs... </color> +<color=#A9A9A9>I need to draw them off. </color>
-()||<SE1>AVG_pistol_finalshot_n</SE1><SE1>RunStep</SE1>:Bang! +In one swift movement, Tokarev ducks out of cover and returns fire, running in the opposite direction from the power lines.
-NPC-Soldier(0)<Speaker>Боец спецназа 1</Speaker>||:Don't let it get away!
-NPC-Soldier(0)<Speaker>Боец спецназа 2</Speaker>||:Open fire!
-TT33(0)<Speaker>Tokarev</Speaker>||:... 
-()||<SE1>AVG_Gunfire</SE1>:Tokarev uses the last of her ammo to drive the enemy back, then rolls backward behind a door. +But before Tokarev can hit the ground, a grenade is there waiting for her.
-()||<SE1>AVG_Explo_Close</SE1>:Kaboom!
-TT33(0)<Speaker>Tokarev</Speaker>||:Urgh... 
-()||:The shockwave distorts her vision. Tokarev has no time to assess her body's condition. All she can do is make a mad dash in the opposite direction from the power conduit... 
-TT33(0)<Speaker>Tokarev</Speaker>||:<color=#A9A9A9>I need to buy as much time as I can for Miss Helian... </color> +<color=#A9A9A9>I mustn't waste their sacrifice... </color>
-NPC-Soldier(0)<Speaker>Боец спецназа 1</Speaker>||:Look out, the target's still moving!
-NPC-Soldier(0)<Speaker>Боец спецназа 2</Speaker>||:Step aside, I'll throw another!
-()||<SE1>AVG_Explo_Close</SE1>:Kaboom! +A searing explosion goes off behind Tokarev, throwing her to the ground and sending her skidding for quite some distance. +The enemy is hot on her heels, like starving wolves that have scented blood.
-NPC-Soldier(0)<Speaker>Боец спецназа 1</Speaker>||:This Doll... 
-NPC-Soldier(0)<Speaker>Боец спецназа 2</Speaker>||:Look out, she's got a gun!
-()||<SE2>Gunfight</SE2>:Bangbang! +Through her blurry vision, Tokarev sees something fly from her body. +She strains to focus her eyes on it and realizes that it was her gun arm.
-()||<黑屏1>:Eternal night is about to descend, weighing down on her eyelids. It feels like it will crush her completely in the next moment.
-()<Speaker>Tokarev</Speaker>||<黑屏2><BIN>9</BIN><BGM>BGM_Empty</BGM>:Everyone, I'm coming for you... 
-()||<SE1>AVG_Punch_Hit</SE1><黑屏1>:Suddenly, an ice-cold hand whips through the darkness and slaps her cheek.
-()||<睁眼><BIN>15</BIN>:Tokarev raises her heavy eyelids and sees PPK with a sadistic smile on her face.
-TT33(0)<Speaker>Tokarev</Speaker>||:PPK... 
-PPK(0)<Speaker>PPK</Speaker>||<BGM>GF_21summer_avg_Demon</BGM>:Get up, we're all watching you from behind.
-TT33(0)<Speaker>Tokarev</Speaker>||:You guys... 
-()||:PPK vanishes into the air. +Tokarev stands up again and stumbles forward, as though in search of the light
-NPC-Soldier(0)<Speaker>Боец спецназа 1</Speaker>||:What kind of monster is this?!
-()||<SE2>Gunfight</SE2>:Bangbangbang! +Her leg gives way under her. Tokarev's body goes limp, and she falls forward once again onto the hard floor. +The darkness before her eyes swirls wildly, and in the middle of it is Tokarev's giddy neural cloud.
-NPC-Soldier(0)<Speaker>Боец спецназа 2</Speaker>||:Don't get close. These Dolls are very good at close combat. Finish her off with a grenade.
-()||<黑屏1>:Tokarev can feel the enemy's footprints echoing through her chest through the icy floor. +At this critical moment, Tokarev's neural cloud makes her recall something utterly unimportant. +It feels like being blindfolded in the middle of an intense standoff.
-()||<黑屏2><回忆><BIN>9</BIN>:...Somewhat earlier this evening, while they were looking for some important supplies in the warehouse.
-mp443(0)<Speaker>MP-443</Speaker>||:Wow, I can't believe I actually put this souvenir here.
-TT33(0)<Speaker>Tokarev</Speaker>||:What's this?
-mp443(0)<Speaker>MP-443</Speaker>||:It's the remains of a bionic dog.
-PPK(0)<Speaker>PPK</Speaker>||:Why would you collect that?
-mp443(0)<Speaker>MP-443</Speaker>||:Hey, this dog made the news! +It threw itself on a bomb that was about to explode to save its master.
-TT33(0)<Speaker>Tokarev</Speaker>||:So it's a symbol of loyalty.
-mp443(0)<Speaker>MP-443</Speaker>||:Nonono, I didn't collect it for such a lame reason. +I collected it to remind myself that as Dolls, our entire body is a weapon. +Even if we lose our weapons and ammo one day, we still have our bodies. I hope I'll remember that and have the courage to fight to the bitter end.
-WelrodMod(0)<Speaker>Welrod MkII</Speaker>||<黑屏1>:Well said, MP-443!
-()||<黑屏2><BIN>15</BIN><关闭蒙版>:Tokarev is brought back to reality by a round of applause. +As Tokarev turns her head, she sees a heavily-wounded Welrod walk among the enemies, standing where one of them is taking out a grenade. +The enemy's silhouette and Welrod slowly overlap.
-TT33(0)<Speaker>Tokarev</Speaker>||:Welrod... 
-()||:Her vision is blurred by tears.
-WelrodMod(0)<Speaker>Welrod MkII</Speaker>||:"Do not go gentle into that good night."
-TT33(0)<Speaker>Tokarev</Speaker>||:"​​Old age should burn and rave at close of day;"
-()||:All Tokarev can see now is Welrod. +She forgets the enemy, forgets the shellfire, and forgets herself.
-WelrodMod(0)<Speaker>Welrod MkII</Speaker>||:"Rage."
-()||:The only thing left in her neural cloud is a final directive— +Run. +<size=40>RUN!</size> +<size=50>RUN FORWARD!</size>
-()<Speaker>MP-443</Speaker>||:As Dolls, our entire body is a weapon.
-()<Speaker>PPK</Speaker>||:This is as far as I can go with you.
-()<Speaker>Ribeyrolles</Speaker>||:Leave it to me... 
-TT33(0)<Speaker>Tokarev</Speaker>||<震屏>:<size=50>HAAAAARGHHHH!</size>
-()||<SE1>RunStep</SE1>:The sudden, bestial cry stuns the Spetsnaz troopers, and Tokarev breaks into a mad sprint, like some kind of monster. +She's getting closer to Welrod, and in the next moment, Tokarev embraces Welrod— +She hears Welrod's cry echo out to the edges of the sky.
-()<Speaker>Welrod MkII</Speaker>||:<size=50>RAGE AGAINST THE DYING OF THE LIGHT!!!</size>
-()<Speaker>Tokarev</Speaker>||:<size=50>EEEYAAAAHHH!!!</size>
-()||<黑屏1>:Tokarev lunges at the enemy who is pulling out the pin of his grenade... 
-()||<黑屏2><SE1>AVG_Explo_Close</SE1><BIN>9</BIN><黑屏1><BGM>BGM_Empty</BGM>:Kaboom!
-()||<黑屏2><BIN>412</BIN><SE1>AVG_20Winter_Open_Light</SE1>:Click. The secretary turns on the light switch.
-()<Speaker>Секретарь</Speaker>||<BGM>BGM_Sneak</BGM>:Director? Why were your lights off?
-NPC-Zielinski(0)<Speaker>Зелинский</Speaker>||:I was looking at the map.
-()||:Zelinsky turns off the holographic map he was studying and looks at the secretary who has just entered the room.
-NPC-Zielinski(0)<Speaker>Зелинский</Speaker>||:Any news?
-NPC-Zielinski(0)<Speaker>Секретарь</Speaker><同时置暗>||:Yes, we've eliminated some of our forces from suspicion of treachery. They can be transferred any time.
-NPC-Zielinski(0)<Speaker>Зелинский</Speaker>||:Have they sorted out their mess ?
-NPC-Zielinski(0)<Speaker>Секретарь</Speaker><同时置暗>||:Yes, and we've found the reason for it. +The MOD hub systems were disrupted and someone was sending many false commands from the inside. +Most of our units ended up moving out because of this misinformation. +Right now, some of our bases have successfully regained system control privileges and are starting to work off-grid.
-NPC-Zielinski(0)<Speaker>Зелинский</Speaker>||:This is ridiculous... The Military's systems are about as hardened as papier-mache. +Still, that proves there are many problems within our ranks. +Fortunately, we still hold the initiative, for the most part.
-()||:Zelinsky shakes his head and rises from his chair.
-NPC-Zielinski(0)<Speaker>Зелинский</Speaker>||:Report this to the brass.
-NPC-Zielinski(0)<Speaker>Секретарь</Speaker><同时置暗>||:Yes, sir.
-()||:Zelinsky sits back down and turns the map on again, staring at it with an intense look on his face.
-NPC-Zielinski(0)<Speaker>Зелинский</Speaker>||<黑屏1>:A storm is coming... 
-()||<黑屏2><BIN>47</BIN><SE1>AVG_Gunfire</SE1><BGM>BGM_Empty</BGM>:Bangbangbang! +Boom! +Kaboom! +The endless stream of enemy fire has Helian and the others in dire straits. They are defending the elevator landing, barely holding on as they wait for the power to come back.
-NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Tokarev!
-NPC-Persica(3)<Speaker>Персика</Speaker>||:Our comms are cut, we can't contact them!
-()||<SE1>AVG_Explo_Close</SE1><火花><BGM>GF_21summer_avg_Demon</BGM>:Kaboom! +The enemy isn't making rash advances. Instead, they're planning to flush them out with their heavy guns. +The baptism of shellfire stirs the flames around the Dolls to burn hotter, and thick smoke is drifting everywhere.
-NPC-Persica(3)<Speaker>Персика</Speaker>||:Do something! At this rate, my lab instruments will be done for!
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Thompson, assemble a defense line. Keep the enemy away.
-M1928A1(0)<Speaker>Thompson</Speaker>||:Yes, sir!
-NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Mr. Kryuger... 
-()||:A heavily-wounded Kryuger leans against the wall beside Helian, his face ashen.
-NPC-Helian(1)<Speaker>Хелиан</Speaker>||:Please hang on, Mr. Kryuger.
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Don't cry, Helian. Today should have been a happy one.
-NPC-Helian(1)<Speaker>Хелиан</Speaker>||:What do you mean happy? It's a terrible day... 
-()||:Kryuger's hand trembles as he raises it and feels around inside his coat.
-NPC-Helian(0)<Speaker>Хелиан</Speaker>||:What are you looking for? I'll help you find it.
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:No. If nothing else, I must give this one thing to you in person.
-()||<SE1>AVG_20Winter_Book</SE1>:Kryuger hands a bloodstained envelope to Helian. +When she opens it, she sees a plain, ordinary notice inside.
-NPC-Helian(0)<Speaker>Хелиан</Speaker>||:"Dear Miss Helian," +"We are very pleased to inform you that Griffin & Kryuger PMC has decided to officially hire you as a permanent employee." +"Your employment starts from today, until forever." +This is... 
-NPC-Helian(0);NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:As long as our base still exists, we will protect you forever. +That way, you won't have to force yourself to go to mixers or whatever. +You will always have a place you can turn to.
-NPC-Helian(0)<Speaker>Хелиан</Speaker>;NPC-Kyruger(0)||:... 
-NPC-Helian(1)<Speaker>Хелиан</Speaker>||:I thought you hated words like "always" and "forever". You even scolded me for saying "always" when I first started my job.
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||<黑屏1>:Haha... 
-()<Speaker>Хелиан</Speaker>||<黑屏2><回忆><BIN>9</BIN>:Good morning, Mr. Kryuger. I am Helian. I will be your adjutant starting from today.
-()<Speaker>Крюгер</Speaker>||:Good. I hope you'll be worthy of my trust.
-()<Speaker>Хелиан</Speaker>||:You can always trust me, Mr. Kryuger.
-()<Speaker>Крюгер</Speaker>||<黑屏1>:Hey, newbie. Don't use words like "always" or "forever" so casually.
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||<黑屏2><关闭蒙版><BIN>47</BIN>:You proved yourself to me through your actions. +And you taught me that "forever" isn't a measurement of time, but—
-()||:Kryuger points wordlessly at his heart.
-NPC-Helian(0)<Speaker>Хелиан</Speaker>||:... 
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:This might be a really bad time for it, but I still want to tell you this. +Happy 10th work anniversary, Helian. +We were going to give you a surprise, but it got ruined.
-NPC-Helian(1)<Speaker>Хелиан</Speaker>||:Mr. Kryuger... Everyone... 
-()||:Helian looks in surprise at the Dolls around her.
-NTW20Mod(0)<Speaker>NTW-20</Speaker>||:Sorry, Miss Helian, the cake's a mess now... 
-M1928A1(0)<Speaker>Thompson</Speaker>||:We spent all night setting things up, but the bastards blew it all to hell!
-NPC-Helian(1)<Speaker>Хелиан</Speaker>||:Thank you... +I'm happy to be able to spend my last moments with you... 
-()||:As she hears the enemy clearing the passage of burning debris, Helian knows it's only a matter of time before they reach this place. Her tears roll down her soot-streaked cheeks.
-NPC-Helian(0)<Speaker>Хелиан</Speaker>||:... +If today is my last day... 
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Then we'll fight to the very end.
-NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Mr. Kryuger... 
-()||:Kryuger struggles to get to his feet, but the wounds on his back are too severe. Every attempt he makes to stand up only serves to open them up more.
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:We haven't lost yet.
-NPC-Helian(0)<Speaker>Хелиан</Speaker>||:... 
-NPC-Persica(1)<Speaker>Персика</Speaker>||:Kryuger, don't move anymore... 
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:No, we can't just give up like this.
-()||:Helian helps support Kryuger, hoping to lay him down in a position which is better for his wounds. +Kryuger stubbornly tries to hoist himself up, and his repeated attempts to stand cause fresh blood to flow down Helian's arms.
-NPC-Helian(1)<Speaker>Хелиан</Speaker>||:Please... Mr. Kryuger... 
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Up!
-()||<BGM>BGM_Empty</BGM><SE1>AVG_Water_Drip</SE1>:Helian's head droops down, and her tears splash on the floor.
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||<SE1>AVG_Fighter_Passby</SE1>:Helian... 
-()||:Kryuger sits back up on the ground and sighs heavily. +The Dolls gather around in a group hug. No words are said.
-()||:Kaboom! +The ground trembles like a rocking cradle amidst the constant bombardments.
-M1928A1(0)<Speaker>Thompson</Speaker>||:Those are bombers... 
-()||<BIN>46</BIN>:Whoosh... The emergency power comes back on and the lifts can be used.
-NPC-Helian(0)<Speaker>Хелиан</Speaker>||<BGM>GF_21summer_battle_4</BGM>:They...They did it... +Tokarev? MP-443? PPK? Ribeyrolles?
-()||:On the tactical tablet, the pings which represent them are dark.
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Don't let their sacrifice go to waste. We must carry on.
-NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Let's fall back to Basement 3 and get you bandaged.
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:No, the tables have turned for us.
-NPC-Helian(0)<Speaker>Хелиан</Speaker>||:What?!
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Didn't you hear that? Those were bomber planes! +Our surface structures have all been destroyed. The only ones who would launch bombers are our reinforcements.
-NPC-Helian(0)<Speaker>Хелиан</Speaker>||:And if they're not, then we're all finished. We have no way to make a comeback from this... 
-NPC-Persica(0)<Speaker>Персика</Speaker>||:Yeah, keep fighting. I've been running all night, I can't move anymore... +If they really are reinforcements, remember to come down and get me.
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:So, what's your decision?
-NPC-Helian(0)<Speaker>Хелиан</Speaker>||:... +I decide to trust you, Mr. Kryuger.
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Activate the AR Team Dummies, Persica. But if you don't follow us, I can't guarantee they'll still be usable after this.
-NPC-Persica(1)<Speaker>Персика</Speaker>||:What? No way! I'll control them!
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||<黑点1>:Everyone, listen up! Head upwards and fight our way out! Our reinforcements have arrived!
+NPC-Soldier(0)<Speaker>Боец спецназа 1</Speaker>||<BGM>10082</BGM>:Вон она!
+()||<SE2>Gunfight</SE2>:Тра-та-та-та! +Tokarev кувырком уходит за угол, пули свистят у самого уха.
+NPC-Soldier(0)<Speaker>Боец спецназа 2</Speaker>||:Гранату! Выкури её и открывай огонь!
+TT33(0)<Speaker>Tokarev</Speaker>||:<color=#A9A9A9>Чёрт... Если они швырнут взрывчатку сюда, питание снова может вырубиться... </color> +<color=#A9A9A9>Мисс Хелиан и остальные ни за что не стащат все эти тяжёлые серверы по лестнице... </color> +<color=#A9A9A9>Надо увести их отсюда. </color>
+()||<SE1>AVG_pistol_finalshot_n</SE1><SE1>RunStep</SE1>:Бах! +Одним рывком Tokarev выскакивает из укрытия, отвечает огнём и бежит в сторону, противоположную силовым линиям.
+NPC-Soldier(0)<Speaker>Боец спецназа 1</Speaker>||:Не дай ей уйти!
+NPC-Soldier(0)<Speaker>Боец спецназа 2</Speaker>||:Огонь!
+TT33(0)<Speaker>Tokarev</Speaker>||:...
+()||<SE1>AVG_Gunfire</SE1>:Tokarev расстреливает последние патроны, отбрасывая врага назад, и кувырком откатывается за дверь. +Но не успевает она коснуться земли, как её уже ждёт граната.
+()||<SE1>AVG_Explo_Close</SE1>:Бабах!
+TT33(0)<Speaker>Tokarev</Speaker>||:Угх...
+()||:Ударная волна искажает зрение. Tokarev некогда оценивать состояние своего тела. Всё, что она может — это рвануть сломя голову в сторону, противоположную силовому кабелю...
+TT33(0)<Speaker>Tokarev</Speaker>||:<color=#A9A9A9>Надо выиграть для мисс Хелиан столько времени, сколько смогу... </color> +<color=#A9A9A9>Я не имею права разбазарить их жертву... </color>
+NPC-Soldier(0)<Speaker>Боец спецназа 1</Speaker>||:Осторожно, цель ещё двигается!
+NPC-Soldier(0)<Speaker>Боец спецназа 2</Speaker>||:Отойди, я ещё одну кину!
+()||<SE1>AVG_Explo_Close</SE1>:Бабах! +Позади Tokarev гремит обжигающий взрыв, швыряя её на землю и протаскивая по полу не один метр. +Враг наступает ей на пятки, как голодные волки, почуявшие кровь.
+NPC-Soldier(0)<Speaker>Боец спецназа 1</Speaker>||:Эта Кукла...
+NPC-Soldier(0)<Speaker>Боец спецназа 2</Speaker>||:Осторожно, у неё ствол!
+()||<SE2>Gunfight</SE2>:Бах-бах! +Сквозь мутное зрение Tokarev видит, как от её тела что-то отлетает. +Она изо всех сил пытается сфокусировать взгляд и понимает — это её рука с оружием.
+()||<黑屏1>:Вечная ночь вот-вот опустится, наваливаясь на её веки. Кажется, ещё мгновение — и она раздавит её целиком.
+()<Speaker>Tokarev</Speaker>||<黑屏2><BIN>9</BIN><BGM>BGM_Empty</BGM>:Все, я иду к вам...
+()||<SE1>AVG_Punch_Hit</SE1><黑屏1>:Внезапно ледяная рука рассекает темноту и хлещет её по щеке.
+()||<睁眼><BIN>15</BIN>:Tokarev с трудом поднимает тяжёлые веки и видит PPK с садистской ухмылкой на лице.
+TT33(0)<Speaker>Tokarev</Speaker>||:PPK...
+PPK(0)<Speaker>PPK</Speaker>||<BGM>GF_21summer_avg_Demon</BGM>:Вставай, мы все смотрим на тебя со спины.
+TT33(0)<Speaker>Tokarev</Speaker>||:Вы, девчата...
+()||:PPK растворяется в воздухе. +Tokarev снова поднимается и, спотыкаясь, идёт вперёд, словно в поисках света
+NPC-Soldier(0)<Speaker>Боец спецназа 1</Speaker>||:Что это за монстр?!
+()||<SE2>Gunfight</SE2>:Тра-та-та-та! +Нога подводит её. Тело Tokarev обмякает, и она снова падает лицом вниз на твёрдый пол. +Темнота перед глазами бешено кружится, а посреди неё — затуманенное нейрооблако Tokarev.
+NPC-Soldier(0)<Speaker>Боец спецназа 2</Speaker>||:Не подходи. Эти Куклы мастера ближнего боя. Добей её гранатой.
+()||<黑屏1>:Tokarev чувствует, как шаги врага отдаются в её груди через ледяной пол. +В этот критический момент нейрооблако Tokarev заставляет её вспомнить какую-то совершенно неважную вещь. +Словно ей завязали глаза посреди напряжённого противостояния.
+()||<黑屏2><回忆><BIN>9</BIN>:...Чуть раньше этим вечером, когда они искали в складе важные припасы.
+mp443(0)<Speaker>MP-443</Speaker>||:Ого, не верится, что я и правда притащила сюда этот сувенир.
+TT33(0)<Speaker>Tokarev</Speaker>||:Что это?
+mp443(0)<Speaker>MP-443</Speaker>||:Останки бионической собаки.
+PPK(0)<Speaker>PPK</Speaker>||:Зачем ты это собираешь?
+mp443(0)<Speaker>MP-443</Speaker>||:Эй, эта собака в новости попала! +Она бросилась на готовую рвануть бомбу, чтобы спасти хозяина.
+TT33(0)<Speaker>Tokarev</Speaker>||:Значит, это символ верности.
+mp443(0)<Speaker>MP-443</Speaker>||:Не-не-не, я собирала это не ради такой дурацкой причины. +Я собирала это, чтобы напоминать себе: мы, Куклы, всем своим телом — оружие. +Даже если однажды мы лишимся оружия и патронов, у нас останутся наши тела. Надеюсь, я это запомню и наберусь смелости драться до самого конца.
+WelrodMod(0)<Speaker>Welrod MkII</Speaker>||<黑屏1>:Хорошо сказано, MP-443!
+()||<黑屏2><BIN>15</BIN><关闭蒙版>:Tokarev возвращается в реальность под аплодисменты. +Повернув голову, Tokarev видит тяжело раненную Welrod, идущую среди врагов, — она стоит там, где один из них достаёт гранату. +Силуэт врага и Welrod медленно накладываются друг на друга.
+TT33(0)<Speaker>Tokarev</Speaker>||:Welrod...
+()||:Слёзы размывают её зрение.
+WelrodMod(0)<Speaker>Welrod MkII</Speaker>||:"Не уходи покорно в эту добрую ночь."
+TT33(0)<Speaker>Tokarev</Speaker>||:"Старость должна пылать и бушевать на исходе дня;"
+()||:Сейчас Tokarev видит только Welrod. +Она забывает врага, забывает обстрел и забывает себя.
+WelrodMod(0)<Speaker>Welrod MkII</Speaker>||:"Ярость."
+()||:В её нейронной сети осталась лишь последняя директива — +Беги. +<size=40>БЕГИ!</size> +<size=50>БЕГИ ВПЕРЁД!</size>
+()<Speaker>MP-443</Speaker>||:Мы — Куклы. Всё наше тело — оружие.
+()<Speaker>PPK</Speaker>||:Дальше я с тобой не пойду.
+()<Speaker>Ribeyrolles</Speaker>||:Предоставь это мне...
+TT33(0)<Speaker>Tokarev</Speaker>||<震屏>:<size=50>А-А-А-А-А-А-А!</size>
+()||<SE1>RunStep</SE1>:Внезапный звериный вопль оглушает спецназовцев, и Токарев срывается в безумный спринт, словно какая-то тварь. +Она всё ближе к Велрод, и в следующее мгновение Токарев сжимает Велрод в объятиях — +Крик Велрод разносится до самого края неба.
+()<Speaker>Welrod MkII</Speaker>||:<size=50>ЯРОСТЬ ПРОТИВ УГАСАЮЩЕГО СВЕТА!!!</size>
+()<Speaker>Tokarev</Speaker>||:<size=50>Э-Э-Э-Й-А-А-А-А-А!!!</size>
+()||<黑屏1>:Токарев бросается на врага, который выдёргивает чеку гранаты...
+()||<黑屏2><SE1>AVG_Explo_Close</SE1><BIN>9</BIN><黑屏1><BGM>BGM_Empty</BGM>:Бабах!
+()||<黑屏2><BIN>412</BIN><SE1>AVG_20Winter_Open_Light</SE1>:Щёлк. Секретарь включает свет.
+()<Speaker>Секретарь</Speaker>||<BGM>BGM_Sneak</BGM>:Директор? Почему у тебя свет выключен?
+NPC-Zielinski(0)<Speaker>Зелинский</Speaker>||:Карту разглядывал.
+()||:Зелинский гасит голографическую карту, которую изучал, и смотрит на только что вошедшего секретаря.
+NPC-Zielinski(0)<Speaker>Зелинский</Speaker>||:Есть новости?
+NPC-Zielinski(0)<Speaker>Секретарь</Speaker><同时置暗>||:Да. Мы отстранили часть личного состава по подозрению в измене. Их можно перебросить в любой момент.
+NPC-Zielinski(0)<Speaker>Зелинский</Speaker>||:Они там разгребли свой бардак?
+NPC-Zielinski(0)<Speaker>Секретарь</Speaker><同时置暗>||:Да, и мы выяснили причину. +Системы узла МО были взломаны, и кто-то изнутри слал массу ложных команд. +Большинство наших частей снялось с мест из-за этой дезинформации. +Сейчас часть баз уже вернула права управления системами и начинает работать автономно.
+NPC-Zielinski(0)<Speaker>Зелинский</Speaker>||:Это абсурд... Системы военных закалены не крепче папье-маше. +Но это доказывает, что в наших рядах полно проблем. +К счастью, инициатива в основном всё ещё у нас.
+()||:Зелинский качает головой и поднимается из кресла.
+NPC-Zielinski(0)<Speaker>Зелинский</Speaker>||:Доложи это начальству.
+NPC-Zielinski(0)<Speaker>Секретарь</Speaker><同时置暗>||:Есть, сэр.
+()||:Зелинский садится обратно и снова включает карту, вперив в неё тяжёлый взгляд.
+NPC-Zielinski(0)<Speaker>Зелинский</Speaker>||<黑屏1>:Буря идёт...
+()||<黑屏2><BIN>47</BIN><SE1>AVG_Gunfire</SE1><BGM>BGM_Empty</BGM>:Тра-та-та! +Бум! +Бабах! +Бесконечный поток вражеского огня загнал Хелиан и остальных в отчаянное положение. Они держат площадку у лифта, едва цепляясь, и ждут, когда вернётся питание.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Токарев!
+NPC-Persica(3)<Speaker>Персика</Speaker>||:Связь обрезана, до них не достучаться!
+()||<SE1>AVG_Explo_Close</SE1><火花><BGM>GF_21summer_avg_Demon</BGM>:Бабах! +Враг не лезет сломя голову. Он собирается выкурить их тяжёлыми орудиями. +Огневой вал раздувает пламя вокруг Кукол, и густой дым стелется повсюду.
+NPC-Persica(3)<Speaker>Персика</Speaker>||:Делай что-нибудь! Такими темпами моё лабораторное оборудование к чёрту пойдёт!
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Томпсон, строй линию обороны. Не подпускай врага.
+M1928A1(0)<Speaker>Thompson</Speaker>||:Есть, сэр!
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Господин Крюгер...
+()||:Тяжело раненный Крюгер прислоняется к стене рядом с Хелиан, лицо пепельное.
+NPC-Helian(1)<Speaker>Хелиан</Speaker>||:Держись, господин Крюгер.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Не плачь, Хелиан. Сегодня должен был быть счастливый день.
+NPC-Helian(1)<Speaker>Хелиан</Speaker>||:Какой счастливый? Это ужасный день...
+()||:Рука Крюгера дрожит, он поднимает её и шарит внутри пальто.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Что ты ищешь? Я помогу найти.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Нет. Это я должен отдать тебе лично, чего бы мне это ни стоило.
+()||<SE1>AVG_20Winter_Book</SE1>:Крюгер протягивает Хелиан окровавленный конверт. +Она вскрывает его и видит внутри обычную, ничем не примечательную бумагу.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:"Уважаемая мисс Хелиан," +"С радостью сообщаем, что ЧВК Грифон и Крюгер приняла решение официально нанять вас на постоянную должность." +"Ваш срок работы начинается с сегодняшнего дня и длится вечно." +Это...
+NPC-Helian(0);NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Пока наша база существует, мы будем защищать тебя вечно. +Так что не придётся тебе силком таскаться по всяким вечеринкам знакомств. +У тебя всегда будет место, куда можно вернуться.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>;NPC-Kyruger(0)||:...
+NPC-Helian(1)<Speaker>Хелиан</Speaker>||:Я думала, ты ненавидишь слова вроде "всегда" и "вечно". Ты даже отчитал меня за "всегда", когда я только начала работать.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||<黑屏1>:Ха-ха...
+()<Speaker>Хелиан</Speaker>||<黑屏2><回忆><BIN>9</BIN>:Доброе утро, господин Крюгер. Я Хелиан. С сегодняшнего дня я ваш адъютант.
+()<Speaker>Крюгер</Speaker>||:Хорошо. Надеюсь, ты оправдаешь моё доверие.
+()<Speaker>Хелиан</Speaker>||:Вы всегда можете мне доверять, господин Крюгер.
+()<Speaker>Крюгер</Speaker>||<黑屏1>:Эй, новичок. Не бросайся словами вроде "всегда" или "вечно".
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||<黑屏2><关闭蒙版><BIN>47</BIN>:Ты доказала мне себя делами. +И научила меня, что "вечно" — это не мера времени, а—
+()||:Крюгер молча указывает на своё сердце.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:...
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Может, момент совсем неподходящий, но я всё равно хочу тебе это сказать. +С десятой годовщиной работы, Хелиан. +Мы хотели устроить тебе сюрприз, но всё пошло прахом.
+NPC-Helian(1)<Speaker>Хелиан</Speaker>||:Господин Крюгер... Все вы...
+()||:Хелиан удивлённо смотрит на Кукол вокруг себя.
+NTW20Mod(0)<Speaker>NTW-20</Speaker>||:Простите, мисс Хелиан, торт теперь раздавлен...
+M1928A1(0)<Speaker>Thompson</Speaker>||:Мы всю ночь всё готовили, а эти ублюдки всё разнесли к чертям!
+NPC-Helian(1)<Speaker>Хелиан</Speaker>||:Спасибо... +Я рада, что могу провести последние мгновения с вами...
+()||:Слыша, как враг расчищает проход от горящих обломков, Хелиан понимает — до этого места они доберутся с минуты на минуту. Слёзы катятся по её перепачканным сажей щекам.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:... +Если сегодня мой последний день...
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Значит, будем драться до самого конца.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Господин Крюгер...
+()||:Крюгер пытается подняться на ноги, но раны на спине слишком тяжёлые. Каждая попытка встать лишь сильнее их разрывает.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Мы ещё не проиграли.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:...
+NPC-Persica(1)<Speaker>Персика</Speaker>||:Крюгер, не двигайся больше...
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Нет, нельзя вот так просто сдаваться.
+()||:Хелиан помогает поддержать Крюгера, надеясь уложить его так, чтобы не тревожить раны. +Крюгер упрямо пытается подняться, и от этих попыток свежая кровь течёт по рукам Хелиан.
+NPC-Helian(1)<Speaker>Хелиан</Speaker>||:Пожалуйста... господин Крюгер...
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Вверх!
+()||<BGM>BGM_Empty</BGM><SE1>AVG_Water_Drip</SE1>:Голова Хелиан опускается, и её слёзы капают на пол.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||<SE1>AVG_Fighter_Passby</SE1>:Хелиан...
+()||:Крюгер снова садится на землю и тяжело вздыхает. +Куклы сбиваются в кучу и обнимаются. Ни слова не сказано.
+()||:Бабах! +Земля дрожит, как колыбель, под нескончаемыми обстрелами.
+M1928A1(0)<Speaker>Thompson</Speaker>||:Это бомбардировщики...
+()||<BIN>46</BIN>:Вжух... Аварийное питание возвращается, и лифты снова работают.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||<BGM>GF_21summer_battle_4</BGM>:Они... они справились... +Токарев? МП-443? ППК? Рибейроль?
+()||:На тактическом планшете метки, обозначающие их, погасли.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Не дай их жертве пропасть зря. Мы должны идти дальше.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Отступим на третий подземный уровень, и я тебя перевяжу.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Нет, расклад изменился в нашу пользу.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Что?!
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Ты разве не слышала? Это были бомбардировщики! +Все наши наземные сооружения уничтожены. Бомбардировщики могли прислать только наши подкрепления.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:А если это не они, то нам всем конец. Переломить ход боя нам уже нечем...
+NPC-Persica(0)<Speaker>Персика</Speaker>||:Ага, давай, воюй дальше. Я всю ночь бегала, больше не могу двигаться... +Если это правда подкрепление, не забудьте спуститься и вытащить меня.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Ну, каково твоё решение?
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:... +Я решаю довериться тебе, господин Крюгер.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Активируй дублёров Команды AR, Персика. Но если не пойдёшь за нами, я не гарантирую, что после этого они останутся пригодны.
+NPC-Persica(1)<Speaker>Персика</Speaker>||:Что? Да ни за что! Я сама ими управлю!
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||<黑点1>:Всем слушать сюда! Двигаемся наверх и пробиваемся наружу! Подкрепление прибыло!
