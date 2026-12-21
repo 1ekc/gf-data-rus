@@ -1,145 +1,145 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()||<黑屏2><BIN>313</BIN><边框>2</边框><BGM>GF_21winter_avg_nightbar</BGM>:...Tranquil music starts playing in the background. +When I come to my senses, I find myself sitting at a table in a bar. +A glass of ginger ale is pushed towards me, leaving a trail of water on the table.
-NPC-Ange(7)<Speaker>Анжелия</Speaker>||<边框>2</边框>:This one is on me.
-NPC-Ange(7)<Speaker>Командир</Speaker><同时置暗>||<边框>2</边框>:Ange!
-NPC-Ange(7)<Speaker>Анжелия</Speaker>||<边框>2</边框>:Hm?
-()||<SE1>AVG_20Winter_Cheers</SE1><边框>2</边框>:Ange swirls her amber-colored whiskey around. The ice cubes knock against the glass, producing a tinkling sound.
-()<Speaker>Командир</Speaker>||<边框>2</边框>:I'm so glad you're alright... +Also, I found the real Morridow.
-NPC-Ange(7)<Speaker>Анжелия</Speaker>||<边框>2</边框>:Yeah?
-()||<边框>2</边框>:Ange shrugs indifferently. She gets to her feet and places some cash under her empty glass to foot the bill and tips.
-()<Speaker>Командир</Speaker>||<边框>2</边框>:Where are you going?
-NPC-Ange(7)<Speaker>Анжелия</Speaker>||<边框>2</边框>:... 
-()||<SE1>Select</SE1><边框>2</边框>:Ange ignores my question. She draws her pistol from her belt and points it at me.
-()<Speaker>Командир</Speaker>||<边框>2</边框>:Ange?
-NPC-Ange(7)<Speaker>Анжелия</Speaker><GradientHide>4</GradientHide>||<BGM>BGM_Empty</BGM><边框>2</边框><黑屏1>:Not everything you see is real. Don't rely on your eyes too much, Commander.
-()<Speaker>Командир</Speaker>||<黑屏2><BIN>9</BIN>:What?
-()||<SE1>AVG_pistol_finalshot_n</SE1><黑屏1><CGDelay>2</CGDelay>:Bang!
-()||<睁眼><BIN>160</BIN><边框>2</边框><BGM>GF_Swim_Marnie</BGM>:... Clutching at my chest in fright, I bolt right up in bed.
-()<Speaker>Командир</Speaker>||<边框>2</边框>:I... Where am I?
-NPC-Kalin(1)<Speaker>Калина</Speaker>||<边框>2</边框>:You're awake, Commander.
-NPC-Kalin(1)<Speaker>Командир</Speaker><同时置暗>||<边框>2</边框>:Kalina?
-()||<边框>2</边框>:Kalina is sitting next to me. She looks a little haggard, but she seems to be in good spirits otherwise.
-()<Speaker>Командир</Speaker>||<边框>2</边框>:Have you recovered? What did the doctor say?
-NPC-Kalin(8)<Speaker>Калина</Speaker>||<边框>2</边框>:I'm all good! I don't need to be hospitalized anymore. I'm being discharged today!
-()||<边框>2</边框>:Kalina is packing her bags with a cheerful smile. The flowers on the bedside table are in full bloom.
-()<Speaker>Командир</Speaker>||<边框>2</边框>:Has the doctor really given you permission to go home?
-NPC-Kalin(3)<Speaker>Калина</Speaker>||<边框>2</边框>:The hospital bill is too much to bear. Just looking at it broke my heart.
-NPC-Kalin(3)<Speaker>Командир</Speaker><同时置暗>||<边框>2</边框>:YOUR heart? It's my card they swiped... 
-NPC-Kalin(7)<Speaker>Калина</Speaker>||<边框>2</边框>:Now that I'm out of the hospital, you won't have to run around searching for medicine for me.
-()||<黑屏1><边框>2</边框>:Kalina suddenly straightens up and looks me right in the eye.
-()<Speaker>Калина</Speaker>||<黑屏2><BIN>9</BIN><BGM>BGM_Empty</BGM>:I've been waiting for you to visit me at the hospital every single day, but you never came.
-()<Speaker>Командир</Speaker>||:I'm sorry, Kalina. I... 
-()||:I look away in guilt and suddenly notice that the flowers on the bedside table are now withered. +Thud! +Kalina has lost consciousness and collapsed on the floor.
-()<Speaker>Командир</Speaker>||:Kalin! Kalin! +Are you alright?! Wake up! +Where's the doctor?! Doctor!
-()||<SE1>AVG_Door_Hit</SE1><黑屏1>:I fling open the door of the ward.
-()<Speaker>Командир</Speaker>||<BIN>398</BIN><黑屏2><BGM>m_avg_labyrinth</BGM><边框>2</边框>:Doctor! Is the doctor—
-()||<边框>2</边框><common_effect>%%code=CJX_xm_yan%%</common_effect>:I expect to find a corridor outside the door, but all I see is fire and smoke.
-()<Speaker>Командир</Speaker>||<边框>2</边框>:What the hell...? What's going on? +The Dolls... Where are all the Dolls?
-()<Speaker>???</Speaker>||<边框>2</边框>:Commander... We... +We're right here... 
-()||<边框>2</边框>:A completely disfigured Doll stumbles toward me. I reach out to catch her before she falls... 
-()<Speaker>Командир</Speaker>||<边框>2</边框><闪屏><duration>10</duration><rate>20</rate><delay>30</delay><CG>393,394,419,398</CG></闪屏>:Is this...The base?
-()<Speaker>???</Speaker>||<边框>2</边框>:Save us... 
-()||<边框>2</边框>:The Dolls collapse into my arms. I can feel her body disintegrating rapidly. +I hold her tighter without thinking, but no matter how hard I try, I cannot stop her from fading away.
-()<Speaker>Командир</Speaker>||<边框>2</边框>:Who are you? What on earth happened to the base?!
-()||<黑屏1><边框>2</边框>:She doesn't answer. Soon, her dying embers slip through my fingers. +Trembling all over, I look down. The ground is covered in ashes... 
-AR15Mod(0)<Speaker>ST AR-15</Speaker>||<睁眼><BIN>357</BIN><BGM>BGM_Empty</BGM><关闭蒙版>:Commander... 
-RO635Mod(0)<Speaker>RO635</Speaker>||:You seemed to be having a nightmare.
-M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:Were you dreaming of big monsters? I'll fight them for you!
-M4 SOPMOD IIMod(0)<Speaker>Командир</Speaker><同时置暗>||:I'm fine... 
-()||<BGM>m_wv_title</BGM>:...At the temporary command post, the Commander wakes up from a nightmare with a start.
-()<Speaker>Командир</Speaker>||:It was just a very realistic nightmare.
-()||:The Commander is still a bit unnerved. +They cast their eye over to M4, who is slumbering on the sofa, utterly oblivious to the disturbance. +After fussing over her blanket for a bit, the Commander lets out a sigh at the sight of her gaunt face.
-()<Speaker>Командир</Speaker>||:M4...Still hasn't come to?
-AR15Mod(4)<Speaker>ST AR-15</Speaker>||:No, we've been watching over her the whole time.
-AR15Mod(4)<Speaker>Командир</Speaker><同时置暗>||:... 
-M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:Don't worry, Commander! M4 will surely be fine!
-RO635Mod(0)<Speaker>RO635</Speaker>||:Commander, have some water to calm your nerves first. Your heartbeat is quite elevated.
-RO635Mod(0)<Speaker>Командир</Speaker><同时置暗>||:Thanks, RO.
-()||:The Commander is just about to get up when a cold, soft hand wraps around theirs.
-NytoIsomer(9)<Speaker>M4A1</Speaker>||:Hm... Commander?
-NytoIsomer(9)<Speaker>Командир</Speaker><同时置暗>||:M4, you're awake?
-M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:M4! Are you alright?! You've been sleeping for so long... 
-NytoIsomer(9)<Speaker>M4A1</Speaker>||:I'm okay... 
-()||:M4 slowly sits up with the Commander's help and rubs the sleep out of her eyes. +ST AR-15 and SOP-II have already rushed up to her side, while RO comes over with a warm towel.
-M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:I'm so happy that you're fine!
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||:How are you feeling?
-NytoIsomer(9)<Speaker>M4A1</Speaker>||:Just a little tired... +How long was I asleep? Did anything happen while I was out?
-()||<BGM>BGM_Empty</BGM>:ST AR-15's expression of concern suddenly turns into one of disquiet.
-AR15Mod(4)<Speaker>ST AR-15</Speaker>||<BGM>BGM_Sneak</BGM>:... 
-NytoIsomer(9)<Speaker>M4A1</Speaker>||:...Is something on my face?
-()||:ST AR-15's face darkens. Ignoring M4's question, she takes M4's face in both hands and starts examining it closely.
-()<Speaker>Командир</Speaker>||:What is it, 15?
-M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:Hm, something doesn't feel right... 
-AR15Mod(4)<Speaker>ST AR-15</Speaker>||:You... 
-NytoIsomer(9)<Speaker>M4A1</Speaker>||:15... You're hurting me... 
-NytoIsomer(9)<Speaker>Командир</Speaker><同时置暗>||:15, let go!
-()||:ST AR-15 lets go grudgingly and turns to the Commander.
-AR15Mod(0)<Speaker>ST AR-15</Speaker>||:This isn't M4.
-AR15Mod(0)<Speaker>Командир</Speaker><同时置暗>||:What?!
-NytoIsomer(9)<Speaker>M4A1?</Speaker>||:If I'm not M4...Then who am I...?
-AR15Mod(4)<Speaker>ST AR-15</Speaker>||<SE1>Select</SE1>:... 
-NytoIsomer(9)<Speaker>M4A1?</Speaker>||:15... +Didn't we promise each other that we'd go home together?
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||:You!
-RO635Mod(0)<Speaker>RO635</Speaker>||:15, calm down!
-()||:At the sight of RO struggling to hold back a raging ST AR-15, Dandelion drops her pretense altogether.
-NytoIsomer(9)<Speaker>Данделион</Speaker>||:Oh dear, the cat's already out of the bag. That was no fun at all.
-NytoIsomer(9)<Speaker>Командир</Speaker><同时置暗>||:You're Dandelion... 
-M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:Where's M4? Where did you put her?!
-NytoIsomer(9)<Speaker>Данделион</Speaker>||:Who knows? Maybe I consumed her.
-M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:Liar!
-()||:SOP-II lunges at Dandelion and bites her on the shoulder.
+()||<黑屏2><BIN>313</BIN><边框>2</边框><BGM>GF_21winter_avg_nightbar</BGM>:...На фоне заиграла спокойная музыка. +Когда я прихожу в себя, то понимаю, что сижу за столиком в баре. +Ко мне пододвигают стакан имбирного эля, оставляя на столе мокрый след.
+NPC-Ange(7)<Speaker>Анжелия</Speaker>||<边框>2</边框>:Этот за мой счёт.
+NPC-Ange(7)<Speaker>Командир</Speaker><同时置暗>||<边框>2</边框>:Анже!
+NPC-Ange(7)<Speaker>Анжелия</Speaker>||<边框>2</边框>:М?
+()||<SE1>AVG_20Winter_Cheers</SE1><边框>2</边框>:Анже крутит в стакане янтарный виски. Кубики льда стучат о стекло, издавая звон.
+()<Speaker>Командир</Speaker>||<边框>2</边框>:Как же я рад, что с тобой всё в порядке... +К тому же я нашёл настоящую Морридоу.
+NPC-Ange(7)<Speaker>Анжелия</Speaker>||<边框>2</边框>:Да ну?
+()||<边框>2</边框>:Анже равнодушно пожимает плечами. Она поднимается на ноги и кладёт под пустой стакан наличные, чтобы расплатиться и оставить чаевые.
+()<Speaker>Командир</Speaker>||<边框>2</边框>:Ты куда?
+NPC-Ange(7)<Speaker>Анжелия</Speaker>||<边框>2</边框>:...
+()||<SE1>Select</SE1><边框>2</边框>:Анже игнорирует мой вопрос. Она вытаскивает пистолет из кобуры и наводит на меня.
+()<Speaker>Командир</Speaker>||<边框>2</边框>:Анже?
+NPC-Ange(7)<Speaker>Анжелия</Speaker><GradientHide>4</GradientHide>||<BGM>BGM_Empty</BGM><边框>2</边框><黑屏1>:Не всё, что ты видишь, — реально. Не слишком доверяй своим глазам, Командир.
+()<Speaker>Командир</Speaker>||<黑屏2><BIN>9</BIN>:Что?
+()||<SE1>AVG_pistol_finalshot_n</SE1><黑屏1><CGDelay>2</CGDelay>:Бах!
+()||<睁眼><BIN>160</BIN><边框>2</边框><BGM>GF_Swim_Marnie</BGM>:... Судорожно хватаясь за грудь, я резко сажусь в постели.
+()<Speaker>Командир</Speaker>||<边框>2</边框>:Я... Где я?
+NPC-Kalin(1)<Speaker>Калина</Speaker>||<边框>2</边框>:Ты очнулся, Командир.
+NPC-Kalin(1)<Speaker>Командир</Speaker><同时置暗>||<边框>2</边框>:Калина?
+()||<边框>2</边框>:Калина сидит рядом со мной. Выглядит она немного измождённой, но в остальном, кажется, в хорошем настроении.
+()<Speaker>Командир</Speaker>||<边框>2</边框>:Ты поправилась? Что сказал врач?
+NPC-Kalin(8)<Speaker>Калина</Speaker>||<边框>2</边框>:Всё отлично! Больше не надо лежать в больнице. Меня сегодня выписывают!
+()||<边框>2</边框>:Калина с весёлой улыбкой собирает вещи. Цветы на прикроватной тумбочке пышно расцвели.
+()<Speaker>Командир</Speaker>||<边框>2</边框>:Врач правда разрешил тебе домой?
+NPC-Kalin(3)<Speaker>Калина</Speaker>||<边框>2</边框>:Счёт за больницу просто неподъёмный. Как глянула на него — сердце ёкнуло.
+NPC-Kalin(3)<Speaker>Командир</Speaker><同时置暗>||<边框>2</边框>:ТВОЁ сердце? Это с моей карты списали...
+NPC-Kalin(7)<Speaker>Калина</Speaker>||<边框>2</边框>:Теперь, когда я выписалась, тебе не придётся носиться по городу в поисках лекарств для меня.
+()||<黑屏1><边框>2</边框>:Калина внезапно выпрямляется и смотрит мне прямо в глаза.
+()<Speaker>Калина</Speaker>||<黑屏2><BIN>9</BIN><BGM>BGM_Empty</BGM>:Я каждый день ждала, что ты придёшь ко мне в больницу, но ты так и не пришёл.
+()<Speaker>Командир</Speaker>||:Прости, Калина. Я...
+()||:Я виновато отвожу взгляд и вдруг замечаю, что цветы на прикроватной тумбочке завяли. +Грохот! +Калина теряет сознание и падает на пол.
+()<Speaker>Командир</Speaker>||:Калин! Калин! +Ты в порядке?! Очнись! +Где врач?! Доктор!
+()||<SE1>AVG_Door_Hit</SE1><黑屏1>:Я распахиваю дверь палаты.
+()<Speaker>Командир</Speaker>||<BIN>398</BIN><黑屏2><BGM>m_avg_labyrinth</BGM><边框>2</边框>:Доктор! Есть тут доктор—
+()||<边框>2</边框><common_effect>%%code=CJX_xm_yan%%</common_effect>:Я рассчитываю увидеть за дверью коридор, но вижу лишь огонь и дым.
+()<Speaker>Командир</Speaker>||<边框>2</边框>:Какого чёрта...? Что происходит? +Куклы... Где все Куклы?
+()<Speaker>???</Speaker>||<边框>2</边框>:Командир... Мы... +Мы здесь...
+()||<边框>2</边框>:Ко мне, спотыкаясь, бредёт изуродованная Кукла. Я протягиваю руки, чтобы подхватить её, пока она не упала...
+()<Speaker>Командир</Speaker>||<边框>2</边框><闪屏><duration>10</duration><rate>20</rate><delay>30</delay><CG>393,394,419,398</CG></闪屏>:Это... База?
+()<Speaker>???</Speaker>||<边框>2</边框>:Спаси нас...
+()||<边框>2</边框>:Кукла оседает у меня на руках. Я чувствую, как её тело стремительно рассыпается. +Я машинально прижимаю её крепче, но как ни стараюсь, не могу остановить её исчезновение.
+()<Speaker>Командир</Speaker>||<边框>2</边框>:Кто ты? Что вообще стряслось с базой?!
+()||<黑屏1><边框>2</边框>:Она не отвечает. Вскоре её угасающие искры проскальзывают сквозь мои пальцы. +Дрожа всем телом, я опускаю взгляд. Земля покрыта пеплом...
+AR15Mod(0)<Speaker>ST AR-15</Speaker>||<睁眼><BIN>357</BIN><BGM>BGM_Empty</BGM><关闭蒙版>:Командир...
+RO635Mod(0)<Speaker>RO635</Speaker>||:Тебе, похоже, снился кошмар.
+M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:Тебе снились большие монстры? Я с ними разберусь!
+M4 SOPMOD IIMod(0)<Speaker>Командир</Speaker><同时置暗>||:Всё в порядке...
+()||<BGM>m_wv_title</BGM>:...На временном командном пункте Командир резко просыпается от кошмара.
+()<Speaker>Командир</Speaker>||:Это был всего лишь очень реалистичный кошмар.
+()||:Командир всё ещё слегка не в себе. +Он переводит взгляд на M4, которая дремлет на диване, совершенно не замечая переполоха. +Немного повозившись с её одеялом, Командир вздыхает, глядя на её измождённое лицо.
+()<Speaker>Командир</Speaker>||:M4... Так и не пришла в себя?
+AR15Mod(4)<Speaker>ST AR-15</Speaker>||:Нет, мы всё это время следили за ней.
+AR15Mod(4)<Speaker>Командир</Speaker><同时置暗>||:...
+M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:Не переживай, Командир! С M4 точно всё будет в порядке!
+RO635Mod(0)<Speaker>RO635</Speaker>||:Командир, выпей воды, успокой нервы. Пульс у тебя сильно участился.
+RO635Mod(0)<Speaker>Командир</Speaker><同时置暗>||:Спасибо, RO.
+()||:Командир уже собирается встать, как вдруг холодная мягкая рука обхватывает его ладонь.
+NytoIsomer(9)<Speaker>M4A1</Speaker>||:М-м... Командир?
+NytoIsomer(9)<Speaker>Командир</Speaker><同时置暗>||:M4, ты очнулась?
+M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:M4! Ты в порядке?! Ты так долго спала...
+NytoIsomer(9)<Speaker>M4A1</Speaker>||:Я в порядке...
+()||:M4 медленно садится, опираясь на Командира, и трёт глаза. +ST AR-15 и SOP-II уже подскочили к ней, а RO подходит с тёплым полотенцем.
+M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:Как же я рада, что с тобой всё хорошо!
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||:Как ты себя чувствуешь?
+NytoIsomer(9)<Speaker>M4A1</Speaker>||:Просто немного устала... +Сколько я проспала? Что-нибудь случилось, пока меня не было?
+()||<BGM>BGM_Empty</BGM>:Обеспокоенное выражение лица ST AR-15 внезапно сменяется тревогой.
+AR15Mod(4)<Speaker>ST AR-15</Speaker>||<BGM>BGM_Sneak</BGM>:...
+NytoIsomer(9)<Speaker>M4A1</Speaker>||:...У меня что-то на лице?
+()||:Лицо ST AR-15 мрачнеет. Проигнорировав вопрос M4, она берёт её лицо в обе руки и начинает пристально рассматривать.
+()<Speaker>Командир</Speaker>||:Что такое, 15-я?
+M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:Хм, что-то тут не так...
+AR15Mod(4)<Speaker>ST AR-15</Speaker>||:Ты...
+NytoIsomer(9)<Speaker>M4A1</Speaker>||:15-я... Мне больно...
+NytoIsomer(9)<Speaker>Командир</Speaker><同时置暗>||:15-я, отпусти её!
+()||:ST AR-15 неохотно отпускает её и поворачивается к Командиру.
+AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Это не M4.
+AR15Mod(0)<Speaker>Командир</Speaker><同时置暗>||:Что?!
+NytoIsomer(9)<Speaker>M4A1?</Speaker>||:Если я не M4... Тогда кто я...?
+AR15Mod(4)<Speaker>ST AR-15</Speaker>||<SE1>Select</SE1>:...
+NytoIsomer(9)<Speaker>M4A1?</Speaker>||:15-я... +Разве мы не обещали друг другу, что вернёмся домой вместе?
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||:Ты!
+RO635Mod(0)<Speaker>RO635</Speaker>||:15-я, успокойся!
+()||:Увидев, как RO изо всех сил сдерживает разъярённую ST AR-15, Данделион окончательно сбрасывает маску.
+NytoIsomer(9)<Speaker>Данделион</Speaker>||:Ох, кошка уже вылезла из мешка. Совсем не весело.
+NytoIsomer(9)<Speaker>Командир</Speaker><同时置暗>||:Ты — Данделион...
+M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:Где M4? Куда ты её дела?!
+NytoIsomer(9)<Speaker>Данделион</Speaker>||:Кто знает? Может, я её поглотила.
+M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:Врёшь!
+()||:SOP-II бросается на Данделион и впивается зубами ей в плечо.
 RO635Mod(4)<Speaker>RO635</Speaker>||:SOP-II!
-RO635Mod(4)<Speaker>Командир</Speaker><同时置暗>||:... 
-()||:Upon learning that Dandelion is once again in control of this body, the Commander plops down on the sofa dejectedly.
-RO635Mod(2)<Speaker>RO635</Speaker>||:Commander... 
-()||<SE1>RunStep</SE1>:While RO is distracted, ST AR-15 and SOP-II charge at Dandelion, filling the quiet command post with their noisy bickering. +RO quickly offers the crestfallen Commander a cup of warm water.
-RO635Mod(2)<Speaker>RO635</Speaker>||<BGM>BGM_Empty</BGM>:Commander, M4 will definitely be back.
-RO635Mod(2)<Speaker>Командир</Speaker><同时置暗>||:I know... 
-()||<SE1>AVG_doorknock_wood</SE1><BGM>BGM_Empty</BGM>:There is an uncertain knock on the door. +Standing by the door that got ripped of its hinges, Khaybar looks around the disorderly command post in bewilderment.
-KH2002(0)<Speaker>Хайбар</Speaker>||<BGM>m_avg_casual</BGM>:Commander...Is everything alright in here?
-KH2002(0)<Speaker>Командир</Speaker><同时置暗>||:Yeah, just having some usual bickering.
-KH2002(0)<Speaker>Хайбар</Speaker>||:Is this what life is usually like at the Griffin base...?
-KH2002(0)<Speaker>Командир</Speaker><同时置暗>||:Uh, not exactly... 
-KH2002(0)<Speaker>Хайбар</Speaker>||:Oh right, the Earl just left a message in response to your inquiry regarding the exchange of hostages proposed by Paradeus that I passed on to him earlier.
-KH2002(0)<Speaker>Командир</Speaker><同时置暗>||:What did he say?
-KH2002(0)<Speaker>Хайбар</Speaker>||:He said, "You may do what you will with Morridow."
-KH2002(0)<Speaker>Командир</Speaker><同时置暗>||:Please convey my gratitude to the Earl for his continued support.
-KH2002(0)<Speaker>Хайбар</Speaker>||:Will do.
-()||:Khaybar skirts around the various obstacles lying on the floor and vanishes from sight.
-UMP45Mod(0)<Speaker>UMP45</Speaker>||:Are we really handing Morridow over? +M4 did say she was going to handle it, but what happened at the airport was way too sudden.
-RO635Mod(0)<Speaker>RO635</Speaker>;UMP45Mod(0)||:She mentioned a timing. This happens to be a good one. +We can go along with her plan and even get Ange back.
-RO635Mod(0);UMP45Mod(0)<Speaker>UMP45</Speaker>||:But she never explained her plan in detail before she was gone.
-RO635Mod(0)<Speaker>RO635</Speaker>;UMP45Mod(0)||:She didn't leave any concrete instructions, but her intention is clear.
-RO635Mod(0);UMP45Mod(0)<Speaker>UMP45</Speaker>||:I also want to get Ange back, but if we botch this, Morridow might return to William with an abundance of information about us.
-UMP45Mod(0)<Speaker>UMP45</Speaker>||:We'll be playing right into Paradeus' hands. Our losses will be devastating.
-UMP45Mod(0)<Speaker>Командир</Speaker><同时置暗>||:The stakes are very high, 45, but this is also a rare opportunity for us to get our hands on William.
-UMP45Mod(0)<Speaker>UMP45</Speaker>||:Hm, I see what you mean, but I still think this is too risky... 
-()||:UMP45 has more to say, but she's interrupted by a racket.
-NytoIsomer(9)<Speaker>Данделион</Speaker>||:Don't forget, I haven't run out of instances of immunity yet.
-AR15Mod(4)<Speaker>ST AR-15</Speaker>||:You have no such thing! +Y-you go and explain the situation to the Commander yourself!
-M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:Make sure you tell them everything!
-()||:Dandelion is pushed up to the Commander. She looks a little disheveled, and her hair is tousled. +But she doesn't seem to mind. She dusts herself off and looks at the Commander evenly.
-NytoIsomer(9)<Speaker>Данделион</Speaker>||:M4 is gone. To be more exact, Lunasia is gone.
-NytoIsomer(9)<Speaker>Командир</Speaker><同时置暗>||:Where has she gone?
-NytoIsomer(9)<Speaker>Данделион</Speaker>||:I'm not sure, but I can feel that she's not here.
-NytoIsomer(9)<Speaker>Командир</Speaker><同时置暗>||:Do you know when she'll be back again?
-NytoIsomer(9)<Speaker>Данделион</Speaker>||:No, Commander. I don't know any more than you do.
-AR15Mod(0)<Speaker>ST AR-15</Speaker>||:What else are you hiding?
-NytoIsomer(9)<Speaker>Данделион</Speaker>||:I also want to see M4 again. After all, she's the only one who has the answers to a lot of perplexing questions. +But unfortunately, I cannot get a hold of her, nor can I determine when she will return again.
-M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:I miss M4... 
-RO635Mod(0)<Speaker>RO635</Speaker>||:We'll definitely see her again. +But before that, we have a job to do.
-RO635Mod(0)<Speaker>Командир</Speaker><同时置暗>||:... 
-()||:The Commander looks up at the AR Team. +Ever since they arrived in Berlin, these Dolls have never rested. They've been on high alert and in constant danger the whole time. +They may be Dolls, but even they are near their limit.
-()<Speaker>Командир</Speaker>||<黑点1>:Let's push it one last time. For our final mission.
-()||<黑点2><BGM>BGM_Empty</BGM>:At the agreed time, the Commander has Khaybar dial the number. +The call is picked up after seven rings.
-NPC-MrsGray(6)<Speaker>???</Speaker><scan><通讯框>||<BGM>BGM_stage11</BGM><SE1>AVG_tele_connect</SE1>:<color=#00CCFF>You are very punctual, Commander. Have you come to a decision regarding our deal?</color>
-NPC-MrsGray(6)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:I'll agree to the exchange, but I want to speak to Ange before that.
-NPC-MrsGray(6)<Speaker>???</Speaker><scan><通讯框>||:<color=#00CCFF>What if I say no?</color>
-NPC-MrsGray(6)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:I need to be certain that she is still alive and well. If you can't even afford us this courtesy, then it will be difficult for us to proceed with the exchange.
-()||:The person on the other end snickers and puts down the handset. +Shortly after, a stifled scream comes through the speaker.
-()||<SE1>Rope</SE1>:The Commander grips the handset tightly, their knuckles are white.
-NPC-MrsGray(6)<Speaker>???</Speaker><scan><通讯框>||:<color=#00CCFF>Satisfied?</color> +<color=#00CCFF>Now you know for sure that Ange is indeed still alive and well.</color>
+RO635Mod(4)<Speaker>Командир</Speaker><同时置暗>||:...
+()||:Узнав, что телом снова управляет Данделион, Командир подавленно плюхается на диван.
+RO635Mod(2)<Speaker>RO635</Speaker>||:Командир...
+()||<SE1>RunStep</SE1>:Пока RO отвлеклась, ST AR-15 и SOP-II набрасываются на Данделион, наполняя тихий командный пункт шумной перебранкой. +RO быстро протягивает поникшему Командиру чашку тёплой воды.
+RO635Mod(2)<Speaker>RO635</Speaker>||<BGM>BGM_Empty</BGM>:Командир, M4 обязательно вернётся.
+RO635Mod(2)<Speaker>Командир</Speaker><同时置暗>||:Я знаю...
+()||<SE1>AVG_doorknock_wood</SE1><BGM>BGM_Empty</BGM>:В дверь неуверенно стучат. +Стоя у двери, сорванной с петель, Хайбар растерянно оглядывает разгромленный командный пункт.
+KH2002(0)<Speaker>Хайбар</Speaker>||<BGM>m_avg_casual</BGM>:Командир... У вас тут всё в порядке?
+KH2002(0)<Speaker>Командир</Speaker><同时置暗>||:Ага, обычная перебранка.
+KH2002(0)<Speaker>Хайбар</Speaker>||:И это обычная жизнь на базе Грифона...?
+KH2002(0)<Speaker>Командир</Speaker><同时置暗>||:Э-э, не совсем...
+KH2002(0)<Speaker>Хайбар</Speaker>||:А, точно. Граф только что передал ответ на твой запрос насчёт обмена заложниками, который предложил Парадеус. Я ему всё передала.
+KH2002(0)<Speaker>Командир</Speaker><同时置暗>||:И что он сказал?
+KH2002(0)<Speaker>Хайбар</Speaker>||:Он сказал: «Делай с Морридоу что хочешь».
+KH2002(0)<Speaker>Командир</Speaker><同时置暗>||:Передай Графу мою благодарность за неизменную поддержку.
+KH2002(0)<Speaker>Хайбар</Speaker>||:Сделаю.
+()||:Хайбар обходит разбросанные по полу препятствия и исчезает из виду.
+UMP45Mod(0)<Speaker>UMP45</Speaker>||:Мы правда отдадим Морридоу? +M4 говорила, что разберётся, но то, что случилось в аэропорту, было слишком внезапно.
+RO635Mod(0)<Speaker>RO635</Speaker>;UMP45Mod(0)||:Она упоминала подходящий момент. Сейчас как раз такой. +Мы можем пойти по её плану и даже вернуть Анже.
+RO635Mod(0);UMP45Mod(0)<Speaker>UMP45</Speaker>||:Но она так и не объяснила свой план подробно, прежде чем исчезнуть.
+RO635Mod(0)<Speaker>RO635</Speaker>;UMP45Mod(0)||:Конкретных указаний она не оставила, но её намерение ясно.
+RO635Mod(0);UMP45Mod(0)<Speaker>UMP45</Speaker>||:Я тоже хочу вернуть Анже, но если мы всё запорим, Морридоу может вернуться к Уильяму с кучей информации о нас.
+UMP45Mod(0)<Speaker>UMP45</Speaker>||:Мы сыграем прямо на руку Парадеус. Потери будут катастрофическими.
+UMP45Mod(0)<Speaker>Командир</Speaker><同时置暗>||:Ставки очень высоки, 45-я, но это и редкий шанс заполучить самого Уильяма.
+UMP45Mod(0)<Speaker>UMP45</Speaker>||:Хм, понимаю, о чём ты, но всё равно считаю, что это слишком рискованно...
+()||:UMP45 хочет сказать ещё что-то, но её перебивает шум.
+NytoIsomer(9)<Speaker>Данделион</Speaker>||:Не забывайте, у меня ещё не кончились экземпляры на иммунитет от твоих действий.
+AR15Mod(4)<Speaker>ST AR-15</Speaker>||:Ничего подобного у тебя нет! +И-иди сама всё объясни Командиру!
+M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:Смотри, расскажи им всё!
+()||:Данделион подталкивают к Командиру. Выглядит она потрёпанной, волосы растрёпаны. +Но её это, похоже, не волнует. Она отряхивается и ровно смотрит на Командира.
+NytoIsomer(9)<Speaker>Данделион</Speaker>||:M4 ушла. Точнее, Луназия ушла.
+NytoIsomer(9)<Speaker>Командир</Speaker><同时置暗>||:Куда она ушла?
+NytoIsomer(9)<Speaker>Данделион</Speaker>||:Не уверена, но я чувствую, что её здесь нет.
+NytoIsomer(9)<Speaker>Командир</Speaker><同时置暗>||:Знаешь, когда она вернётся?
+NytoIsomer(9)<Speaker>Данделион</Speaker>||:Нет, Командир. Я знаю не больше твоего.
+AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Что ещё ты скрываешь?
+NytoIsomer(9)<Speaker>Данделион</Speaker>||:Я тоже хочу снова увидеть M4. В конце концов, только у неё есть ответы на многие запутанные вопросы. +Но, к сожалению, я не могу с ней связаться и не могу определить, когда она вернётся.
+M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:Я скучаю по M4...
+RO635Mod(0)<Speaker>RO635</Speaker>||:Мы обязательно её снова увидим. +Но до этого у нас есть работа.
+RO635Mod(0)<Speaker>Командир</Speaker><同时置暗>||:...
+()||:Командир поднимает взгляд на Команду AR. +С тех пор как они прибыли в Берлин, эти Куклы ни разу не отдыхали. Они всё время настороже и в постоянной опасности. +Они хоть и Куклы, но даже они уже на пределе.
+()<Speaker>Командир</Speaker>||<黑点1>:Давим в последний раз. Ради нашей финальной миссии.
+()||<黑点2><BGM>BGM_Empty</BGM>:В условленное время Командир велит Хайбару набрать номер. +На звонок отвечают после седьмого гудка.
+NPC-MrsGray(6)<Speaker>???</Speaker><scan><通讯框>||<BGM>BGM_stage11</BGM><SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Ты очень пунктуален, Командир. Ты уже принял решение насчёт нашей сделки?</color>
+NPC-MrsGray(6)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:Я согласен на обмен, но сначала хочу поговорить с Анже.
+NPC-MrsGray(6)<Speaker>???</Speaker><scan><通讯框>||:<color=#00CCFF>А если я откажу?</color>
+NPC-MrsGray(6)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:Мне нужно убедиться, что она жива и невредима. Если ты не можешь оказать нам даже такую любезность, то обмен будет трудно провести.
+()||:Собеседник на том конце усмехается и кладёт трубку. +Вскоре из динамика доносится сдавленный крик.
+()||<SE1>Rope</SE1>:Командир сжимает трубку так, что костяшки белеют.
+NPC-MrsGray(6)<Speaker>???</Speaker><scan><通讯框>||:<color=#00CCFF>Доволен?</color> +<color=#00CCFF>Теперь ты точно знаешь, что Анже жива и невредима.</color>
 NPC-MrsGray(6)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:...
-NPC-MrsGray(6)<Speaker>???</Speaker><scan><通讯框>||:<color=#00CCFF>Now, about the exchange.</color>
-NPC-MrsGray(6)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:Two hours from now, same place. We'll meet at the airport.
-NPC-MrsGray(6)<Speaker>???</Speaker><scan><通讯框>||<黑屏1>:<color=#00CCFF>No problem.</color>
+NPC-MrsGray(6)<Speaker>???</Speaker><scan><通讯框>||:<color=#00CCFF>Теперь насчёт обмена.</color>
+NPC-MrsGray(6)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:Через два часа, на том же месте. Встретимся в аэропорту.
+NPC-MrsGray(6)<Speaker>???</Speaker><scan><通讯框>||<黑屏1>:<color=#00CCFF>Без проблем.</color>
