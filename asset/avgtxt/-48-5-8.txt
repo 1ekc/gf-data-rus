@@ -1,77 +1,77 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()||<黑屏2>><BIN>222</BIN><BGM>BGM_Brain</BGM>:...At the airport warehouse, the Commander successfully repels Paradeus' assault with Sangvis Ferri's help.
-AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Tsk, it really was a trap. They didn't even bring Ange.
-()<Speaker>Командир</Speaker>||:... 
-UMP45Mod(0)<Speaker>UMP45</Speaker>||:Don't panic, Commander. Ange won't go without putting up a fight.
-()<Speaker>Командир</Speaker>||:I know. Let's get ourselves out of this sticky situation first.
-()||<SE1>RunStep</SE1>:Khaybar runs over while panting heavily.
-()<Speaker>Командир</Speaker>||:What is it?
-KH2002(0)<Speaker>Хайбар</Speaker>||:Commander... I just received some terrible news... 
-()<Speaker>Командир</Speaker>||:What happened?
-KH2002(0)<Speaker>Хайбар</Speaker>||:I...Don't know how to tell you... +You'd better see for yourself... 
-()||:The Commander's hands start trembling inexplicably as they bring up the news. +"Breaking news! Multiple PMC bases came under artillery bombardment in the Neo-Soviet Union..."
-()<Speaker>Командир</Speaker>||<黑屏1>:... 
-()||<SE1>AVG_Explo_Close</SE1><黑屏2><BIN>183</BIN>:The Commander's mind goes blank. All they can see is a blinding white light.
-()<Speaker>???</Speaker>||<黑屏1>:Save us... 
-BOSS-8(0)<Speaker>Агент</Speaker>||<黑屏2>><BIN>222</BIN>:... 
-RO635Mod(0)<Speaker>RO635</Speaker>||:Commander... 
-()<Speaker>Командир</Speaker>||:What happened to the Dolls?!
-KH2002(0)<Speaker>KH2002</Speaker>||:I looked through all the reports, but no one has been able to contact the Griffin base because of an electronic blockade. We don't know what's happening in there.
-()<Speaker>Командир</Speaker>||:I need to go back! Right now! +Khaybar, get me the next flight!
-KH2002(0)<Speaker>Хайбар</Speaker>||:Yes, Commander! I'm already contacting the airport staff! +However, due to the most recent destruction to airport facilities, it will take them some time to make the arrangements... 
-()||<黑屏1><BGM>BGM_Empty</BGM>:The Commander crumples into a sitting position on the ground in a daze. +The airport is actually quite chilly, but a roaring fire is burning in their heart... 
-()||<黑屏2><BIN>415</BIN><BGM>GF_21summer_avg_Reunion</BGM>:...Neural Cloud Storage Room, Basement 3, Griffin Base. +Standing in front of the crisscrossed network that is the neural cloud servers, Helian looks both small and frail.
-MAC10(0)<Speaker>Ingram</Speaker>||:So many... Is our data all stored within them?
-NPC-Persica(0)<Speaker>Персика</Speaker>||:You see? That's why I told you it's impossible.
-NPC-Helian(0)<Speaker>Хелиан</Speaker>||:... +Then think of a way to make it possible.
-NPC-Helian(0);NPC-Persica(3)<Speaker>Персика</Speaker>||:With our current manpower, the most feasible solution would be to compress all the data into a single storage unit before transport. +However, this comes with two risks. Firstly, there's a possibility that some data will be lost during decompression. Secondly, if the storage unit is destroyed, all our Dolls' data will be lost.
-NPC-Helian(0)<Speaker>Хелиан</Speaker>;NPC-Persica(3)||:Can't we back up the data?
-NPC-Helian(0);NPC-Persica(1)<Speaker>Персика</Speaker>||:You've got to be kidding me. Where am I supposed to find enough spare hard drives to do that?!
-NPC-Helian(0)<Speaker>Хелиан</Speaker>;NPC-Persica(1)||:... +We'll do it your way.
-NPC-Helian(0);NPC-Persica(0)<Speaker>Персика</Speaker>||:Are you absolutely sure? This is the memory of the entire Griffin base... No... 
-NPC-Persica(3)<Speaker>Персика</Speaker>||:For the Dolls, this is their most essential component... +The slightest damage to the data could have a serious impact on their self-concept.
-MAC10(0)<Speaker>Ingram</Speaker>||:... 
-NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Yes, I'm sure. Get started.
-NPC-Persica(0)<Speaker>Персика</Speaker>||:You know, there's actually another solution. +We leave the neural cloud server right here. I'm confident that the insurgents won't find them.
-NPC-Helian(0)<Speaker>Хелиан</Speaker>||:What if they just level the entire Griffin base?
-NPC-Persica(0)<Speaker>Персика</Speaker>||:... 
-NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Judging by the commotion they've caused so far, this isn't going to be a small-scale attack. +I think...This is just the beginning.
-NPC-Persica(0)<Speaker>Персика</Speaker>||:Since you've already made the decision, I'll start making the preparations.
-NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Then please.
-NPC-Persica(0)<Speaker>Персика</Speaker>||:You... Yes, you, rugged Doll. Come and give me a hand.
-MAC10(0)<Speaker>Ingram</Speaker>||:Sure.
-()||<SE1>AVG_tele_connect</SE1>:Helian's communicator chirps to life.
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker><scan><通讯框>||:<color=#00CCFF>Helian, I'm leading the Dolls over to regroup with you. When we're there, we'll escort our neural cloud servers and evacuate.</color>
-NPC-Helian(0)<Speaker>Хелиан</Speaker>;NPC-Kyruger(0)<scan><通讯框>||:Understood. But where are we supposed to go?
-NPC-Helian(0);NPC-Kyruger(0)<Speaker>Крюгер</Speaker><scan><通讯框>||:<color=#00CCFF>We can't confront the enemy's assault head-on, so we must go downward to evade them.</color>
-NPC-Helian(0)<Speaker>Хелиан</Speaker>;NPC-Kyruger(0)<scan><通讯框>||:Downward... But we'll be fencing ourselves in...
-NPC-Helian(0);NPC-Kyruger(0)<Speaker>Крюгер</Speaker><scan><通讯框>||:<color=#00CCFF>We don't have a choice.</color>
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker><scan><通讯框>||:<color=#00CCFF>Don't worry, Helian. Even if it's a dead end, we'll definitely think of a way out.</color>
-NPC-Helian(0)<Speaker>Хелиан</Speaker>||:...Alright, I understand.
-()||<SE1>AVG_tele_disconnect</SE1>:Helian ends the call. +The ceiling quakes due to the relentless explosions. Helian wipes away the dust stuck to the surface of the neural cloud servers.
-NPC-Helian(0)<Speaker>Хелиан</Speaker>||<黑屏1>:As long as we still have everyone, we will have a Griffin base no matter where we go.
-()||<BIN>394</BIN><黑屏2><BGM>BGM_Empty</BGM><火花>:...In the dormitory, Kryuger has assembled all the surviving Dolls.
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||<BGM>10258</BGM>:Now let's do another headcount and reorganize our teams.
-()||:The T-Dolls line up in an orderly fashion and starts counting off one by one. +Kryuger's face grows increasingly grim as the process continues.
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:... +Dolls in the back, keep going!
-()||:The Dolls look at each other in wordless dismay.
-M1928A1(0)<Speaker>Thompson</Speaker>||:That was the last of us, Mr. Kryuger.
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:... 
-()||:There is a long silence.
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:I see. +All of you, take turns to undergo emergency repairs at GSh-18's. Let the more heavily damaged Dolls go first. +Rest and prepare for our operation in the meantime. We're setting off in 20 minutes.
-M1928A1(0)<Speaker>Thompson</Speaker>||:Roger.
-WA2000(0)<Speaker>WA2000</Speaker>||:What next, Mr. Kryuger? What's our operation plan?
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Escort the neural cloud servers to the bottom level and await rescue. +This is going to be a very difficult battle. You must be prepared for that. +I'm not one to give out false reassurances. I'll just give it to you straight— +This mission is practically impossible.
-()||:The Dolls' pale faces look even more dejected.
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:We have already suffered terrible casualties, but more suffering awaits us. +Our only hope for victory is to deliver the neural cloud servers to safety.
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:If we succeed, then all of you, as well as the Dolls who have perished, will return. +If we fail, the Griffin base will cease to exist.
-M14Mod(0)<Speaker>M14</Speaker><Shake>||:We'll... cease to exist... 
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:In all my years of military service, frankly speaking, this isn't the bleakest battle I've encountered—it's not even the second or third. +In the past, I would've started lecturing you on how to deal with this kind of situation. +But now, I know that you have already experienced even darker moments. +And the Commander has led you all out of the abyss one step at a time, by treading on the corpses of your friends and foes.
-()||:A faint glimmer returns to the dispirited eyes.
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:To all of you, who have already experienced true despair, this is all I have to say.
-()||:The Dolls are now ready and getting back to their feet one after the other.
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Any more questions before we set off?
-()||:A slender arm is raised amid the silent group.
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Tokarev, what can I clarify for you?
-TT33(0)<Speaker>Tokarev</Speaker>||:When will we be able to put all this bloodshed and strife behind us?
-NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||<黑点1>:... +I'm sorry, Tokarev. +"Only the dead have seen the end of the war."
+()||<黑屏2>><BIN>222</BIN><BGM>BGM_Brain</BGM>:...На складе аэропорта Командир успешно отбил штурм Парадеус при поддержке Сангвис Ферри.
+AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Чёрт, это и правда была ловушка. Даже Анже с собой не притащили.
+()<Speaker>Командир</Speaker>||:...
+UMP45Mod(0)<Speaker>UMP45</Speaker>||:Не паникуй, Командир. Анже просто так не сдастся — она будет драться до конца.
+()<Speaker>Командир</Speaker>||:Знаю. Сначала вытащим себя из этой передряги.
+()||<SE1>RunStep</SE1>:Хайбар подбегает, тяжело дыша.
+()<Speaker>Командир</Speaker>||:Что там?
+KH2002(0)<Speaker>Хайбар</Speaker>||:Командир... Я только что получила ужасные новости...
+()<Speaker>Командир</Speaker>||:Что случилось?
+KH2002(0)<Speaker>Хайбар</Speaker>||:Я... не знаю, как тебе это сказать... +Лучше сам посмотри...
+()||:Руки Командира начинают необъяснимо дрожать, когда он открывает новости. +"Срочно! Несколько баз ЧВК подверглись артиллерийскому обстрелу на территории Новой Советской Республики..."
+()<Speaker>Командир</Speaker>||<黑屏1>:...
+()||<SE1>AVG_Explo_Close</SE1><黑屏2><BIN>183</BIN>:Сознание Командира пустеет. Перед глазами — лишь слепящий белый свет.
+()<Speaker>???</Speaker>||<黑屏1>:Спаси нас...
+BOSS-8(0)<Speaker>Агент</Speaker>||<黑屏2>><BIN>222</BIN>:...
+RO635Mod(0)<Speaker>RO635</Speaker>||:Командир...
+()<Speaker>Командир</Speaker>||:Что с Куклами?!
+KH2002(0)<Speaker>KH2002</Speaker>||:Я перерыла все сводки, но из-за электронной блокады никто не может связаться с базой Грифона. Мы не знаем, что там творится.
+()<Speaker>Командир</Speaker>||:Мне нужно вернуться! Немедленно! +Хайбар, достань мне ближайший рейс!
+KH2002(0)<Speaker>Хайбар</Speaker>||:Есть, Командир! Я уже связываюсь с персоналом аэропорта! +Но из-за недавних разрушений инфраструктуры аэропорта им потребуется время на организацию...
+()||<黑屏1><BGM>BGM_Empty</BGM>:Командир оседает на землю, словно в оцепенении. +В аэропорту на самом деле довольно холодно, но в его груди бушует пламя...
+()||<黑屏2><BIN>415</BIN><BGM>GF_21summer_avg_Reunion</BGM>:...Хранилище нейронных облаков, подвал третьего уровня, база Грифона. +Перед переплетённой сетью серверов нейронных облаков Хелиан кажется маленькой и хрупкой.
+MAC10(0)<Speaker>Инграм</Speaker>||:Их так много... Неужели все наши данные хранятся в них?
+NPC-Persica(0)<Speaker>Персика</Speaker>||:Видишь? Вот почему я говорила, что это невозможно.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:... +Тогда придумай, как сделать это возможным.
+NPC-Helian(0);NPC-Persica(3)<Speaker>Персика</Speaker>||:При наших нынешних силах самый реальный вариант — сжать все данные в один накопитель перед транспортировкой. +Но есть два риска. Во-первых, часть данных может потеряться при распаковке. Во-вторых, если накопитель уничтожат, мы потеряем данные всех наших Кукол.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>;NPC-Persica(3)||:Разве нельзя сделать резервную копию?
+NPC-Helian(0);NPC-Persica(1)<Speaker>Персика</Speaker>||:Ты издеваешься? Где я тебе найду столько запасных жёстких дисков?!
+NPC-Helian(0)<Speaker>Хелиан</Speaker>;NPC-Persica(1)||:... +Делай по-своему.
+NPC-Helian(0);NPC-Persica(0)<Speaker>Персика</Speaker>||:Ты точно уверена? Это же память всей базы Грифона... Нет...
+NPC-Persica(3)<Speaker>Персика</Speaker>||:Для Кукол это важнейший компонент... +Малейшее повреждение данных может серьёзно повлиять на их самовосприятие.
+MAC10(0)<Speaker>Инграм</Speaker>||:...
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Да, я уверена. Приступай.
+NPC-Persica(0)<Speaker>Персика</Speaker>||:Знаешь, есть ещё один вариант. +Оставим сервер нейронных облаков прямо здесь. Я уверена, что мятежники их не найдут.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:А если они просто сравняют базу Грифона с землёй?
+NPC-Persica(0)<Speaker>Персика</Speaker>||:...
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Судя по тому, какой переполох они уже устроили, это не будет мелкая атака. +Похоже... это только начало.
+NPC-Persica(0)<Speaker>Персика</Speaker>||:Раз ты уже решила, я начну готовиться.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:Тогда прошу.
+NPC-Persica(0)<Speaker>Персика</Speaker>||:Ты... Да, ты, здоровенная Кукла. Иди сюда, помоги мне.
+MAC10(0)<Speaker>Инграм</Speaker>||:Есть.
+()||<SE1>AVG_tele_connect</SE1>:Коммуникатор Хелиан оживает.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker><scan><通讯框>||:<color=#00CCFF>Хелиан, я веду Кукол к тебе на воссоединение. Как только будем на месте, прикроем эвакуацию серверов нейронных облаков.</color>
+NPC-Helian(0)<Speaker>Хелиан</Speaker>;NPC-Kyruger(0)<scan><通讯框>||:Поняла. Но куда нам идти?
+NPC-Helian(0);NPC-Kyruger(0)<Speaker>Крюгер</Speaker><scan><通讯框>||:<color=#00CCFF>В лоб вражеский штурм не сдержать, так что уходим вниз, будем уклоняться.</color>
+NPC-Helian(0)<Speaker>Хелиан</Speaker>;NPC-Kyruger(0)<scan><通讯框>||:Вниз... Но мы же сами себя загоним в угол...
+NPC-Helian(0);NPC-Kyruger(0)<Speaker>Крюгер</Speaker><scan><通讯框>||:<color=#00CCFF>Выбора нет.</color>
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker><scan><通讯框>||:<color=#00CCFF>Не переживай, Хелиан. Даже если это тупик, мы обязательно найдём выход.</color>
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||:...Ладно, поняла.
+()||<SE1>AVG_tele_disconnect</SE1>:Хелиан сбрасывает вызов. +Потолок содрогается от беспрерывных взрывов. Хелиан стирает пыль с поверхности серверов нейронного облака.
+NPC-Helian(0)<Speaker>Хелиан</Speaker>||<黑屏1>:Пока мы все ещё вместе, база Грифона будет существовать, где бы мы ни оказались.
+()||<BIN>394</BIN><黑屏2><BGM>BGM_Empty</BGM><火花>:...В казарме Крюгер собрал всех выживших Кукол.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||<BGM>10258</BGM>:А теперь пересчитаемся ещё раз и переформируем отряд.
+()||:Т-Куклы выстраиваются в шеренгу и начинают перекличку. +Лицо Крюгера становится всё мрачнее по мере продолжения.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:... +Куклы в хвосте, продолжаем!
+()||:Куклы переглядываются в безмолвном унынии.
+M1928A1(0)<Speaker>Thompson</Speaker>||:Это были последние из нас, господин Крюгер.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:...
+()||:Долгая тишина.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Понятно. +Всем по очереди пройти экстренный ремонт у GSh-18. Первыми — наиболее повреждённые Куклы. +А пока отдыхайте и готовьтесь к операции. Выступаем через 20 минут.
+M1928A1(0)<Speaker>Thompson</Speaker>||:Есть.
+WA2000(0)<Speaker>WA2000</Speaker>||:Что дальше, господин Крюгер? Каков план операции?
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Сопроводить серверы нейронного облака на нижний уровень и ждать эвакуации. +Это будет очень тяжёлый бой. Ты должна быть к этому готова. +Я не из тех, кто раздаёт пустые заверения. Скажу прямо — +эта миссия практически невыполнима.
+()||:Бледные лица Кукол становятся ещё более подавленными.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Мы уже понесли чудовищные потери, но впереди ещё больше страданий. +Наша единственная надежда на победу — доставить серверы нейронного облака в безопасное место.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Если у нас получится, то все вы, а также погибшие Куклы, вернётесь. +Если провалимся — база Грифона перестанет существовать.
+M14Mod(0)<Speaker>M14</Speaker><Shake>||:Мы... перестанем существовать...
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:За все годы моей службы, честно говоря, это не самый мрачный бой, что мне доводилось видеть — даже не второй и не третий. +Раньше я бы начал читать вам лекции о том, как действовать в такой ситуации. +Но теперь я знаю, что вы уже прошли через куда более тёмные времена. +И Командир шаг за шагом выводил вас из бездны, ступая по трупам ваших друзей и врагов.
+()||:В потухших глазах возвращается слабый проблеск.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Всем вам, уже познавшим истинное отчаяние, я скажу только это.
+()||:Куклы уже готовы и одна за другой поднимаются на ноги.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Есть ещё вопросы перед выступлением?
+()||:В тихой толпе поднимается тонкая рука.
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||:Токарев, что тебе разъяснить?
+TT33(0)<Speaker>Tokarev</Speaker>||:Когда мы сможем оставить всю эту кровь и распри позади?
+NPC-Kyruger(0)<Speaker>Крюгер</Speaker>||<黑点1>:... +Прости, Токарев. +"Лишь мёртвые видели конец войны."
