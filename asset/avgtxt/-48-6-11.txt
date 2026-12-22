@@ -1,63 +1,63 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker></Speaker>||<BIN>229</BIN><BGM>10130</BGM><黑屏2>:... 
-NPC-Bramedb(3)<Speaker>Брамедб</Speaker>||:I concede defeat this time. Let's share a dance again next time, Commander. +Just you and me.
-()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:When the EW battle is over, Bramedb has already disappeared from the warehouse. +Only her voice echoes on in the enclosed space.
-NytoIsomer(3)<Speaker>Данделион</Speaker>||:Is that it...? +Commander, I've broken the electronic seal here. +From now on, this underground warehouse won't keep any secrets from you.
-()<Speaker>Командир</Speaker>||:...Good.
-()<Speaker></Speaker>||:The Commander is unhappy to let Bramedb get away just like that, but at least they aren't coming away completely empty-handed.
-()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1><BGM>BGM_Empty</BGM>:Click. +Call connected.
-NPC-Keven(0)<Speaker>J</Speaker><scan><通讯框>||:<color=#00CCFF>Commander, is everything alright on your end? What's the holdup?</color>
-NPC-Keven(0)<Speaker>Командир</Speaker>||:We had a minor situation. We're coming right— No, you guys come over. +We've removed the electronic seal down here. Get your people over here too and we'll search the place again. +We'll discuss the rest back at HQ.
-NPC-Keven(0)<Speaker>J</Speaker>||:<color=#00CCFF>"We'll discuss the rest back at HQ." God, you sound like a proper Stasi.</color>
-()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:Still oblivious to what happened on the Commander's end, J makes a gibe and terminates the transmission.
-()<Speaker></Speaker>||:... 
+()<Speaker></Speaker>||<BIN>229</BIN><BGM>10130</BGM><黑屏2>:...
+NPC-Bramedb(3)<Speaker>Брамедб</Speaker>||:На этот раз я признаю поражение. Давай ещё раз станцуем, Командир. +Только ты и я.
+()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Когда бой в эфире закончился, Брамедб уже исчезла со склада. +Лишь её голос всё ещё звучит в замкнутом пространстве.
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:Вот и всё...? +Командир, я взломала электронную печать. +Теперь этот подземный склад больше не будет хранить от тебя никаких секретов.
+()<Speaker>Командир</Speaker>||:...Хорошо.
+()<Speaker></Speaker>||:Командир недоволен тем, что Брамедб так просто ушла, но хотя бы они не уходят с пустыми руками.
+()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1><BGM>BGM_Empty</BGM>:Щелчок. +Связь установлена.
+NPC-Keven(0)<Speaker>J</Speaker><scan><通讯框>||:<color=#00CCFF>Командир, у тебя всё в порядке? Что за задержка?</color>
+NPC-Keven(0)<Speaker>Командир</Speaker>||:У нас была небольшая заминка. Мы уже идём— Нет, вы давайте сюда. +Мы сняли электронную печать внизу. Перегоняй своих сюда, прочешем место ещё раз. +Остальное обсудим в штабе.
+NPC-Keven(0)<Speaker>J</Speaker>||:<color=#00CCFF>«Обсудим в штабе». Господи, да ты прямо настоящий безопасник.</color>
+()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:Не подозревая, что произошло на стороне Командира, J отпускает шпильку и обрывает связь.
+()<Speaker></Speaker>||:...
 ()||<黑屏1>:
-()<Speaker></Speaker>||<BIN>417</BIN><黑屏2><BGM>GF_EV9_Story</BGM>:Stasi HQ.
-NPC-Jason(2)<Speaker>К</Speaker>||:...In other words, we still haven't found Ange?
-()<Speaker></Speaker>||:J, K, and the Commander gather again at the Stasi office. +In response to K's question, the Commander shakes their head and sighs.
-()<Speaker>Командир</Speaker>||:Ange was there, that much we know. +Gray must've picked up on the message that Ange tried to send me. +They used it to manipulate us.
-NPC-Keven(0)<Speaker>J</Speaker>||:...But it's not all bad news. We confiscated all the goods in the warehouse. +We've gained a lot—we took quite a significant chunk out of them.
-()<Speaker>Командир</Speaker>||:Indeed. The base also holds a vast amount of clues. +Not only that, they are incredibly detailed... So detailed it's almost suspicious. +Does anyone actually keep such meticulous records?
-NPC-Jason(3)<Speaker>К</Speaker>||:Perhaps it's their way of keeping a firm hold on their operations.
-()<Speaker></Speaker>||:The Commander snorts at K's remark.
-()<Speaker>Командир</Speaker>||:Still, we have indeed found a very important lead. We'd like to share it with you.
-NPC-Jason(2)<Speaker>К</Speaker>||:...What is it?
-()<Speaker>Командир</Speaker>||:I told you, didn't I? We fought that Nyto named Bramedb. +Dandelion dug out a lot of stuff while engaging her in an EW battle. +With all the data decrypted, we have learned some useful information.
-()<Speaker>Командир</Speaker>||:Dandelion.
-NytoIsomer(3)<Speaker>Данделион</Speaker>||:We've found an audio recording.
-NPC-Keven(0)<Speaker>J</Speaker>||:An audio recording?
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Dandelion nods and places a tablet in the center of the desk.
-()<Speaker>???</Speaker>||<BGM>BGM_Empty</BGM><SE1>AVG_whitenoise</SE1>:... 
-()<Speaker>???</Speaker>||:<color=#00CCFF>...The technology supplied by Galatea is essential to Germany and to the Ministry of Defense.</color> +<color=#00CCFF>I hope you'll agree, General Schweinsteiger.</color>
+()<Speaker></Speaker>||<BIN>417</BIN><黑屏2><BGM>GF_EV9_Story</BGM>:Штаб Госбеза.
+NPC-Jason(2)<Speaker>К</Speaker>||:...То есть Анже мы так и не нашли?
+()<Speaker></Speaker>||:J, К и Командир снова собрались в кабинете Госбез. +В ответ на вопрос К Командир качает головой и вздыхает.
+()<Speaker>Командир</Speaker>||:Анже там была, это мы знаем точно. +Серые наверняка перехватили сообщение, которое Анже пыталась мне передать. +Они использовали его, чтобы нами манипулировать.
+NPC-Keven(0)<Speaker>J</Speaker>||:...Но не всё так плохо. Мы изъяли весь товар со склада. +Мы немало выиграли— изрядно у них оттяпали.
+()<Speaker>Командир</Speaker>||:Верно. На базе также полно зацепок. +Мало того, они невероятно подробные... Настолько подробные, что это почти подозрительно. +Кто вообще ведёт настолько дотошные записи?
+NPC-Jason(3)<Speaker>К</Speaker>||:Может, так они держат свои операции под жёстким контролем.
+()<Speaker></Speaker>||:Командир фыркает на реплику К.
+()<Speaker>Командир</Speaker>||:И всё же мы нашли очень важную зацепку. Хотим поделиться с вами.
+NPC-Jason(2)<Speaker>К</Speaker>||:...Какую?
+()<Speaker>Командир</Speaker>||:Я же говорил? Мы дрались с той нито по имени Брамедб. +Данделион немало вытащила, пока вела с ней бой в эфире. +Расшифровав все данные, мы кое-что полезное узнали.
+()<Speaker>Командир</Speaker>||:Данделион.
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:Мы нашли аудиозапись.
+NPC-Keven(0)<Speaker>J</Speaker>||:Аудиозапись?
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Данделион кивает и кладёт планшет в центр стола.
+()<Speaker>???</Speaker>||<BGM>BGM_Empty</BGM><SE1>AVG_whitenoise</SE1>:...
+()<Speaker>???</Speaker>||:<color=#00CCFF>...Технологии, которые поставляет Галатея, жизненно важны для Германии и для Министерства обороны.</color> +<color=#00CCFF>Надеюсь, вы согласны, генерал Швайнштайгер.</color>
 NPC-Keven(0)<Speaker>J</Speaker>||<BGM>BGM_Brain</BGM>:!
-()<Speaker></Speaker>||:J's eyes widen while the other three stare at each other in grim silence.
-()<Speaker>Швайнштайгер</Speaker>||:<color=#00CCFF>Yes, yes, I understand... I do agree.</color> +<color=#00CCFF>Thank you very much for being our intermediary. I'm sure our cooperation will be a fruitful one.</color>
-()<Speaker>???</Speaker>||:<color=#00CCFF>Oh yes, I'm certain of that.</color>
-NPC-Keven(5)<Speaker>J</Speaker>||:That voice... 
-NPC-Jason(4)<Speaker>К</Speaker>||:Hush!
-()<Speaker></Speaker>||:K's breathing quickens.
-()<Speaker>???</Speaker>||:<color=#00CCFF>...I believe... </color> +<color=#00CCFF>...That today is a great and important day for Germany.</color>
-()<Speaker></Speaker>||:... 
+()<Speaker></Speaker>||:Глаза J расширяются, а остальные трое мрачно переглядываются в тишине.
+()<Speaker>Швайнштайгер</Speaker>||:<color=#00CCFF>Да, да, понимаю... Я согласен.</color> +<color=#00CCFF>Премного благодарен за посредничество. Уверен, наше сотрудничество будет плодотворным.</color>
+()<Speaker>???</Speaker>||:<color=#00CCFF>О да, я в этом не сомневаюсь.</color>
+NPC-Keven(5)<Speaker>J</Speaker>||:Этот голос...
+NPC-Jason(4)<Speaker>К</Speaker>||:Тихо!
+()<Speaker></Speaker>||:Дыхание К учащается.
+()<Speaker>???</Speaker>||:<color=#00CCFF>...Я считаю... </color> +<color=#00CCFF>...Что сегодня великий и важный день для Германии.</color>
+()<Speaker></Speaker>||:...
 ()||<黑点1>:
-()<Speaker>Оберштайн</Speaker>||<黑点2><BIN>313</BIN><SE1>AVG_amb_thunderrain</SE1>:<color=#00CCFF>Today is a great and important day for Germany!</color>
-()<Speaker></Speaker>||:On television, Oberstein illustrates his ideals through his impassioned and rousing speech.
-()<Speaker></Speaker>||<SE1>AVG_20Winter_Drink_Tea</SE1>:A teacup is placed on its saucer, producing a delicate clink.
-()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:A man turns off the television. He gets up and turns to face the window.
-()<Speaker></Speaker>||:A steady downpour against the murky sky obscures the man's view.
-NPC-Griffin(0)<Speaker>Грифон</Speaker>||:...Yes, I have it. +Yes, that's very important. You did well. +I believe this will be the ace up our sleeve.
-()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:The transmission is disconnected.
-()<Speaker></Speaker>||:He gazes ponderously into the distance from behind his spectacles.
+()<Speaker>Оберштайн</Speaker>||<黑点2><BIN>313</BIN><SE1>AVG_amb_thunderrain</SE1>:<color=#00CCFF>Сегодня великий и важный день для Германии!</color>
+()<Speaker></Speaker>||:По телевизору Оберштайн излагает свои идеалы в пламенной и зажигательной речи.
+()<Speaker></Speaker>||<SE1>AVG_20Winter_Drink_Tea</SE1>:Чашка опускается на блюдце с тонким звоном.
+()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:Мужчина выключает телевизор. Он встаёт и поворачивается к окну.
+()<Speaker></Speaker>||:Ровный ливень на фоне хмурого неба застилает мужчине обзор.
+NPC-Griffin(0)<Speaker>Грифон</Speaker>||:...Да, у меня. +Да, это очень важно. Ты хорошо поработала. +Полагаю, это будет наш козырь в рукаве.
+()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:Связь прервана.
+()<Speaker></Speaker>||:Он задумчиво всматривается вдаль из-под очков.
 ()||<黑屏1>:
-()<Speaker></Speaker>||<BIN>182</BIN><黑屏2><Night><common_effect>%%code=CJ_rain%%</common_effect>:The Reichstag stands proud even in the heavy rain, its radiance from Unity Day still lingers. +Taking in the sight, he can't help but add another sugar cube into his tea. He stirs it with a spoon, which tinkles merrily in the teacup.
+()<Speaker></Speaker>||<BIN>182</BIN><黑屏2><Night><common_effect>%%code=CJ_rain%%</common_effect>:Рейхстаг гордо высится даже под проливным дождём, его сияние с Дня единства всё ещё не померкло. +Глядя на это зрелище, он не может удержаться и кладёт в чай ещё один кубик сахара. Он помешивает его ложкой, которая весело позвякивает в чашке.
 ()||<黑屏1>:
-()<Speaker></Speaker>||<黑屏2><SE1>AVG_doorknock_wood</SE1><Night><BIN>84</BIN><BGM>BGM_Empty</BGM>:In a nondescript apartment block, a ravishing woman gently knocks on an equally nondescript door.
-()<Speaker>???</Speaker>||:Come in.
-()<Speaker></Speaker>||<SE1>AVG_Door_Open_Close</SE1>:Bramedb seems extremely nervous. Even when given permission to enter, she has to take a deep breath first before opening the door reverently.
+()<Speaker></Speaker>||<黑屏2><SE1>AVG_doorknock_wood</SE1><Night><BIN>84</BIN><BGM>BGM_Empty</BGM>:В неприметном многоквартирном доме шикарная женщина тихо стучит в столь же неприметную дверь.
+()<Speaker>???</Speaker>||:Входи.
+()<Speaker></Speaker>||<SE1>AVG_Door_Open_Close</SE1>:Брамедб, похоже, чертовски нервничает. Даже получив разрешение войти, она сначала делает глубокий вдох, а уж потом благоговейно открывает дверь.
 ()||<黑屏1>:
-()<Speaker></Speaker>||<BIN>9</BIN><黑屏2><SE1>Stop_AVG_loop</SE1><关闭蒙版>:After entering the room, she gazes ardently at the dark figure standing at the other end of the room and bows deeply.
-NPC-Bramedb(2)<Speaker>Брамедб</Speaker>||:Father. +I am here to report the success of the mission.
-()<Speaker>???</Speaker>||:... 
-()<Speaker></Speaker>||:The figure gives no acknowledgement to what Bramedb just said, but she knows. +Since they are at a critical stage where things are about to progress to the next phase, a single small victory means nothing to him.
-NPC-Bramedb(0)<Speaker>Брамедб</Speaker>||:Please rest assured... I will keep sharing your burden. +I will complete every mission you give me until you achieve you goal, this I swear to you.
-()<Speaker></Speaker>||:...Yes, that's right. +...She, not anyone else, is Father's favorite daughter.
+()<Speaker></Speaker>||<BIN>9</BIN><黑屏2><SE1>Stop_AVG_loop</SE1><关闭蒙版>:Войдя в комнату, она пылко смотрит на тёмную фигуру в дальнем конце помещения и низко кланяется.
+NPC-Bramedb(2)<Speaker>Брамедб</Speaker>||:Отец. +Я здесь, чтобы доложить об успехе операции.
+()<Speaker>???</Speaker>||:...
+()<Speaker></Speaker>||:Фигура никак не реагирует на слова Брамедб, но та знает. +Раз они на критическом этапе, когда всё вот-вот перейдёт в следующую фазу, одна мелкая победа для него ничего не значит.
+NPC-Bramedb(0)<Speaker>Брамедб</Speaker>||:Прошу, не сомневайся... Я и дальше буду делить с тобой ношу. +Я выполню каждую миссию, которую ты мне дашь, пока ты не добьёшься своей цели, клянусь.
+()<Speaker></Speaker>||:...Да, именно так. +...Она, а не кто-то другой, — любимая дочь Отца.
 ()||<黑屏1>:
