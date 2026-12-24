@@ -1,83 +1,83 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker></Speaker>||<SE1>AVG_pistol_finalshot_n</SE1><BIN>9</BIN><BGM>10051</BGM><黑屏2>:Bang!
+()<Speaker></Speaker>||<SE1>AVG_pistol_finalshot_n</SE1><BIN>9</BIN><BGM>10051</BGM><黑屏2>:Бах!
 NPC-Romy(10)<Speaker>Роми</Speaker>||<SE1>AVG_Button_Click</SE1>:—!
-()<Speaker></Speaker>||:Her magazine is empty. +Romy hefts her gun in her hand. She doesn't even need to check; its weight already makes that fact abundantly clear. +The blood gushing from a cut on her forehead is slowly obscuring her vision—the crash must've been more severe than she expected.
-NPC-Romy(7)<Speaker>Роми</Speaker>||:(Pants)
+()<Speaker></Speaker>||:Магазин пуст. +Роми перехватывает пистолет в руке. Проверять не нужно — вес уже говорит сам за себя. +Кровь из рассечённого лба затекает в глаза — авария была куда серьёзнее, чем она думала.
+NPC-Romy(7)<Speaker>Роми</Speaker>||:(Тяжело дышит)
 ()||<黑点1>:
-()<Speaker></Speaker>||<BIN>86</BIN><黑点2><SE1>RunStep</SE1>:She stumbles out of the alley and staggers into an open construction site.
-()<Speaker></Speaker>||<SE1>AVG_rifle_finalshot_h</SE1><震屏3>:Bang!
-()<Speaker></Speaker>||<SE1>AVG_Bullet_Hit_Wall</SE1>:With no cover to shelter her, a bullet hits the ground beside her leg.
+()<Speaker></Speaker>||<BIN>86</BIN><黑点2><SE1>RunStep</SE1>:Она вываливается из переулка и, шатаясь, влетает на пустую стройку.
+()<Speaker></Speaker>||<SE1>AVG_rifle_finalshot_h</SE1><震屏3>:Бах!
+()<Speaker></Speaker>||<SE1>AVG_Bullet_Hit_Wall</SE1>:Укрыться негде — пуля вгрызается в землю у её ноги.
 ()||<黑点1>:
 ()<Speaker>Убийца</Speaker>||<黑点2><SE1>AVG_Team_Running</SE1>:...
-()<Speaker></Speaker>||:There were over a dozen assassins at the outset, but now only four of them remain, doggedly pursuing her. +They aren't much better off than Romy, and their wretched state is a clear sign of the price one would have to pay to pursue a Stasi agent. +But right now, they have bullets, and Romy does not.
+()<Speaker></Speaker>||:Сначала их было больше десятка, теперь осталось четверо — и все упорно идут по её следу. +Им тоже досталось, и их жалкий вид ясно показывает, какую цену платишь за охоту на агента Госбеза. +Но у них есть патроны. У Роми — нет.
 ()||<黑点1>:
-NPC-Romy(6)<Speaker>Роми</Speaker>||<黑点2><SE1>AVG_tele_connect</SE1>:<size=50>Where's that backup I keep hearing all these stories about?!</size>
-Sterling(0)<Speaker>Sterling</Speaker><Position>0,150</Position><scan><通讯框>||:<color=#00CCFF>...</color>
-PPQ(0)<Speaker>Бригитта</Speaker><scan><通讯框>||:<color=#00CCFF>Head forward and don't look back. </color>
-NPC-Romy(7)<Speaker>Роми</Speaker>||:Can I even trust you...
-()<Speaker></Speaker>||:Romy breathes a sigh of relief as she hears her comrades, but just as she's about to head forward...
-()<Speaker></Speaker>||<SE1>Select</SE1>:...A cold gun muzzle is pressed against the back of her head. +An unfamiliar yet cold male voice addresses her, accompanied by palpable bloodlust.
-()<Speaker>Убийца</Speaker>||:Freeze.
-NPC-Romy(6)<Speaker>Роми</Speaker>||:...You've got to be kidding me.
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Romy reflexively puts her hands in the air. +However, she immediately realizes that it's pointless—the opposition isn't trying to take her alive.
+NPC-Romy(6)<Speaker>Роми</Speaker>||<黑点2><SE1>AVG_tele_connect</SE1>:<size=50>Где это подкрепление, о котором все уши прожужжали?!</size>
+Sterling(0)<Speaker>Стерлинг</Speaker><Position>0,150</Position><scan><通讯框>||:<color=#00CCFF>...</color>
+PPQ(0)<Speaker>Бригитта</Speaker><scan><通讯框>||:<color=#00CCFF>Вперёд и не оглядывайся.</color>
+NPC-Romy(7)<Speaker>Роми</Speaker>||:Тебе вообще можно верить...
+()<Speaker></Speaker>||:Роми с облегчением выдыхает, услышав своих, но едва делает шаг вперёд...
+()<Speaker></Speaker>||<SE1>Select</SE1>:...Холодное дуло упирается ей в затылок. +Незнакомый, ледяной мужской голос — и отчётливая жажда крови.
+()<Speaker>Убийца</Speaker>||:Стоять.
+NPC-Romy(6)<Speaker>Роми</Speaker>||:...Да вы издеваетесь.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Роми рефлекторно вскидывает руки. +Но тут же понимает — бесполезно. Брать её живой никто не собирается.
 ()||<黑屏1>:
-()<Speaker></Speaker>||<SE1>Heartbeat</SE1><BIN>9</BIN><黑屏2>:She closes her eyes and holds her breath. She can almost hear the assassin slowly pulling the trigger. +Just as she hears the gunshot...
+()<Speaker></Speaker>||<SE1>Heartbeat</SE1><BIN>9</BIN><黑屏2>:Она зажмуривается и задерживает дыхание. Почти слышно, как убийца медленно тянет спуск. +И вот — выстрел...
 ()<Speaker>Убийца</Speaker>||:...
-()<Speaker></Speaker>||<SE1>AVG_rifle_finalshot_h</SE1><BGM>BGM_Empty</BGM>:Bang—!!
-()<Speaker></Speaker>||<SE1>AVG_Bullet_Hit_Body</SE1>:As the shot rings out, hot blood drenches the back of Romy's neck. The metallic sensation at the back of her head is also gone. +A mighty impact has disintegrated the man's gun hand. Fresh blood and the pistol both fly into the air.
+()<Speaker></Speaker>||<SE1>AVG_rifle_finalshot_h</SE1><BGM>BGM_Empty</BGM>:Бах—!!
+()<Speaker></Speaker>||<SE1>AVG_Bullet_Hit_Body</SE1>:Грохот выстрела — и горячая кровь заливает Роми затылок. Металлический холод у головы исчезает. +Мощный удар разносит кисть убийцы. Кровь и пистолет взлетают в воздух.
 ()||<黑屏1>:
-()<Speaker>Убийца</Speaker>||<黑点2><BIN>86</BIN>:Huh...?
-()<Speaker>Убийца</Speaker>||<震屏3>:<size=50>Huh...ah? AHHHHHH!!!!</size>
-()<Speaker></Speaker>||:The man doesn't even realize what has happened right away. +Then he realizes that his dominant hand is missing, and he needs no further encouragement to scream piteously.
-()<Speaker>Убийца</Speaker>||<SE1>AVG_weapon_reload</SE1>:<size=50>It's an ambush! We've been amb...?!</size>
-()<Speaker></Speaker>||<SE1>AVG_rifle_finalshot_3h</SE1><震屏3>:<size=50>Bang! Bang! Bang!</size> +The three people behind him immediately realize what's going on and raise their guns. +Romy doesn't give them a chance; she picks up the gun on the ground and swiftly pulls the trigger.
-()<Speaker></Speaker>||<SE1>AVG_XXS_kick</SE1><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake>:As their colleague screams, they don't even have the chance to put up any resistance before going down amidst a series of gunshots, becoming silent corpses on the ground.
-NPC-Romy(8)<Speaker>Роми</Speaker>||<SE1>ClothingUp</SE1>:Next time...
-()<Speaker></Speaker>||:She quietly exhales.
-NPC-Romy(10)<Speaker>Роми</Speaker>||:...Would you mind being a bit quicker about it?
-Sterling(0)<Speaker>Sterling</Speaker><Position>0,150</Position>||<SE1>Select</SE1><SE1>AVG_footsteps_cave</SE1>:Targets silenced. +Mission accomplished.
-()<Speaker></Speaker>||<BGM>GF_21winter_avg_nightbar</BGM><SE1>Stop_AVG_loop</SE1>:Sterling and Brigitte emerge from the shadows. Their weapons are still hot.
-NPC-Romy(6)<Speaker>Роми</Speaker>||:I almost died back there.
-PPQ(0)<Speaker>Бригитта</Speaker>||:But you're still alive, aren't you?
-NPC-Romy(7)<Speaker>Роми</Speaker>||:So it's just the two of you? Where are the others? +God, I miss Mona so much... +I once had a truly reliable teammate in front of me. +I didn't cherish her enough, and now I'm regretting it.
-LS26(0)<Speaker>Эдит</Speaker><Position>0,-60</Position><scan><通讯框>||:<color=#00CCFF>We're some distance off, we'll regroup with you ASAP.</color> +<color=#00CCFF>And quit complaining, Miss Mona's busy too!</color>
-TFQ(0)<Speaker>Дагмар</Speaker><Position>0,100</Position><scan><通讯框>||:<color=#00CCFF>Manpower is tight at Statesec, we hope you understand.</color>
-LS26(0)<Speaker>Эдит</Speaker><Position>0,-60</Position><scan><通讯框>||:<color=#00CCFF>He's just annoyed that it's us.</color>+<color=#00CCFF>Even though he's so pathetic-looking himself...</color>
-NPC-Romy(6)<Speaker>Роми</Speaker><Shake>0.1</Shake>||:<size=50>Is this how you treat a colleague?!</size>
-LS26(0)<Speaker>Эдит</Speaker><Position>0,-60</Position><scan><通讯框>||:<color=#00CCFF>The heck? We take orders from Miss Romy, not you.</color> +<color=#00CCFF>Wait, don't tell me you're hooked on impersonating her...</color> +<color=#00CCFF>Agent J?</color>
-NPC-Romy(7)<Speaker>J</Speaker>||:...Well, I must stay in character until the end of the performance.
-Sterling(0)<Speaker>Sterling</Speaker><Position>0,150</Position>||:...That's enough, the mission isn't over yet. +If there are no surprises, there should be at least another half dozen murder attempts coming up.
-NPC-Romy(6)<Speaker>J</Speaker>||:...This has to be the worst mission I've ever been given. +<size=50>BAR NONE!</size>
+()<Speaker>Убийца</Speaker>||<黑点2><BIN>86</BIN>:А...?
+()<Speaker>Убийца</Speaker>||<震屏3>:<size=50>А... а? АААААА!!!!</size>
+()<Speaker></Speaker>||:До него не сразу доходит, что случилось. +А потом он понимает, что лишился правой руки, и жалобно заходится криком.
+()<Speaker>Убийца</Speaker>||<SE1>AVG_weapon_reload</SE1>:<size=50>Засада! Нас обх...?!</size>
+()<Speaker></Speaker>||<SE1>AVG_rifle_finalshot_3h</SE1><震屏3>:<size=50>Бах! Бах! Бах!</size> +Трое за его спиной мигом соображают, что к чему, и вскидывают оружие. +Роми не даёт им шанса — подхватывает пистолет с земли и жмёт на спуск.
+()<Speaker></Speaker>||<SE1>AVG_XXS_kick</SE1><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake>:Пока их подельник орёт, они даже не успевают оказать сопротивление — падают под градом выстрелов и затихают трупами на земле.
+NPC-Romy(8)<Speaker>Роми</Speaker>||<SE1>ClothingUp</SE1>:В следующий раз...
+()<Speaker></Speaker>||:Она тихо выдыхает.
+NPC-Romy(10)<Speaker>Роми</Speaker>||:...Может, поторопитесь немного?
+Sterling(0)<Speaker>Стерлинг</Speaker><Position>0,150</Position>||<SE1>Select</SE1><SE1>AVG_footsteps_cave</SE1>:Цели ликвидированы. +Задача выполнена.
+()<Speaker></Speaker>||<BGM>GF_21winter_avg_nightbar</BGM><SE1>Stop_AVG_loop</SE1>:Стерлинг и Бригитта выходят из тени. Их стволы ещё дымятся.
+NPC-Romy(6)<Speaker>Роми</Speaker>||:Я там чуть не сдохла.
+PPQ(0)<Speaker>Бригитта</Speaker>||:Но жива же, верно?
+NPC-Romy(7)<Speaker>Роми</Speaker>||:Значит, вас только двое? А остальные где? +Господи, как же мне не хватает Моны... +Был у меня когда-то по-настоящему надёжный напарник. +Не ценила — теперь жалею.
+LS26(0)<Speaker>Эдит</Speaker><Position>0,-60</Position><scan><通讯框>||:<color=#00CCFF>Мы на подходе, соединимся с тобой как можно скорее.</color> +<color=#00CCFF>И хватит ныть, мисс Мона тоже занята!</color>
+TFQ(0)<Speaker>Дагмар</Speaker><Position>0,100</Position><scan><通讯框>||:<color=#00CCFF>В Госбезе людей не хватает, надеемся на понимание.</color>
+LS26(0)<Speaker>Эдит</Speaker><Position>0,-60</Position><scan><通讯框>||:<color=#00CCFF>Её просто бесит, что прислали нас.</color>+<color=#00CCFF>Хотя сама выглядит жалко...</color>
+NPC-Romy(6)<Speaker>Роми</Speaker><Shake>0.1</Shake>||:<size=50>Так с коллегами обращаетесь?!</size>
+LS26(0)<Speaker>Эдит</Speaker><Position>0,-60</Position><scan><通讯框>||:<color=#00CCFF>Чё? Мы подчиняемся мисс Роми, а не тебе.</color> +<color=#00CCFF>Погоди, только не говори, что ты подсел на её образ...</color> +<color=#00CCFF>Агент J?</color>
+NPC-Romy(7)<Speaker>J</Speaker>||:...Что ж, до конца представления я обязан оставаться в роли.
+Sterling(0)<Speaker>Стерлинг</Speaker><Position>0,150</Position>||:...Хватит, операция ещё не окончена. +Если ничего не случится, впереди как минимум ещё полдюжины попыток убийства.
+NPC-Romy(6)<Speaker>J</Speaker>||:...Худшее задание в моей жизни. +<size=50>БЕЗ ВАРИАНТОВ!</size>
 ()||<黑点1>:
 ()<Speaker></Speaker>||<BIN>9</BIN><黑屏2><BGM>BGM_Empty</BGM>:...
 ()||<黑屏1>:
-()<Speaker></Speaker>||<BIN>408</BIN><BGM>GF_EV9_Story</BGM>:The Commander contacts K near the landing strip.
-NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>You're at the airport already? How was your trip?</color>
-NPC-Jason(2)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:A little bumpy, but alright. +More importantly, how are Mr. Kryuger and the others doing?
-NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>I checked, those weren't MOD documents.</color> +<color=#00CCFF>My guess is that they were still traumatized by that big disturbance last time and they're going after you specifically. Once you pretend to "leave Berlin" as planned, my guess is that they won't encounter any trouble.</color>
-NPC-Jason(2)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:Got it. I'll escort the General to Frankfurt, as planned.
-NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>Have you finished putting together your spec ops team?</color>
-NPC-Jason(2)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:...The opposition hasn't made a move yet, but I'm worried we won't have enough time.
-NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>...If they didn't do anything, you wouldn't be able to bear it.</color>
-()<Speaker>Командир</Speaker>||:Yeah.
-()<Speaker></Speaker>||:The Commander sounds a little restless through the comm.
-NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>Relax, we'll have a chance.</color>
-()<Speaker>Командир</Speaker>||:I know.
-()<Speaker></Speaker>||:The Commander sighs.
-NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>You DO know why Miss Romy entrusted the task of escorting the General to you, right? </color>
-NPC-Jason(2)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:Yes, and I won't let her down. +Given my status, completing this mission implies that the Griffin base will come under the General's protection.
-NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||<SE1>AVG_keyboardtype_sci</SE1>:<color=#00CCFF>Yeah. Hang on, I'll give you command authority over Squad Nitrogen.</color> +<color=#00CCFF>Good luck.</color>
-NPC-Jason(2)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:...?! +...You're going to directly transfer a Stasi Doll squad's command permissions to me? +Isn't this a bit much?
-NPC-Jason(3)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>Relax, this is also what Miss Romy wanted.</color> +<color=#00CCFF>We're sincere about this collaboration, and this is a portion of our sincerity.</color>
-()<Speaker>Командир</Speaker>||:...Please give Miss Romy my thanks. +And also...
-AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Commander.
-()<Speaker>Командир</Speaker>||:Hm?
-()<Speaker></Speaker>||:Just then, ST AR-15 suddenly interrupts the Commander's transmission.
-AR15Mod(0)<Speaker>ST AR-15</Speaker>||:They're here.
-()<Speaker>Командир</Speaker>||:...I have to go.
-NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>I'm counting on you.</color>
-()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:Click. +The call ends.
-()<Speaker></Speaker>||:The Commander puts down the communicator.
-()<Speaker>Командир</Speaker>||:Prepare for battle.
-AR15Mod(0)<Speaker>ST AR-15</Speaker>||<SE1>Select</SE1>:Roger!
+()<Speaker></Speaker>||<BIN>408</BIN><BGM>GF_EV9_Story</BGM>:Командир выходит на связь с К у взлётной полосы.
+NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Ты уже в аэропорту? Как долетел?</color>
+NPC-Jason(2)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:Немного тряхнуло, но нормально. +Главное — как там господин Крюгер и остальные?
+NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>Я проверил — это были не документы МО.</color> +<color=#00CCFF>Похоже, их до сих пор не отпустило после того крупного переполоха, и охотятся они именно на тебя. Как только ты, как и планировалось, изобразишь «отъезд из Берлина», думаю, у них не будет повода для проблем.</color>
+NPC-Jason(2)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:Понял. Сопровожу генерала во Франкфурт, как и планировалось.
+NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>Ты уже собрал группу спецназа?</color>
+NPC-Jason(2)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:...Противник пока не рыпается, но я боюсь, что времени у нас в обрез.
+NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>...Если бы они ничего не делали, ты бы не выдержал.</color>
+()<Speaker>Командир</Speaker>||:Ага.
+()<Speaker></Speaker>||:По связи слышно, что Командир слегка нервничает.
+NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>Расслабься, шанс у нас будет.</color>
+()<Speaker>Командир</Speaker>||:Знаю.
+()<Speaker></Speaker>||:Командир вздыхает.
+NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>Ты же понимаешь, почему мисс Роми поручила сопровождение генерала именно тебе?</color>
+NPC-Jason(2)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:Да, и я её не подведу. +С учётом моего статуса выполнение этой задачи означает, что база Грифон перейдёт под защиту генерала.
+NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||<SE1>AVG_keyboardtype_sci</SE1>:<color=#00CCFF>Ага. Погоди, сейчас передам тебе командование отрядом «Азот».</color> +<color=#00CCFF>Удачи.</color>
+NPC-Jason(2)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:...?! +...Ты собираешься напрямую передать мне права командования отрядом Кукол Госбез? +Не слишком ли это?
+NPC-Jason(3)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>Расслабься, мисс Роми тоже этого хотела.</color> +<color=#00CCFF>Мы серьёзно настроены на сотрудничество, и это часть нашей искренности.</color>
+()<Speaker>Командир</Speaker>||:...Передай мисс Роми мою благодарность. +И ещё...
+AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Командир.
+()<Speaker>Командир</Speaker>||:М?
+()<Speaker></Speaker>||:В этот момент ST AR-15 внезапно прерывает передачу Командира.
+AR15Mod(0)<Speaker>ST AR-15</Speaker>||:Они здесь.
+()<Speaker>Командир</Speaker>||:...Мне пора.
+NPC-Jason(2)<Speaker>К</Speaker><scan><通讯框>||:<color=#00CCFF>Полагаюсь на тебя.</color>
+()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:Щелчок. +Вызов завершён.
+()<Speaker></Speaker>||:Командир кладёт переговорное устройство.
+()<Speaker>Командир</Speaker>||:Готовься к бою.
+AR15Mod(0)<Speaker>ST AR-15</Speaker>||<SE1>Select</SE1>:Есть!
 ()||<黑点1>:
