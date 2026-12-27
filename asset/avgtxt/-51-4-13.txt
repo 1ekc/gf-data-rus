@@ -1,156 +1,156 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker></Speaker>||<BIN>9</BIN><黑屏2><SE1>AVG_PPT_Switch</SE1>:Aeneas Conference Room current progress saved. +Phase 1 - 100% complete. +Phase 2 - 50% complete. +Phase 3 - 0% complete. +Phase 4 - 100% complete. +Phase 5 - 0% complete.
-()<Speaker></Speaker>||:... +...... +Phase 0 - 99% complete.
-()<Speaker></Speaker>||:Operation Aeneas—"Phase 0". +Target—Anna Viktorovna Tsoi.
+()<Speaker></Speaker>||<BIN>9</BIN><黑屏2><SE1>AVG_PPT_Switch</SE1>:Текущий прогресс конференц-зала "Эней" сохранён. +Этап 1 — 100% выполнено. +Этап 2 — 50% выполнено. +Этап 3 — 0% выполнено. +Этап 4 — 100% выполнено. +Этап 5 — 0% выполнено.
+()<Speaker></Speaker>||:... +...... +Этап 0 — 99% выполнено.
+()<Speaker></Speaker>||:Операция "Эней" — "Этап 0". +Цель — Анна Викторовна Цой.
 ()||<黑屏1>:
-()<Speaker></Speaker>||<BIN>446</BIN><黑屏2><BGM>10247</BGM>:In the Eastern Tower, Avernus.
-()<Speaker></Speaker>||<SE1>RunStep</SE1>:(Rapid footsteps) +RO635, now utterly alone, dashes up the spiral staircase while keeping close to the wall.
-()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1><震屏3>:She is incredibly fast. When she reaches a floor, she'd kick open the door and rush in without even bothering to check if it's safe. +She cannot afford to waste even half a second.
+()<Speaker></Speaker>||<BIN>446</BIN><黑屏2><BGM>10247</BGM>:Восточная башня, Авернус.
+()<Speaker></Speaker>||<SE1>RunStep</SE1>:(Быстрые шаги) +RO635, оставшись совсем одна, несётся вверх по винтовой лестнице, прижимаясь к стене.
+()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1><震屏3>:Она чертовски быстра. Добравшись до этажа, она выбивает дверь ударом ноги и врывается внутрь, даже не проверяя, безопасно ли там. +Она не может позволить себе потерять и полсекунды.
 RO635Mod(0)<Speaker>RO635</Speaker>||:...?!
 NPC-Koleda(0)<Speaker>???</Speaker>||<SE1>ClothingUp</SE1>:...
-()<Speaker></Speaker>||<震屏3><SE1>AVG_XXS_kick</SE1>:Bang! +All of a sudden, a black blur darts out from around the corner and blocks her path.
-()<Speaker></Speaker>||<SE1>Select</SE1>:RO635 lifts her gun without pause and is about to pull the trigger when her opponent grabs it by the barrel—
-()<Speaker></Speaker>||<SE1>AVG_Rifle</SE1><SE1>AVG_Bullte_Ricochet</SE1>:The shot misses its mark and smashes the light on the ceiling instead.
-()<Speaker></Speaker>||<震屏3><SE1>AVG_Combat_Hits</SE1>:Thud! +Smack! +RO635 switches effortlessly over to hand-to-hand combat and delivers a series of physical blows with her gun.
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Much to her surprise, her opponent starts countering her attacks with the same technique. After exchanging a few blows, they each end up tugging at one end of the submachine gun and arrive at a stalemate. +Just then, her opponent speaks.
-NPC-Koleda(0)<Speaker>???</Speaker>||<BGM>BGM_Empty</BGM>:Are you looking for Angelia, RO635?
+()<Speaker></Speaker>||<震屏3><SE1>AVG_XXS_kick</SE1>:Бах! +Внезапно из-за угла вылетает чёрный силуэт и преграждает ей путь.
+()<Speaker></Speaker>||<SE1>Select</SE1>:RO635 не мешкая вскидывает оружие и уже собирается нажать на спуск, как противник хватает ствол—
+()<Speaker></Speaker>||<SE1>AVG_Rifle</SE1><SE1>AVG_Bullte_Ricochet</SE1>:Выстрел уходит в молоко и вдребезги разносит лампу на потолке.
+()<Speaker></Speaker>||<震屏3><SE1>AVG_Combat_Hits</SE1>:Хрясь! +Шмяк! +RO635 без труда переходит в рукопашную и наносит серию ударов прикладом.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:К её удивлению, противник начинает отбиваться той же техникой. Обменявшись несколькими ударами, они вцепляются в пистолет-пулемёт с двух концов и заходят в тупик. +Тут противник заговаривает.
+NPC-Koleda(0)<Speaker>???</Speaker>||<BGM>BGM_Empty</BGM>:Ищешь Анжелию, RO635?
 RO635Mod(0)<Speaker>RO635</Speaker>||:...?!
-()<Speaker></Speaker>||<BGM>GF_22W_BGM_1</BGM>:It all happened in just a few seconds. Only now does RO get a good look at the assailant. +It is a nondescript-looking Nyto.
-NPC-Koleda(0)<Speaker>???</Speaker>||:Go back to where you came from, RO. +Ange won't go with you.
+()<Speaker></Speaker>||<BGM>GF_22W_BGM_1</BGM>:Всё заняло считанные секунды. Только теперь RO как следует разглядывает нападавшую. +Перед ней — ничем не примечательная Нито.
+NPC-Koleda(0)<Speaker>???</Speaker>||:Возвращайся, откуда пришла, RO. +Анже с тобой не пойдёт.
 RO635Mod(0)<Speaker>RO635</Speaker>||:...
 NPC-Koleda(0)<Speaker>???</Speaker><Shake>0.1</Shake>||<SE1>AVG_Cloak_Whoosh</SE1><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=8</controll_shake>:...?!
-()<Speaker></Speaker>||:The Nyto can barely finish her sentence when a force suddenly knocks her off her feet.
-()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1><震屏3>:Thunk!
-()<Speaker></Speaker>||<SE1>Select</SE1>:Clack. +RO635's muzzle is pressed firmly against the Nyto's face. She blinks, then she raises her arms in silent cooperation.
-RO635Mod(4)<Speaker>RO635</Speaker>||:Who are you?
-NPC-Koleda(0)<Speaker>Коледа</Speaker>||:You can call me Koleda.
-RO635Mod(4)<Speaker>RO635</Speaker>||:Where is Ange?
-NPC-Koleda(0)<Speaker>Коледа</Speaker>||:As I said, Ange won't be going with you.
-RO635Mod(4)<Speaker>RO635</Speaker>||<SE1>Rope</SE1><震屏3>:<size=50>I'm asking you one more time—where the hell is Ange?!</size>
+()<Speaker></Speaker>||:Нито едва успевает договорить, как её внезапно сбивает с ног.
+()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1><震屏3>:Бум!
+()<Speaker></Speaker>||<SE1>Select</SE1>:Щёлк. +Дуло RO635 упирается Нито прямо в лицо. Та моргает, затем молча поднимает руки.
+RO635Mod(4)<Speaker>RO635</Speaker>||:Кто ты?
+NPC-Koleda(0)<Speaker>Коледа</Speaker>||:Зови меня Коледа.
+RO635Mod(4)<Speaker>RO635</Speaker>||:Где Анже?
+NPC-Koleda(0)<Speaker>Коледа</Speaker>||:Я же сказала, Анже с тобой не пойдёт.
+RO635Mod(4)<Speaker>RO635</Speaker>||<SE1>Rope</SE1><震屏3>:<size=50>Спрашиваю в последний раз — где, чёрт возьми, Анже?!</size>
 NPC-Koleda(0)<Speaker>Коледа</Speaker>||:...
-()<Speaker></Speaker>||:Looking at the murderous T-Doll before her, Koleda knows that the only thing keeping her from pulling the trigger is her last remaining shred of reason.
-NPC-Koleda(0)<Speaker>Коледа</Speaker>||:...Come with me.
-RO635Mod(4)<Speaker>RO635</Speaker>||:If you waste my time, I'll make you regret you ever existed.
-()<Speaker></Speaker>||:Koleda can sense RO635's raging fury even without turning her head. +If she does anything even remotely suspicious, she will experience the most ruthless retribution in the world. +She has no choice but to keep her hands high up in the air and lead RO635 to Ange's room.
+()<Speaker></Speaker>||:Глядя на Т-Куклу с убийственным взглядом, Коледа понимает: от выстрела её удерживает лишь последняя крупица рассудка.
+NPC-Koleda(0)<Speaker>Коледа</Speaker>||:...Идём за мной.
+RO635Mod(4)<Speaker>RO635</Speaker>||:Потянешь время — пожалеешь, что вообще существовала.
+()<Speaker></Speaker>||:Коледа чувствует ярость RO635 даже не оборачиваясь. +Сделай она хоть что-то мало-мальски подозрительное — и её ждёт самая безжалостная расплата на свете. +Выбора нет: она держит руки высоко в воздухе и ведёт RO635 к комнате Анже.
 ()||<黑屏1>:
-()<Speaker></Speaker>||<SE1>Explode</SE1><黑点2><震屏3><BIN>456</BIN><BGM>BGM_Empty</BGM>:Boom!
-UMP45Mod(0)<Speaker>UMP45</Speaker>||<BGM>GF_21summer_intro_DemonVariation</BGM>:Tsk...!
-UMP9Mod(4)<Speaker>UMP9</Speaker><Position>0,-50</Position>||:45!
-()<Speaker></Speaker>||<SE1>AVG_The_Division_Grenade</SE1>:UMP45 lobs a grenade at the Paradeus forces that are pouring in before ducking back behind cover. She resumes her typing on the portable terminal.
-UMP45Mod(0)<Speaker>UMP45</Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Cover me for a bit, 9! +...I'm going to try and get the comms back up.
-UMP9Mod(2)<Speaker>UMP9</Speaker><Position>0,-50</Position>||:45...
-()<Speaker></Speaker>||<SE2>Gunfight</SE2>:Bramedb's cyber attack has left UMP9 very weak and feeble, and she is sustaining even more damage in this confrontation with Paradeus. +She is still doing much better than UMP45, who is taking the brunt of enemy fire, but the two sisters are utterly helpless against these persistent black and white Nytos and their forces. +The only good news is that no high-ranking Nyto units are present.
-()<Speaker></Speaker>||<SE1>AVG_Team_Running</SE1>:Most of their equipment have been left at the outpost that they abandoned. +UMP45 must rely on her own processing capacity to keep the comms up and running... but she cannot spare it when she is busy escaping from enemy pursuit.
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:UMP9 watches as UMP45 types furiously on her terminal. She looks back at the forces closing in from behind.
-UMP9Mod(2)<Speaker>UMP9</Speaker><Position>0,-50</Position>||<BGM>BGM_Empty</BGM>:Say, 45. +Your neural cloud has a lot of storage, right?
-UMP45Mod(0)<Speaker>UMP45</Speaker>||:...I suppose. +Why do you ask?
-()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Beep. +Transferring data.
+()<Speaker></Speaker>||<SE1>Explode</SE1><黑点2><震屏3><BIN>456</BIN><BGM>BGM_Empty</BGM>:Бум!
+UMP45Mod(0)<Speaker>UMP45</Speaker>||<BGM>GF_21summer_intro_DemonVariation</BGM>:Тц...!
+UMP9Mod(4)<Speaker>UMP9</Speaker><Position>0,-50</Position>||:45-я!
+()<Speaker></Speaker>||<SE1>AVG_The_Division_Grenade</SE1>:UMP45 швыряет гранату в силы Парадеус и ныряет обратно за укрытие. Она снова принимается стучать по портативному терминалу.
+UMP45Mod(0)<Speaker>UMP45</Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Прикрой меня, 9-я! +...Попробую поднять связь.
+UMP9Mod(2)<Speaker>UMP9</Speaker><Position>0,-50</Position>||:45-я...
+()<Speaker></Speaker>||<SE2>Gunfight</SE2>:Кибератака Брамедб основательно вымотала UMP9, и в этой стычке с Парадеус она получает всё больше повреждений. +Ей всё же куда легче, чем UMP45, которая принимает на себя основной огонь, но против этих настырных чёрно-белых Нито и их сил сёстры совершенно бессильны. +Единственная хорошая новость — Нито высокого ранга среди них нет.
+()<Speaker></Speaker>||<SE1>AVG_Team_Running</SE1>:Большую часть снаряжения они бросили на покинутом аванпосте. +UMP45 приходится полагаться на собственные вычислительные мощности, чтобы держать связь... но у неё нет на это ресурсов, пока она уходит от погони.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:UMP9 смотрит, как UMP45 яростно стучит по терминалу. Затем оглядывается на наступающие сзади силы.
+UMP9Mod(2)<Speaker>UMP9</Speaker><Position>0,-50</Position>||<BGM>BGM_Empty</BGM>:Слушай, 45-я. +У твоего нейрооблака ведь много памяти, да?
+UMP45Mod(0)<Speaker>UMP45</Speaker>||:...Допустим. +А что?
+()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Пип. +Передача данных.
 UMP45Mod(0)<Speaker>UMP45</Speaker>||<BGM>GF_21summer_avg_Demon</BGM>:...
-()<Speaker></Speaker>||:UMP45's eyes widen when she realizes what it is that UMP9 is transferring to her.
-UMP45Mod(0)<Speaker>UMP45</Speaker>||:...Neural cloud backup? +<size=50>What are you doing, 9?!</size>
-UMP9Mod(3)<Speaker>UMP9</Speaker><Position>0,-50</Position>||:Stay safe, 45.
-UMP45Mod(0)<Speaker>UMP45</Speaker>||<SE1>ClothingUp</SE1>:9, come back!!!
-()<Speaker></Speaker>||<SE1>AVG_XXS_kick</SE1>:UMP45 reaches out to grab UMP9 by the shoulder, but grasps nothing.
-()<Speaker></Speaker>||<SE1>RunStep</SE1>:As if her previous frailty never was, UMP9 vaults over her cover nimbly and charges straight towards the Paradeus troops, who are just several feet away.
-UMP45Mod(0)<Speaker>UMP45</Speaker>||:<size=50>9!!</size>
-()<Speaker></Speaker>||<BIN>9</BIN><SE1>Explode</SE1>:BOOM!!!!
-()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1>:UMP45 scrambles to her feet and tries to go after UMP9, but the moment she gets up, she is thrown back on the ground by the shockwave.
-()<Speaker>UMP45</Speaker>||<SE1>AVG_tinnitus_0</SE1>:(Coughs)
-()<Speaker></Speaker>||<SE1>AVG_whitenoise</SE1>:Pzzzt... +Her neural cloud crackled dangerously upon impact.
-()<Speaker></Speaker>||<SE1>AVG_NightVision_Start</SE1>:Her neural cloud only recovers after three seconds.
+()<Speaker></Speaker>||:Глаза UMP45 расширяются, когда она понимает, что именно UMP9 ей передаёт.
+UMP45Mod(0)<Speaker>UMP45</Speaker>||:...Резервная копия нейрооблака? +<size=50>Ты что творишь, 9-я?!</size>
+UMP9Mod(3)<Speaker>UMP9</Speaker><Position>0,-50</Position>||:Береги себя, 45-я.
+UMP45Mod(0)<Speaker>UMP45</Speaker>||<SE1>ClothingUp</SE1>:9-я, вернись!!!
+()<Speaker></Speaker>||<SE1>AVG_XXS_kick</SE1>:UMP45 тянется схватить UMP9 за плечо, но хватает пустоту.
+()<Speaker></Speaker>||<SE1>RunStep</SE1>:Словно и не было прежней слабости, UMP9 ловко перемахивает через укрытие и несётся прямо на бойцов Парадеус, что в нескольких шагах от неё.
+UMP45Mod(0)<Speaker>UMP45</Speaker>||:<size=50>9-я!!</size>
+()<Speaker></Speaker>||<BIN>9</BIN><SE1>Explode</SE1>:БАБАХ!!!!
+()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1>:UMP45 вскакивает на ноги и бросается за UMP9, но в тот же миг ударная волна швыряет её обратно на землю.
+()<Speaker>UMP45</Speaker>||<SE1>AVG_tinnitus_0</SE1>:(Кашляет)
+()<Speaker></Speaker>||<SE1>AVG_whitenoise</SE1>:Пшшш... +Её нейрооблако опасно затрещало от удара.
+()<Speaker></Speaker>||<SE1>AVG_NightVision_Start</SE1>:Нейрооблако восстанавливается только через три секунды.
 UMP45Mod(0)<Speaker>UMP45</Speaker>||<SE1>ClothingUp</SE1><BIN>456</BIN><BGM>BGM_Empty</BGM>:—!!
-()<Speaker></Speaker>||<SE1>AVG_Cloak_Whoosh</SE1>:The moment she regains consciousness, she picks herself off the ground. +The horde of Nytos that were almost upon her have disappeared. Only vaguely recognizable severed limbs and body parts remain near the crater left by the explosion. +She spots the broken shards of UMP9's goggles right away. 
+()<Speaker></Speaker>||<SE1>AVG_Cloak_Whoosh</SE1>:Едва придя в себя, она поднимается с земли. +Орда Нито, что почти настигла её, исчезла. У воронки от взрыва остались лишь едва узнаваемые оторванные конечности и куски тел. +Она сразу замечает осколки очков UMP9.
 UMP45Mod(0)<Speaker>UMP45</Speaker>||:...
-()<Speaker></Speaker>||<SE1>AVG_whitenoise</SE1>:(Static)
-()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:Click...
-()<Speaker></Speaker>||:Comm signals connected...
+()<Speaker></Speaker>||<SE1>AVG_whitenoise</SE1>:(Помехи)
+()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:Щёлк...
+()<Speaker></Speaker>||:Канал связи подключён...
 ()||<黑屏1>:
-()<Speaker>RO635</Speaker>||<SE1>AVG_whitenoise</SE1><BIN>9</BIN><黑屏2>:<color=#00CCFF>(Static) Umbre... (Static) to U... (Static) ...corn.</color> +<color=#00CCFF>Mission... (static) accom... (Static)</color>
+()<Speaker>RO635</Speaker>||<SE1>AVG_whitenoise</SE1><BIN>9</BIN><黑屏2>:<color=#00CCFF>(Помехи) Амбре... (Помехи) к Ю... (Помехи) ...корн.</color> +<color=#00CCFF>Задача... (помехи) выпол... (Помехи)</color>
 ()<Speaker></Speaker>||:... +......
-()<Speaker></Speaker>||:Operation Aeneus, successful. +99% complete.
+()<Speaker></Speaker>||:Операция Эней, успешно. +Выполнено на 99%.
 ()<Speaker></Speaker>||:...
 ()||<黑屏1>:
-()<Speaker></Speaker>||<BIN>357</BIN><黑屏2><BGM>GF_EV9_Intermission</BGM>:In the silent conference room, the Commander gazes at the map before them with furrowed brow and crossed arms. +It has already been an hour since they lost contact with Task Force Aeneas. +No matter how many times they attempt to re-establish the connection, they just can't get through the signal jam. +Nobody but Dandelion can do anything to try to solve the issue, and try she has. +Next to the Commander, ST AR-15 is trying her best to remain calm, but her restless pacing betrays her anxiety.
+()<Speaker></Speaker>||<BIN>357</BIN><黑屏2><BGM>GF_EV9_Intermission</BGM>:В тихом конференц-зале Командир хмурится, скрестив руки, и сверлит взглядом карту перед собой. +Уже час как потеряна связь с оперативной группой Эней. +Сколько ни пытаются восстановить соединение, сигнал не пробить — полностью глушат связь. +Решить проблему может только Данделион, и она уже пробовала. +Рядом с Командиром ST AR-15 изо всех сил старается сохранять спокойствие, но нервное метание выдаёт её тревогу.
 ()<Speaker>Командир</Speaker>||:...
-NytoIsomer(3)<Speaker>Данделион</Speaker>||:Commander...
-()<Speaker>Командир</Speaker>||<SE1>ClothingUp</SE1>:<size=50>—Have you gotten through?!</size>
-NytoIsomer(3)<Speaker>Данделион</Speaker>||:...Not yet. +I was just going to suggest that it's better to have more than one string to our bow. +What if they're already...
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||<SE1>AVG_Door_Hit</SE1><震屏3>:<size=50>Just shut the fuck up if you have jack shit to say!</size>
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:Командир...
+()<Speaker>Командир</Speaker>||<SE1>ClothingUp</SE1>:<size=50>—Пробилась?!</size>
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:...Пока нет. +Я как раз хотела сказать, что не стоит класть все яйца в одну корзину. +А если они уже...
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||<SE1>AVG_Door_Hit</SE1><震屏3>:<size=50>Заткнись нахрен, если сказать нечего!</size>
 ()<Speaker>Командир</Speaker>||:...
-()<Speaker></Speaker>||:The Commander may not be as verbally aggressive as ST AR-15, but they are equally disheartened by Dandelion's words.
-NytoIsomer(3)<Speaker>Данделион</Speaker>||:Hold on...
-()<Speaker></Speaker>||:Just then, Dandelion's expression shifts.
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||:What is it now? This isn't the time for jokes!
-NytoIsomer(3)<Speaker>Данделион</Speaker>||:I'm not joking... Commander. +I just connected to the conference room...
-()<Speaker>Командир</Speaker>||<SE1>ClothingUp</SE1>:<size=50>Log in at once!</size>
-()<Speaker></Speaker>||:The Commander jumps up from their seat.
-NytoIsomer(3)<Speaker>Данделион</Speaker>||:...Yes, Commander.
-()<Speaker></Speaker>||:Dandelion nods, but her odd expression does not escape the Commander's eyes.
-()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1><BGM>BGM_Empty</BGM>:Beep... +Connecting...
-()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Logging into Aeneas Conference Room... +Designation - Dandelion.
-()<Speaker></Speaker>||<SE1>AVG_The_Division_Baggage_bomb_Activation</SE1>:Identity verified.
+()<Speaker></Speaker>||:Командир, может, и не так груб на словах, как ST AR-15, но слова Данделион его тоже придавили.
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:Погодите...
+()<Speaker></Speaker>||:Тут выражение лица Данделион меняется.
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||:Что ещё? Сейчас не до шуток!
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:Я не шучу... Командир. +Я только что подключилась к конференц-залу...
+()<Speaker>Командир</Speaker>||<SE1>ClothingUp</SE1>:<size=50>Заходи немедленно!</size>
+()<Speaker></Speaker>||:Командир вскакивает с места.
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:...Есть, Командир.
+()<Speaker></Speaker>||:Данделион кивает, но её странное выражение не ускользает от глаз Командира.
+()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1><BGM>BGM_Empty</BGM>:Бип... +Подключение...
+()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Вход в конференц-зал Эней... +Позывной — Данделион.
+()<Speaker></Speaker>||<SE1>AVG_The_Division_Baggage_bomb_Activation</SE1>:Личность подтверждена.
 ()<Speaker>Командир</Speaker>||:...
 AR15Mod(8)<Speaker>ST AR-15</Speaker>||:...
-NytoIsomer(3)<Speaker>Данделион</Speaker>||:...I have nothing to do with this.
-()<Speaker></Speaker>||<BGM>GF_22W_BGM_2</BGM>:The three of them all stare at the screen. Both the Commander and ST AR-15 are rendered speechless as they read through the list of users.
-()<Speaker></Speaker>||<narrator>:Umbrella - Offline. +Ferrum - Offline. +Unicorn - Offline. +Nitrogen - Offline. +Chessmaster - Logged Out. +Wolf Pack - Extracted. +Black Box - Logged Out.
-AR15Mod(2)<Speaker>ST AR-15</Speaker>||:Have they all...
-()<Speaker>Командир</Speaker>||:...We just lost their signals, so no conclusion can be drawn from that. +Dandelion, what's this?
-()<Speaker></Speaker>||:The Commander points at a new file in the conference room.
-NytoIsomer(3)<Speaker>Данделион</Speaker>||:The file is titled "For the Commander".
-NytoIsomer(3)<Speaker>Данделион</Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Extracting... It's a video clip. I'm opening it now.
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:...Я тут ни при чём.
+()<Speaker></Speaker>||<BGM>GF_22W_BGM_2</BGM>:Все трое уставились в экран. И Командир, и ST AR-15 онемели, читая список пользователей.
+()<Speaker></Speaker>||<narrator>:Амбрелла — офлайн. +Феррум — офлайн. +Юникорн — офлайн. +Азот — офлайн. +Шахматист — офлайн. +Волчья стая — эвакуация. +Чёрный ящик — офлайн.
+AR15Mod(2)<Speaker>ST AR-15</Speaker>||:Они все...
+()<Speaker>Командир</Speaker>||:...Мы просто потеряли их сигналы, так что выводов делать нельзя. +Данделион, что это?
+()<Speaker></Speaker>||:Командир указывает на новый файл в конференц-зале.
+NytoIsomer(3)<Speaker>Данделион</Speaker>||:Файл называется «Для Командира».
+NytoIsomer(3)<Speaker>Данделион</Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Извлекаю... Это видеоклип. Открываю.
 ()||<黑屏1>:
-()<Speaker></Speaker>||<BIN>9</BIN><黑屏2>:Analyzing format... +Playing.
-()<Speaker></Speaker>||<SE1>AVG_PPT_Switch</SE1>:After a flicker, the screen reveals a familiar figure. +The Commander stops breathing for a second.
+()<Speaker></Speaker>||<BIN>9</BIN><黑屏2>:Анализ формата... +Воспроизведение.
+()<Speaker></Speaker>||<SE1>AVG_PPT_Switch</SE1>:После мерцания на экране появляется знакомая фигура. +Командир на секунду перестаёт дышать.
 ()||<黑屏1>:
-NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||<BIN>357</BIN><黑屏2>:<color=#00CCFF>...Long time no see, Commander.</color>
+NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||<BIN>357</BIN><黑屏2>:<color=#00CCFF>...Давно не виделись, Командир.</color>
 ()<Speaker>Командир</Speaker>||:...
-()<Speaker></Speaker>||:Ange looks very battered and bruised in the clip, but her firm and resolute gaze shows that her spirit remains unbroken. +For some reason, just the sight of her face puts the Commander at ease.
-NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>Time is short so I'll get to the point.</color> +<color=#00CCFF>I'm really sorry, but I can't leave this place just yet.</color>
-AR15Mod(8)<Speaker>ST AR-15</Speaker>||:What?!
-()<Speaker></Speaker>||:Before the Commander can react, ST AR-15 exclaims with wide eyes. RO635 and SOP-II's fate is still unknown—she has never been more high-strung.
+()<Speaker></Speaker>||:На записи Анжелия выглядит сильно избитой и в синяках, но её твёрдый и решительный взгляд говорит о том, что дух её не сломлен. +Почему-то один только вид её лица успокаивает Командира.
+NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>Время поджимает, так что перейду к делу.</color> +<color=#00CCFF>Мне очень жаль, но я пока не могу уйти отсюда.</color>
+AR15Mod(8)<Speaker>ST AR-15</Speaker>||:Что?!
+()<Speaker></Speaker>||:Не успевает Командир среагировать, как ST AR-15 восклицает, широко распахнув глаза. Судьба RO635 и SOP-II до сих пор неизвестна — она ещё никогда не была такой взвинченной.
 ()<Speaker>Командир</Speaker>||:...
-()<Speaker></Speaker>||:But the Commander simply waits quietly for Ange to continue.
-NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>...This may be hard for you to swallow.</color> +<color=#00CCFF>You went to such great lengths and arranged for a task force to rescue me... yet this is the answer you get.</color> +<color=#00CCFF>However, I have a very compelling reason for my decision.</color>
-NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>I will tell you the reason—you deserve that much.</color> +<color=#00CCFF>But before that, you must answer a question.</color>
-NPC-AngeDamage(0)<Speaker>ST AR-15</Speaker><scan><通讯框><同时置暗>||:Question?
-NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>Commander, what should we look to in order to save the world?</color>
-NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>Go on, give me your answer.</color>
-NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>This will tell me... whether we are really on the same side.</color>
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||:What the hell...? Why has it stopped?
-()<Speaker>Командир</Speaker>||:...Dandelion?
-NytoIsomer(3)<Speaker>Данделион</Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:The second half of the video is encrypted. +It will only resume with a password... I'm guessing that's the "answer". +I can also try to break the code by force... if you don't know the correct answer?
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||:What a strange question... Who knows what it is that she wants to hear.
+()<Speaker></Speaker>||:Но Командир просто молча ждёт, пока Анжелия продолжит.
+NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>...Тебе это может быть трудно принять.</color> +<color=#00CCFF>Ты пошёл на такие жертвы, собрал оперативную группу, чтобы спасти меня... а получаешь вот такой ответ.</color> +<color=#00CCFF>Однако у моего решения есть очень веская причина.</color>
+NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>Я назову тебе причину — ты это заслужил.</color> +<color=#00CCFF>Но прежде ты должен ответить на один вопрос.</color>
+NPC-AngeDamage(0)<Speaker>ST AR-15</Speaker><scan><通讯框><同时置暗>||:Вопрос?
+NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>Командир, на что мы должны опираться, чтобы спасти мир?</color>
+NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>Давай, дай мне свой ответ.</color>
+NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>Это покажет мне... действительно ли мы на одной стороне.</color>
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||:Какого чёрта...? Почему остановилось?
+()<Speaker>Командир</Speaker>||:...Данделион?
+NytoIsomer(3)<Speaker>Данделион</Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Вторая половина видео зашифрована. +Оно продолжится только с паролем... Полагаю, это и есть "ответ". +Я могу попробовать взломать код силой... если ты не знаешь правильного ответа?
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||:Что за странный вопрос... Кто знает, что она хочет услышать.
 ()<Speaker>Командир</Speaker>||:...
 ()||<黑屏1>:
-()<Speaker></Speaker>||<BIN>9</BIN><黑屏2>:Ange... I believe the answer you're looking for is... <c>The past... <c>The present... <c>The future...
-()<Speaker></Speaker>||<分支>1</分支>:...To uphold the past and carve up the world the old way—like the Earl, like Oberstein, like those bureaucrats. +To restore their idea of "order" to the world, where their rules are followed, their authority is obeyed, and their interests are protected. +As the Earl puts it, the minority decides the rules, and the majority has to follow the "right path". +... +But are they really right? +If they were... the world wouldn't be in this sorry state. +The past is a mistake. Their immutability will only lead to repeated tragedies. +No, this isn't it.
-()<Speaker>Командир</Speaker>||<BIN>9</BIN><分支>2</分支>:...It's the present.
+()<Speaker></Speaker>||<BIN>9</BIN><黑屏2>:Анжелия... Я считаю, что ответ, который ты ищешь... <c>Прошлое... <c>Настоящее... <c>Будущее...
+()<Speaker></Speaker>||<分支>1</分支>:...Сохранить прошлое и поделить мир по-старому — как граф, как Оберштайн, как те бюрократы. +Вернуть миру их представление о "порядке", где соблюдают их правила, подчиняются их власти и защищают их интересы. +Как говорит граф: меньшинство решает правила, а большинство должно идти по "верному пути". +... +Но правы ли они на самом деле? +Если бы были правы... мир не был бы в таком плачевном состоянии. +Прошлое — это ошибка. Их неизменность приведёт лишь к повторению трагедий. +Нет, не то.
+()<Speaker>Командир</Speaker>||<BIN>9</BIN><分支>2</分支>:...Это настоящее.
 ()<Speaker></Speaker>||<BIN>9</BIN><分支>3</分支>:...
-()<Speaker></Speaker>||<分支>3</分支>:...To blaze a trail to the future—that does sound very appealing. +The Commander mulls over these words and imagines the possibilities that the future holds. +However... in order to realize such a world, what would be the cost, and who would bear the cost? +... +If people who pin all their hopes on the future squander what they have in the present. How much of what should be saved will remain when the future comes? +How can we talk of the future if the present is lost?
-()<Speaker></Speaker>||<BIN>9</BIN>:...To safeguard the present. Yes, that's right. Like what Ange, Mr. Kryuger, Machlian, and all the people on their side have been doing. +Forget the countless tragedies of the past. Forget how the self-righteous hypocrites spin their lies... Forget all the sacrifices, and the bright but intangible future. +Them. Us. +What we can protect, what we can maintain, what we can trust and what is within reach... +It's the present.
+()<Speaker></Speaker>||<分支>3</分支>:...Проложить путь в будущее — звучит очень заманчиво. +Командир обдумывает эти слова и представляет возможности, которые сулит будущее. +Однако... чтобы воплотить такой мир, какова будет цена и кто её заплатит? +... +Если люди, возлагающие все надежды на будущее, растратят то, что у них есть в настоящем. Сколько из того, что следовало сберечь, останется, когда придёт будущее? +Как можно говорить о будущем, если потеряно настоящее?
+()<Speaker></Speaker>||<BIN>9</BIN>:...Защитить настоящее. Да, именно так. Как то, что делали Анжелия, господин Крюгер, Махлиан и все люди на их стороне. +Забыть бесчисленные трагедии прошлого. Забыть, как самодовольные лицемеры плетут свою ложь... Забыть все жертвы и светлое, но призрачное будущее. +Они. Мы. +То, что мы можем защитить, сохранить, чему можем доверять и что в пределах досягаемости... +Это настоящее.
 ()||<黑屏1>:
-()<Speaker></Speaker>||<黑点2><BIN>357</BIN>:The present...
-AR15Mod(5)<Speaker>ST AR-15</Speaker>||:Hm?
-()<Speaker>Командир</Speaker>||:...It's the present, Ange. +Our focus has never changed. +It's not something in the past. It's not something intangible. +It's the present that we're living and breathing.
+()<Speaker></Speaker>||<黑点2><BIN>357</BIN>:Настоящее...
+AR15Mod(5)<Speaker>ST AR-15</Speaker>||:Хм?
+()<Speaker>Командир</Speaker>||:...Это настоящее, Анжелия. +Наш фокус никогда не менялся. +Это не что-то из прошлого. Не что-то призрачное. +Это настоящее, которым мы живём и дышим.
 NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>...</color>
-()<Speaker></Speaker>||<SE1>AVG_PPT_Switch</SE1>:Pzzt...
-AR15Mod(8)<Speaker>ST AR-15</Speaker>||:...! +It-it's playing again!
-NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>...I knew it all along.</color> +<color=#00CCFF>In the end, we really are allies, Commander.</color>
-()<Speaker></Speaker>||:On the screen, Ange smiles in relief before turning serious again.
-NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>The situation has changed, Commander.</color> +<color=#00CCFF>His goal isn't to eradicate Paradeus.</color> +<color=#00CCFF>What he wants... is to bring William under his control.</color>
+()<Speaker></Speaker>||<SE1>AVG_PPT_Switch</SE1>:Пшш...
+AR15Mod(8)<Speaker>ST AR-15</Speaker>||:...! +О-оно снова играет!
+NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>...Я всё это время знала.</color> +<color=#00CCFF>В конце концов, мы действительно союзники, Командир.</color>
+()<Speaker></Speaker>||:На экране Анжелия с облегчением улыбается, а затем снова становится серьёзной.
+NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>Ситуация изменилась, Командир.</color> +<color=#00CCFF>Его цель — не уничтожить Парадеус.</color> +<color=#00CCFF>Он хочет... взять Уильяма под свой контроль.</color>
 NPC-AngeDamage(0)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:...?!
-()<Speaker></Speaker>||:Even though Ange didn't give the name, the Commander understands right away who she's referring to.
-NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>...I will never let that happen.</color> +<color=#00CCFF>If he decides to withdraw from this operation, then I'll pick up where he's left off and eradicate Paradeus.</color>
+()<Speaker></Speaker>||:Хотя Анжелия не назвала имени, Командир сразу понимает, о ком она говорит.
+NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>...Я ни за что этого не допущу.</color> +<color=#00CCFF>Если он решит выйти из этой операции, я подхвачу там, где он остановился, и уничтожу Парадеус.</color>
 NPC-AngeDamage(0)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:...
-NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>A demon is a demon, not because of his greed, but because he possesses a demon's powers.</color> +<color=#00CCFF>We must not let him acquire this power, which has already cost so many lives...</color> +<color=#00CCFF>As for William, I think it's time we settle things with him.</color>
-NPC-AngeDamage(0)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:You're using yourself as bait...?
-NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>I have received the gift that you had RO deliver to me.</color> +<color=#00CCFF>I also have some help here. You don't have to worry about me.</color>
-NPC-AngeDamage(0)<Speaker>???</Speaker><scan><通讯框><同时置暗>||:<color=#00CCFF>...Time's almost up, Ange.</color>
-NPC-AngeDamage(0)<Speaker></Speaker><scan><通讯框><同时置暗>||:Ange smiles at the camera, her eyes gleaming with great determination.
-NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>Listen, Commander.</color> +<color=#00CCFF>My plan is to—</color>
+NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>Демон — демон не из-за своей жадности, а потому что обладает силой демона.</color> +<color=#00CCFF>Мы не должны позволить ему обрести эту силу, которая уже стоила стольких жизней...</color> +<color=#00CCFF>Что до Уильяма, думаю, пора с ним покончить.</color>
+NPC-AngeDamage(0)<Speaker>Командир</Speaker><scan><通讯框><同时置暗>||:Ты используешь себя как приманку...?
+NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>Я получила подарок, который ты передал мне через RO.</color> +<color=#00CCFF>И помощь у меня здесь тоже есть. За меня не переживай.</color>
+NPC-AngeDamage(0)<Speaker>???</Speaker><scan><通讯框><同时置暗>||:<color=#00CCFF>...Время почти вышло, Анжелия.</color>
+NPC-AngeDamage(0)<Speaker></Speaker><scan><通讯框><同时置暗>||:Анжелия улыбается в камеру, её глаза сверкают огромной решимостью.
+NPC-AngeDamage(0)<Speaker>Анжелия</Speaker><scan><通讯框>||:<color=#00CCFF>Слушай, Командир.</color> +<color=#00CCFF>Мой план —</color>
 ()<Speaker></Speaker>||:... +... +......
-()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1><BGM>BGM_Empty</BGM>:Click.
+()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1><BGM>BGM_Empty</BGM>:Щелчок.
 ()||<黑屏1>:
-()<Speaker></Speaker>||<BIN>9</BIN><黑屏2>:The screen goes dark.
+()<Speaker></Speaker>||<BIN>9</BIN><黑屏2>:Экран гаснет.
 ()||<黑点1>:
