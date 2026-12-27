@@ -1,130 +1,130 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker></Speaker>||<BIN>9</BIN><黑屏2><narrator><BGM>m_avg_hope</BGM>:"This is a miracle that connects the Eurasian continent, spanning thousands of kilometers." +"As a mega engineering project that has been going for three centuries, it is no gift from nature, but the amalgamation of mankind's ingenuity." +"War, pollution, pain, and suffering have ravaged it and left their scars."
+()<Speaker></Speaker>||<BIN>9</BIN><黑屏2><narrator><BGM>m_avg_hope</BGM>:"Это чудо, соединяющее Евразийский континент, протянувшееся на тысячи километров." +"Как мегапроект, реализуемый уже три столетия, оно не дар природы, а сплав человеческой изобретательности." +"Войны, загрязнение, боль и страдания изрыли его и оставили свои шрамы."
 ()||<黑屏1>:
-()<Speaker></Speaker>||<BIN>536</BIN><黑屏2>:"But the human race never gives up. As our crimson flag lights up this vast piece of land, it shall infuse it with new life." +"The proud aorta of the Siberian Lifeline—the Future—starts running again!" +"And you are the greatest witnesses of this miracle!"
+()<Speaker></Speaker>||<BIN>536</BIN><黑屏2>:"Но человеческий род никогда не сдаётся. Когда наш алый флаг озаряет эту огромную землю, он вдохнёт в неё новую жизнь." +"Гордая аорта Сибирской артерии жизни — «Будущее» — снова в строю!" +"А вы — величайшие свидетели этого чуда!"
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>9</BIN><黑屏2>:...
 ()||<黑屏1>:
-()<Speaker></Speaker>||<BIN>532</BIN><SE1>AVG_Station_Bell</SE1><BGM>BGM_Empty</BGM><narrator>:Warszawa Centralna Railway Station, Neo-Soviet Union.
-()<Speaker></Speaker>||<BGM>GF_EV9_Story</BGM>:As the chimes of the old clock ring throughout the empty platform, the PA system makes its friendly report.
-()<Speaker>Трансляция</Speaker>||<SE1>AVG_20Winter_Doorbell</SE1>:<color=#00CCFF>Attention, all departments. Attention, all departments.</color> +<color=#00CCFF>Service EN440-13M to Berlin will be arriving shortly on Platform 6.</color> +<color=#00CCFF>Please prepare to receive the train.</color> +<color=#00CCFF>Good evening, dear passengers.</color> +<color=#00CCFF>The EN440-13M service to Berlin, the "Future", has arrived...</color>
-()<Speaker></Speaker>||<SE1>AVG_Eurocity_Stop</SE1>:Rumble... +As the friendly female voice drones on, a moving fortress steadily slows down at the platform.
-()<Speaker></Speaker>||<SE1>AVG_BaseDoor_Open</SE1>:Whoosh... +Once the train comes to a stop and the carriage doors slide open with a pleasant sound, a group of law enforcement officers in uniform disembark from the train, followed by a Doll stewardess. +Standing by the door, the stewardess gives the officers a friendly smile.
-NPC-TD_Porter(1)<Speaker>Стюардесса Сюзанна</Speaker>||:Thank you for your hard work. I will pass on the subsequent duty roster to the Bahnpolizei under the German Ministry of the Interior.
-()<Speaker>Руководитель группы дорожного контроля</Speaker>||:Whatever, it's not like anyone will look at it. +I'm heading off for some mead. Anyone with me?
-()<Speaker>Сотрудник правопорядка A</Speaker>||:I'm coming.
-()<Speaker>Сотрудник правопорядка B</Speaker>||:I'll pass. I have to catch the next train back to Moscow. +I agreed to spend my son's birthday with him last month. Can't be late.
-()<Speaker>Лидер группы правопорядка</Speaker>||:Alright, off you go then.
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The team leader waves his hand, and the group disbands. +Then he turns back to the stewardess and offers some casual advice.
-()<Speaker>Лидер группы правопорядка</Speaker>||:Keep your eyes peeled before the Krauts get on in Poznań, Susanna. +There have been a lot of disturbances at the border lately.
-NPC-TD_Porter(1)<Speaker>Сюзанна</Speaker>||:Understood.
-()<Speaker></Speaker>||:The stewardess named Susanna nods and watches as the team leader takes his leave. Meanwhile, her work has just begun.
+()<Speaker></Speaker>||<BIN>532</BIN><SE1>AVG_Station_Bell</SE1><BGM>BGM_Empty</BGM><narrator>:Центральный вокзал Варшавы, Новосоветский Союз.
+()<Speaker></Speaker>||<BGM>GF_EV9_Story</BGM>:Пока бой старых часов разносится по пустому перрону, громкоговоритель выдаёт своё дружелюбное объявление.
+()<Speaker>Трансляция</Speaker>||<SE1>AVG_20Winter_Doorbell</SE1>:<color=#00CCFF>Внимание всем службам. Внимание всем службам.</color> +<color=#00CCFF>Поезд EN440-13M до Берлина скоро прибудет на шестой путь.</color> +<color=#00CCFF>Просьба приготовиться к приёму состава.</color> +<color=#00CCFF>Добрый вечер, уважаемые пассажиры.</color> +<color=#00CCFF>Поезд EN440-13M до Берлина, «Будущее», прибыл...</color>
+()<Speaker></Speaker>||<SE1>AVG_Eurocity_Stop</SE1>:Грохот... +Пока дружелюбный женский голос тянет своё, передвижная крепость плавно замедляется у перрона.
+()<Speaker></Speaker>||<SE1>AVG_BaseDoor_Open</SE1>:Вжик... +Едва состав останавливается и двери вагонов с приятным звуком разъезжаются, из поезда выходит группа сотрудников правопорядка в форме, а следом — стюардесса-Кукла. +Стоя у двери, стюардесса одаривает сотрудников дружелюбной улыбкой.
+NPC-TD_Porter(1)<Speaker>Стюардесса Сюзанна</Speaker>||:Спасибо за службу. График дальнейшего дежурства я передам в федеральную полицию при Министерстве внутренних дел Германии.
+()<Speaker>Руководитель группы дорожного контроля</Speaker>||:Да плевать, всё равно никто в него не заглянет. +Я пошёл за мёдом. Кто со мной?
+()<Speaker>Сотрудник правопорядка A</Speaker>||:Я с тобой.
+()<Speaker>Сотрудник правопорядка B</Speaker>||:Я пас. Мне на обратный поезд до Москвы. +Я обещал сыну отметить его день рождения ещё в прошлом месяце. Опоздать не могу.
+()<Speaker>Лидер группы правопорядка</Speaker>||:Ладно, валяй.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Лидер машет рукой, и группа расходится. +Затем он оборачивается к стюардессе и даёт совет по-простому.
+()<Speaker>Лидер группы правопорядка</Speaker>||:Держи ухо востро, пока эти фрицы не сели в Познани, Сюзанна. +В последнее время на границе много беспокойства.
+NPC-TD_Porter(1)<Speaker>Сюзанна</Speaker>||:Поняла.
+()<Speaker></Speaker>||:Стюардесса по имени Сюзанна кивает и смотрит вслед уходящему лидеру. А её работа только начинается.
 ()<Speaker></Speaker>||:...
 ()||<黑点1>:
-()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><BIN>529</BIN><黑屏2><SE1>AVG_door_elecport</SE1><narrator>:Carriage F02, Intercontinental Railway train "Future".
-()<Speaker></Speaker>||<BGM>GF_21winter_avg_nightbar</BGM>:The aroma of high-quality coffee permeates the air. Impeccably dressed passengers have settled in their own seats. There is barely any interaction between them—they all respect the unspoken rule of maintaining social distance. +But this doesn't make the stewardess' job any easier. Sometimes, uncommunicative passengers are particularly hard to deal with.
-NPC-TD_Porter(1)<Speaker>Сюзанна</Speaker>||:Good evening, and welcome aboard the Future. +This modern high-speed intercontinental train is most definitely the best mode of transportation for traveling from Moscow to Berlin. +I am your stewardess Susanna. It is my pleasure to serve you on your journey. +Is there anything I could help you with?
-()<Speaker></Speaker>||:In the aisle of the first-class carriage, the smartly dressed stewardess leans down to address a rich woman sitting in a wheelchair that is blocking the aisle.
+()<Speaker></Speaker>||<BGM>BGM_Empty</BGM><BIN>529</BIN><黑屏2><SE1>AVG_door_elecport</SE1><narrator>:Вагон F02, межконтинентальный поезд «Будущее».
+()<Speaker></Speaker>||<BGM>GF_21winter_avg_nightbar</BGM>:В воздухе витает аромат отборного кофе. Безупречно одетые пассажиры расселись по своим местам. Общения между ними почти нет — все соблюдают неписаное правило социальной дистанции. +Но от этого работа стюардессы легче не становится. Порой с неразговорчивыми пассажирами особенно тяжело.
+NPC-TD_Porter(1)<Speaker>Сюзанна</Speaker>||:Добрый вечер, добро пожаловать на борт «Будущего». +Этот современный высокоскоростной межконтинентальный поезд — безусловно, лучший транспорт для поездки из Москвы в Берлин. +Я ваша стюардесса Сюзанна. Рада обслужить вас в пути. +Чем могу помочь?
+()<Speaker></Speaker>||:В проходе вагона первого класса нарядная стюардесса наклоняется к богатой женщине в инвалидной коляске, перегородившей проход.
 NPC-OldLady_t(0)<Speaker>???</Speaker><Position>0,180</Position>||<SE1>AVG_20Winter_Book</SE1>:...
-()<Speaker></Speaker>||:The old woman gives no response. She does not even look at Susanna. +Still, Susanna can't wait all day. She can't just leave her blocking the aisle either. +There are other passengers who will need to pass through, and she cannot afford to antagonize any one of them.
-NPC-TD_Porter(1)<Speaker>Сюзанна</Speaker>||:Ms. Valeriya, may I move you to your seat at F02-A18?
-NPC-OldLady(0)<Speaker>???</Speaker><Position>0,180</Position>||:...Get away from her.
-()<Speaker></Speaker>||:As Susanna tries to talk to the woman again, someone suddenly shouts at her angrily from behind.
-()<Speaker></Speaker>||<SE1>AVG_XXS_kick</SE1><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=5</controll_shake>:A large man shoves her aside as if she is the one blocking the aisle and walks up to the wheelchaired woman while the other passengers watch on.
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Before Susanna can protest, the man suddenly bows and kisses the old woman's hand reverently. +The old woman opens her eyes and gazes tenderly at the man.
-NPC-OldLady(0)<Speaker>Мисс Валерия</Speaker><Position>0,180</Position>||:...Thank you, Danil. +Get me out of here so that I'll stop bothering the others in the carriage.
-NPC-Bodyguard1(0)<Speaker>Здоровяк</Speaker>||:They should be honored to be in your company.
-()<Speaker></Speaker>||<SE1>AVG_Wheelchair</SE1>:Susanna lets out of a sigh of relief as she watches the big man push Ms. Valeriya slowly to her seat. +She mentally shakes herself and turns around, only to find someone else standing behind her. +She immediately apologizes to the woman. +She quickly pulls up the passenger's info card.
-NPC-TD_Porter(1)<Speaker>Сюзанна</Speaker>||<SE1>AVG_20Winter_Book</SE1>:Sorry to have kept you waiting, Instructor Lyudmila.
-AR18_NPC_t(0)<Speaker>Людмила</Speaker><Position>0,70</Position>||<SE1>AVG_20Winter_Book</SE1>:...No problem.
-NPC-TD_Porter(1)<Speaker>Сюзанна</Speaker>||:I will hand you today's menu shortly.
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The woman known as Lyudmila checks her watch, then nods and heads to her seat down the aisle. +Susanna watches her as she walks away and can't help but grumble to herself.
-NPC-TD_Porter(0)<Speaker>Сюзанна</Speaker>||:<color=#A9A9A9>...We're both Dolls, but she gets to travel in the first-class carriage.</color> +<color=#A9A9A9>While I can only pour wine for people... Such different fates.</color>
+()<Speaker></Speaker>||:Старуха не отвечает. Она даже не смотрит на Сюзанну. +Но Сюзанна не может ждать весь день. И оставить её перегораживать проход тоже нельзя. +Другим пассажирам ещё предстоит пройти, и она не может позволить себе никого из них разозлить.
+NPC-TD_Porter(1)<Speaker>Сюзанна</Speaker>||:Госпожа Валерия, могу я пересадить вас на место F02-A18?
+NPC-OldLady(0)<Speaker>???</Speaker><Position>0,180</Position>||:...Отойди от неё.
+()<Speaker></Speaker>||:Едва Сюзанна снова пытается заговорить с женщиной, как сзади кто-то вдруг злобно на неё рявкает.
+()<Speaker></Speaker>||<SE1>AVG_XXS_kick</SE1><controll_shake>%%type_id=2%%duration=1%%delay=0.1%%range=5</controll_shake>:Здоровяк отпихивает её в сторону, будто это она перегородила проход, и подходит к женщине в коляске, пока остальные пассажиры наблюдают.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Не успевает Сюзанна возмутиться, как мужчина вдруг кланяется и благоговейно целует старухе руку. +Старуха открывает глаза и нежно смотрит на мужчину.
+NPC-OldLady(0)<Speaker>Мисс Валерия</Speaker><Position>0,180</Position>||:...Спасибо, Данил. +Увези меня отсюда, чтобы я не мешала остальным в вагоне.
+NPC-Bodyguard1(0)<Speaker>Здоровяк</Speaker>||:Они должны считать за честь находиться в твоём обществе.
+()<Speaker></Speaker>||<SE1>AVG_Wheelchair</SE1>:Сюзанна с облегчением выдыхает, глядя, как здоровяк медленно везёт мисс Валерию на место. +Она мысленно встряхивается и оборачивается — и обнаруживает, что за спиной у неё стоит кто-то ещё. +Она тут же извиняется перед женщиной. +Быстро подтягивает карточку пассажира.
+NPC-TD_Porter(1)<Speaker>Сюзанна</Speaker>||<SE1>AVG_20Winter_Book</SE1>:Простите, что заставила ждать, инструктор Людмила.
+AR18_NPC_t(0)<Speaker>Людмила</Speaker><Position>0,70</Position>||<SE1>AVG_20Winter_Book</SE1>:...Ничего страшного.
+NPC-TD_Porter(1)<Speaker>Сюзанна</Speaker>||:Меню на сегодня я подам вам в ближайшее время.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Женщина по имени Людмила сверяется с часами, затем кивает и идёт к своему месту по проходу. +Сюзанна смотрит ей вслед и не может удержаться от ворчания.
+NPC-TD_Porter(0)<Speaker>Сюзанна</Speaker>||:<color=#A9A9A9>...Мы обе Куклы, а она ездит в вагоне первого класса.</color> +<color=#A9A9A9>А мне только и остаётся, что разливать людям вино... Какая разная судьба.</color>
 ()<Speaker></Speaker>||:...
 ()||<黑点1>:
-()<Speaker></Speaker>||<黑点2>:In the workroom in the first-class carriage, Susanna is busy preparing the passengers' red wine.
-()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1><BGM>BGM_Empty</BGM>:Just then, an untimely call interrupts her.
-ColtWalker(2)<Speaker>???</Speaker><scan><通讯框>||:<color=#00CCFF>My dearest Susanna, it's your suuuuuper bestie Maggie.</color> +<color=#00CCFF>I need to be in Carriage 9 later, so please get me a short-trip ticket. I can get off at Poznań.</color>
-ColtWalker(2)<scan><通讯框>;NPC-TD_Porter(1)<Speaker>Сюзанна</Speaker>||:Maggie Ponzi? Still not dead then?
-ColtWalker(2)<Speaker>Мэгги</Speaker><scan><通讯框>;NPC-TD_Porter(1)||<BGM>GF_2022_Summer_AVG_1</BGM>:<color=#00CCFF>Don't worry. Only the good die young. Won't be my turn any time soon.</color>
-ColtWalker(2)<scan><通讯框>;NPC-TD_Porter(0)<Speaker>Сюзанна</Speaker>||:Carriage 9... Isn't that the dining carriage? You're making another "deal", huh? +I pity the unfortunate souls.
-ColtWalker(2)<Speaker>Мэгги</Speaker><scan><通讯框>;NPC-TD_Porter(0)||:<color=#00CCFF>My, my... What if I give you 30% of our profit this time?</color>
-ColtWalker(2)<scan><通讯框>;NPC-TD_Porter(0)<Speaker>Сюзанна</Speaker>||:Fine. I won't say no to Sardis Gold. +...Are you using the same electronic info card?
-ColtWalker(1)<Speaker>Мэгги</Speaker><scan><通讯框>||:<color=#00CCFF>Yeah, just use the one I've been using. Someone will be taking me to Carriage 2 for a meeting later. Don't check my ticket.</color>
-()<Speaker></Speaker>||:Susanna frowns and considers it.
-NPC-TD_Porter(0)<Speaker>Сюзанна</Speaker>||:...Got it. +I'll be preparing dinner in the workroom for some time.
-()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:Click. +The transmission ends.
+()<Speaker></Speaker>||<黑点2>:В рабочей комнате вагона первого класса Сюзанна хлопочет, готовя для пассажиров красное вино.
+()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1><BGM>BGM_Empty</BGM>:И тут её прерывает несвоевременный звонок.
+ColtWalker(2)<Speaker>???</Speaker><scan><通讯框>||:<color=#00CCFF>Моя дражайшая Сюзанна, это твоя саааамая лучшая подружка Мэгги.</color> +<color=#00CCFF>Мне потом надо в девятый вагон, так что сделай мне билет на короткий маршрут. Я сойду в Познани.</color>
+ColtWalker(2)<scan><通讯框>;NPC-TD_Porter(1)<Speaker>Сюзанна</Speaker>||:Мэгги Понци? Всё ещё не сдохла?
+ColtWalker(2)<Speaker>Мэгги</Speaker><scan><通讯框>;NPC-TD_Porter(1)||<BGM>GF_2022_Summer_AVG_1</BGM>:<color=#00CCFF>Не переживай. Хорошие умирают молодыми. Моя очередь ещё не скоро.</color>
+ColtWalker(2)<scan><通讯框>;NPC-TD_Porter(0)<Speaker>Сюзанна</Speaker>||:Девятый вагон... Это же вагон-ресторан? Опять какую-то «сделку» мутишь? +Жаль мне несчастных душ.
+ColtWalker(2)<Speaker>Мэгги</Speaker><scan><通讯框>;NPC-TD_Porter(0)||:<color=#00CCFF>Ой, ой... А если я отдам тебе тридцать процентов с прибыли на этот раз?</color>
+ColtWalker(2)<scan><通讯框>;NPC-TD_Porter(0)<Speaker>Сюзанна</Speaker>||:Ладно. От золота Сардиса я отказываться не стану. +...Ту же электронную карту используешь?
+ColtWalker(1)<Speaker>Мэгги</Speaker><scan><通讯框>||:<color=#00CCFF>Ага, ту же, что и всегда. Потом кто-то проводит меня во второй вагон на встречу. Билет мой не проверяй.</color>
+()<Speaker></Speaker>||:Сюзанна хмурится и прикидывает.
+NPC-TD_Porter(0)<Speaker>Сюзанна</Speaker>||:...Поняла. +Я какое-то время буду готовить ужин в рабочей комнате.
+()<Speaker></Speaker>||<SE1>AVG_tele_disconnect</SE1>:Щелчок. +Передача прервана.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:...
 ()||<黑点1>:
-()<Speaker></Speaker>||<黑点2><BIN>529</BIN><BGM>BGM_Empty</BGM>:In the first-class carriage, the man who almost caused a commotion has returned the rich woman to her seat. +He helps her settle in fastidiously, then he whispers softly.
-NPC-Bodyguard1(0)<Speaker>Здоровяк</Speaker>||<BGM>GF_EV9_Intermission</BGM>:The goods are ready.
-NPC-OldLady(0)<Speaker>Мисс Валерия</Speaker><Position>0,180</Position>||:Good... +Thank god for you Danil. +Where are the others...? +Nikolai... Where is he?
-()<Speaker></Speaker>||:The man's grimaces awkwardly at the question.
-NPC-Bodyguard1(0)<Speaker>Данил</Speaker>||:Nikolai... has boarded the train. +But he moved to Carriage 9 on short notice. He reserved a seat there as well.
-NPC-OldLady(0)<Speaker>Мисс Валерия</Speaker><Position>0,180</Position>||:Is he alone?
+()<Speaker></Speaker>||<黑点2><BIN>529</BIN><BGM>BGM_Empty</BGM>:В вагоне первого класса мужчина, едва не устроивший переполох, вернул богачку на её место. +Он суетливо помогает ей устроиться, затем тихо шепчет.
+NPC-Bodyguard1(0)<Speaker>Здоровяк</Speaker>||<BGM>GF_EV9_Intermission</BGM>:Товар готов.
+NPC-OldLady(0)<Speaker>Мисс Валерия</Speaker><Position>0,180</Position>||:Хорошо... +Слава богу, что ты рядом, Данил. +Где остальные...? +Николай... Где он?
+()<Speaker></Speaker>||:Мужчина неловко кривится от этого вопроса.
+NPC-Bodyguard1(0)<Speaker>Данил</Speaker>||:Николай... сел на поезд. +Но он в последний момент перебрался в девятый вагон. Он и там забронировал себе место.
+NPC-OldLady(0)<Speaker>Мисс Валерия</Speaker><Position>0,180</Position>||:Он один?
 NPC-Bodyguard1(0)<Speaker>Данил</Speaker>||:...
-NPC-OldLady(0)<Speaker>Мисс Валерия</Speaker><Position>0,180</Position>||:...Humph. +He never learns.
-()<Speaker></Speaker>||:The woman's features immediately harden. Even the burly Danil shudders at her displeasure.
-NPC-OldLady(0)<Speaker>Мисс Валерия</Speaker><Position>0,180</Position>||:Summon him.
-NPC-Bodyguard1(0)<Speaker>Данил</Speaker>||:...Right away.
-()<Speaker></Speaker>||:As if afraid that the woman's wrath will spill over to him, the big man bows and scurries off.
+NPC-OldLady(0)<Speaker>Мисс Валерия</Speaker><Position>0,180</Position>||:...Хм. +Ничему-то его жизнь не учит.
+()<Speaker></Speaker>||:Лицо женщины тут же каменеет. Даже здоровяк Данил вздрагивает от её недовольства.
+NPC-OldLady(0)<Speaker>Мисс Валерия</Speaker><Position>0,180</Position>||:Позови его.
+NPC-Bodyguard1(0)<Speaker>Данил</Speaker>||:...Сейчас.
+()<Speaker></Speaker>||:Словно боясь, что гнев женщины обрушится и на него, верзила кланяется и поспешно уходит.
 ()||<黑屏1>:
-()<Speaker></Speaker>||<黑屏2><BIN>529</BIN>:The carriage soon settles down. +The passengers feel comfortable with walking about again, so nobody notices the two people entering from another carriage.
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:A young man leads his companion up to the old woman. He sits down opposite her casually, like he knows the woman very well. His female companion stands to his side with her head lowered, looking very demure.
-NPC-NervousMan(1)<Speaker>Николай</Speaker>||:I'm very sorry. I would've come and paid my respects the moment I came aboard. +But I was delayed by some other matters... Please don't misunderstand. +I didn't mean any disrespect.
-()<Speaker></Speaker>||:The old woman gazes at him with narrowed eyes. She seems very displeased, but she remains silent. +She does not so much as glance at the female companion next to Nikolai; it's as if she didn't even exist.
-NPC-OldLady(0)<Speaker>Мисс Валерия</Speaker><Position>0,180</Position>||:I don't blame you... Nikolai.
-()<Speaker></Speaker>||:The old woman's tone is soft, but the man tenses up immediately.
-NPC-NervousMan(1)<Speaker>Николай</Speaker>||:O-of course... it was not my intention to slack off. +Miss Tareus is a client that I've been in contact with, and it is my duty to convey her gratitude to you.
-()<Speaker></Speaker>||:He promptly signals to his companion, who respectfully places the box she has been holding onto the table.
-()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Car_Open</SE1>:Nikolai smiles tentatively as he opens the box for the old woman to show her its contents. +Ms. Valeriya looks at the flowers that have just started to bloom.
-NPC-OldLady(0)<Speaker>Мисс Валерия</Speaker><Position>0,180</Position>||:...Alright.
-()<Speaker></Speaker>||:Nikolai continues cautiously.
-NPC-NervousMan(1)<Speaker>Николай</Speaker>||:Maggie is working as Tareus' representative. +It's bad form to turn her away.
-NPC-OldLady(0)<Speaker>Мисс Валерия</Speaker><Position>0,180</Position>||:No, you mean YOU don't want to turn her away.
-()<Speaker></Speaker>||<SE1>Rope</SE1>:The old woman reaches out to put the lid back on the box and sets it aside.
-NPC-OldLady(0)<Speaker>Мисс Валерия</Speaker><Position>0,180</Position>||:Ten minutes, no more. +I always get the ick whenever a certain woman appears before my eyes.
+()<Speaker></Speaker>||<黑屏2><BIN>529</BIN>:В вагоне вскоре всё стихает. +Пассажиры снова чувствуют себя вольготно и начинают расхаживать, так что никто не замечает двоих, входящих из соседнего вагона.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Молодой человек подводит свою спутницу к старухе. Он непринуждённо садится напротив, словно хорошо её знает. Его спутница стоит рядом, опустив голову, и выглядит весьма скромно.
+NPC-NervousMan(1)<Speaker>Николай</Speaker>||:Прошу прощения. Я бы явился засвидетельствовать почтение сразу, как только поднялся на борт. +Но меня задержали кое-какие дела... Прошу, не поймите превратно. +Я не хотел проявить неуважение.
+()<Speaker></Speaker>||:Старуха смотрит на него прищурившись. Она явно недовольна, но молчит. +Она даже не взглянула на спутницу Николая; словно той и вовсе не существовало.
+NPC-OldLady(0)<Speaker>Мисс Валерия</Speaker><Position>0,180</Position>||:Я тебя не виню... Николай.
+()<Speaker></Speaker>||:Тон старухи мягок, но мужчина тут же напрягается.
+NPC-NervousMan(1)<Speaker>Николай</Speaker>||:К-конечно... я и не собирался отлынивать. +Мисс Тареус — клиентка, с которой я поддерживаю связь, и мой долг — передать вам её благодарность.
+()<Speaker></Speaker>||:Он тут же подаёт знак спутнице, и та почтительно ставит на стол коробку, которую держала.
+()<Speaker></Speaker>||<SE1>AVG_20Winter_Door_Car_Open</SE1>:Николай неуверенно улыбается, открывая коробку, чтобы показать старухе содержимое. +Мисс Валерия смотрит на цветы, которые только начали распускаться.
+NPC-OldLady(0)<Speaker>Мисс Валерия</Speaker><Position>0,180</Position>||:...Ладно.
+()<Speaker></Speaker>||:Николай осторожно продолжает.
+NPC-NervousMan(1)<Speaker>Николай</Speaker>||:Мэгги работает представителем Тареус. +Выставить её за дверь — дурной тон.
+NPC-OldLady(0)<Speaker>Мисс Валерия</Speaker><Position>0,180</Position>||:Нет, это ТЫ не хочешь её выставлять.
+()<Speaker></Speaker>||<SE1>Rope</SE1>:Старуха протягивает руку, закрывает крышку коробки и отодвигает её в сторону.
+NPC-OldLady(0)<Speaker>Мисс Валерия</Speaker><Position>0,180</Position>||:Десять минут, не больше. +Меня всегда воротит, когда перед глазами появляется одна известная особа.
 ColtWalker(3)<Speaker>Мэгги</Speaker>||:...
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The woman next to Nikolai tips her hat wordlessly. +Ms. Valeriya still hasn't looked at her even after all this time.
-NPC-NervousMan(1)<Speaker>Николай</Speaker>||:...I understand.
-NPC-OldLady(0)<Speaker>Мисс Валерия</Speaker><Position>0,180</Position>||:Now go. I need to rest.
-()<Speaker></Speaker>||:At that, Nikolai immediately takes his companion's hand and drags her off.
-()<Speaker></Speaker>||<SE1>AVG_BaseDoor_Open</SE1>:It takes him less time to disappear from the old woman's view than to give her the box full of flowers.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Женщина рядом с Николаем молча приподнимает шляпу. +Мисс Валерия так и не взглянула на неё за всё это время.
+NPC-NervousMan(1)<Speaker>Николай</Speaker>||:...Понимаю.
+NPC-OldLady(0)<Speaker>Мисс Валерия</Speaker><Position>0,180</Position>||:А теперь идите. Мне нужно отдохнуть.
+()<Speaker></Speaker>||:Тут Николай сразу хватает спутницу за руку и утаскивает её прочь.
+()<Speaker></Speaker>||<SE1>AVG_BaseDoor_Open</SE1>:Он исчезает с глаз старухи быстрее, чем успел вручить ей коробку с цветами.
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑屏2><BIN>9</BIN>:...
 ()||<黑屏1>:
-()<Speaker></Speaker>||<黑点2><BIN>530</BIN><BGM>BGM_Empty</BGM><SE1>AVG_BaseDoor_Close</SE1>:Outside the door of the first-class carriage, Nikolai takes out a pack of cigarettes from his pocket and plucks one out. The woman immediately lights it for him.
-NPC-NervousMan(0)<Speaker>Николай</Speaker>||<BGM>GF_EV9_Story</BGM>:...Why did you have to antagonize her? And why did you have to get on this train now of all times?
-ColtWalker(2)<Speaker>Мэгги</Speaker>;NPC-NervousMan(0)||:Hm? I thought you're the one I antagonized.
-ColtWalker(2);NPC-NervousMan(0)<Speaker>Николай</Speaker>||:Not everyone is as forgiving as me, Maggie. +I enjoy a challenge, but I hate losing control. This train is our business.
-ColtWalker(1)<Speaker>Мэгги</Speaker>;NPC-NervousMan(0)||:We can each mind our own business. You have yours, and I have mine. +Besides, it's not like we haven't worked together before.
-ColtWalker(1);NPC-NervousMan(0)<Speaker>Николай</Speaker>||:I still remember the way you looked when you absconded with my money like it was just yesterday.
-ColtWalker(2)<Speaker>Мэгги</Speaker>;NPC-NervousMan(0)||:Oh, you make me blush.
-ColtWalker(2);NPC-NervousMan(1)<Speaker>Николай</Speaker>||:You're still as naughty as ever. +But I like that, which is why I'm letting it slide this time. +I'm getting off with you in Poznań.
-ColtWalker(1)<Speaker>Мэгги</Speaker>;NPC-NervousMan(1)||:If I had known, I would've asked you to get me a ticket. +A ticket for this kind of train is too much for me.
-ColtWalker(1);NPC-NervousMan(0)<Speaker>Николай</Speaker>||:Just the daily interest of the money you scammed off me would be enough to pay for all the seats in the VIP-class carriage.
-ColtWalker(2)<Speaker>Мэгги</Speaker>||:Oh, come now. Considering our relationship, how could you call that a scam...
-()<Speaker></Speaker>||<SE1>AVG_ElecSpace</SE1><BGM>BGM_Empty</BGM>:Beep-beep-beep!!!! +Beep-beep-beep-beep!!! Warning! Warning!
-ColtWalker(3)<Speaker>Мэгги</Speaker>||<BGM>BGM_Room</BGM>:Hm? What's going on, Susanna?
-NPC-NervousMan(0)<Speaker>Николай</Speaker>||:Who's Susanna?
-ColtWalker(3)<Speaker>Мэгги</Speaker>||:That's...
-()<Speaker></Speaker>||<SE1>AVG_BaseDoor_Open</SE1>:Before Maggie can finish, the stewardess named Susanna comes over from the workroom with a metal tray in her hands.
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:She shoots Maggie a slightly dirty look, but her face does a complete 180 the moment she turns to Nikolai. She offers him the metal tray reverently, beaming ear to ear.
-NPC-TD_Porter(1)<Speaker>Сюзанна</Speaker>||:Mr. Nikolai, this is Ms. Valeriya's lunch.
-NPC-NervousMan(0)<Speaker>Николай</Speaker>||:...Oh, so you're Susanna.
-NPC-TD_Porter(1)<Speaker>Сюзанна</Speaker>||:I am the stewardess on this service. +If you need any help, please let me know at any time.
-ColtWalker(1)<Speaker>Мэгги</Speaker>||:I'm sure it will make Ms. Valeriya very happy if you take the lunch to her, Mr. Nikolai.
-NPC-NervousMan(0)<Speaker>Николай</Speaker>||:...You have a point.
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Nikolai nods. He gives Maggie one last look, then he takes the tray and returns to the first-class carriage. +Maggie secretly sighs in relief, while Susanna rolls her eyes at her.
-ColtWalker(2)<Speaker>Мэгги</Speaker>||:You really are my bestie!
-()<Speaker></Speaker>||:Maggie gives Susanna a thumb-up, but Susanna only rolls her eyes harder.
-NPC-TD_Porter(0)<Speaker>Сюзанна</Speaker>||:I don't have time for your nonsense. I've already reserved your seat in the dining carriage. +Don't forget my cut. You'd better make sure I'm happy.
-ColtWalker(2)<Speaker>Мэгги</Speaker>||:Of course... Why wouldn't I give you your due? You're my very best friend. +Still... are you just gonna keep ignoring this alarm in the second-class carriage? We can hear it all the way from a dozen carriages away. Kinda noisy.
-NPC-TD_Porter(0)<Speaker>Сюзанна</Speaker>||:It keeps going off once we enter the Red Zone. Just leave it. +It's just the second-class carriage anyway. The passengers are either paupers or Dolls. It's fine as long as nobody dies.
-ColtWalker(1)<Speaker>Мэгги</Speaker>||:How heartless. Aren't you also a Doll? Can't you show some more compassion to your kind?
-NPC-TD_Porter(0)<Speaker>Сюзанна</Speaker>||:...Ew, you're making my skin crawl. +If that had come from anyone else, fine. But YOU? How can you of all people say that? +Oh, the irony.
-ColtWalker(2)<Speaker>Мэгги</Speaker>||:Hey, that's uncalled for.
-()<Speaker></Speaker>||:Maggie winks and grins wickedly. 
+()<Speaker></Speaker>||<黑点2><BIN>530</BIN><BGM>BGM_Empty</BGM><SE1>AVG_BaseDoor_Close</SE1>:За дверью вагона первого класса Николай достаёт из кармана пачку сигарет и вытаскивает одну. Женщина тут же подносит ему огонь.
+NPC-NervousMan(0)<Speaker>Николай</Speaker>||<BGM>GF_EV9_Story</BGM>:...Зачем тебе понадобилось её злить? И почему именно сейчас лезть в этот поезд?
+ColtWalker(2)<Speaker>Мэгги</Speaker>;NPC-NervousMan(0)||:Хм? А я думала, это ты меня разозлил.
+ColtWalker(2);NPC-NervousMan(0)<Speaker>Николай</Speaker>||:Не все такие отходчивые, как я, Мэгги. +Я люблю вызов, но терпеть не могу терять контроль. Этот поезд — наше дело.
+ColtWalker(1)<Speaker>Мэгги</Speaker>;NPC-NervousMan(0)||:Каждый может заниматься своим делом. У тебя своё, у меня своё. +К тому же мы не впервые работаем вместе.
+ColtWalker(1);NPC-NervousMan(0)<Speaker>Николай</Speaker>||:Я до сих пор помню твою рожу, когда ты сбежала с моими деньгами. Как будто это было вчера.
+ColtWalker(2)<Speaker>Мэгги</Speaker>;NPC-NervousMan(0)||:Ой, ты меня в краску вгоняешь.
+ColtWalker(2);NPC-NervousMan(1)<Speaker>Николай</Speaker>||:Ты всё такая же шкодливая. +Но мне это нравится, поэтому на этот раз я спущу всё на тормозах. +Я сойду с тобой в Познани.
+ColtWalker(1)<Speaker>Мэгги</Speaker>;NPC-NervousMan(1)||:Знала бы — попросила бы у тебя билет. +Билет на такой поезд мне не по карману.
+ColtWalker(1);NPC-NervousMan(0)<Speaker>Николай</Speaker>||:Одних только ежедневных процентов с денег, которые ты у меня выманила, хватило бы на все места в VIP-вагоне.
+ColtWalker(2)<Speaker>Мэгги</Speaker>||:Ой, ну полно. С учётом наших отношений, как ты можешь называть это выманиванием...
+()<Speaker></Speaker>||<SE1>AVG_ElecSpace</SE1><BGM>BGM_Empty</BGM>:Бип-бип-бип!!!! +Бип-бип-бип-бип!!! Тревога! Тревога!
+ColtWalker(3)<Speaker>Мэгги</Speaker>||<BGM>BGM_Room</BGM>:Хм? Что происходит, Сюзанна?
+NPC-NervousMan(0)<Speaker>Николай</Speaker>||:Какая ещё Сюзанна?
+ColtWalker(3)<Speaker>Мэгги</Speaker>||:Это...
+()<Speaker></Speaker>||<SE1>AVG_BaseDoor_Open</SE1>:Не успевает Мэгги договорить, как из подсобки выходит стюардесса по имени Сюзанна с металлическим подносом в руках.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Она бросает на Мэгги слегка брезгливый взгляд, но стоит ей повернуться к Николаю — лицо меняется на все сто восемьдесят. Она благоговейно протягивает ему поднос, сияя во все зубы.
+NPC-TD_Porter(1)<Speaker>Сюзанна</Speaker>||:Господин Николай, это обед госпожи Валерии.
+NPC-NervousMan(0)<Speaker>Николай</Speaker>||:...А, так ты и есть Сюзанна.
+NPC-TD_Porter(1)<Speaker>Сюзанна</Speaker>||:Я стюардесса этого рейса. +Если понадобится помощь — обращайтесь в любое время.
+ColtWalker(1)<Speaker>Мэгги</Speaker>||:Уверена, госпожа Валерия будет очень рада, если обед отнесёшь ты, господин Николай.
+NPC-NervousMan(0)<Speaker>Николай</Speaker>||:...В этом что-то есть.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Николай кивает. Бросает на Мэгги последний взгляд, забирает поднос и возвращается в вагон первого класса. +Мэгги тихо выдыхает с облегчением, а Сюзанна закатывает глаза.
+ColtWalker(2)<Speaker>Мэгги</Speaker>||:Ты и правда моя лучшая подруга!
+()<Speaker></Speaker>||:Мэгги показывает Сюзанне большой палец, но та закатывает глаза ещё сильнее.
+NPC-TD_Porter(0)<Speaker>Сюзанна</Speaker>||:Некогда мне твою чушь слушать. Место в вагоне-ресторане я тебе уже забронировала. +Про мою долю не забудь. Смотри, чтобы я осталась довольна.
+ColtWalker(2)<Speaker>Мэгги</Speaker>||:Конечно... Как я могу тебя обделить? Ты же моя самая лучшая подруга. +Вот только... ты так и будешь игнорировать эту сирену во втором классе? Её за десяток вагонов слышно. Шумновато.
+NPC-TD_Porter(0)<Speaker>Сюзанна</Speaker>||:Она воет с тех пор, как мы вошли в Красную зону. Забей. +Второй класс, подумаешь. Пассажиры там — либо нищеброды, либо Куклы. Ничего страшного, пока никто не сдохнет.
+ColtWalker(1)<Speaker>Мэгги</Speaker>||:Какая же ты бессердечная. Ты ведь тоже Кукла? Неужели не можешь проявить чуть больше сострадания к своим?
+NPC-TD_Porter(0)<Speaker>Сюзанна</Speaker>||:...Фу, аж мурашки по коже. +Если бы это сказал кто-то другой — ладно. Но ТЫ? Как ты вообще можешь такое говорить? +Вот умора.
+ColtWalker(2)<Speaker>Мэгги</Speaker>||:Эй, это уже лишнее.
+()<Speaker></Speaker>||:Мэгги подмигивает и злобно ухмыляется.
 ()<Speaker></Speaker>||:
 ()||<黑点1>:
