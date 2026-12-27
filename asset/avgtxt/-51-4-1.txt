@@ -1,152 +1,152 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<common_effect>%%code=AllSeeingEye04%%</common_effect>:...
-()<Speaker></Speaker>||<BIN>9</BIN><黑屏2><narrator><BGM>GF_21winter_avg_mahaline</BGM>:...On the Aeneas conference room channel. The Commander's terminal is on recording mode.
+()<Speaker></Speaker>||<BIN>9</BIN><黑屏2><narrator><BGM>GF_21winter_avg_mahaline</BGM>:...На канале конференц-зала Энея. Терминал Командира в режиме записи.
 ()||<黑屏1>:
-()<Speaker></Speaker>||<黑点2><BIN>85</BIN>:In the silent room, the subdued atmosphere makes it a little hard to breathe. +All the Dolls are fully aware of the severity of the situation, and it is because of this that they are all silent. +They are waiting for RO635.
-RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>We can now be sure that our communications channels with the outside world have been completely severed. There is no telling when they will be restored. </color>+<color=#00CCFF>Because we cannot contact the Commander at present, I have temporarily activated the recording mode on the Commander's terminal.</color> +<color=#00CCFF>That way, when the Commander can contact us, they'll be able to see our mission progress.</color>
-()<Speaker></Speaker>||:The Dolls look hopefully toward the monitor where the Commander's face would normally appear. +However, only a cold, unfeeling camera head is there staring back at them.
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:RO635 nods in the Commander's direction, the same way she begins every meeting.
+()<Speaker></Speaker>||<黑点2><BIN>85</BIN>:В тишине комнаты гнетущая атмосфера давит на грудь, дышать становится тяжело. +Все Куклы прекрасно осознают серьёзность ситуации — именно поэтому они молчат. +Они ждут RO635.
+RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>Теперь мы можем быть уверены: каналы связи с внешним миром полностью перерезаны. Когда их восстановят — неизвестно.</color>+<color=#00CCFF>Поскольку связаться с Командиром сейчас невозможно, я временно включила режим записи на его терминале.</color> +<color=#00CCFF>Так, когда Командир сможет выйти с нами на связь, он увидит наш прогресс по миссии.</color>
+()<Speaker></Speaker>||:Куклы с надеждой смотрят на монитор, где обычно появлялось лицо Командира. +Но оттуда на них пялится лишь холодная бездушная камера.
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:RO635 кивает в сторону Командира — так же, как начинает каждое совещание.
 ()||<黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker>RO635</Speaker>||<黑屏2><BIN>458</BIN><SE1>AVG_NightVision_Start</SE1>:<color=#00CCFF>Now then, Commander, the meeting has begun. Our mission will be divided into 6 phases.</color>
-()<Speaker></Speaker>||<BGM>GF_22W_BGM_2</BGM>:Returning the Dolls' uneasy gazes, RO635 calmly outlines the mission for them.
-()<Speaker>RO635</Speaker>||<SE1>ClothingUp</SE1>:<color=#00CCFF>Our forces on this mission can be divided into three types—support, decoy, and search teams.</color> +<color=#00CCFF>The first phase of the mission will involve finding the power plant. First, our support team will be... Chessmaster.</color>
-()<Speaker>XM8</Speaker>||:<color=#00CCFF>Present.</color>
-()<Speaker>RO635</Speaker>||:<color=#00CCFF>We can only infiltrate the towers when we have cut their power supply.</color> +<color=#00CCFF>Otherwise, with the opposition fully prepared and ready, we will be spotted the moment we attempt to sneak in.</color>
-()<Speaker>UMP45</Speaker>||:<color=#00CCFF>Still, you also have to consider that there's no way they don't have a backup plan.</color> +<color=#00CCFF>Surely such a massive floating structure must have a backup power supply.</color>
-()<Speaker>RO635</Speaker>||:<color=#00CCFF>...Yes, but the chaos caused by the initial power outage will be enough cover for us.</color>
-()<Speaker>XM8</Speaker>||:<color=#00CCFF>Hang on, am I the only one going? What if I can't do it?! I'm an intellectual, you know!</color>
-()<Speaker>RO635</Speaker>||:<color=#00CCFF>Scenario 1—you arrive and come to the conclusion that you can't do it, report to us immediately.</color> +<color=#00CCFF>We will then proceed with the next phase of the operation. All you need to do is launch a feint to confuse them. Once we enter the towers, you may retreat.</color>
-()<Speaker>XM8</Speaker>||:<color=#00CCFF>What about Scenario 2?</color>
-()<Speaker>RO635</Speaker>||:<color=#00CCFF>You complete the mission, but realize that the enemy has a backup plan, or they have pinned you down so thoroughly that you cannot retreat.</color> +<color=#00CCFF>In that case, withdrawal is your top priority. If you can't do that... cause as much trouble for them as you can.</color>
+()<Speaker>RO635</Speaker>||<黑屏2><BIN>458</BIN><SE1>AVG_NightVision_Start</SE1>:<color=#00CCFF>Итак, Командир, совещание начато. Наша миссия делится на 6 этапов.</color>
+()<Speaker></Speaker>||<BGM>GF_22W_BGM_2</BGM>:Встретившись взглядом с тревожными Куклами, RO635 спокойно излагает им план операции.
+()<Speaker>RO635</Speaker>||<SE1>ClothingUp</SE1>:<color=#00CCFF>Наши силы в этой миссии делятся на три типа — поддержка, приманка и поисковые группы.</color> +<color=#00CCFF>Первый этап — найти электростанцию. Первой выступает группа поддержки... Шахматист.</color>
+()<Speaker>XM8</Speaker>||:<color=#00CCFF>На связи.</color>
+()<Speaker>RO635</Speaker>||:<color=#00CCFF>Проникнуть в башни мы сможем только после того, как обесточим их.</color> +<color=#00CCFF>Иначе противник будет во всеоружии, и нас засекут в ту же секунду, как мы попытаемся проскользнуть внутрь.</color>
+()<Speaker>UMP45</Speaker>||:<color=#00CCFF>Но учти: не может быть, чтобы у них не было запасного плана.</color> +<color=#00CCFF>У такой махины наверняка есть резервное питание.</color>
+()<Speaker>RO635</Speaker>||:<color=#00CCFF>...Да, но хаос от первичного отключения питания даст нам достаточно прикрытия.</color>
+()<Speaker>XM8</Speaker>||:<color=#00CCFF>Погоди, я что, одна иду? А если я не справлюсь?! Я вообще-то интеллектуал!</color>
+()<Speaker>RO635</Speaker>||:<color=#00CCFF>Сценарий первый — приходишь и понимаешь, что не тянешь, сразу докладываешь нам.</color> +<color=#00CCFF>Тогда переходим к следующему этапу операции. Тебе нужно лишь изобразить ложную атаку, чтобы их запутать. Как только мы войдём в башни, можешь отходить.</color>
+()<Speaker>XM8</Speaker>||:<color=#00CCFF>А второй сценарий?</color>
+()<Speaker>RO635</Speaker>||:<color=#00CCFF>Миссию выполнила, но поняла, что у врага есть резерв, или тебя прижали так, что не отойти.</color> +<color=#00CCFF>В этом случае отход — первоочередная задача. Если не выйдет... устрой им столько проблем, сколько сможешь.</color>
 ()<Speaker>XM8</Speaker>||:<color=#00CCFF>...</color>
-()<Speaker></Speaker>||:...In other words, XM8 will have to do everything she can to draw Paradeus' attention. +That most certainly implies that she will be sacrificed.
-()<Speaker>RO635</Speaker>||:<color=#00CCFF>...I'm sorry for giving you such a harsh mission.</color> +<color=#00CCFF>But in this operation, every one of us must risk our all.</color>
-()<Speaker></Speaker>||:Faced with this order, XM8 simply grins.
-()<Speaker>XM8</Speaker>||:<color=#00CCFF>Aw, it's okay, causing trouble is my stock in trade.</color> +<color=#00CCFF>Even if I can't figure out how to disable their power supply, I just have to chuck a dozen or two grenades and call it a day, right?</color>
-()<Speaker></Speaker>||:XM8 laughs, but nobody follows up on her joke.
-()<Speaker>RO635</Speaker>||:<color=#00CCFF>Next up, Phase 2... Unicorn.</color>
-()<Speaker>UMP45</Speaker>||:<color=#00CCFF>Here.</color>
-()<Speaker>RO635</Speaker>||:<color=#00CCFF>I don't need you to take part in direct combat, but you NEED to maintain the conference room signal.</color> +<color=#00CCFF>Technically speaking, Phase 2 does not follow Phase 1; they will proceed simultaneously. </color> +<color=#00CCFF>You will also be a support team. Now that we can't contact the Commander, we need to at least make sure we can communicate among ourselves.</color>
-()<Speaker>RO635</Speaker>||:<color=#00CCFF>Nothing is more important than this... If we lose contact during the operation, the mission is essentially a failure.</color>
-()<Speaker>UMP45</Speaker>||:<color=#00CCFF>...No problem. Leave it to me.</color>
-()<Speaker>UMP9</Speaker>||:<color=#00CCFF>We'll be waiting here for you guys to come back!</color>
-()<Speaker>Мона</Speaker>||:<color=#00CCFF>I'm sorry, I'm not trying to rain on your parade... but if Paradeus finds an abnormal signal and patches into it...</color>
-()<Speaker>RO635</Speaker>||:<color=#00CCFF>...</color>+<color=#00CCFF>That's the reason why we're laying out the full plan right now.</color>+<color=#00CCFF>If it turns out we can't communicate with each other for any reason, continue with the plan, but adapt the execution to fit the circumstances.</color>
-()<Speaker>UMP45</Speaker>||:<color=#00CCFF>You'd better pray that doesn't happen... Because if it does, anything we do may very well be too little, too late.</color> +<color=#00CCFF>Considering how little fighting strength we have, once our raid is discovered, we're essentially lambs to the slaughter.</color>
+()<Speaker></Speaker>||:...Иными словами, XM8 придётся сделать всё, чтобы отвлечь Парадеус. +А это, без сомнений, означает, что её принесут в жертву.
+()<Speaker>RO635</Speaker>||:<color=#00CCFF>...Прости, что даю тебе такое жёсткое задание.</color> +<color=#00CCFF>Но в этой операции каждый из нас должен рискнуть всем.</color>
+()<Speaker></Speaker>||:Услышав приказ, XM8 только ухмыляется.
+()<Speaker>XM8</Speaker>||:<color=#00CCFF>Да ладно, не парься, устраивать проблемы — моя основная специальность.</color> +<color=#00CCFF>Даже если не разберусь, как отключить их питание, швырну пару десятков гранат — и дело с концом, так ведь?</color>
+()<Speaker></Speaker>||:XM8 смеётся, но никто не подхватывает её шутку.
+()<Speaker>RO635</Speaker>||:<color=#00CCFF>Дальше — этап второй... Юникорн.</color>
+()<Speaker>UMP45</Speaker>||:<color=#00CCFF>Здесь.</color>
+()<Speaker>RO635</Speaker>||:<color=#00CCFF>В прямом бою ты не участвуешь, но тебе НУЖНО держать сигнал конференц-зала.</color> +<color=#00CCFF>Технически этап второй идёт не после первого — они параллельны.</color> +<color=#00CCFF>Ты тоже группа поддержки. Раз связаться с Командиром не выходит, нужно хотя бы обеспечить связь между нами.</color>
+()<Speaker>RO635</Speaker>||:<color=#00CCFF>Нет ничего важнее этого... Если потеряем связь в ходе операции, миссия фактически провалена.</color>
+()<Speaker>UMP45</Speaker>||:<color=#00CCFF>...Без проблем. Оставь это мне.</color>
+()<Speaker>UMP9</Speaker>||:<color=#00CCFF>Мы будем ждать вас здесь!</color>
+()<Speaker>Мона</Speaker>||:<color=#00CCFF>Прости, не хочу портить малину... но если Парадеус засечёт аномальный сигнал и вклинится в него...</color>
+()<Speaker>RO635</Speaker>||:<color=#00CCFF>...</color>+<color=#00CCFF>Именно поэтому мы сейчас раскладываем весь план по полочкам.</color>+<color=#00CCFF>Если по какой-то причине связь между нами пропадёт — продолжаем по плану, но подстраиваем исполнение под обстановку.</color>
+()<Speaker>UMP45</Speaker>||:<color=#00CCFF>Лучше молись, чтобы этого не случилось... Потому что если случится, всё, что мы сделаем, может оказаться слишком поздно.</color> +<color=#00CCFF>С учётом того, как мало у нас боевой силы, если наш рейд раскроют — мы просто овцы на заклание.</color>
 ()<Speaker>Мона</Speaker>||:<color=#00CCFF>...</color>
-()<Speaker>RO635</Speaker>||:<color=#00CCFF>Next is Phase 3, for which we will need a decoy team... Squad Ferrum.</color>
+()<Speaker>RO635</Speaker>||:<color=#00CCFF>Дальше этап третий — нужна группа приманки... Отряд Феррум.</color>
 ()<Speaker>Гагер</Speaker>||:<color=#00CCFF>...</color>
-()<Speaker></Speaker>||:RO635 looks at the two S.F. Dolls and pauses briefly. +Gager gazes silently at RO635. +Then Architect lets out a knowing giggle.
-()<Speaker>Архитектор</Speaker>||:<color=#00CCFF>So we're your trump cards, then?</color> +<color=#00CCFF>Just give us the most important mission you have, and we'll get it done.</color>
-()<Speaker>RO635</Speaker>||:<color=#00CCFF>...I need you to draw their fire in a stand-up fight.</color> +<color=#00CCFF>To be precise, I need you to climb the tower platform, and cause a huge ruckus.</color> +<color=#00CCFF>You will fight countless Paradeus forces and there will be high-ranking Nytos coming to intercept you.</color>+<color=#00CCFF>And it's very likely there will be more than one of the latter.</color>
+()<Speaker></Speaker>||:RO635 смотрит на двух Кукол С.Ф. и ненадолго замолкает. +Гагер молча смотрит на RO635. +Затем Архитектор понимающе хихикает.
+()<Speaker>Архитектор</Speaker>||:<color=#00CCFF>Значит, мы ваши козыри?</color> +<color=#00CCFF>Давай самое важное задание — сделаем в лучшем виде.</color>
+()<Speaker>RO635</Speaker>||:<color=#00CCFF>...Мне нужно, чтобы вы приняли бой в открытую и оттянули их огонь на себя.</color> +<color=#00CCFF>Точнее — залезть на платформу башни и устроить там громкий переполох.</color> +<color=#00CCFF>Вам придётся драться с бесчисленными силами Парадеус, и на перехват придут высокопоставленные Нито.</color>+<color=#00CCFF>И, скорее всего, не одна.</color>
 ()<Speaker>Гагер</Speaker>||:<color=#00CCFF>...</color>
-()<Speaker>RO635</Speaker>||:<color=#00CCFF>You are the squad with the greatest firepower in the entire team, which means you're the only ones who can complete this mission.</color>
-()<Speaker></Speaker>||:Gager shoots Architect a glance. She looks like she wants to say something, but Architect speaks up before she can.
-()<Speaker>Архитектор</Speaker>||:<color=#00CCFF>So you want us to do a song and dance at the enemy's doorstep? That's what a trump card ought to be doing.</color>
-()<Speaker>Гагер</Speaker>||:<color=#00CCFF>...How about the timeframe? How long do you need us to do this for?</color>
-()<Speaker>RO635</Speaker>||:<color=#00CCFF>For as long as possible.</color> +<color=#00CCFF>That's because we know nothing about the towers' interior, and we don't know where exactly Ange is being held.</color> +<color=#00CCFF>We will search as quickly as we can, but... I can't tell you exactly how much time we'll need.</color>
-()<Speaker>Архитектор</Speaker>||:<color=#00CCFF>And once we can't hold out any longer, the Paradeus forces that swarm back in will tear you all to itty bitty pieces in an instant?</color>
-()<Speaker>RO635</Speaker>||:<color=#00CCFF>...Yes.</color>
-()<Speaker>Архитектор</Speaker>||:<color=#00CCFF>Are you really willing to give me such an important task?</color> +<color=#00CCFF>Do you really have that much faith in me?</color>
-()<Speaker>RO635</Speaker>||:<color=#00CCFF>Yes.</color>
-()<Speaker>M4 SOPMOD II</Speaker>||:<color=#00CCFF>You'd better do a good job! If you succeed, I'll let you rip my legs off after we go back!</color>
-()<Speaker>Архитектор</Speaker>||:<color=#00CCFF><size=50>Hahaha! You'd better not regret those words, then!</size></color> +<color=#00CCFF>Gager, would you mind keeping me company?</color>
-()<Speaker>Гагер</Speaker>||:<color=#00CCFF>Since you've already decided... I have no further questions.</color> +<color=#00CCFF>But let me lay this out here—we can't get by with spirit alone. If we can't handle it, then we can't, period.</color> +<color=#00CCFF>In particular, the search party sneaking into the towers will be operating covertly, so you can't take the heat off us.</color> +<color=#00CCFF>We can't possibly hold off all of Paradeus by ourselves.</color>
-()<Speaker>RO635</Speaker>||<SE1>ClothingUp</SE1>:<color=#00CCFF>I know that, which is why—during Phase 5, I will have people cause a disturbance at the eastern and western towers.</color> +<color=#00CCFF>That ought to ease the strain on you.</color>
-()<Speaker>Мона</Speaker>||:<color=#00CCFF>Who will go?</color>
-()<Speaker>RO635</Speaker>||:<color=#00CCFF>...The Commander's backup.</color>+<color=#00CCFF>They will take the eastern and western towers respectively.</color>
-()<Speaker>Архитектор</Speaker>||:<color=#00CCFF>Well, I certainly look forward to that!~</color>
-()<Speaker>RO635</Speaker>||:<color=#00CCFF>Let's talk about Phase 4 first—we'll need a search team... </color> +<color=#00CCFF>Nitrogen.</color>
-()<Speaker>Мона</Speaker>||:<color=#00CCFF>Present.</color>
-()<Speaker>RO635</Speaker>||<SE1>ClothingUp</SE1>:<color=#00CCFF>Right now, we've commandeered three aircrafts from the outpost. SOP-II and I need one.</color> +<color=#00CCFF>The remaining two will be for your use.</color> +<color=#00CCFF>With Squad Ferrum covering us, we will fly to the bridge on around level 30 or 40.</color> +<color=#00CCFF>That's when we will meet up again. I need you to help us with the search work.</color>
-()<Speaker>No. 9</Speaker>||:<color=#00CCFF>What if we fail to link up?</color>
-()<Speaker>RO635</Speaker>||:<color=#00CCFF>Then we work separately. That's Plan B for Phase 4.</color> +<color=#00CCFF>The worst case scenario is if you can't extract from the bridge, in other words Plan C, where you will take the role of bait. Can you handle it?</color>
-()<Speaker>Мона</Speaker><scan><通讯框>||<黑屏1>:<color=#00CCFF>No problem.</color>
-()<Speaker></Speaker>||<黑屏2><BIN>85</BIN>:Mona nods with conviction.
-SP9(3)<Speaker>Мона</Speaker><scan><通讯框>||:<color=#00CCFF>Worst comes to worst, we can help ease the burden on Squad Ferrum.</color> +<color=#00CCFF>Even so, we can't keep holding out forever. After all, we'll be in the belly of the beast. Plus, we need to safeguard the aircrafts as our withdrawal route.</color>
-RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>I know... That's why I need Unicorn to keep the conference room comms open.</color> +<color=#00CCFF>We don't know how much time we have. We need to treat every minute we have as though it were our last.</color>
-RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>And then we have the final objective of the plan... In other words, "Phase 0".</color> +<color=#00CCFF>Ensure Angelia's safety and bring her back to Berlin.</color>
-Rhino(0)<Speaker>Rhino</Speaker><scan><通讯框>||:<color=#00CCFF>Alright, let's assume the best happens and we find Ange and rescue her.</color> +<color=#00CCFF>How are we going to take her away? </color>
-RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>I was just about to get to that.</color> +<color=#00CCFF>As you can see, we are in a Black Zone.</color> +<color=#00CCFF>The cargo beds of transport trucks here have emergency radiation-isolated oxygen chambers. </color> +<color=#00CCFF>We need to use them to transport Ange... At least, until we leave the Black Zone.</color>
-SP9(3)<Speaker>Мона</Speaker><scan><通讯框>||:<color=#00CCFF>Doing so will slow us down significantly.</color>
-Rhino(0)<Speaker>Rhino</Speaker><scan><通讯框>||:<color=#00CCFF>In other words... even if we do rescue her, we'll probably need someone to stay behind and cover our retreat...</color>
+()<Speaker>RO635</Speaker>||:<color=#00CCFF>Вы — отряд с самой большой огневой мощью во всей команде, а значит, только вы можете выполнить эту задачу.</color>
+()<Speaker></Speaker>||:Гагер бросает взгляд на Архитектор. Кажется, она хочет что-то сказать, но Архитектор опережает её.
+()<Speaker>Архитектор</Speaker>||:<color=#00CCFF>Значит, устроить представление у врага под носом? Вот чем должны заниматься козыри.</color>
+()<Speaker>Гагер</Speaker>||:<color=#00CCFF>...А по времени? Сколько нам это тянуть?</color>
+()<Speaker>RO635</Speaker>||:<color=#00CCFF>Как можно дольше.</color> +<color=#00CCFF>Потому что о внутреннем устройстве башен мы не знаем ничего, и где именно держат Анже — тоже.</color> +<color=#00CCFF>Мы будем искать так быстро, как сможем, но... сколько времени понадобится — сказать точно не могу.</color>
+()<Speaker>Архитектор</Speaker>||:<color=#00CCFF>А когда мы больше не сможем держаться, силы Парадеус хлынут обратно и вмиг разорвут вас всех на мелкие кусочки?</color>
+()<Speaker>RO635</Speaker>||:<color=#00CCFF>...Да.</color>
+()<Speaker>Архитектор</Speaker>||:<color=#00CCFF>Ты правда готова доверить мне такую важную задачу?</color> +<color=#00CCFF>Ты правда настолько в меня веришь?</color>
+()<Speaker>RO635</Speaker>||:<color=#00CCFF>Да.</color>
+()<Speaker>M4 SOPMOD II</Speaker>||:<color=#00CCFF>Постарайся как следует! Если всё выйдет, после возвращения разрешу тебе оторвать мне ноги!</color>
+()<Speaker>Архитектор</Speaker>||:<color=#00CCFF><size=50>Ха-ха-ха! Тогда смотри, не пожалей потом о своих словах!</size></color> +<color=#00CCFF>Гагер, составишь мне компанию?</color>
+()<Speaker>Гагер</Speaker>||:<color=#00CCFF>Раз ты уже решила... вопросов у меня больше нет.</color> +<color=#00CCFF>Но сразу расставлю точки — на одном энтузиазме не вывезем. Не потянем — значит, не потянем, и всё тут.</color> +<color=#00CCFF>Тем более поисковая группа, которая полезет в башни, будет работать скрытно, так что отвлечь огонь на себя ты не сможешь.</color> +<color=#00CCFF>В одиночку весь Парадеус нам не сдержать.</color>
+()<Speaker>RO635</Speaker>||<SE1>ClothingUp</SE1>:<color=#00CCFF>Знаю, поэтому на пятом этапе я пущу людей шуметь у восточной и западной башен.</color> +<color=#00CCFF>Это должно снять с вас часть нагрузки.</color>
+()<Speaker>Мона</Speaker>||:<color=#00CCFF>Кто пойдёт?</color>
+()<Speaker>RO635</Speaker>||:<color=#00CCFF>...Резерв Командира.</color>+<color=#00CCFF>Они возьмут восточную и западную башни соответственно.</color>
+()<Speaker>Архитектор</Speaker>||:<color=#00CCFF>Что ж, с нетерпением жду!~</color>
+()<Speaker>RO635</Speaker>||:<color=#00CCFF>Сначала о четвёртом этапе — нам нужна поисковая группа...</color> +<color=#00CCFF>Нитроген.</color>
+()<Speaker>Мона</Speaker>||:<color=#00CCFF>Здесь.</color>
+()<Speaker>RO635</Speaker>||<SE1>ClothingUp</SE1>:<color=#00CCFF>Сейчас мы реквизировали три транспортника на аванпосту. Мне и SOP-II нужен один.</color> +<color=#00CCFF>Оставшиеся два — в твоем распоряжении.</color> +<color=#00CCFF>Под прикрытием отряда Феррум полетим к мосту где-то на 30-м или 40-м уровне.</color> +<color=#00CCFF>Там и встретимся. Мне нужна ваша помощь в поисках.</color>
+()<Speaker>No. 9</Speaker>||:<color=#00CCFF>А если не состыкуемся?</color>
+()<Speaker>RO635</Speaker>||:<color=#00CCFF>Тогда работаем раздельно. Это план Б для четвёртого этапа.</color> +<color=#00CCFF>Худший расклад — если не сможете вырваться с моста, то есть план В, где вы берёте на себя роль приманки. Справитесь?</color>
+()<Speaker>Мона</Speaker><scan><通讯框>||<黑屏1>:<color=#00CCFF>Без проблем.</color>
+()<Speaker></Speaker>||<黑屏2><BIN>85</BIN>:Мона уверенно кивает.
+SP9(3)<Speaker>Мона</Speaker><scan><通讯框>||:<color=#00CCFF>В худшем случае поможем снять нагрузку с отряда Феррум.</color> +<color=#00CCFF>Но вечно так держаться не выйдет. Всё-таки полезем в самое логово. Плюс надо беречь транспортники как путь отхода.</color>
+RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>Знаю... Поэтому Юникорн должна держать связь в переговорной открытой.</color> +<color=#00CCFF>Сколько у нас времени — неизвестно. Каждую минуту надо проживать как последнюю.</color>
+RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>И последняя цель плана... То есть этап 0.</color> +<color=#00CCFF>Обеспечить безопасность Анже и вернуть её в Берлин.</color>
+Rhino(0)<Speaker>Rhino</Speaker><scan><通讯框>||:<color=#00CCFF>Ладно, допустим, всё сложилось лучшим образом — нашли Анже и вытащили.</color> +<color=#00CCFF>Как мы её повезём?</color>
+RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>Как раз к этому и подхожу.</color> +<color=#00CCFF>Как видите, мы в Чёрной зоне.</color> +<color=#00CCFF>В кузовах здешних грузовиков есть аварийные радиационно-изолированные кислородные камеры.</color> +<color=#00CCFF>Нужно использовать их для перевозки Анже... По крайней мере, пока не выберемся из Чёрной зоны.</color>
+SP9(3)<Speaker>Мона</Speaker><scan><通讯框>||:<color=#00CCFF>Это нас здорово замедлит.</color>
+Rhino(0)<Speaker>Rhino</Speaker><scan><通讯框>||:<color=#00CCFF>То есть... даже если вытащим её, скорее всего, кому-то придётся остаться и прикрывать отход...</color>
 ()<Speaker>Все</Speaker>||:<color=#00CCFF>...</color>
-RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>As long as we move fast enough and withdraw in good order, we might be able to receive backup when we leave this area...</color>
-SP9(3)<Speaker>Мона</Speaker><scan><通讯框>||:<color=#00CCFF>The enemies we face are going to be very hard to handle.</color>
-RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||<黑屏1>:<color=#00CCFF>As for our enemies—according to our information, there are currently six known high-ranking Nytos.</color> +<color=#00CCFF>They will be our main enemies, whether it's during the rescue or evacuation.</color>
-NPC-grig(0)<Speaker>No. 9</Speaker><同时置暗>||<黑屏2><BIN>456</BIN>:<color=#00CCFF>First off is the speedy one, the one called "Grig".</color> +<color=#00CCFF>Her speed and attack power are frankly unfair.</color>
-NPC-grig(0)<Speaker>RO635</Speaker><同时置暗>||:<color=#00CCFF>Yes, her swordsmanship is excellent, but she's easy to deal with if you can find a way to bring the fight to her.</color> +<color=#00CCFF>High-speed movement is highly dependent on the terrain, and she has practically no ranged attack abilities.</color> +<color=#00CCFF>As long as you can limit her range of movement and pen her in, you can try to suppress her.</color>
-()<Speaker>Мона</Speaker><scan><通讯框>||:<color=#00CCFF>What about Bramedb and Gray?</color>
-NPC-Bramedb(3)<Speaker>UMP45</Speaker><同时置暗>||:<color=#00CCFF>Bramedb's primary combat method is electronic warfare.</color> +<color=#00CCFF>However high her specs might be, she can't directly hack multiple units in rapid succession.</color> +<color=#00CCFF>If you can harass her with ranged weapons and distract her, she shouldn't be a problem... I should point out that I'm a pro at electronic warfare.</color>
-NPC-MrsGray(9)<Speaker>RO635</Speaker><同时置暗>||:<color=#00CCFF>As for Gray... Her most obvious weakness is that she also has no ranged combat capabilities.</color> +<color=#00CCFF>Her abilities are in the middle of the pack for a high-ranking Nyto, so as long as you engage her appropriately and switch between explosives and long-ranged attacks, you should be able to defeat her in a straight fight.</color>
-NPC-Morridow(9)<Speaker>UMP9</Speaker><同时置暗>||:<color=#00CCFF>Morridow hardly bears mentioning; she's probably still being repaired...</color>
-NPC-Morridow(9)<Speaker>UMP9</Speaker><同时置暗>||:<color=#00CCFF>How do you fix a Nyto?</color>
-NPC-Morridow(9)<Speaker>M4 SOPMOD II</Speaker><同时置暗>||:<color=#00CCFF>I'll scrap one for you next time, then you'll find out!</color>
-NPC-Morridow(9)<Speaker>RO635</Speaker><同时置暗>||:<color=#00CCFF>Morridow is the leader of the high-ranking Nytos, so there's little chance we'll fight her directly...</color> +<color=#00CCFF>Or rather, if we meet her, we should watch out for the one beside her.</color>
-()<Speaker>Архитектор</Speaker>||<BGM>BGM_Empty</BGM>:<color=#00CCFF>So the final problem is still...</color>
+RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>Если будем двигаться достаточно быстро и отходить организованно, есть шанс получить подкрепление на выходе из этого района...</color>
+SP9(3)<Speaker>Мона</Speaker><scan><通讯框>||:<color=#00CCFF>Противник попадётся очень тяжёлый.</color>
+RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||<黑屏1>:<color=#00CCFF>Что до противника — по нашим данным, сейчас известно о шести высокоранговых Нито.</color> +<color=#00CCFF>Они и будут нашими главными врагами — и при спасении, и при отходе.</color>
+NPC-grig(0)<Speaker>No. 9</Speaker><同时置暗>||<黑屏2><BIN>456</BIN>:<color=#00CCFF>Первая — быстрая, её зовут Григ.</color> +<color=#00CCFF>Скорость и ударная мощь у неё, мягко говоря, нечестные.</color>
+NPC-grig(0)<Speaker>RO635</Speaker><同时置暗>||:<color=#00CCFF>Да, фехтует она отменно, но с ней можно справиться, если сумеешь навязать ей ближний бой.</color> +<color=#00CCFF>Высокоскоростное перемещение сильно зависит от рельефа, а дальнего боя у неё практически нет.</color> +<color=#00CCFF>Если ограничишь ей зону манёвра и зажмёшь — можно попробовать подавить.</color>
+()<Speaker>Мона</Speaker><scan><通讯框>||:<color=#00CCFF>А Брамедб и Грей?</color>
+NPC-Bramedb(3)<Speaker>UMP45</Speaker><同时置暗>||:<color=#00CCFF>Основной способ боя Брамедб — радиоэлектронная борьба.</color> +<color=#00CCFF>Какой бы мощной она ни была, взломать несколько единиц подряд в быстром темпе она не сможет.</color> +<color=#00CCFF>Если будешь давить её дальнобойным оружием и отвлекать — проблем не будет... Замечу, что в РЭБ я профи.</color>
+NPC-MrsGray(9)<Speaker>RO635</Speaker><同时置暗>||:<color=#00CCFF>Что до Грей... Её главная слабость — тоже нет дальнего боя.</color> +<color=#00CCFF>По способностям она середнячок среди высокоранговых Нито, так что при грамотном бое и чередовании взрывчатки с дальними атаками её можно взять в открытом бою.</color>
+NPC-Morridow(9)<Speaker>UMP9</Speaker><同时置暗>||:<color=#00CCFF>О Морридоу и говорить нечего — она, наверное, до сих пор в ремонте...</color>
+NPC-Morridow(9)<Speaker>UMP9</Speaker><同时置暗>||:<color=#00CCFF>А как вообще чинят Нито?</color>
+NPC-Morridow(9)<Speaker>M4 SOPMOD II</Speaker><同时置暗>||:<color=#00CCFF>В следующий раз разберу одну на запчасти — тогда и узнаешь!</color>
+NPC-Morridow(9)<Speaker>RO635</Speaker><同时置暗>||:<color=#00CCFF>Морридоу — Главарь высокоранговых Нито, так что напрямую с ней мы вряд ли столкнёмся...</color> +<color=#00CCFF>Вернее, если встретим — следить надо за той, что рядом с ней.</color>
+()<Speaker>Архитектор</Speaker>||<BGM>BGM_Empty</BGM>:<color=#00CCFF>Значит, последняя проблема всё-таки...</color>
 ()<Speaker>RO635</Speaker>||:<color=#00CCFF>...</color>
 ()<Speaker>Мона</Speaker>||:<color=#00CCFF>...</color>
-Narciss(2)<Speaker>UMP45</Speaker><同时置暗>||<BGM>BGM_stage10</BGM>:<color=#00CCFF>...Narciss.</color>
-Narciss(2)<Speaker>Мона</Speaker><同时置暗>||:<color=#00CCFF>It's hard to tell where she'll show up.</color>
-Narciss(2)<Speaker>RO635</Speaker><同时置暗>||:<color=#00CCFF>If she does, there is only one option.</color>
-Narciss(2)<Speaker>Гагер</Speaker><同时置暗>||:<color=#00CCFF>Which is?</color>
-Narciss(2)<Speaker>RO635</Speaker><同时置暗>||:<color=#00CCFF>Run.</color> +<color=#00CCFF>Judging by our previous confrontations, I can conclude that we have practically zero chance of beating Narciss without M4 or Dandelion.</color>
-Narciss(2)<Speaker>Архитектор</Speaker><同时置暗>||:<color=#00CCFF>Couldn't have picked a smarter choice.</color>
-()<Speaker>M4 SOPMOD II</Speaker><scan><通讯框>||:<color=#00CCFF>Huh? But that's just five of them. Shouldn't there be one more?</color>
-()<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>That one came from data provided by another information source.</color> +<color=#00CCFF>They have one more high-ranking Nyto among them, but practically nothing is known about her beyond the fact that she exists.</color> +<color=#00CCFF>This is just for reference, but if you encounter her, you'll need to be on highest alert. </color>
-()<Speaker>Мона</Speaker><scan><通讯框>||:<color=#00CCFF>Understood.</color>
-()<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>If any squad encounter enemies other than these six, then they will immediately switch to a new objective—collecting data on that Nyto is the highest priority.</color>
-()<Speaker>Все</Speaker>||<黑屏1>:<color=#00CCFF>...Roger.</color>
-RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||<黑屏2><BIN>85</BIN>:<color=#00CCFF>We know next to nothing about the situation inside the towers, so even if we've drawn up this plan...</color> +<color=#00CCFF>We'll still need to be very flexible during the operation itself... It is very likely we will take losses there. </color> +<color=#00CCFF>Simply put, we have no time, and no opportunity to come back and recover the cores of anyone who is KIA.</color> +<color=#00CCFF>Therefore, please do your best to keep yourselves safe as long as it does not compromise the mission... Especially you, SOP-II.</color>
-M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker><scan><通讯框>||:<color=#00CCFF>I'll be fine!</color>
-RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>45.</color>
-UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||:<color=#00CCFF>What is it?</color>
-RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>Our backup has arrived. We'll need to authorize them to access the Aeneas conference room.</color>
-UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||:<color=#00CCFF>Understood.</color>
-M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker><scan><通讯框>||:<color=#00CCFF>So who are the newcomers? </color>
-RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>...You'll find out in due time.</color>
-M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker><scan><通讯框>||:<color=#00CCFF>You're not even going to tell me?!</color>
+Narciss(2)<Speaker>UMP45</Speaker><同时置暗>||<BGM>BGM_stage10</BGM>:<color=#00CCFF>...Нарцисс.</color>
+Narciss(2)<Speaker>Мона</Speaker><同时置暗>||:<color=#00CCFF>Трудно сказать, где она объявится.</color>
+Narciss(2)<Speaker>RO635</Speaker><同时置暗>||:<color=#00CCFF>Если объявится — вариант только один.</color>
+Narciss(2)<Speaker>Гагер</Speaker><同时置暗>||:<color=#00CCFF>Какой?</color>
+Narciss(2)<Speaker>RO635</Speaker><同时置暗>||:<color=#00CCFF>Бежать.</color> +<color=#00CCFF>Судя по прошлым стычкам, шансов одолеть Нарцисс без M4 или Данделион у нас практически ноль.</color>
+Narciss(2)<Speaker>Архитектор</Speaker><同时置暗>||:<color=#00CCFF>Умнее и не придумаешь.</color>
+()<Speaker>M4 SOPMOD II</Speaker><scan><通讯框>||:<color=#00CCFF>А? Но это же только пять. Разве не должно быть ещё одной?</color>
+()<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>Эта — из данных другого источника.</color> +<color=#00CCFF>У них есть ещё одна высокоранговая Нито, но о ней практически ничего не известно, кроме самого факта существования.</color> +<color=#00CCFF>Это просто для сведения, но если столкнётесь с ней — быть на высшей степени готовности.</color>
+()<Speaker>Мона</Speaker><scan><通讯框>||:<color=#00CCFF>Поняла.</color>
+()<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>Если какой-либо отряд встретит противника, отличного от этих шести, он немедленно переключается на новую задачу — сбор данных об этой Нито в высшем приоритете.</color>
+()<Speaker>Все</Speaker>||<黑屏1>:<color=#00CCFF>...Есть.</color>
+RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||<黑屏2><BIN>85</BIN>:<color=#00CCFF>О том, что внутри башен, мы почти ничего не знаем, так что даже с готовым планом...</color> +<color=#00CCFF>В ходе операции придётся действовать очень гибко... Велика вероятность потерь.</color> +<color=#00CCFF>Проще говоря, времени нет, и возможности вернуться и вытащить ядра погибших тоже не будет.</color> +<color=#00CCFF>Поэтому прошу вас беречь себя, насколько это не вредит задаче... Особенно тебя, SOP-II.</color>
+M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker><scan><通讯框>||:<color=#00CCFF>Со мной всё будет в порядке!</color>
+RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>45-я.</color>
+UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||:<color=#00CCFF>Чего тебе?</color>
+RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>Подкрепление прибыло. Нужно оформить им допуск в конференц-зал Эней.</color>
+UMP45Mod(0)<Speaker>UMP45</Speaker><scan><通讯框>||:<color=#00CCFF>Принято.</color>
+M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker><scan><通讯框>||:<color=#00CCFF>И кто эти новенькие?</color>
+RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>...Узнаешь в своё время.</color>
+M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker><scan><通讯框>||:<color=#00CCFF>Даже не скажешь?!</color>
 ()||<BGM>BGM_Empty</BGM>:
-RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>...That's the entire plan. Any questions?</color>
-()<Speaker></Speaker>||:The Dolls study the plan in silence. Nobody asks any questions. Everyone simply waits quietly.
-M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker><scan><通讯框>||<SE1>Select</SE1>:<color=#00CCFF>Looks like everyone's okay. Let's head out, RO!</color>
-()<Speaker></Speaker>||:<color=#00CCFF>RO looks around at the Dolls, but she does not give the command to begin the operation.</color>
-RO635Mod(0)<Speaker>RO635</Speaker>||:<color=#00CCFF>...</color> +<color=#00CCFF>I can see the doubts on your faces.</color> +<color=#00CCFF>I've already shut off recording mode, so you may express them without reservation.</color>
+RO635Mod(0)<Speaker>RO635</Speaker><scan><通讯框>||:<color=#00CCFF>...Вот весь план. Вопросы есть?</color>
+()<Speaker></Speaker>||:Куклы молча изучают план. Никто не задаёт вопросов. Все просто тихо ждут.
+M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker><scan><通讯框>||<SE1>Select</SE1>:<color=#00CCFF>Вроде все в порядке. Выдвигаемся, RO!</color>
+()<Speaker></Speaker>||:<color=#00CCFF>RO обводит взглядом Кукол, но команду на начало операции не отдаёт.</color>
+RO635Mod(0)<Speaker>RO635</Speaker>||:<color=#00CCFF>...</color> +<color=#00CCFF>Я вижу сомнения на ваших лицах.</color> +<color=#00CCFF>Режим записи я уже отключила, так что можете высказываться без оглядки.</color>
 SP9(0)<Speaker>Мона</Speaker>||:<color=#00CCFF>...</color>
 BOSS-7(0)<Speaker>Гагер</Speaker><Position>0,120</Position>||:<color=#00CCFF>...</color>
-RO635Mod(0)<Speaker>RO635</Speaker>||<BGM>10258</BGM>:<color=#00CCFF>I understand how you must feel. This mission is like nothing we've ever carried out before.</color> +<color=#00CCFF>Whether it's our target, the difficulty, or our backup status, there is no doubt that it is incredibly risky and dangerous.</color> +<color=#00CCFF>Let me speak plainly—we are going out there to die.</color>
+RO635Mod(0)<Speaker>RO635</Speaker>||<BGM>10258</BGM>:<color=#00CCFF>Я понимаю, что у вас на душе. Такой задачи мы ещё не выполняли.</color> +<color=#00CCFF>Цель, сложность, статус подкрепления — нет сомнений, что это чертовски рискованно и опасно.</color> +<color=#00CCFF>Скажу прямо — мы идём туда умирать.</color>
 M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:<color=#00CCFF>RO...</color>
-RO635Mod(0)<Speaker>RO635</Speaker>||:<color=#00CCFF>You must be wondering, why is it that "we" have to die? Is our mission objective really worth all our deaths?</color> +<color=#00CCFF>But your professional upbringing won't let you say that.</color>
-SP9(0)<Speaker>Мона</Speaker>||:<color=#00CCFF>I have to admit, I've been thinking about why we need to sacrifice so many people to save a single agent.</color> +<color=#00CCFF>We would have much less of a burden to carry if all we had to do was explore the "Dead Sea".</color>
-RO635Mod(0)<Speaker>RO635</Speaker>||:<color=#00CCFF>That's right. If we could just abandon a fragile human being, then we could easily go in and out of the "Dead Sea". </color> +<color=#00CCFF>So why, then?</color>
-RO635Mod(0)<Speaker>RO635</Speaker>||:<color=#00CCFF>Why do we have to stake everything we have to rescue a single human being?</color>
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The Dolls look away, unable to answer.
-RO635Mod(0)<Speaker>RO635</Speaker>||:<color=#00CCFF>Very little was said about Ange, the objective of this mission, in our briefing material.</color> +<color=#00CCFF>Allow me to fill you in on her.</color>
+RO635Mod(0)<Speaker>RO635</Speaker>||:<color=#00CCFF>Вы наверняка думаете: почему умирать должны именно мы? Неужели цель миссии стоит стольких смертей?</color> +<color=#00CCFF>Но ваша профессиональная выучка не позволяет сказать это вслух.</color>
+SP9(0)<Speaker>Мона</Speaker>||:<color=#00CCFF>Признаюсь, я думала о том, зачем жертвовать столькими людьми ради спасения одного агента.</color> +<color=#00CCFF>Нам было бы куда проще, если бы требовалось только исследовать Мёртвое море.</color>
+RO635Mod(0)<Speaker>RO635</Speaker>||:<color=#00CCFF>Верно. Если бы мы могли просто бросить хрупкого человека, то легко вошли бы в Мёртвое море и вышли из него.</color> +<color=#00CCFF>Так почему же?</color>
+RO635Mod(0)<Speaker>RO635</Speaker>||:<color=#00CCFF>Почему мы должны поставить на кон всё ради спасения одного человека?</color>
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Куклы отводят взгляды, не в силах ответить.
+RO635Mod(0)<Speaker>RO635</Speaker>||:<color=#00CCFF>В брифинге об Анже, цели этой миссии, сказано совсем немного.</color> +<color=#00CCFF>Позвольте, я восполню пробел.</color>
 ()||<黑屏1>:
-NPC-Ange(0)<Speaker>RO635</Speaker><同时置暗>||<BIN>9</BIN><黑屏2>:<color=#00CCFF>Ange is, in fact, an ordinary human being. As an agent, she has been active in various theaters, doing her best to stop war and the power of the Relics from falling into the hands of those with impure intentions.</color>
+NPC-Ange(0)<Speaker>RO635</Speaker><同时置暗>||<BIN>9</BIN><黑屏2>:<color=#00CCFF>Анже, по сути, обычный человек. Как агент она работала в разных театрах военных действий, изо всех сил стараясь остановить войну и не дать силе Реликвий попасть в руки тех, чьи намерения нечисты.</color>
 ()||<黑屏1>:
-()<Speaker>RO635</Speaker>||<黑屏2><BIN>456</BIN>:<color=#00CCFF>That is because she knows that if the power of the Relics is abused, the world will end up like the ground beneath our feet.</color>
-()<Speaker></Speaker>||:The Dolls look around them, at the nightmarish landscape of the "Dead Sea". It is indeed a place where not even Dolls, let alone humans, can survive.
+()<Speaker>RO635</Speaker>||<黑屏2><BIN>456</BIN>:<color=#00CCFF>Потому что она знает: если силой Реликвий злоупотребить, мир превратится в то, что у нас под ногами.</color>
+()<Speaker></Speaker>||:Куклы оглядываются по сторонам — на кошмарный пейзаж Мёртвого моря. Здесь действительно не выжить даже Куклам, не говоря уже о людях.
 ()||<黑屏1>:
-()<Speaker>RO635</Speaker>||<黑屏2><BIN>133</BIN>:<color=#00CCFF>The first time I heard Ange's name was when she set off a dirty bomb right next to herself in order to stop a Military plot.</color>
-()<Speaker>Мона</Speaker>||:<color=#00CCFF>...When I heard about that, I was shocked that she was still alive.</color>
-()<Speaker>Rhino</Speaker>||:<color=#00CCFF>But when humans are exposed to radiation at such close range, won't they—</color>
-()<Speaker></Speaker>||:<color=#00CCFF>Rhino forces herself to swallow the words she is about to say.</color>
+()<Speaker>RO635</Speaker>||<黑屏2><BIN>133</BIN>:<color=#00CCFF>Впервые я услышала имя Анже, когда она взорвала грязную бомбу прямо рядом с собой, чтобы сорвать замысел Военных.</color>
+()<Speaker>Мона</Speaker>||:<color=#00CCFF>...Когда я об этом узнала, была в шоке, что она вообще выжила.</color>
+()<Speaker>Rhino</Speaker>||:<color=#00CCFF>Но если человек получил такую дозу радиации вблизи, разве он не—</color>
+()<Speaker></Speaker>||:<color=#00CCFF>Rhino заставляет себя проглотить слова, которые собиралась сказать.</color>
 ()||<黑屏1>:
-()<Speaker>RO635</Speaker>||<黑屏2><BIN>280</BIN>:<color=#00CCFF>Yes, she was severely injured during that blast, but she hung in there and continued her mission.</color> +<color=#00CCFF>Her trail led from Tallinn, to Paldiski Submarine Base, and all the way to Germany.</color> +<color=#00CCFF>Despite countless run-ins with death, her faith has never once wavered.</color>
+()<Speaker>RO635</Speaker>||<黑屏2><BIN>280</BIN>:<color=#00CCFF>Да, при том взрыве она получила тяжёлые ранения, но выстояла и продолжила миссию.</color> +<color=#00CCFF>Её след тянется от Таллина через базу подлодок в Палдиски и до самой Германии.</color> +<color=#00CCFF>Сколько бы раз она ни смотрела смерти в лицо, её вера ни разу не дрогнула.</color>
 ()||<黑屏1>:
-SP9(0)<Speaker>Мона</Speaker>||<黑屏2><BIN>85</BIN>:<color=#00CCFF>I hope I'll get the chance to meet such a veteran in person.</color>
-QBZ191(0)<Speaker>No. 9</Speaker>||:<color=#00CCFF>She is truly a fearless hero.</color>
-RO635Mod(0)<Speaker>RO635</Speaker>||:<color=#00CCFF>She has tried to save the world all this while, and now it is time for us to save her.</color>
-()<Speaker></Speaker>||:There are looks of respect on the Dolls' faces.
-RO635Mod(0)<Speaker>RO635</Speaker>||:<color=#00CCFF>She is not the first hero to fight for freedom, and she will most definitely not be the last.</color> +<color=#00CCFF>She has given everything she has, and what she has done will never be made public; it will be hidden under the dust of time.</color> +<color=#00CCFF>However—</color> +<color=#00CCFF>Those who blaze a trail for freedom are not concerned with the thorns in their way.</color> +<color=#00CCFF>So we have to save her, and right now, only we can save her.</color>
-M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:<color=#00CCFF>That's right!</color>
+SP9(0)<Speaker>Мона</Speaker>||<黑屏2><BIN>85</BIN>:<color=#00CCFF>Надеюсь, мне доведётся встретить такого ветерана лично.</color>
+QBZ191(0)<Speaker>No. 9</Speaker>||:<color=#00CCFF>Она и правда бесстрашный герой.</color>
+RO635Mod(0)<Speaker>RO635</Speaker>||:<color=#00CCFF>Всё это время она пыталась спасти мир, а теперь наш черёд спасти её.</color>
+()<Speaker></Speaker>||:На лицах Кукол — уважение.
+RO635Mod(0)<Speaker>RO635</Speaker>||:<color=#00CCFF>Она не первый герой, сражавшийся за свободу, и точно не последний.</color> +<color=#00CCFF>Она отдала всё, что имела, и то, что она сделала, никогда не предадут огласке — это скроет пыль времени.</color> +<color=#00CCFF>Однако—</color> +<color=#00CCFF>Тех, кто прокладывает путь к свободе, не пугают шипы на дороге.</color> +<color=#00CCFF>Значит, мы должны её спасти, и прямо сейчас спасти её можем только мы.</color>
+M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:<color=#00CCFF>Вот именно!</color>
 SP9(0)<Speaker>Мона</Speaker>||:<color=#00CCFF>...</color>
 BOSS-7(0)<Speaker>Гагер</Speaker><Position>0,120</Position>||:<color=#00CCFF>...</color>
-()<Speaker></Speaker>||:RO635 stops talking, and silence descends once again. +But unlike the confusion from before, the Dolls have found the will to continue with the mission, more or less.
-RO635Mod(0)<Speaker>RO635</Speaker>||:<color=#00CCFF>Any questions?</color>
-()<Speaker>Все куклы</Speaker>||<震屏3>:<color=#00CCFF><size=50>NO!</size></color>
-RO635Mod(0)<Speaker>RO635</Speaker>||:<color=#00CCFF>In that case, let us commence Operation Aeneas!</color> +<color=#00CCFF>Everyone, please take care!</color>
+()<Speaker></Speaker>||:RO635 замолкает, и снова воцаряется тишина. +Но в отличие от прежней растерянности, Куклы так или иначе нашли в себе волю продолжать миссию.
+RO635Mod(0)<Speaker>RO635</Speaker>||:<color=#00CCFF>Вопросы есть?</color>
+()<Speaker>Все куклы</Speaker>||<震屏3>:<color=#00CCFF><size=50>НЕТ!</size></color>
+RO635Mod(0)<Speaker>RO635</Speaker>||:<color=#00CCFF>В таком случае начинаем операцию Эней!</color> +<color=#00CCFF>Всем беречь себя!</color>
 ()||<黑屏1>:
-()<Speaker>RO635</Speaker>||<BIN>9</BIN><黑屏2>:<color=#00CCFF>I sincerely hope that we'll live to tell the tale.</color>
+()<Speaker>RO635</Speaker>||<BIN>9</BIN><黑屏2>:<color=#00CCFF>Я искренне надеюсь, что мы останемся живы и расскажем эту историю.</color>
 ()||<黑点1>:
