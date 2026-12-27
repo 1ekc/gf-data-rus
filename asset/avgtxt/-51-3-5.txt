@@ -1,7 +1,7 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
 ()<Speaker></Speaker>||<黑点2><BIN>480</BIN><BGM>GF_21summer_avg_Crisis</BGM>:...На окраине Берлина, у самой кромки Красной зоны. +Даже имея численное превосходство и выстроенный порядок, отряд Азот едва удерживает небольшое преимущество в подавлении.
-Rhino(0)<Speaker>Rhino</Speaker>||:Она сбавляет ход, 9-я!
-QBZ191(0)<Speaker>No. 9</Speaker>||<SE1>RunStep</SE1>:Вижу!
+Rhino(0)<Speaker>Райно</Speaker>||:Она сбавляет ход, 9-я!
+QBZ191(0)<Speaker>9-я</Speaker>||<SE1>RunStep</SE1>:Вижу!
 ()<Speaker></Speaker>||<SE1>AVG_Sword_Scope</SE1>:Вжух—
 ()<Speaker></Speaker>||<SE1>Select</SE1>:Едва Григ замирает на полушаге, 9-я вскидывает винтовку и без колебаний жмёт на спуск.
 ()<Speaker></Speaker>||<震屏3><SE2>Gunfight</SE2>:Тра-та-та—!!!
@@ -9,29 +9,29 @@ QBZ191(0)<Speaker>No. 9</Speaker>||<SE1>RunStep</SE1>:Вижу!
 NPC-grig(0)<Speaker>Григ</Speaker><Shake>0.1</Shake>||<SE1>AVG_Bullet_Hit_Body</SE1>:...
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Knife_Whoosh</SE1>:Григ глухо рычит, взмахивает саблей и встаёт в оборону. +Блестящий клинок и чернильно-чёрные дула сцепились в безмолвном противостоянии. +Ни та, ни другая сторона не может действовать — патовая ситуация затягивается.
 SP9(0)<Speaker>Мона</Speaker>||:...
-QBZ191(0)<Speaker>No. 9</Speaker>||:...
-Rhino(0)<Speaker>Rhino</Speaker>||:<color=#00CCFF>П-почему никто не двигается?</color>
-QBZ191(0)<Speaker>No. 9</Speaker>||:<color=#00CCFF>Не факт, что упреждающий удар её пробьёт.</color>
-Rhino(0)<Speaker>Rhino</Speaker>||:<color=#00CCFF>Но и просто так подставляться под удары нельзя!</color>
+QBZ191(0)<Speaker>9-я</Speaker>||:...
+Rhino(0)<Speaker>Райно</Speaker>||:<color=#00CCFF>П-почему никто не двигается?</color>
+QBZ191(0)<Speaker>9-я</Speaker>||:<color=#00CCFF>Не факт, что упреждающий удар её пробьёт.</color>
+Rhino(0)<Speaker>Райно</Speaker>||:<color=#00CCFF>Но и просто так подставляться под удары нельзя!</color>
 SP9(3)<Speaker>Мона</Speaker>||:<color=#00CCFF>Нет, враг тоже не уверен в себе — потому и прекратила атаку.</color>
-Rhino(0)<Speaker>Rhino</Speaker>||:<color=#00CCFF>Раз так...</color>
-QBZ191(0)<Speaker>No. 9</Speaker>||:<color=#00CCFF>В такие моменты нельзя паниковать. Задержи дыхание и соберись.</color> +<color=#00CCFF>Смотри в сторону добычи. Не тони в её глазах — прокручивай в голове каждый кадр её движений.</color>
-Rhino(0)<Speaker>Rhino</Speaker>||:<color=#00CCFF>Попробую.</color>
+Rhino(0)<Speaker>Райно</Speaker>||:<color=#00CCFF>Раз так...</color>
+QBZ191(0)<Speaker>9-я</Speaker>||:<color=#00CCFF>В такие моменты нельзя паниковать. Задержи дыхание и соберись.</color> +<color=#00CCFF>Смотри в сторону добычи. Не тони в её глазах — прокручивай в голове каждый кадр её движений.</color>
+Rhino(0)<Speaker>Райно</Speaker>||:<color=#00CCFF>Попробую.</color>
 ()<Speaker></Speaker>||<SE1>AVG_20Winter_Knife_Whoosh</SE1>:Григ криво усмехается, внезапно срывается из обороны и резко выпаливает саблей вперёд — на добивание.
 SP9(3)<Speaker>Мона</Speaker>||<SE1>RunStep</SE1>:<size=50>Врассыпную!</size>
-QBZ191(0)<Speaker>No. 9</Speaker>||:Это ещё—
-Rhino(0)<Speaker>Rhino</Speaker><Shake>0.1</Shake>||<SE1>ClothingUp</SE1>:Увах—
+QBZ191(0)<Speaker>9-я</Speaker>||:Это ещё—
+Rhino(0)<Speaker>Райно</Speaker><Shake>0.1</Shake>||<SE1>ClothingUp</SE1>:Увах—
 ()<Speaker></Speaker>||:Хотя все они — обученные Куклы, сдержать такой внезапный натиск им тяжело.
 ()<Speaker></Speaker>||<SE2>Gunfight</SE2><震屏3>:Тра-та-та—+Прикрываясь огнём, все трое уходят от свирепого выпада и откатываются в сторону. +Своим уколом Григ успешно развалила строй отряд Азот.
 NPC-grig(0)<Speaker>Григ</Speaker>||:...
 ()<Speaker></Speaker>||<SE1>AVG_Cloak_Whoosh</SE1><controll_shake>%%type_id=2%%duration=2%%delay=0.1%%range=8</controll_shake>:Теперь, когда строй противника разбит, самое время врубиться и вырезать их. Но она не развивает успех. Вместо этого, используя инерцию рывка, прыгает прямо с холма. +Её белоснежный силуэт растворяется в густом, клубящемся тумане.
-Rhino(0)<Speaker>Rhino</Speaker>||<SE1>RunStep</SE1>:Стоять!!!
-QBZ191(0)<Speaker>No. 9</Speaker>||:Не преследуй. Её всё равно не догнать.
+Rhino(0)<Speaker>Райно</Speaker>||<SE1>RunStep</SE1>:Стоять!!!
+QBZ191(0)<Speaker>9-я</Speaker>||:Не преследуй. Её всё равно не догнать.
 SP9(0)<Speaker>Мона</Speaker>||:... +Значит, она и не собиралась биться с нами всерьёз.
-QBZ191(0)<Speaker>No. 9</Speaker>||:Ага, а мы-то думали, что задавим её силой...
+QBZ191(0)<Speaker>9-я</Speaker>||:Ага, а мы-то думали, что задавим её силой...
 SP9(0)<Speaker>Мона</Speaker>||:Скорее всего, она просто тянула время, чтобы Морридоу ушла.
-Rhino(0)<Speaker>Rhino</Speaker>||:Почему такое чувство, будто она нас как по нотам разыграла...
-QBZ191(0)<Speaker>No. 9</Speaker>||:...
+Rhino(0)<Speaker>Райно</Speaker>||:Почему такое чувство, будто она нас как по нотам разыграла...
+QBZ191(0)<Speaker>9-я</Speaker>||:...
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM>:Три Куклы стоят на холме и смотрят туда, где скрылась Григ. +Они на границе Красной и Чёрной зон. Туман впереди всё гуще, и вот-вот они официально войдут в Чёрную зону.
 SP9(0)<Speaker>Мона</Speaker>||:Пошли. Сначала надо соединиться с отрядом Феррум.
 ()<Speaker></Speaker>||<SE1>AVG_Team_Running</SE1>:Отведя взгляды от неразличимой дали, три Куклы приводят себя в порядок и снова выступают в путь.
@@ -44,10 +44,10 @@ XM8MOD(2)<Speaker>???</Speaker>||:Амбрелла и Юникорн потер�
 ()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Кукла ставит фигурку на карту.
 XM8MOD(2)<Speaker>???</Speaker>||:Да, только здесь всё сходится. Все линии, все точки существуют ради этого...
 XM8MOD(2)<Speaker>???</Speaker>||:<size=50>Поняла! Дошло! Дошло!</size>
-()<Speaker></Speaker>||<SE1>AVG_Card_Reader</SE1>:Регистрация оперативной группы Энея завершена — Гроссмейстер.
+()<Speaker></Speaker>||<SE1>AVG_Card_Reader</SE1>:Регистрация оперативной группы Энея завершена — Шахматист.
 ()<Speaker></Speaker>||<震屏3><SE1>AVG_21Winter_OperatingDisc_Drop</SE1>:Кукла возбуждённо переворачивает доску и радостно взвизгивает в канал переговорной.
 ()<Speaker>RO635</Speaker>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>...?!</color> +<color=#00CCFF>Что случилось?</color>
-XM8MOD(0)<Speaker>XM8</Speaker><GradientShow>1</GradientShow>||:О! Докладывает Гроссмейстер, лидер! +Я нашла их точку сбора.
+XM8MOD(0)<Speaker>XM8</Speaker><GradientShow>1</GradientShow>||:О! Докладывает Шахматист, лидер! +Я нашла их точку сбора.
 XM8MOD(0)<Speaker>RO635</Speaker><同时置暗>||:<color=#00CCFF>Э... И где это?</color>
 XM8MOD(0)<Speaker>XM8</Speaker>||:Терпение, я тебя к нему проведу. Просто доверься мне. +Какая же это восхитительная игра.
 XM8MOD(0)<Speaker>RO635</Speaker><同时置暗>||:<color=#00CCFF>Ладно... Ещё что-то хочешь передать?</color>

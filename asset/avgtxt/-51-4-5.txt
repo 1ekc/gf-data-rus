@@ -2,8 +2,8 @@
 ()<Speaker></Speaker>||<BIN>456</BIN><黑屏2><BGM>10220</BGM>:...В Мёртвом море.
 RO635Mod(0)<Speaker>RO635</Speaker>||:Задача Шахматиста выполнена. Отвлекающий отряд уже начал операцию. +Наш выход, отряд Азот.
 SP9(0)<Speaker>Мона</Speaker>||:Принято.
-()<Speaker>XM8</Speaker>||<SE2>Gunfight</SE2><SE1>AVG_tele_disconnect</SE1>:<color=#00CCFF>RO... Шахматист вызывает Зонтик!</color>
-RO635Mod(0)<Speaker>RO635</Speaker>||:Зонтик на связи. Без паники. Что случилось?
+()<Speaker>XM8</Speaker>||<SE2>Gunfight</SE2><SE1>AVG_tele_disconnect</SE1>:<color=#00CCFF>RO... Шахматист вызывает Амбреллу!</color>
+RO635Mod(0)<Speaker>RO635</Speaker>||:Амбрелла на связи. Без паники. Что случилось?
 M4 SOPMOD IIMod(0)<Speaker>M4 SOPMOD II</Speaker>||:Ого, ты даже шлейф за собой оставляешь!
 ()<Speaker>XM8</Speaker>||:<color=#00CCFF>Я обесточила питание, но меня полностью окружили!</color>
 RO635Mod(4)<Speaker>RO635</Speaker>||:...Немедленно отходи!
@@ -12,7 +12,7 @@ M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:Что?! Мы что, не �
 ()<Speaker>XM8</Speaker>||:<color=#00CCFF>Не надо. Я что-нибудь придумаю.</color>
 ()<Speaker>XM8</Speaker>||<震屏3>:<color=#00CCFF><size=50>...Хватит меня перебивать! У меня срочный доклад!</size></color>
 RO635Mod(0)<Speaker>RO635</Speaker>||:Докладывай.
-()<Speaker>XM8</Speaker>||:<color=#00CCFF>Слушай сюда, Зонтик. Я провалила задание.</color> +<color=#00CCFF>Там есть резервный источник питания, его хватит ещё на час.</color>
+()<Speaker>XM8</Speaker>||:<color=#00CCFF>Слушай сюда, Амбрелла. Я провалила задание.</color> +<color=#00CCFF>Там есть резервный источник питания, его хватит ещё на час.</color>
 RO635Mod(3)<Speaker>RO635</Speaker>||:...То есть, хоть ты и успешно подорвала объект, +башни ещё час будут работать...
 ()<Speaker>XM8</Speaker>||:<color=#00CCFF>Мало того. Заряды у меня были слабые, так что они быстро залатают повреждения.</color>
 M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:Ч-что делать, RO?
@@ -34,23 +34,23 @@ M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:Что?! Скажи я та�
 SP9(0)<Speaker>Мона</Speaker>||:Другого выхода нет.
 M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:Неужели ничего не остаётся, кроме эники-беники?!
 RO635Mod(0)<Speaker>RO635</Speaker>||:Именно, SOP-II. Удача тоже важный фактор победы.
-Rhino(0)<Speaker>Rhino</Speaker>||:Мне уже немного не по себе...
-QBZ191(0)<Speaker>No. 9</Speaker>||:Тогда выбирай.
+Rhino(0)<Speaker>Райно</Speaker>||:Мне уже немного не по себе...
+QBZ191(0)<Speaker>9-я</Speaker>||:Тогда выбирай.
 SP9(0)<Speaker>Мона</Speaker>||:...
 ()<Speaker></Speaker>||:Пока они ждут, остальные Куклы так нервничают, что их нейрооблака вот-вот зависнут. +RO поднимает взгляд на внушительные башни-близнецы и начинает лихорадочно перебирать варианты. +Пересчитав шансы раз за разом, она указывает рукой на—
 ()||<黑屏1>:
 ()<Speaker>RO635</Speaker>||<BGM>BGM_Empty</BGM><SE1>ClothingUp</SE1><BIN>9</BIN><黑屏2>:Беру вот эту.
 ()||<黑屏1>:
-()<Speaker></Speaker>||<SE1>AVG_Jet_Passby</SE1><BIN>446</BIN><controll_shake>%%type_id=2%%duration=3%%delay=0.1%%range=8</controll_shake>:Воспользовавшись отвлечением, которое устроили Феррум и Шахматист, Зонтик на транспортнике проникает внутрь Авернуса.
-RO635Mod(0)<Speaker>RO635</Speaker>||<BGM>10194</BGM><SE1>AVG_tele_connect</SE1>:Зонтик на позиции. Как у вас дела, Феррум?
+()<Speaker></Speaker>||<SE1>AVG_Jet_Passby</SE1><BIN>446</BIN><controll_shake>%%type_id=2%%duration=3%%delay=0.1%%range=8</controll_shake>:Воспользовавшись отвлечением, которое устроили Феррум и Шахматист, Амбрелла на транспортнике проникает внутрь Авернуса.
+RO635Mod(0)<Speaker>RO635</Speaker>||<BGM>10194</BGM><SE1>AVG_tele_connect</SE1>:Амбрелла на позиции. Как у вас дела, Феррум?
 M4 SOPMOD IIMod(3)<Speaker>M4 SOPMOD II</Speaker>||:Судя по звукам, там у них жарко!
 ()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:После короткого молчания в канал переговорной Энея врывается паническая передача от UMP9.
 ()<Speaker>UMP9</Speaker>||:<color=#00CCFF>Плохие новости! Отряд Феррум нарвался на Нарцисс!</color>
 RO635Mod(4)<Speaker>RO635</Speaker>||:Что?! Немедленно отходите, Феррум! +В открытом бою тебе её не взять!
 ()<Speaker>Архитектор</Speaker>||:<color=#00CCFF>Я бы и рада... но если мы сейчас отступим...</color>
 ()<Speaker></Speaker>||<SE1>Explode</SE1>:Бабах! +Голос Архитектор обрывает взрыв.
-()<Speaker>UMP45</Speaker>||:<color=#00CCFF>Зонтик! Азот! Сколько вам ещё нужно?!</color>
-RO635Mod(0)<Speaker>RO635</Speaker>||:...Зонтик в здании.
+()<Speaker>UMP45</Speaker>||:<color=#00CCFF>Амбрелла! Азот! Сколько вам ещё нужно?!</color>
+RO635Mod(0)<Speaker>RO635</Speaker>||:...Амбрелла в здании.
 ()<Speaker>Мона</Speaker>||:<color=#00CCFF>Азот ещё в пути.</color> +<color=#00CCFF>Нам нужно минимум две минуты.</color>
 ()<Speaker>UMP9</Speaker>||:<color=#00CCFF>Две минуты?!</color> +<color=#00CCFF>Когда отряд Грифона дрался с ней, они смогли задержать её всего на пять минут — и отдали за это жизни!</color>
 ()<Speaker>Архитектор</Speaker>||<SE1>Explode</SE1>:<color=#00CCFF><size=50>Ты что— Бабах!</size></color>

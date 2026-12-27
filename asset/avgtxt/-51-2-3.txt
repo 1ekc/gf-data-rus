@@ -51,7 +51,7 @@ Sterling(0)<Speaker>Стерлинг</Speaker><Position>0,150</Position><scan><�
 PPQ(0)<Speaker>Бригитта</Speaker><scan><通讯框>||:<color=#00CCFF>К твоим услугам.</color>
 ()<Speaker></Speaker>||:Роми небрежно бросает взгляд в зеркало заднего вида. +Четыре чёрных автомобиля следуют за ней, даже не пытаясь скрыться.
 NPC-Romy(4)<Speaker>Роми</Speaker>||:Как мы и предсказывали, они вот-вот начнут. +Мне нужна эвакуация. И ещё — просчитай мне оптимальный маршрут.
-Sterling(0)<Speaker>Sterling</Speaker><Position>0,150</Position><scan><通讯框>||<SE1>AVG_keyboardtype_sci</SE1>:<color=#00CCFF>Обрабатываю. Встретим тебя в точке отхода А.</color> +<color=#00CCFF>Кратчайший маршрут отправлен на твой бортовой терминал.</color>
+Sterling(0)<Speaker>Стерлинг</Speaker><Position>0,150</Position><scan><通讯框>||<SE1>AVG_keyboardtype_sci</SE1>:<color=#00CCFF>Обрабатываю. Встретим тебя в точке отхода А.</color> +<color=#00CCFF>Кратчайший маршрут отправлен на твой бортовой терминал.</color>
 ()<Speaker></Speaker>||<震屏3><SE2>Gunfight</SE2><BGM>BGM_Empty</BGM>:Тра-та-та-та—!!
 ()<Speaker></Speaker>||<SE1>AVG_brake</SE1><controll_shake>%%type_id=2%%duration=3%%delay=0.1%%range=8</controll_shake>:Визг тормозов—
 NPC-Romy(7)<Speaker>Роми</Speaker>||<BGM>10051</BGM>:Чёрт!
@@ -60,12 +60,12 @@ NPC-Romy(7)<Speaker>Роми</Speaker>||<BGM>10051</BGM>:Чёрт!
 NPC-Romy(7)<Speaker>Роми</Speaker>||:...
 ()<Speaker></Speaker>||:Четыре машины, пятнадцать рыл. В открытом бою у неё нет ни единого шанса. Как бы то ни было, надо продержаться, пока не сойдётся с Куклами.
 NPC-Romy(11)<Speaker>Роми</Speaker>||<SE1>Select</SE1>:Кстати... ты ВООБЩЕ уверена, что я доберусь до точки отхода живой?
-Sterling(0)<Speaker>Sterling</Speaker><Position>0,150</Position><scan><通讯框>||:<color=#00CCFF>...Клянусь честью. Эти люди тебе не угроза.</color>
+Sterling(0)<Speaker>Стерлинг</Speaker><Position>0,150</Position><scan><通讯框>||:<color=#00CCFF>...Клянусь честью. Эти люди тебе не угроза.</color>
 ()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=3%%delay=0.1%%range=8</controll_shake><SE1>AVG_Car_Skid</SE1>:Роми глядит на маршрут на терминале, потом жмёт по тормозам — машину заносит, и она разворачивается.
 ()<Speaker></Speaker>||<SE1>AVG_pistol_finalshot_n</SE1><SE1>AVG_Bullet_Hit_Body</SE1>:В эту брешь она прицеливается в преследователей и точно всаживает пулю в череп убийце, высунувшемуся из люка.
 ()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=3%%delay=0.1%%range=8</controll_shake><SE1>AVG_Moto_Run</SE1>:Сразу после этого она отпускает тормоз и давит на газ — машина резко рвёт с места в новом направлении.
 ()||<黑点1>:
-Sterling(0)<Speaker>Sterling</Speaker><Position>0,150</Position><scan><通讯框>||<BIN>315</BIN><黑点2><SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Внимание! Новые цели на 3 часа!</color>
+Sterling(0)<Speaker>Стерлинг</Speaker><Position>0,150</Position><scan><通讯框>||<BIN>315</BIN><黑点2><SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Внимание! Новые цели на 3 часа!</color>
 PPQ(0)<Speaker>Бригитта</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Внимание! Новые цели на 9 часов!</color>
 NPC-Romy(10)<Speaker>Роми</Speaker>||:<size=50>...Вы там что, попугайничаете друг за другом?</size>
 ()<Speaker></Speaker>||<BGM>BGM_Empty</BGM>:Пока она ещё соображает— +Чёрная тень на полном ходу вылетает с другой стороны перекрёстка, который она проезжает, и врезается в её машину, как гром среди ясного неба.
@@ -81,9 +81,9 @@ NPC-Romy(11)<Speaker>Роми</Speaker>||:...Хм.
 ()<Speaker></Speaker>||<BGM>GF_21summer_avg_SecretAgent</BGM>:Искры от взрыва поджигают бак, и огненный шар поглощает убийц вместе с продуктовым.
 ()<Speaker></Speaker>||<SE1>AVG_bigglassbreak</SE1><BIN>9</BIN>:Тем временем взрывной волной Роми выбрасывает через разбитые витрины, и она кубарем катится в переулок за магазином.
 ()||<黑点1>:
-Sterling(0)<Speaker>Sterling</Speaker><Position>0,150</Position><scan><通讯框>||<SE1>AVG_tele_connect</SE1><黑点2><BIN>86</BIN><SE1>AVG_Alarm_Distance</SE1>:<color=#00CCFF>Жива ещё?</color>
+Sterling(0)<Speaker>Стерлинг</Speaker><Position>0,150</Position><scan><通讯框>||<SE1>AVG_tele_connect</SE1><黑点2><BIN>86</BIN><SE1>AVG_Alarm_Distance</SE1>:<color=#00CCFF>Жива ещё?</color>
 NPC-Romy(8)<Speaker>Роми</Speaker>||:Много твоя честь стоит.
-Sterling(0)<Speaker>Sterling</Speaker><Position>0,150</Position><scan><通讯框>||:<color=#00CCFF>Не расслабляйся. Рядом ещё две группы.</color> +<color=#00CCFF>Двигайся в условленное место как можно скорее.</color>
+Sterling(0)<Speaker>Стерлинг</Speaker><Position>0,150</Position><scan><通讯框>||:<color=#00CCFF>Не расслабляйся. Рядом ещё две группы.</color> +<color=#00CCFF>Двигайся в условленное место как можно скорее.</color>
 NPC-Romy(11)<Speaker>Роми</Speaker>||:Машины нет, придётся на своих двоих. +Просчитай мне новый маршрут.
 ()||<黑点1>:
 ()<Speaker></Speaker>||<黑点2><SE1>RunStep</SE1>:Роми несётся по переулку, и в уши ей волна за волной бьёт шум. Он почти заглушает голос из коммуникатора.
@@ -102,15 +102,15 @@ NPC-Romy(11)<Speaker>Роми</Speaker>||:С такой причёской од�
 NPC-Romy(8)<Speaker>Роми</Speaker>||:...С чего они вообще это устроили?
 PPQ(0)<Speaker>Бригитта</Speaker><scan><通讯框>||<SE1>AVG_tele_connect</SE1>:<color=#00CCFF>Судя по словам протестующих, они против решения правительства приютить советских беженцев...</color>
 NPC-Romy(11)<Speaker>Роми</Speaker>||:Какое несчастье... +Погоди, они что, про ЧВК вроде Грифона говорят?
-Sterling(0)<Speaker>Sterling</Speaker><Position>0,150</Position><scan><通讯框>||:<color=#00CCFF>Да, смотри, сзади!</color>
+Sterling(0)<Speaker>Стерлинг</Speaker><Position>0,150</Position><scan><通讯框>||:<color=#00CCFF>Да, смотри, сзади!</color>
 ()<Speaker></Speaker>||<SE2>Gunfight</SE2><震屏3>:Бах! Бах! Бах!
 NPC-Romy(11)<Speaker>Роми</Speaker>||:...Протест беженцев?
 ()<Speaker></Speaker>||<SE1>AVG_The_Division_Flash_Bomb</SE1>:Укрывшись, Роми швыряет за спину гранату со слезоточивым газом — в тесном переулке любым преследователям придётся пройти сквозь газовое облако, чтобы добраться до неё.
 ()<Speaker></Speaker>||:Советские беженцы... Неужели это—
 NPC-Romy(11)<Speaker>Роми</Speaker>||:Буду на точке сбора через 15 минут. +Ещё скинь мне схему маршрута, по которому Грифон входит в страну.
 ()<Speaker></Speaker>||:—Враг Оберштейна никогда не был Штази. Всё, что он делал, указывало на одну и ту же цель.
-Sterling(0)<Speaker>Sterling</Speaker><Position>0,150</Position><scan><通讯框>||:<color=#00CCFF>Поняла! Мы сейчас же прибудем!</color>
+Sterling(0)<Speaker>Стерлинг</Speaker><Position>0,150</Position><scan><通讯框>||:<color=#00CCFF>Поняла! Мы сейчас же прибудем!</color>
 ()<Speaker></Speaker>||<SE1>AVG_rifle_finalshot_n</SE1>:Бах!
 NPC-Romy(11)<Speaker>Роми</Speaker><Shake>0.1</Shake>||<SE1>AVG_Bullte_Ricochet</SE1>:Твоё сейчас же лучше бы не подвело — Тц! Увидимся на точке сбора! +Поговорим, когда разберёмся с этой швалью!
-Sterling(0)<Speaker>Sterling</Speaker><Position>0,150</Position><scan><通讯框>||<SE1>Select</SE1>:<color=#00CCFF>Есть!</color>
+Sterling(0)<Speaker>Стерлинг</Speaker><Position>0,150</Position><scan><通讯框>||<SE1>Select</SE1>:<color=#00CCFF>Есть!</color>
 ()||<黑点1><BIN>10</BIN>:
