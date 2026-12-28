@@ -1,59 +1,59 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker></Speaker>||<BIN>73</BIN><黑屏2><narrator>:Training Ground 8, Advanced Training Facility.
-()<Speaker></Speaker>||<BGM>10213</BGM>:All training droids have been eliminated.
-()<Speaker></Speaker>||<SE1>Select</SE1>:After pausing for a second to make sure all the threats have been neutralized, she finally lowers her weapon and looks up at the surveillance camera.
-AR18(6)<Speaker>Instructor Я?</Speaker><Position>0,70</Position>||:Are we done yet?
+()<Speaker></Speaker>||<BIN>73</BIN><黑屏2><narrator>:Учебный полигон 8, Центр продвинутой подготовки.
+()<Speaker></Speaker>||<BGM>10213</BGM>:Все учебные дроиды уничтожены.
+()<Speaker></Speaker>||<SE1>Select</SE1>:Выждав секунду, чтобы убедиться, что все угрозы устранены, она наконец опускает оружие и поднимает взгляд на камеру наблюдения.
+AR18(6)<Speaker>Инструктор Я?</Speaker><Position>0,70</Position>||:Мы закончили?
 ()<Speaker></Speaker>||:...
 ()||<黑屏1>:
-()<Speaker></Speaker>||<黑屏2><SE1>AVG_Applause</SE1><BIN>85</BIN>:Clap, clap, clap. +In the surveillance room, the man claps admiringly as he studies the resolute face on the monitor.
-()<Speaker>???</Speaker>||:...This one it is.
+()<Speaker></Speaker>||<黑屏2><SE1>AVG_Applause</SE1><BIN>85</BIN>:Хлоп, хлоп, хлоп. +В комнате наблюдения мужчина восхищённо аплодирует, разглядывая на мониторе решительное лицо.
+()<Speaker>???</Speaker>||:...Эта подойдёт.
 NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:...
-()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:The auditor pulls up the Doll's profile on his tablet.
-NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:Chief, I don't wish to question your decision... +But this unit possesses certain risk factors... some flaws.
+()<Speaker></Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Аудитор открывает на планшете досье Куклы.
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:Шеф, я не хочу ставить под сомнение твоё решение... +Но у этой единицы есть определённые факторы риска... некоторые изъяны.
 ()<Speaker>???</Speaker>||:...
-()<Speaker></Speaker>||:The man tilts his head and reads Я's profile.
-()<Speaker></Speaker>||:<color=#00CCFF>Occupation—Instructor of Advanced Combat Training Team Я.</color> +<color=#00CCFF>Ratings—Nil; this unit possesses certain risk factors.</color> +<color=#00CCFF>Note—Unit 180 of the Human Intelligence Research Project headed by Arthur Hume. Risk factors include...</color>
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The auditor looks up apprehensively.
-NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:She makes an outstanding commander, but we can't send a Doll like this to the frontlines. +...Perhaps you should consider some of the other Dolls on the list?
+()<Speaker></Speaker>||:Мужчина склоняет голову и читает досье Я.
+()<Speaker></Speaker>||:<color=#00CCFF>Должность — инструктор продвинутой боевой группы подготовки Я.</color> +<color=#00CCFF>Оценки — отсутствуют; у данной единицы есть определённые факторы риска.</color> +<color=#00CCFF>Примечание — единица 180 проекта исследования человеческого интеллекта под руководством Артура Хьюма. Факторы риска включают...</color>
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Аудитор тревожно поднимает взгляд.
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:Из неё выйдет отличный командир, но такую Куклу нельзя отправлять на передовую. +...Может, стоит рассмотреть других Кукол из списка?
 ()<Speaker>???</Speaker>||:...
-()<Speaker></Speaker>||:The man glances at the eye-catching "Risk Factors" section and shrugs.
-()<Speaker>???</Speaker>||:None of the others are up to the task. +She is needed for Operation Eclipse.
-NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:...Understood.
+()<Speaker></Speaker>||:Мужчина бросает взгляд на бросающийся в глаза раздел «Факторы риска» и пожимает плечами.
+()<Speaker>???</Speaker>||:Остальные не тянут. +Она нужна для операции «Затмение».
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:...Понял.
 ()||<黑屏1>:
 ()<Speaker></Speaker>||<BIN>9</BIN><BGM>BGM_Empty</BGM><黑屏2>:...
 ()||<黑屏1>:
-()<Speaker></Speaker>||<BIN>22</BIN><黑屏2><BGM>BGM_Room</BGM><narrator>:Doll Maintenance Center, Statesec, Neo-Soviet Union.
-()<Speaker></Speaker>||<SE1>AVG_BaseDoor_Open</SE1>:Whoosh...
-()<Speaker></Speaker>||:The door of the repair pod slowly opens. The engineer in charge of the maintenance is logging the repair data into the system off to the side.
-()<Speaker>Инженер</Speaker>||:Both your body and neural cloud have been optimized, Instructor Я.
-AR18(6)<Speaker>Instructor Я?</Speaker><Position>0,70</Position>||:...
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Instructor Я slowly sits up inside the repair pod. She inspects her own hands, her gaze lingering on her wristwatch.
-AR18(6)<Speaker>Instructor Я?</Speaker><Position>0,70</Position>||:Thank you.
-()<Speaker>Инженер</Speaker>||:I'll be off working on other things then.
-()<Speaker></Speaker>||<SE1>AVG_door_elecport</SE1>:After making sure there's no one else around, Instructor Я sits down on a chair and fiddles with her timepiece.
-()<Speaker></Speaker>||<SE1>AVG_Mechanical</SE1><BGM>BGM_Empty</BGM>:Click... +The hand starts ticking on the watch face.
-AR18(6)<Speaker>Instructor Я?</Speaker><Position>0,70</Position>||:...
-AR18(6)<Speaker>???</Speaker><Position>0,70</Position><同时置暗>||<BGM>m_avg_labyrinth</BGM>:<color=#66CDAA>...Is it done?</color>
-()<Speaker></Speaker>||:As the watch ticks on rhythmically, the Doll suddenly starts talking to thin air.
-AR18(6)<Speaker>Instructor Я?</Speaker><Position>0,70</Position>||:You were too careless, Instructor Я. 
-AR18(6)<Speaker>Instructor Я</Speaker><Position>0,70</Position><同时置暗>||:<color=#66CDAA>I expected the training to be challenging, but I'll admit I did not anticipate the surprise attack at the end.</color>
-()<Speaker></Speaker>||:The same Doll is having a dialogue while speaking through the same mouth.
-AR18(6)<Speaker>Instructor Я?</Speaker><Position>0,70</Position>||:Congratulations on securing your place in the operation. +Even though you'll be taking part as a soldier and not an instructor.
-AR18(6)<Speaker>Instructor Я</Speaker><Position>0,70</Position><同时置暗>||:<color=#66CDAA>...You already know about the mission?</color>
-AR18(6)<Speaker>Instructor Я?</Speaker><Position>0,70</Position>||:No, but I do have something to say about that. +Let me participate in the operation from start to finish. +I don't want to swoop in at the last minute to save your ass like I did today.
-AR18(6)<Speaker>Instructor Я</Speaker><Position>0,70</Position><同时置暗>||:<color=#66CDAA>...That has always been the plan.</color>
-AR18(6)<Speaker>Instructor Я?</Speaker><Position>0,70</Position>||:What?
-AR18(6)<Speaker>Instructor Я</Speaker><Position>0,70</Position><同时置暗>||:<color=#66CDAA>Combat performance is an extremely important factor when it comes to being selected for Operation Eclipse.</color> +<color=#66CDAA>As is the ability to maintain secrecy.</color> +<color=#66CDAA>You managed to pass the final test for one reason—I had the wrong tactical intel.</color>
-AR18(6)<Speaker>Instructor Я?</Speaker><Position>0,70</Position>||:But I didn't know that, so I passed. +No wonder you were so confident about the selection process.
-AR18(6)<Speaker>Instructor Я</Speaker><Position>0,70</Position><同时置暗>||:<color=#66CDAA>Which is why this operation will only work on one prerequisite—I must handle all the planning.</color> +<color=#66CDAA>You don't need to take part in that, and you don't have to know anything about the mission.</color> +<color=#66CDAA>You simply have to obey my orders.</color>
-AR18(6)<Speaker>Instructor Я</Speaker><Position>0,70</Position>||:...How am I supposed to undertake the mission without knowing anything about it?
-AR18(6)<Speaker>Instructor Я</Speaker><Position>0,70</Position><同时置暗>||:<color=#66CDAA>I will give you a preset assignment.</color> +<color=#66CDAA>If we succeed in doing our part, you will remain completely oblivious to the entire mission even as you perform your task.</color> +<color=#66CDAA>That will ensure absolute—</color>
-AR18(6)<Speaker>Instructor Я?</Speaker><Position>0,70</Position>||:Absolute "secrecy". +...I've got to hand it to you, Instructor Я.
-AR18(6)<Speaker>Instructor Я</Speaker><Position>0,70</Position><同时置暗>||:<color=#66CDAA>...This is the only method that is truly "fail-safe".</color>
-AR18(6)<Speaker>Instructor Я?</Speaker><Position>0,70</Position>||:Fine. I have nothing against this arrangement as long as I get to take part.
-AR18(6)<Speaker>Instructor Я</Speaker><Position>0,70</Position><同时置暗>||:<color=#66CDAA>Great.</color> +<color=#66CDAA>Then one last question—what alias do you want to use?</color>
-AR18(6)<Speaker>Instructor Я?</Speaker><Position>0,70</Position>||:Lyudmila Pavlichenko.
-()<Speaker></Speaker>||<SE1>AVG_Button_Click</SE1>:...Click. +The ticking hand comes to a halt. +The Doll's demeanor also stops changing back and forth.
-AR18(6)<Speaker>Instructor Я</Speaker><Position>0,70</Position>||:...Lyudmila? +What a fitting name.
+()<Speaker></Speaker>||<BIN>22</BIN><黑屏2><BGM>BGM_Room</BGM><narrator>:Центр обслуживания Кукол, Госбез, Новосоветский Союз.
+()<Speaker></Speaker>||<SE1>AVG_BaseDoor_Open</SE1>:Ш-ш-ш...
+()<Speaker></Speaker>||:Дверца ремонтной капсулы медленно открывается. Инженер, отвечающий за обслуживание, в стороне заносит данные ремонта в систему.
+()<Speaker>Инженер</Speaker>||:И тело, и нейрооблако оптимизированы, инструктор Я.
+AR18(6)<Speaker>Инструктор Я?</Speaker><Position>0,70</Position>||:...
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Инструктор Я медленно садится в ремонтной капсуле. Она осматривает собственные руки, задерживая взгляд на наручных часах.
+AR18(6)<Speaker>Инструктор Я?</Speaker><Position>0,70</Position>||:Спасибо.
+()<Speaker>Инженер</Speaker>||:Тогда я пойду, у меня ещё дела.
+()<Speaker></Speaker>||<SE1>AVG_door_elecport</SE1>:Убедившись, что рядом никого нет, инструктор Я садится на стул и возится со своими часами.
+()<Speaker></Speaker>||<SE1>AVG_Mechanical</SE1><BGM>BGM_Empty</BGM>:Щёлк... +Стрелка на циферблате начинает тикать.
+AR18(6)<Speaker>Инструктор Я?</Speaker><Position>0,70</Position>||:...
+AR18(6)<Speaker>???</Speaker><Position>0,70</Position><同时置暗>||<BGM>m_avg_labyrinth</BGM>:<color=#66CDAA>...Готово?</color>
+()<Speaker></Speaker>||:Пока часы мерно тикают, Кукла внезапно начинает говорить с пустотой.
+AR18(6)<Speaker>Инструктор Я?</Speaker><Position>0,70</Position>||:Ты слишком беспечна, инструктор Я.
+AR18(6)<Speaker>Инструктор Я</Speaker><Position>0,70</Position><同时置暗>||:<color=#66CDAA>Я ожидала, что подготовка будет тяжёлой, но признаю — внезапной атаки в конце я не предвидела.</color>
+()<Speaker></Speaker>||:Одна и та же Кукла ведёт диалог, говоря одними и теми же устами.
+AR18(6)<Speaker>Инструктор Я?</Speaker><Position>0,70</Position>||:Поздравляю с местом в операции. +Хотя участвовать ты будешь как солдат, а не как инструктор.
+AR18(6)<Speaker>Инструктор Я</Speaker><Position>0,70</Position><同时置暗>||:<color=#66CDAA>...Ты уже знаешь о задании?</color>
+AR18(6)<Speaker>Инструктор Я?</Speaker><Position>0,70</Position>||:Нет, но мне есть что сказать по этому поводу. +Дай мне участвовать в операции от начала до конца. +Не хочу врываться в последний момент спасать твою задницу, как сегодня.
+AR18(6)<Speaker>Инструктор Я</Speaker><Position>0,70</Position><同时置暗>||:<color=#66CDAA>...Так и было задумано с самого начала.</color>
+AR18(6)<Speaker>Инструктор Я?</Speaker><Position>0,70</Position>||:Что?
+AR18(6)<Speaker>Инструктор Я</Speaker><Position>0,70</Position><同时置暗>||:<color=#66CDAA>Боевые показатели — крайне важный фактор при отборе для операции «Затмение».</color> +<color=#66CDAA>Как и умение хранить тайну.</color> +<color=#66CDAA>Ты прошла финальное испытание по одной причине — у меня были неверные тактические данные.</color>
+AR18(6)<Speaker>Инструктор Я?</Speaker><Position>0,70</Position>||:Но я об этом не знала, поэтому и прошла. +Теперь понятно, почему ты так уверенно говорила об отборе.
+AR18(6)<Speaker>Инструктор Я</Speaker><Position>0,70</Position><同时置暗>||:<color=#66CDAA>Поэтому операция сработает лишь при одном условии — всё планирование беру на себя я.</color> +<color=#66CDAA>Тебе не нужно в этом участвовать, и знать о задании тебе тоже не обязательно.</color> +<color=#66CDAA>Ты просто выполняешь мои приказы.</color>
+AR18(6)<Speaker>Инструктор Я</Speaker><Position>0,70</Position>||:...Как я должна выполнять задание, ничего о нём не зная?
+AR18(6)<Speaker>Инструктор Я</Speaker><Position>0,70</Position><同时置暗>||:<color=#66CDAA>Я дам тебе заранее заданную установку.</color> +<color=#66CDAA>Если наша часть пройдёт успешно, ты так и останешься в полном неведении обо всей операции, даже выполняя свою задачу.</color> +<color=#66CDAA>Это обеспечит абсолютную—</color>
+AR18(6)<Speaker>Инструктор Я?</Speaker><Position>0,70</Position>||:Абсолютную «секретность». +...Надо отдать тебе должное, инструктор Я.
+AR18(6)<Speaker>Инструктор Я</Speaker><Position>0,70</Position><同时置暗>||:<color=#66CDAA>...Это единственный по-настоящему «отказоустойчивый» метод.</color>
+AR18(6)<Speaker>Инструктор Я?</Speaker><Position>0,70</Position>||:Ладно. Я не против такой схемы, лишь бы участвовать.
+AR18(6)<Speaker>Instructor Я</Speaker><Position>0,70</Position><同时置暗>||:<color=#66CDAA>Отлично.</color> +<color=#66CDAA>Тогда последний вопрос — какой позывной хочешь взять?</color>
+AR18(6)<Speaker>Instructor Я?</Speaker><Position>0,70</Position>||:Людмила Павличенко.
+()<Speaker></Speaker>||<SE1>AVG_Button_Click</SE1>:...Щелчок. +Стрелка часов замирает. +Кукла тоже перестаёт меняться туда-сюда.
+AR18(6)<Speaker>Instructor Я</Speaker><Position>0,70</Position>||:...Людмила? +Подходящее имя.
 ()<Speaker></Speaker>||:...
 ()||<黑点1>:
