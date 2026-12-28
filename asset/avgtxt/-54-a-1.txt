@@ -1,102 +1,102 @@
 ()||<BIN>9</BIN><黑屏1>0,10</黑屏1><BGM>BGM_Empty</BGM>:
-()<Speaker></Speaker>||<BIN>85</BIN><黑屏2><BGM>10220</BGM><narrator>:Statesec Advanced Training Facility, Neo-Soviet Union.
-()<Speaker></Speaker>||:In the surveillance room. +Rectangular monitors take up an entire wall, but they are barely bright enough to illuminate the room. +Each monitor shows a different CCTV feed. Through the feeds, multiple tactical teams can be seen carrying out their respective missions.
-()<Speaker>Наблюдатель А</Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:...Team A-12 is exchanging fire with the training target, firepower stable. +Damage at 28%, 1 casualty so far, mission has a 41% chance of failure.
-()<Speaker></Speaker>||<SE1>AVG_21Winter_Error</SE1>:Beep. +One of the monitors emits a blinding red light.
-()<Speaker>Наблюдатель Б</Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:Team C-07 has encountered a trap and gone unresponsive. +4 casualties. Failure in carrying out the mission objective confirmed. +Dispatching rescue team.
-()<Speaker></Speaker>||<SE1>AVG_21Winter_Error</SE1>:Beep.
-()<Speaker>Наблюдатель А</Speaker>||:A weak point has emerged in Team A-02's offensive. They are taking more casualties—
-()<Speaker></Speaker>||<SE1>AVG_21Winter_Error</SE1>:Beep.
-()<Speaker></Speaker>||<SE1>AVG_21Winter_Error</SE1>:Beep. +The monitors on the wall start flashing red one after the other, overloading the warning system and sending the overseers into a panicked frenzy.
+()<Speaker></Speaker>||<BIN>85</BIN><黑屏2><BGM>10220</BGM><narrator>:Учебный центр повышенной подготовки Госбез, Новосоветский Союз.
+()<Speaker></Speaker>||:Комната наблюдения. +Прямоугольные мониторы занимают всю стену, но их света едва хватает, чтобы осветить помещение. +На каждом мониторе — своя картинка с камер. По ним видно, как несколько тактических групп выполняют свои задачи.
+()<Speaker>Наблюдатель А</Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:...Группа А-12 ведёт огневой контакт с учебной целью, огневая мощь стабильна. +Урон 28%, одна потеря, вероятность провала миссии — 41%.
+()<Speaker></Speaker>||<SE1>AVG_21Winter_Error</SE1>:Писк. +Один из мониторов вспыхивает слепящим красным.
+()<Speaker>Наблюдатель Б</Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:Группа С-07 напоролась на ловушку и не выходит на связь. +4 потери. Выполнение задачи подтверждено как проваленное. +Отправляю спасательную группу.
+()<Speaker></Speaker>||<SE1>AVG_21Winter_Error</SE1>:Писк.
+()<Speaker>Наблюдатель А</Speaker>||:В наступлении группы А-02 образовалась брешь. Потери растут—
+()<Speaker></Speaker>||<SE1>AVG_21Winter_Error</SE1>:Писк.
+()<Speaker></Speaker>||<SE1>AVG_21Winter_Error</SE1>:Писк. +Мониторы на стене начинают мигать красным один за другим, система оповещения захлёбывается, и наблюдатели впадают в панику.
 NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:...
-()<Speaker></Speaker>||:The auditor standing in the center of the room shakes his head as he watches the monitors flash red.
-NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:That's the best they can do...
-()<Speaker></Speaker>||:Behind him and off to the side, another man standing in the corner keeps his eyes fixed on a monitor, seemingly oblivious to what the auditor has just said.
-()<Speaker>???</Speaker>||:...Monitor 03 in Zone B—which team is that?
+()<Speaker></Speaker>||:Аудитор, стоящий в центре комнаты, качает головой, глядя на мигающие красным мониторы.
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:Это всё, на что они способны...
+()<Speaker></Speaker>||:Позади него, в стороне, другой мужчина стоит в углу и не сводит глаз с монитора, будто не слышит слов аудитора.
+()<Speaker>???</Speaker>||:...Монитор 03 в зоне Б — это чья группа?
 NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:...
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The auditor directs his attention to that particular monitor.
-NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:...It's Team Я, Chief.
-()<Speaker></Speaker>||<SE1>AVG_21Winter_Error</SE1>:Even as the men converse, the wall turns red at the speed of an avalanche.
-()<Speaker>Наблюдатель А</Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:Team A-04 has been wiped out. Rescue party dispatched.
-()<Speaker>Наблюдатель Б</Speaker>||:Team C-01 has been wiped out. Rescue party dispatched.
-()<Speaker>Наблюдатель В</Speaker>||:Team B-06...
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Аудитор переводит взгляд на этот монитор.
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:...Это группа Я, шеф.
+()<Speaker></Speaker>||<SE1>AVG_21Winter_Error</SE1>:Пока они говорят, стена краснеет со скоростью лавины.
+()<Speaker>Наблюдатель А</Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:Группа А-04 уничтожена. Спасательная группа отправлена.
+()<Speaker>Наблюдатель Б</Speaker>||:Группа С-01 уничтожена. Спасательная группа отправлена.
+()<Speaker>Наблюдатель В</Speaker>||:Группа Б-06...
 NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:...
-()<Speaker></Speaker>||:As the disastrous situation unfolds, the auditor can't help but peek nervously at the man behind him, trying to discern his emotions.
-()<Speaker></Speaker>||<SE1>AVG_footsteps_woodfloor</SE1>:But the man pays him no mind. He slowly strides out from the shadow and stops next to the auditor.
-()<Speaker>???</Speaker>||<SE1>Stop_AVG_loop</SE1>:Maximize monitor B-03.
-NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:Yes, sir... +A handful of other teams are still hanging in there. Do we stop watching them?
-NPC-Soldier(0)<Speaker>???</Speaker><同时置暗>||:The outcome will become clear soon enough.
+()<Speaker></Speaker>||:Пока разворачивается катастрофа, аудитор невольно бросает нервный взгляд на мужчину позади, пытаясь угадать его настроение.
+()<Speaker></Speaker>||<SE1>AVG_footsteps_woodfloor</SE1>:Но тому плевать. Он медленно выходит из тени и останавливается рядом с аудитором.
+()<Speaker>???</Speaker>||<SE1>Stop_AVG_loop</SE1>:Разверни монитор Б-03 на весь экран.
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:Есть, сэр... +Ещё несколько групп держатся. Прекращаем за ними следить?
+NPC-Soldier(0)<Speaker>???</Speaker><同时置暗>||:Исход и так скоро станет ясен.
 NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:...
-()<Speaker></Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:With a sigh, the auditor nods at the overseer, who promptly operates the system. The small monitor immediately takes up the entire wall. +At that moment, the feed just so happens to capture a face.
-()<Speaker>???</Speaker>||:Who is she?
-NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:That is Instructor Я.
+()<Speaker></Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:Аудитор со вздохом кивает наблюдателю, и тот тут же работает с системой. Маленький монитор мгновенно разворачивается на всю стену. +В этот самый момент в кадр попадает лицо.
+()<Speaker>???</Speaker>||:Кто это?
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:Это инструктор Я.
 ()<Speaker>???</Speaker>||:...
 ()||<黑点1>:
-()<Speaker></Speaker>||<黑点2><BIN>73</BIN><BGM>BGM_Empty</BGM><narrator>:Training Ground 8, Training Facility.
-OC44(0)<Speaker>OTs-44</Speaker>||<BGM>10213</BGM>:Instructor, infrared devices and gravity triggers confirmed. +No abnormalities detected. Should we proceed?
-AR18(6)<Speaker>Instructor Я</Speaker><Position>0,70</Position>||:Negative. Execute protocol ETO-10242064112021.
-A545(0)<Speaker>A-545</Speaker>||:Acknowledged.
-()<Speaker></Speaker>||:The clear-cut command immediately removes the tension and unease that surfaces in the team for a brief moment.
-OTs39(0)<Speaker>OTs-39</Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Deploying magnetic sensor.
-A545(0)<Speaker>A-545</Speaker>||<SE1>AVG_Power_Down</SE1>:...The sensor has stopped working.
-AR18(6)<Speaker>Instructor Я</Speaker><Position>0,70</Position>||:Activate Plan C.
-A545(0)<Speaker>A-545</Speaker>||:Looking Glass.
-OC44(0)<Speaker>OTs-44</Speaker>||:Understood.
-()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=3%%delay=0.1%%range=6</controll_shake><SE1>AVG_Team_Running</SE1>:Prompted by the cue, the team members spread out efficiently and spring into action, each of them carrying out their assigned duty. +All hidden traps are carefully neutralized, and their advance route is optimally planned; they are even avoiding unnecessary confrontations... +By anyone's standard, their performance is practically "perfect". +However...
+()<Speaker></Speaker>||<黑点2><BIN>73</BIN><BGM>BGM_Empty</BGM><narrator>:Учебный полигон 8, учебный центр.
+OC44(0)<Speaker>OTs-44</Speaker>||<BGM>10213</BGM>:Инструктор, инфракрасные датчики и гравитационные триггеры подтверждены. +Отклонений нет. Продолжаем?
+AR18(6)<Speaker>Инструктор Я</Speaker><Position>0,70</Position>||:Отрицательно. Выполнять протокол ETO-10242064112021.
+A545(0)<Speaker>A-545</Speaker>||:Принято.
+()<Speaker></Speaker>||:Чёткий приказ мгновенно снимает напряжение и тревогу, на миг повисшие над группой.
+OTs39(0)<Speaker>OTs-39</Speaker>||<SE1>AVG_keyboardtype_sci</SE1>:Разворачиваю магнитный датчик.
+A545(0)<Speaker>A-545</Speaker>||<SE1>AVG_Power_Down</SE1>:...Датчик сдох.
+AR18(6)<Speaker>Инструктор Я</Speaker><Position>0,70</Position>||:Активировать план В.
+A545(0)<Speaker>A-545</Speaker>||:Зазеркалье.
+OC44(0)<Speaker>OTs-44</Speaker>||:Поняла.
+()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=3%%delay=0.1%%range=6</controll_shake><SE1>AVG_Team_Running</SE1>:По сигналу бойцы группы чётко рассредоточиваются и приходят в движение, каждый выполняет свою задачу. +Все скрытые ловушки аккуратно обезврежены, маршрут выдвижения выстроен оптимально; они даже избегают лишних столкновений... +По любым меркам их работа практически "идеальна". +Однако...
 ()||<黑点1>:
-()<Speaker></Speaker>||<BIN>85</BIN><黑点2>:In the surveillance room.
-()<Speaker>Наблюдатель А</Speaker>||:...Team B-03 has reached the target location. +Test completed.
-()<Speaker>Наблюдатель Б</Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:Training results of the 35 participating teams all confirmed. +...Team B-03 is the only team to have completed the mission objective. They have taken no damage or casualties. 91.7% of traps eliminated. +Confrontation avoidance rate 57.2%. +Suppressive fire grading...
-()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:The auditor turns slightly and looks at the man next to him. +Such results aren't exactly brilliant, but... that's not the point of the team.
+()<Speaker></Speaker>||<BIN>85</BIN><黑点2>:Комната наблюдения.
+()<Speaker>Наблюдатель А</Speaker>||:...Группа Б-03 вышла к цели. +Испытание завершено.
+()<Speaker>Наблюдатель Б</Speaker>||<SE1>AVG_21Winter_Click_Keyboard</SE1>:Результаты всех 35 групп подтверждены. +...Группа Б-03 — единственная, кто выполнил задачу. Урона и потерь нет. Обезврежено 91,7% ловушек. +Уклонение от столкновений — 57,2%. +Оценка подавляющего огня...
+()<Speaker></Speaker>||<SE1>ClothingUp</SE1>:Аудитор слегка поворачивается и смотрит на мужчину рядом. +Такой результат не бог весть какой, но... дело не в этом.
 ()<Speaker>???</Speaker>||:...
-()<Speaker></Speaker>||<SE1>AVG_footsteps_woodfloor</SE1>:The man ignores the auditor's probing gaze and walks straight up to the console.
+()<Speaker></Speaker>||<SE1>AVG_footsteps_woodfloor</SE1>:Мужчина игнорирует его изучающий взгляд и подходит прямо к пульту.
 NPC-Soldier(0)<Speaker>Аудитор</Speaker>||<SE1>Stop_AVG_loop</SE1>:—?
-()<Speaker></Speaker>||<SE1>AVG_Shield_Startup</SE1>:To the auditor's astonishment, the man reactivates the training program that has just been terminated.
-NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:...Chief! +The training is over!
-()<Speaker>???</Speaker>||:No, it isn't.
-()<Speaker></Speaker>||:He gazes unblinkingly at the woman surrounded by her teammates on the monitor, then trains a weapon on her wordlessly.
+()<Speaker></Speaker>||<SE1>AVG_Shield_Startup</SE1>:К изумлению аудитора, мужчина заново запускает только что прерванную программу тренировки.
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:...Шеф! +Тренировка окончена!
+()<Speaker>???</Speaker>||:Нет, не окончена.
+()<Speaker></Speaker>||:Он не мигая смотрит на женщину в окружении её товарищей на мониторе, затем молча наводит на неё оружие.
 ()||<黑点1>:
-A545(0)<Speaker>A-545</Speaker>||<黑点2><BIN>73</BIN><SE1>AVG_keyboardtype_sci</SE1>:Secure signal received. +We have completed the mission.
-OC44(0)<Speaker>OTs-44</Speaker>||:At last... They really dialed the difficulty up to eleven, didn't they?
-A545(0)<Speaker>A-545</Speaker>||:We're not in the position to question that. +Right, Instructor?
-OTs39(0)<Speaker>OTs-39</Speaker>||:I just hope we can catch a breather. We've been training way too much lately...
-AR18(6)<Speaker>Instructor Я</Speaker><Position>0,70</Position>||:...Stop jabbering. +Compile a mission report and prepare to pull out.
-A545(0)<Speaker>A-545</Speaker>||:Yes, ma'am.
-()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:A-545 turns on their training console to check their combat statistics.
-A545(0)<Speaker>A-545</Speaker>||:...This is strange... +How come they haven't sent in the numbers?
-AR18(6)<Speaker>Instructor Я</Speaker><Position>0,70</Position>||:...
-OC44(0)<Speaker>OTs-44</Speaker>||<BGM>BGM_Empty</BGM>:<size=50>—An electronic attack! Watch out, Instructor!</size>
-AR18(6)<Speaker>Instructor Я</Speaker><Position>0,70</Position>||<SE2>Alarm</SE2><BGM>10194</BGM>:—?!
-()<Speaker></Speaker>||<SE1>AVG_whitenoise</SE1><震屏3><SE1>AVG_Punch_Hit</SE1>:OTs-44 lets out a sharp cry at the sudden onslaught, but it has already hit Instructor Я.
-OTs39(0)<Speaker>OTs-39</Speaker>||:<size=50>Instructor Я!</size> +...Oh no! Her neural cloud is breaking down!
-A545(0)<Speaker>A-545</Speaker>||:Stay calm! Have faith in the Instructor, she's got this! +We must first do our part!
-OC44(0)<Speaker>OTs-44</Speaker>||<SE1>Select</SE1>:<size=50>Heat signatures approaching—it's an ambush! Get back into formation!</size>
+A545(0)<Speaker>A-545</Speaker>||<黑点2><BIN>73</BIN><SE1>AVG_keyboardtype_sci</SE1>:Защищённый сигнал принят. +Миссия выполнена.
+OC44(0)<Speaker>OTs-44</Speaker>||:Наконец-то... Они и правда выкрутили сложность на максимум, да?
+A545(0)<Speaker>A-545</Speaker>||:Не нам это обсуждать. +Верно, инструктор?
+OTs39(0)<Speaker>OTs-39</Speaker>||:Надеюсь, хоть передохнуть дадут. В последнее время мы слишком много тренируемся...
+AR18(6)<Speaker>Инструктор Я</Speaker><Position>0,70</Position>||:...Хватит трепаться. +Составьте отчёт о миссии и готовьтесь к отходу.
+A545(0)<Speaker>A-545</Speaker>||:Есть, мэм.
+()<Speaker></Speaker>||<SE1>AVG_tele_connect</SE1>:A-545 включает тренировочную консоль, чтобы проверить боевую статистику.
+A545(0)<Speaker>A-545</Speaker>||:...Странно... +Почему они до сих пор не прислали данные?
+AR18(6)<Speaker>Инструктор Я</Speaker><Position>0,70</Position>||:...
+OC44(0)<Speaker>OTs-44</Speaker>||<BGM>BGM_Empty</BGM>:<size=50>—Электронная атака! Осторожно, инструктор!</size>
+AR18(6)<Speaker>Инструктор Я</Speaker><Position>0,70</Position>||<SE2>Alarm</SE2><BGM>10194</BGM>:—?!
+()<Speaker></Speaker>||<SE1>AVG_whitenoise</SE1><震屏3><SE1>AVG_Punch_Hit</SE1>:OTs-44 резко вскрикивает от внезапного удара, но тот уже настиг инструктора Я.
+OTs39(0)<Speaker>OTs-39</Speaker>||:<size=50>Инструктор Я!</size> +...О нет! Её нейрооблако разрушается!
+A545(0)<Speaker>A-545</Speaker>||:Спокойно! Верьте в инструктора, она справится! +Сначала сделаем свою часть работы!
+OC44(0)<Speaker>OTs-44</Speaker>||<SE1>Select</SE1>:<size=50>Тепловые сигнатуры приближаются — это засада! В строй!</size>
 ()<Speaker></Speaker>||:...
 ()||<黑点1>:
-NPC-Soldier(0)<Speaker>Аудитор</Speaker>||<BIN>85</BIN><黑点2>:Uh...
-NPC-Soldier(0)<Speaker>???</Speaker><同时置暗>||:Problem?
-NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:No, of course not, Chief. +It's just... there has never been a precedent of launching an attack within the safety zone.
-NPC-Soldier(0)<Speaker>???</Speaker><同时置暗>||:There aren't any safety zones on the real battlefield. +I want to know what they will do when confronted with a truly unexpected emergency.
-NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:...But isn't this a bit too extreme?
-NPC-Soldier(0)<Speaker>???</Speaker><同时置暗>||:I will be the judge of that.
-NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:Yes, sir... My apologies!
-()<Speaker>Наблюдатель</Speaker>||<BGM>BGM_Empty</BGM>:...Look at her!
-()<Speaker></Speaker>||<BGM>GF_2022_Summer_Battle_3</BGM>:The overseer's exclamation draws the men's attention back to the monitor.
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||<BIN>85</BIN><黑点2>:Э-э...
+NPC-Soldier(0)<Speaker>???</Speaker><同时置暗>||:Проблемы?
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:Нет, конечно нет, шеф. +Просто... ещё не было прецедента атаки внутри безопасной зоны.
+NPC-Soldier(0)<Speaker>???</Speaker><同时置暗>||:На настоящем поле боя безопасных зон не бывает. +Я хочу знать, что они сделают, столкнувшись с по-настоящему неожиданной угрозой.
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:...Но разве это не слишком жёстко?
+NPC-Soldier(0)<Speaker>???</Speaker><同时置暗>||:Это решать мне.
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:Есть, сэр... Прошу прощения!
+()<Speaker>Наблюдатель</Speaker>||<BGM>BGM_Empty</BGM>:...Гляньте на неё!
+()<Speaker></Speaker>||<BGM>GF_2022_Summer_Battle_3</BGM>:Возглас наблюдателя возвращает внимание мужчин к монитору.
 ()<Speaker>???</Speaker>||:...
-()<Speaker></Speaker>||:The man raises an eyebrow. He seems rather surprised by what he is seeing.
-NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:Instructor Я...
+()<Speaker></Speaker>||:Мужчина поднимает бровь. Похоже, увиденное его изрядно удивило.
+NPC-Soldier(0)<Speaker>Аудитор</Speaker>||:Инструктор Я...
 ()||<黑点1>:
-()<Speaker></Speaker>||<黑点2><BIN>73</BIN><SE2>Gunfight</SE2>:Training drones rushing in from all directions quickly have Team Я cornered.
-AR18(6)<Speaker>Instructor Я?</Speaker><Position>0,70</Position>||:...
-()<Speaker></Speaker>||:The Doll frame lying unresponsive on the ground suddenly starts moving.
-()<Speaker></Speaker>||<SE1>AVG_Grey_Hand_Mech</SE1>:Rustle... +Three wandering drones swivel in the direction of the small movement.
-()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=4%%delay=0.1%%range=8</controll_shake><SE1>AVG_The_Division_Machine_Gun_Tower_Shooting</SE1>:Bang, bang, bang!!!! +Their barrels come to life again, raining bullets into the ground and sending sparks flying.
-AR18(6)<Speaker>Instructor Я?</Speaker><Position>0,70</Position>||:...A category-3 scenario?
-()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1><震屏3>:Instructor Я kicks down one of the drones viciously, then raises her gun and shoots down another with deadly accuracy.
-()<Speaker></Speaker>||<震屏3><SE1>AVG_rifle_finalshot_h</SE1>:Bang! +The remaining drone throws its downed comrade aside but before it can react, Instructor Я has already drawn close and shot it right through its core.
-()<Speaker></Speaker>||<SE1>AVG_21Winter_Error</SE1>:Beep—
-()<Speaker></Speaker>||<SE1>Select</SE1>:Ignoring the alarm that is still going, Instructor Я picks up another firearm from the ground.
-AR18(6)<Speaker>Instructor Я?</Speaker><Position>0,70</Position>||:<size=25>It's always like this... every time I get dragged out...</size>
-()<Speaker></Speaker>||<SE1>RunStep</SE1><controll_shake>%%type_id=2%%duration=2%%delay=0.1%%range=8</controll_shake>:She dashes through the closing gate, all the while complaining under her breath at a volume too low to be picked up.
+()<Speaker></Speaker>||<黑点2><BIN>73</BIN><SE2>Gunfight</SE2>:Тренировочные дроны, хлынувшие со всех сторон, быстро зажимают команду Я в угол.
+AR18(6)<Speaker>Инструктор Я?</Speaker><Position>0,70</Position>||:...
+()<Speaker></Speaker>||:Неподвижно лежащее на земле тело Куклы внезапно начинает шевелиться.
+()<Speaker></Speaker>||<SE1>AVG_Grey_Hand_Mech</SE1>:Шорох... +Три блуждающих дрона разворачиваются на звук этого лёгкого движения.
+()<Speaker></Speaker>||<controll_shake>%%type_id=2%%duration=4%%delay=0.1%%range=8</controll_shake><SE1>AVG_The_Division_Machine_Gun_Tower_Shooting</SE1>:Тра-та-та!!!! +Их стволы снова оживают, засыпая землю пулями и разбрасывая искры.
+AR18(6)<Speaker>Инструктор Я?</Speaker><Position>0,70</Position>||:...Сценарий третьей категории?
+()<Speaker></Speaker>||<SE1>AVG_Door_Hit</SE1><震屏3>:Инструктор Я яростно сбивает с ног одного из дронов, затем вскидывает оружие и с ювелирной точностью снимает другого.
+()<Speaker></Speaker>||<震屏3><SE1>AVG_rifle_finalshot_h</SE1>:Бах! +Оставшийся дрон отшвыривает подбитого собрата, но не успевает среагировать — инструктор Я уже рядом и простреливает ему ядро.
+()<Speaker></Speaker>||<SE1>AVG_21Winter_Error</SE1>:Пи-ип—
+()<Speaker></Speaker>||<SE1>Select</SE1>:Не обращая внимания на всё ещё воющую сирену, инструктор Я поднимает с земли ещё одно оружие.
+AR18(6)<Speaker>Инструктор Я?</Speaker><Position>0,70</Position>||:<size=25>Всегда так... каждый раз, когда меня вытаскивают...</size>
+()<Speaker></Speaker>||<SE1>RunStep</SE1><controll_shake>%%type_id=2%%duration=2%%delay=0.1%%range=8</controll_shake>:Она проскакивает в закрывающиеся ворота, всё это время бормоча себе под нос так тихо, что не разобрать.
 ()<Speaker></Speaker>||:...
 ()||<黑点1>:
